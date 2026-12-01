@@ -1,6 +1,11 @@
-# Plan: splitting speaker segments in public/api/pt-br/blivre/**/*.json
+---
+name: split-speakers
+description: Split Bible verses into speaker segments (narrator vs. who is speaking) in data/bible/**/*.json. Use when asked to annotate, split or tag speakers / dialogue in a book or chapter.
+---
 
-Goal: every chapter file under `public/api/pt-br/blivre/<book>/<chapter>.json`
+# Splitting speaker segments in data/bible/pt-br/blivre/**/*.json
+
+Goal: every chapter file under `data/bible/pt-br/blivre/<book>/<chapter>.json`
 should match the target shape below — direct speech pulled out of the
 `narrator` segment into its own segment, tagged with an english lowercase
 `speaker` id (e.g. `god`, `adam`, `eve`, `moses`).
@@ -10,7 +15,6 @@ should match the target shape below — direct speech pulled out of the
 ```json
 {
     "book": "genesis",
-    "name": "Gênesis",
     "chapter": 1,
     "verses": [
         {
@@ -120,10 +124,10 @@ should match the target shape below — direct speech pulled out of the
 
 ## Tool
 
-Use `scripts/split_segments.py`, not manual JSON edits, for every change:
+Use `split_segments.py` (in this skill's folder), not manual JSON edits, for every change:
 
 ```
-python3 scripts/split_segments.py <patch.json> [--dry-run]
+python3 .claude/skills/split-speakers/split_segments.py <patch.json> [--dry-run]
 ```
 
 Patch shape:
@@ -132,7 +136,7 @@ Patch shape:
 {
   "operations": [
     {
-      "file": "public/api/pt-br/blivre/genesis/1.json",
+      "file": "data/bible/pt-br/blivre/genesis/1.json",
       "book": "genesis",
       "chapter": 1,
       "verse": 3,
@@ -143,7 +147,7 @@ Patch shape:
       ]
     },
     {
-      "file": "public/api/pt-br/blivre/genesis/2.json",
+      "file": "data/bible/pt-br/blivre/genesis/2.json",
       "verse": 23,
       "action": "setSpeaker",
       "segmentIndex": 1,
@@ -177,7 +181,7 @@ Patch shape:
    narrator lead-in segment (`"E disse Deus:"`) plus one or more speaker
    segments, and a trailing narrator segment if the sentence resumes
    narration.
-3. Write a scratch patch JSON (e.g. under `/tmp/`) with one `split`/
+3. Write a scratch patch JSON (in a scratch directory outside the repo) with one `split`/
    `setSpeaker` operation per changed verse for that chapter (or batch of
    chapters/book).
 4. Run the script with `--dry-run` first if the change set is large or
@@ -209,9 +213,9 @@ Patch shape:
 - Crowds/groups speaking in unison can share one id relevant to the group,
   e.g. `people`, `disciples`, `pharisees` — do not invent one id per member
   unless individuals are distinguished in the text.
-- Keep a running list of ids actually used in
-  `/memories/repo/blivre-speaker-split.md` (session/repo memory) so ids stay
-  consistent across books; update it as new speakers are introduced.
+- `data/bible/pt-br/characters.json` is the registry of speaker ids. Reuse
+  existing ids, and add every new id there (`id`, Portuguese display `name`,
+  `icon`, e.g. `default.png`) or the Astro build fails.
 
 ## Segment-splitting conventions
 
@@ -243,7 +247,7 @@ Patch shape:
 
 Old Testament (folder name → book):
 
-1. genesis (in progress, chapters 6-50 remaining)
+1. genesis
 2. exodo
 3. levitico
 4. numeros
@@ -320,11 +324,9 @@ split beyond an occasional quoted OT verse or reported saying.
 
 ## Progress tracking
 
-Update this section (or repo memory) as books are completed:
+Update this section as books are completed:
 
-- [x] genesis 1-5
-- [x] genesis 6-10
-- [ ] genesis 11-50
+- [ ] genesis
 - [ ] exodo
 - [ ] ... (rest of Old Testament)
 - [ ] ... (New Testament)

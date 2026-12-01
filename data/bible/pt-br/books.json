@@ -1,0 +1,332 @@
+[
+    {
+        "book": "genesis",
+        "name": "Gênesis",
+        "testament": "old"
+    },
+    {
+        "book": "exodo",
+        "name": "Êxodo",
+        "testament": "old"
+    },
+    {
+        "book": "levitico",
+        "name": "Levítico",
+        "testament": "old"
+    },
+    {
+        "book": "numeros",
+        "name": "Números",
+        "testament": "old"
+    },
+    {
+        "book": "deuteronomio",
+        "name": "Deuteronômio",
+        "testament": "old"
+    },
+    {
+        "book": "josue",
+        "name": "Josué",
+        "testament": "old"
+    },
+    {
+        "book": "juizes",
+        "name": "Juízes",
+        "testament": "old"
+    },
+    {
+        "book": "rute",
+        "name": "Rute",
+        "testament": "old"
+    },
+    {
+        "book": "1samuel",
+        "name": "1 Samuel",
+        "testament": "old"
+    },
+    {
+        "book": "2samuel",
+        "name": "2 Samuel",
+        "testament": "old"
+    },
+    {
+        "book": "1reis",
+        "name": "1 Reis",
+        "testament": "old"
+    },
+    {
+        "book": "2reis",
+        "name": "2 Reis",
+        "testament": "old"
+    },
+    {
+        "book": "1cronicas",
+        "name": "1 Crônicas",
+        "testament": "old"
+    },
+    {
+        "book": "2cronicas",
+        "name": "2 Crônicas",
+        "testament": "old"
+    },
+    {
+        "book": "esdras",
+        "name": "Esdras",
+        "testament": "old"
+    },
+    {
+        "book": "neemias",
+        "name": "Neemias",
+        "testament": "old"
+    },
+    {
+        "book": "ester",
+        "name": "Ester",
+        "testament": "old"
+    },
+    {
+        "book": "jo",
+        "name": "Jó",
+        "testament": "old"
+    },
+    {
+        "book": "salmos",
+        "name": "Salmos",
+        "testament": "old"
+    },
+    {
+        "book": "proverbios",
+        "name": "Provérbios",
+        "testament": "old"
+    },
+    {
+        "book": "eclesiastes",
+        "name": "Eclesiastes",
+        "testament": "old"
+    },
+    {
+        "book": "canticos",
+        "name": "Cânticos",
+        "testament": "old"
+    },
+    {
+        "book": "isaias",
+        "name": "Isaías",
+        "testament": "old"
+    },
+    {
+        "book": "jeremias",
+        "name": "Jeremias",
+        "testament": "old"
+    },
+    {
+        "book": "lamentacoes",
+        "name": "Lamentações",
+        "testament": "old"
+    },
+    {
+        "book": "ezequiel",
+        "name": "Ezequiel",
+        "testament": "old"
+    },
+    {
+        "book": "daniel",
+        "name": "Daniel",
+        "testament": "old"
+    },
+    {
+        "book": "oseias",
+        "name": "Oséias",
+        "testament": "old"
+    },
+    {
+        "book": "joel",
+        "name": "Joel",
+        "testament": "old"
+    },
+    {
+        "book": "amos",
+        "name": "Amós",
+        "testament": "old"
+    },
+    {
+        "book": "obadias",
+        "name": "Obadias",
+        "testament": "old"
+    },
+    {
+        "book": "jonas",
+        "name": "Jonas",
+        "testament": "old"
+    },
+    {
+        "book": "miqueias",
+        "name": "Miquéias",
+        "testament": "old"
+    },
+    {
+        "book": "naum",
+        "name": "Naum",
+        "testament": "old"
+    },
+    {
+        "book": "habacuque",
+        "name": "Habacuque",
+        "testament": "old"
+    },
+    {
+        "book": "sofonias",
+        "name": "Sofonias",
+        "testament": "old"
+    },
+    {
+        "book": "ageu",
+        "name": "Ageu",
+        "testament": "old"
+    },
+    {
+        "book": "zacarias",
+        "name": "Zacarias",
+        "testament": "old"
+    },
+    {
+        "book": "malaquias",
+        "name": "Malaquias",
+        "testament": "old"
+    },
+    {
+        "book": "mateus",
+        "name": "Mateus",
+        "testament": "new"
+    },
+    {
+        "book": "marcos",
+        "name": "Marcos",
+        "testament": "new"
+    },
+    {
+        "book": "lucas",
+        "name": "Lucas",
+        "testament": "new"
+    },
+    {
+        "book": "joao",
+        "name": "João",
+        "testament": "new"
+    },
+    {
+        "book": "atos",
+        "name": "Atos",
+        "testament": "new"
+    },
+    {
+        "book": "romanos",
+        "name": "Romanos",
+        "testament": "new"
+    },
+    {
+        "book": "1corintios",
+        "name": "1 Coríntios",
+        "testament": "new"
+    },
+    {
+        "book": "2corintios",
+        "name": "2 Coríntios",
+        "testament": "new"
+    },
+    {
+        "book": "galatas",
+        "name": "Gálatas",
+        "testament": "new"
+    },
+    {
+        "book": "efesios",
+        "name": "Efésios",
+        "testament": "new"
+    },
+    {
+        "book": "filipenses",
+        "name": "Filipenses",
+        "testament": "new"
+    },
+    {
+        "book": "colossenses",
+        "name": "Colossenses",
+        "testament": "new"
+    },
+    {
+        "book": "1tessalonicenses",
+        "name": "1 Tessalonicenses",
+        "testament": "new"
+    },
+    {
+        "book": "2tessalonicenses",
+        "name": "2 Tessalonicenses",
+        "testament": "new"
+    },
+    {
+        "book": "1timoteo",
+        "name": "1 Timóteo",
+        "testament": "new"
+    },
+    {
+        "book": "2timoteo",
+        "name": "2 Timóteo",
+        "testament": "new"
+    },
+    {
+        "book": "tito",
+        "name": "Tito",
+        "testament": "new"
+    },
+    {
+        "book": "filemom",
+        "name": "Filemom",
+        "testament": "new"
+    },
+    {
+        "book": "hebreus",
+        "name": "Hebreus",
+        "testament": "new"
+    },
+    {
+        "book": "tiago",
+        "name": "Tiago",
+        "testament": "new"
+    },
+    {
+        "book": "1pedro",
+        "name": "1 Pedro",
+        "testament": "new"
+    },
+    {
+        "book": "2pedro",
+        "name": "2 Pedro",
+        "testament": "new"
+    },
+    {
+        "book": "1joao",
+        "name": "1 João",
+        "testament": "new"
+    },
+    {
+        "book": "2joao",
+        "name": "2 João",
+        "testament": "new"
+    },
+    {
+        "book": "3joao",
+        "name": "3 João",
+        "testament": "new"
+    },
+    {
+        "book": "judas",
+        "name": "Judas",
+        "testament": "new"
+    },
+    {
+        "book": "apocalipse",
+        "name": "Apocalipse",
+        "testament": "new"
+    }
+]

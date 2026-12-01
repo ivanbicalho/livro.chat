@@ -1,4 +1,5 @@
-"""Convert bliv-n4_vpl.txt (format: "GEN 1:1 text...") into per-chapter JSON files under api/pt-br/blivre/<book>/<chapter>.json"""
+"""Convert bliv-n4_vpl.txt (format: "GEN 1:1 text...") into per-chapter JSON files under data/bible/pt-br/blivre/<book>/<chapter>.json,
+plus the book list in data/bible/pt-br/books.json."""
 
 import json
 import re
@@ -6,7 +7,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).parent
 RAW_FILE = BASE_DIR / "bliv-n4_vpl.txt"
-PT_BR_DIR = BASE_DIR.parent.parent / "public" / "api" / "pt-br"
+PT_BR_DIR = BASE_DIR.parent.parent / "data" / "bible" / "pt-br"
 API_DIR = PT_BR_DIR / "blivre"
 
 LINE_PATTERN = re.compile(r"^(\S+)\s+(\d+):(\d+)\s+(.*)$")
@@ -118,34 +119,20 @@ def write_chapter_json(book, chapter, verses, out_dir):
         f.write("\n")
 
 
-def update_init_json(api_dir, pt_br_dir):
-    """Rebuild the "books" list in init.json (chapters/verseCount) from the generated chapter files."""
-    init_path = pt_br_dir / "init.json"
-    with open(init_path, encoding="utf-8") as f:
-        init_data = json.load(f)
+NEW_TESTAMENT_START = "MAT"
 
+
+def write_books_json(pt_br_dir):
+    """Write books.json: book order, display names and testament. Chapter counts come from the chapter files."""
     books = []
-    for book_dir, book_name in BOOKS.values():
-        chapter_dir = api_dir / book_dir
-        if not chapter_dir.is_dir():
-            continue
-        chapter_files = sorted(chapter_dir.glob("*.json"), key=lambda p: int(p.stem))
-        verse_count = []
-        for chapter_file in chapter_files:
-            with open(chapter_file, encoding="utf-8") as f:
-                verse_count.append(len(json.load(f)["verses"]))
-        books.append(
-            {
-                "book": book_dir,
-                "name": book_name,
-                "chapters": len(chapter_files),
-                "verseCount": verse_count,
-            }
-        )
+    testament = "old"
+    for code, (book_dir, book_name) in BOOKS.items():
+        if code == NEW_TESTAMENT_START:
+            testament = "new"
+        books.append({"book": book_dir, "name": book_name, "testament": testament})
 
-    init_data["books"] = books
-    with open(init_path, "w", encoding="utf-8") as f:
-        json.dump(init_data, f, ensure_ascii=False, indent=4)
+    with open(pt_br_dir / "books.json", "w", encoding="utf-8") as f:
+        json.dump(books, f, ensure_ascii=False, indent=4)
         f.write("\n")
 
 
@@ -156,7 +143,7 @@ def main():
         out_dir = API_DIR / book
         for chapter, verses in chapters.items():
             write_chapter_json(book, chapter, verses, out_dir)
-    update_init_json(API_DIR, PT_BR_DIR)
+    write_books_json(PT_BR_DIR)
     print(f"Done. Converted {len(books)} books.")
 
 

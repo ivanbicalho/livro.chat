@@ -9,7 +9,7 @@ export function getStaticPaths() {
 
 const { lang, version } = Astro.params;
 const s = t(lang);
-const testaments = getTestaments(lang);
+const testaments = getTestaments(lang, version);
 const sections = [
   { title: s.oldTestament, books: testaments.old },
   { title: s.newTestament, books: testaments.new },
