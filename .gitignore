@@ -11,7 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
-public/api/pt-br/blivre/manifest.json
+.astro
 
 # Editor directories and files
 .vscode/*

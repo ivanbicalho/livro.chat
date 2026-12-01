@@ -1,0 +1,88 @@
+---
+import "../styles/global.css";
+import { LANGUAGES, versionName } from "../lib/bible.js";
+import { t } from "../lib/i18n.js";
+
+const {
+  lang,
+  version,
+  title,
+  description,
+  // Path below /{lang}/{version}/ for this page, so switching version keeps the reader in place.
+  subpath = "",
+  back = null,
+  crumb = null,
+} = Astro.props;
+
+const s = t(lang);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const pageDescription = description || s.siteDescription;
+const languages = Object.keys(LANGUAGES);
+const versions = Object.keys(LANGUAGES[lang].versions);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#3b5998" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Livro.Chat" />
+    <meta property="og:locale" content={s.locale} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonical} />
+  </head>
+
+  <body>
+    <header class="app-header">
+      <div class="top-bar">
+        <a class="brand" href={`/${lang}/${version}/`}>Livro.Chat</a>
+        <div class="selectors">
+          <select class="selector js-nav" aria-label={s.language}>
+            {languages.map((code) => (
+              <option value={`/${code}/${LANGUAGES[code].defaultVersion}/`} selected={code === lang}>
+                {t(code).languageName}
+              </option>
+            ))}
+          </select>
+          <select class="selector js-nav" aria-label={s.version}>
+            {versions.map((v) => (
+              <option value={`/${lang}/${v}/${subpath}`} selected={v === version}>
+                {versionName(lang, v)}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+      {back && (
+        <nav class="breadcrumb">
+          <a class="back-btn" href={back}>{s.back}</a>
+          {crumb && <span class="crumb-text">{crumb}</span>}
+        </nav>
+      )}
+    </header>
+
+    <main class="content">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <p>{s.credits.replace("{version}", versionName(lang, version))}</p>
+      <p><a href="https://github.com/ivanbicalho/livro.chat">{s.sourceCode}</a></p>
+    </footer>
+
+    <script>
+      document.querySelectorAll("select.js-nav").forEach((select) => {
+        select.addEventListener("change", () => {
+          window.location.href = select.value;
+        });
+      });
+    </script>
+  </body>
+</html>

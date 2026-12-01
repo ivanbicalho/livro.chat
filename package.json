@@ -4,17 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "node scripts/build/generate-manifest.mjs && tsc && vite build",
-    "preview": "vite preview"
-  },
-  "devDependencies": {
-    "@types/alpinejs": "^3.13.11",
-    "typescript": "~6.0.2",
-    "vite": "^8.3.0"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
   },
   "dependencies": {
-    "alpinejs": "^3.17.2",
-    "navigo": "^8.11.1"
+    "astro": "^7.4.14"
   }
 }
