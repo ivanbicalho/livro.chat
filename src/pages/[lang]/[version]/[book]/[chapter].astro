@@ -1,0 +1,91 @@
+---
+import Layout from "../../../../layouts/Layout.astro";
+import {
+  getEditions,
+  getBooks,
+  getChapter,
+  getCharacters,
+  bookUrl,
+  chapterUrl,
+  neighbours,
+} from "../../../../lib/bible.js";
+import { t } from "../../../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return getEditions().flatMap(({ lang, version }) =>
+    getBooks(lang).flatMap((book) =>
+      Array.from({ length: book.chapters }, (_, i) => ({
+        params: { lang, version, book: book.book, chapter: String(i + 1) },
+        props: { book, chapter: i + 1 },
+      })),
+    ),
+  );
+}
+
+const { lang, version } = Astro.params;
+const { book, chapter } = Astro.props;
+const s = t(lang);
+const data = getChapter(lang, version, book.book, chapter);
+const characters = getCharacters(lang);
+
+const verses = data.verses.map((v) => ({
+  verse: v.verse,
+  messages: v.segments.map((segment) => {
+    const character = characters[segment.speaker];
+    if (!character) {
+      throw new Error(
+        `Unknown speaker "${segment.speaker}" in ${lang}/${version}/${book.book}/${chapter}.json verse ${v.verse}. Add it to ${lang}/init.json characters.`,
+      );
+    }
+    return {
+      text: segment.text,
+      name: character.name,
+      icon: character.icon ? `/img/${character.icon}` : "",
+      side: segment.speaker === "narrator" ? "left" : "right",
+    };
+  }),
+}));
+
+const title = `${book.name} ${chapter}`;
+const fullText = data.verses.flatMap((v) => v.segments.map((seg) => seg.text)).join(" ");
+const description = fullText.length > 160 ? `${fullText.slice(0, 157).trimEnd()}…` : fullText;
+const { prev, next } = neighbours(lang, book.book, chapter);
+---
+
+<Layout
+  lang={lang}
+  version={version}
+  title={`${title} — Livro.Chat`}
+  description={description}
+  subpath={`${book.book}/${chapter}/`}
+  back={bookUrl(lang, version, book.book)}
+  crumb={`${book.name} · ${s.chapter} ${chapter}`}
+>
+  <h1 class="visually-hidden">{title}</h1>
+
+  <section class="chat">
+    {verses.map((v) => v.messages.map((msg, i) => (
+      <div class={`message ${msg.side}`} id={i === 0 ? String(v.verse) : undefined}>
+        {msg.icon && <img class="avatar" src={msg.icon} alt={msg.name} width="36" height="36" />}
+        <div class:list={["bubble", { narrator: !msg.name }]}>
+          {msg.name && <span class="sender">{msg.name}</span>}
+          <p class="text">{msg.text}</p>
+          <span class="verse">{s.verseAbbr} {v.verse}</span>
+        </div>
+      </div>
+    )))}
+  </section>
+
+  <nav class="chapter-nav">
+    {prev ? (
+      <a class="chapter-nav-link" href={chapterUrl(lang, version, prev.book.book, prev.chapter)} rel="prev">
+        {s.previous} <span class="chapter-nav-target">{prev.book.name} {prev.chapter}</span>
+      </a>
+    ) : <span />}
+    {next && (
+      <a class="chapter-nav-link" href={chapterUrl(lang, version, next.book.book, next.chapter)} rel="next">
+        <span class="chapter-nav-target">{next.book.name} {next.chapter}</span> {s.next}
+      </a>
+    )}
+  </nav>
+</Layout>

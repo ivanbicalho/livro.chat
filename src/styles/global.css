@@ -7,18 +7,27 @@ body {
   font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   background: #eaeef1;
   color: #1c1e21;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
 
-#app {
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
+a {
+  color: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .app-header {
+  position: sticky;
+  top: 0;
   background: #3b5998;
   color: #fff;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
@@ -34,13 +43,10 @@ body {
 }
 
 .brand {
-  background: none;
-  border: none;
   color: #fff;
   font-size: 1.15rem;
   font-weight: 600;
-  padding: 0;
-  cursor: pointer;
+  text-decoration: none;
 }
 
 .selectors {
@@ -69,12 +75,9 @@ body {
 }
 
 .back-btn {
-  background: none;
-  border: none;
   color: #fff;
   font-size: 0.9rem;
-  cursor: pointer;
-  padding: 0;
+  text-decoration: none;
 }
 
 .crumb-text {
@@ -84,14 +87,22 @@ body {
 
 .content {
   flex: 1;
-  overflow-y: auto;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
   padding: 16px;
-  display: flex;
-  flex-direction: column;
 }
 
-.grid-view {
-  flex: 1;
+.section-title {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #3b5998;
+  margin: 8px 0 16px;
+}
+
+.grid-view + .grid-view {
+  margin-top: 28px;
 }
 
 .circle-grid {
@@ -103,10 +114,9 @@ body {
 
 .circle-btn {
   border-radius: 50%;
-  border: none;
   background: #3b5998;
   color: #fff;
-  cursor: pointer;
+  text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -135,19 +145,9 @@ body {
 }
 
 .chat {
-  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 10px;
-}
-
-.status {
-  text-align: center;
-  color: #65676b;
-}
-
-.status-error {
-  color: #d9302f;
 }
 
 .message {
@@ -155,6 +155,8 @@ body {
   align-items: flex-end;
   gap: 8px;
   max-width: 75%;
+  /* Keep verse anchors visible below the sticky header */
+  scroll-margin-top: 110px;
 }
 
 .message.left {
@@ -217,4 +219,43 @@ body {
   font-size: 0.7rem;
   opacity: 0.6;
   margin-top: 4px;
+}
+
+.message:target .bubble {
+  outline: 2px solid #3b5998;
+}
+
+.chapter-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0 8px;
+}
+
+.chapter-nav-link {
+  background: #3b5998;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+
+.chapter-nav-link:hover {
+  background: #2d4373;
+}
+
+.chapter-nav-target {
+  opacity: 0.8;
+}
+
+.site-footer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #65676b;
+  padding: 16px;
+}
+
+.site-footer p {
+  margin: 4px 0;
 }

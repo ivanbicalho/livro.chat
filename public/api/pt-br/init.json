@@ -1662,6 +1662,41 @@
             "id": "god",
             "name": "Deus",
             "icon": "default.png"
+        },
+        {
+            "id": "adam",
+            "name": "Adão",
+            "icon": "default.png"
+        },
+        {
+            "id": "eve",
+            "name": "Eva",
+            "icon": "default.png"
+        },
+        {
+            "id": "serpent",
+            "name": "Serpente",
+            "icon": "default.png"
+        },
+        {
+            "id": "cain",
+            "name": "Caim",
+            "icon": "default.png"
+        },
+        {
+            "id": "lamech",
+            "name": "Lameque",
+            "icon": "default.png"
+        },
+        {
+            "id": "noah",
+            "name": "Noé",
+            "icon": "default.png"
+        },
+        {
+            "id": "people",
+            "name": "Povo",
+            "icon": "default.png"
         }
     ]
 }

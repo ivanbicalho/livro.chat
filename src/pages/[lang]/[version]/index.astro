@@ -1,0 +1,30 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { getEditions, getTestaments, bookUrl } from "../../../lib/bible.js";
+import { t } from "../../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return getEditions().map(({ lang, version }) => ({ params: { lang, version } }));
+}
+
+const { lang, version } = Astro.params;
+const s = t(lang);
+const testaments = getTestaments(lang);
+const sections = [
+  { title: s.oldTestament, books: testaments.old },
+  { title: s.newTestament, books: testaments.new },
+];
+---
+
+<Layout lang={lang} version={version} title="Livro.Chat">
+  {sections.map((section) => (
+    <section class="grid-view">
+      <h2 class="section-title">{section.title}</h2>
+      <div class="circle-grid">
+        {section.books.map((book) => (
+          <a class="circle-btn book-btn" href={bookUrl(lang, version, book.book)}>{book.name}</a>
+        ))}
+      </div>
+    </section>
+  ))}
+</Layout>
