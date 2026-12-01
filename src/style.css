@@ -21,28 +21,121 @@ body {
 .app-header {
   background: #3b5998;
   color: #fff;
-  padding: 14px 20px;
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
   z-index: 1;
 }
 
-.book-name {
-  margin: 0;
-  font-size: 1.25rem;
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 20px;
 }
 
-.chapter-badge {
+.brand {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  padding: 0;
+  cursor: pointer;
+}
+
+.selectors {
+  display: flex;
+  gap: 8px;
+}
+
+.selector {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+}
+
+.selector option {
+  color: #1c1e21;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 0 20px 12px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #fff;
   font-size: 0.9rem;
-  opacity: 0.85;
+  cursor: pointer;
+  padding: 0;
+}
+
+.crumb-text {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-view {
+  flex: 1;
+}
+
+.circle-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.circle-btn {
+  border-radius: 50%;
+  border: none;
+  background: #3b5998;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.circle-btn:hover {
+  background: #2d4373;
+}
+
+.book-btn {
+  width: 88px;
+  height: 88px;
+  font-size: 0.7rem;
+  line-height: 1.15;
+  padding: 6px;
+  word-break: break-word;
+}
+
+.chapter-btn {
+  width: 48px;
+  height: 48px;
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .chat {
   flex: 1;
-  overflow-y: auto;
-  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 10px;

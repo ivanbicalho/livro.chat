@@ -11,24 +11,65 @@
 <body>
   <div id="app" x-data>
     <header class="app-header">
-      <h1 class="book-name" x-text="$store.chat.name || 'Bíblia'"></h1>
-      <span class="chapter-badge" x-show="$store.chat.chapter" x-text="'Capítulo ' + $store.chat.chapter"></span>
+      <div class="top-bar">
+        <button class="brand" type="button" @click="$store.app.goHome()">Livro.Chat</button>
+        <div class="selectors">
+          <select class="selector" x-model="$store.app.language">
+            <template x-for="lang in $store.app.languages" :key="lang.code">
+              <option :value="lang.code" x-text="lang.name"></option>
+            </template>
+          </select>
+          <select class="selector" x-model="$store.app.version">
+            <template x-for="v in $store.app.versions" :key="v.code">
+              <option :value="v.code" x-text="v.name"></option>
+            </template>
+          </select>
+        </div>
+      </div>
+      <div class="breadcrumb" x-show="$store.app.view !== 'books'">
+        <button class="back-btn" type="button"
+          @click="$store.app.view === 'reader' ? $store.app.goBook($store.app.currentBook.book) : $store.app.goHome()">←
+          Voltar</button>
+        <span class="crumb-text" x-text="$store.app.currentBook?.name"></span>
+        <span class="crumb-text" x-show="$store.app.view === 'reader'"
+          x-text="'· Capítulo ' + $store.app.chapter"></span>
+      </div>
     </header>
 
-    <main class="chat" x-ref="chatBody">
-      <p class="status" x-show="$store.chat.loading">Carregando...</p>
-      <p class="status status-error" x-show="$store.chat.error" x-text="$store.chat.error"></p>
+    <main class="content">
+      <p class="status" x-show="$store.app.loading">Carregando...</p>
+      <p class="status status-error" x-show="$store.app.error" x-text="$store.app.error"></p>
 
-      <template x-for="msg in $store.chat.messages" :key="msg.id">
-        <div class="message" :class="msg.side">
-          <img class="avatar" :src="msg.icon" :alt="msg.name" x-show="msg.icon">
-          <div class="bubble" :class="{ narrator: !msg.name }">
-            <span class="sender" x-show="msg.name" x-text="msg.name"></span>
-            <p class="text" x-text="msg.text"></p>
-            <span class="verse">v. <span x-text="msg.verse"></span></span>
-          </div>
+      <section class="grid-view" x-show="$store.app.view === 'books' && !$store.app.loading">
+        <div class="circle-grid">
+          <template x-for="book in $store.app.books" :key="book.book">
+            <button class="circle-btn book-btn" type="button" @click="$store.app.goBook(book.book)"
+              x-text="book.name"></button>
+          </template>
         </div>
-      </template>
+      </section>
+
+      <section class="grid-view" x-show="$store.app.view === 'chapters' && !$store.app.loading">
+        <div class="circle-grid">
+          <template x-for="n in ($store.app.currentBook ? $store.app.currentBook.chapters : 0)" :key="n">
+            <button class="circle-btn chapter-btn" type="button"
+              @click="$store.app.goChapter($store.app.currentBook.book, n)" x-text="n"></button>
+          </template>
+        </div>
+      </section>
+
+      <section class="chat" x-ref="chatBody" x-show="$store.app.view === 'reader'">
+        <template x-for="msg in $store.app.messages" :key="msg.id">
+          <div class="message" :class="msg.side">
+            <img class="avatar" :src="msg.icon" :alt="msg.name" x-show="msg.icon">
+            <div class="bubble" :class="{ narrator: !msg.name }">
+              <span class="sender" x-show="msg.name" x-text="msg.name"></span>
+              <p class="text" x-text="msg.text"></p>
+              <span class="verse">v. <span x-text="msg.verse"></span></span>
+            </div>
+          </div>
+        </template>
+      </section>
     </main>
   </div>
   <script type="module" src="/src/main.ts"></script>
