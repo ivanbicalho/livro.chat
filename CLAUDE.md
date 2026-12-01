@@ -41,6 +41,7 @@ An open-source Bible in chat format. Free forever, no ads, no tricks. Built to m
 - **Never commit directly to `main`.** Always create a branch before making changes (e.g. `feat/...`, `fix/...`, `docs/...`, `chore/...`).
 - Keep commits small and focused, with clear messages.
 - Changes reach `main` only through a pull request.
+- **Never commit on your own.** Leave changes uncommitted in the working directory so the user can review and commit them. Commit only when explicitly asked.
 - Don't push or open PRs unless asked.
 
 ## Commands
