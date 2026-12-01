@@ -1,6 +1,6 @@
-# Plan: splitting speaker segments in public/api/pt-br/blivre/**/*.json
+# Plan: splitting speaker segments in data/bible/pt-br/blivre/**/*.json
 
-Goal: every chapter file under `public/api/pt-br/blivre/<book>/<chapter>.json`
+Goal: every chapter file under `data/bible/pt-br/blivre/<book>/<chapter>.json`
 should match the target shape below — direct speech pulled out of the
 `narrator` segment into its own segment, tagged with an english lowercase
 `speaker` id (e.g. `god`, `adam`, `eve`, `moses`).
@@ -132,7 +132,7 @@ Patch shape:
 {
   "operations": [
     {
-      "file": "public/api/pt-br/blivre/genesis/1.json",
+      "file": "data/bible/pt-br/blivre/genesis/1.json",
       "book": "genesis",
       "chapter": 1,
       "verse": 3,
@@ -143,7 +143,7 @@ Patch shape:
       ]
     },
     {
-      "file": "public/api/pt-br/blivre/genesis/2.json",
+      "file": "data/bible/pt-br/blivre/genesis/2.json",
       "verse": 23,
       "action": "setSpeaker",
       "segmentIndex": 1,

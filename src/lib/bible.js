@@ -1,9 +1,12 @@
-// Build-time access to the Bible JSON in public/api.
+// Build-time access to the Bible JSON in data/bible.
 // Runs only in Node while Astro builds the pages; nothing here ships to the browser.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-const API_ROOT = join(process.cwd(), "public", "api");
+const DATA_ROOT = join(process.cwd(), "data", "bible");
+
+// The narrator is always available, even when init.json defines no characters.
+const NARRATOR = { id: "narrator", name: "", icon: "narrator.png" };
 
 export const DEFAULT_LANGUAGE = "pt-br";
 
@@ -22,7 +25,7 @@ const OLD_TESTAMENT_BOOKS = 39;
 const cache = new Map();
 
 function readJson(...parts) {
-  const path = join(API_ROOT, ...parts);
+  const path = join(DATA_ROOT, ...parts);
   if (!cache.has(path)) cache.set(path, JSON.parse(readFileSync(path, "utf8")));
   return cache.get(path);
 }
@@ -44,7 +47,8 @@ export function getTestaments(lang) {
 }
 
 export function getCharacters(lang) {
-  return Object.fromEntries(getInit(lang).characters.map((c) => [c.id, c]));
+  const characters = getInit(lang).characters ?? [];
+  return { narrator: NARRATOR, ...Object.fromEntries(characters.map((c) => [c.id, c])) };
 }
 
 export function getChapter(lang, version, book, chapter) {

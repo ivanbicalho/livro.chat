@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Applies deterministic speaker/segment edits to public/api/pt-br/blivre/**/*.json
+"""Applies deterministic speaker/segment edits to data/bible/pt-br/blivre/**/*.json
 files, driven by a JSON "patch" describing one or more operations.
 
 Usage:
@@ -9,7 +9,7 @@ Patch file shape:
 {
   "operations": [
     {
-      "file": "public/api/pt-br/blivre/genesis/1.json",
+      "file": "data/bible/pt-br/blivre/genesis/1.json",
       "book": "genesis",      # optional sanity check
       "chapter": 1,           # optional sanity check
       "verse": 3,
@@ -20,7 +20,7 @@ Patch file shape:
       ]
     },
     {
-      "file": "public/api/pt-br/blivre/genesis/2.json",
+      "file": "data/bible/pt-br/blivre/genesis/2.json",
       "verse": 23,
       "action": "setSpeaker",
       "segmentIndex": 0,      # omit if verse has exactly one segment
