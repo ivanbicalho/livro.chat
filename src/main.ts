@@ -6,6 +6,7 @@ import { getChapter, getInit } from "./api.ts";
 interface Book {
   book: string;
   name: string;
+  chapters: number;
   [key: string]: unknown;
 }
 
@@ -40,13 +41,28 @@ interface Message {
   side: "left" | "right";
 }
 
-interface ChatStore {
+type View = "books" | "chapters" | "reader";
+
+interface Option {
+  code: string;
   name: string;
-  book: string | null;
+}
+
+interface AppStore {
+  languages: Option[];
+  versions: Option[];
+  language: string;
+  version: string;
+  view: View;
+  books: Book[];
+  currentBook: Book | null;
   chapter: number | null;
   messages: Message[];
   loading: boolean;
   error: string | null;
+  goHome(): void;
+  goBook(book: string): void;
+  goChapter(book: string, chapter: number): void;
 }
 
 declare global {
@@ -60,18 +76,30 @@ interface InitResponse {
   characters: Character[];
 }
 
+const DEFAULT_LANGUAGE = "pt-br";
+const DEFAULT_VERSION = "blivre";
+
 const BOOKS: Record<string, Book> = {};
 const CHARACTERS: Record<string, Character> = {};
+const initCache: Record<string, Promise<void>> = {};
 
-// fetched once on app startup
-const initPromise = getInit<InitResponse>().then((data) => {
-  (data.books || []).forEach((book: Book) => {
-    BOOKS[book.book] = book;
-  });
-  (data.characters || []).forEach((character: Character) => {
-    CHARACTERS[character.id] = character;
-  });
-});
+let router: Navigo;
+
+function loadInit(language: string): Promise<void> {
+  if (!initCache[language]) {
+    initCache[language] = getInit<InitResponse>(language).then((data) => {
+      (data.books || []).forEach((book: Book) => {
+        BOOKS[book.book] = book;
+      });
+      (data.characters || []).forEach((character: Character) => {
+        CHARACTERS[character.id] = character;
+      });
+      const store = Alpine.store("app") as unknown as AppStore;
+      store.books = data.books || [];
+    });
+  }
+  return initCache[language];
+}
 
 function characterFor(speakerId: string): Character {
   return CHARACTERS[speakerId] || { id: speakerId, name: speakerId, icon: "" };
@@ -95,18 +123,58 @@ function buildMessages(verses: VerseEntry[]): Message[] {
   return messages;
 }
 
-async function loadChapter(book: string, chapter: string) {
-  const store = Alpine.store("chat") as unknown as ChatStore;
+async function showBooks(language: string) {
+  const store = Alpine.store("app") as unknown as AppStore;
+  store.view = "books";
   store.loading = true;
   store.error = null;
   try {
-    await initPromise;
-    const data = await getChapter<ChapterResponse>(book, chapter);
-    store.name = BOOKS[data.book]?.name || "";
+    await loadInit(language);
+  } catch {
+    store.error = "Não foi possível carregar a lista de livros.";
+  } finally {
+    store.loading = false;
+  }
+}
+
+async function showChapters(language: string, book: string) {
+  const store = Alpine.store("app") as unknown as AppStore;
+  store.view = "chapters";
+  store.loading = true;
+  store.error = null;
+  try {
+    await loadInit(language);
+    store.currentBook = BOOKS[book] || null;
+    if (!store.currentBook) store.error = "Livro não encontrado.";
+  } catch {
+    store.error = "Não foi possível carregar este livro.";
+  } finally {
+    store.loading = false;
+  }
+}
+
+async function showReader(
+  language: string,
+  version: string,
+  book: string,
+  chapter: string,
+) {
+  const store = Alpine.store("app") as unknown as AppStore;
+  store.view = "reader";
+  store.loading = true;
+  store.error = null;
+  try {
+    await loadInit(language);
+    store.currentBook = BOOKS[book] || null;
+    const data = await getChapter<ChapterResponse>(
+      language,
+      version,
+      book,
+      chapter,
+    );
     store.chapter = data.chapter;
-    store.book = data.book;
     store.messages = buildMessages(data.verses);
-  } catch (err) {
+  } catch {
     store.error = "Não foi possível carregar este capítulo.";
     store.messages = [];
   } finally {
@@ -115,27 +183,46 @@ async function loadChapter(book: string, chapter: string) {
 }
 
 document.addEventListener("alpine:init", () => {
-  Alpine.store("chat", {
-    name: "",
-    book: null,
+  Alpine.store("app", {
+    languages: [{ code: DEFAULT_LANGUAGE, name: "Português Brasil" }],
+    versions: [{ code: DEFAULT_VERSION, name: "BLivre" }],
+    language: DEFAULT_LANGUAGE,
+    version: DEFAULT_VERSION,
+    view: "books",
+    books: [],
+    currentBook: null,
     chapter: null,
     messages: [],
     loading: true,
     error: null,
-  } satisfies ChatStore);
+    goHome() {
+      router.navigate(`/${this.language}`);
+    },
+    goBook(book: string) {
+      router.navigate(`/${this.language}/${book}`);
+    },
+    goChapter(book: string, chapter: number) {
+      router.navigate(`/${this.language}/${book}/${chapter}`);
+    },
+  } satisfies AppStore);
 
-  const router = new Navigo("/", { hash: true });
+  router = new Navigo("/");
   router
-    .on("/:book/:chapter", (match) => {
-      const { book, chapter } = match!.data!;
-      loadChapter(book, chapter);
+    .on("/:lang/:book/:chapter", (match) => {
+      const { lang, book, chapter } = match!.data!;
+      const store = Alpine.store("app") as unknown as AppStore;
+      showReader(lang, store.version, book, chapter);
     })
-    .notFound(() => router.navigate("/genesis/1"))
+    .on("/:lang/:book", (match) => {
+      const { lang, book } = match!.data!;
+      showChapters(lang, book);
+    })
+    .on("/:lang", (match) => {
+      const { lang } = match!.data!;
+      showBooks(lang);
+    })
+    .notFound(() => router.navigate(`/${DEFAULT_LANGUAGE}`))
     .resolve();
-
-  if (!window.location.hash || window.location.hash === "#/") {
-    router.navigate("/genesis/1");
-  }
 });
 
 window.Alpine = Alpine;
