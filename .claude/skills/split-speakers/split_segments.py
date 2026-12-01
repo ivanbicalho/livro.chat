@@ -3,7 +3,7 @@
 files, driven by a JSON "patch" describing one or more operations.
 
 Usage:
-    python3 scripts/split_segments.py <patch.json> [--dry-run]
+    python3 .claude/skills/split-speakers/split_segments.py <patch.json> [--dry-run]
 
 Patch file shape:
 {

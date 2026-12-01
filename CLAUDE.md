@@ -8,7 +8,7 @@ An open-source Bible in chat format. Free forever, no ads, no tricks. Built to m
 - **No backend**: everything ships as a static frontend artifact (`dist/`), hostable for free anywhere.
 - **No ads, no tracking, no dark patterns.**
 - **Content first**: Scripture must be readable even without JavaScript and load fast on slow mobile connections.
-- **Never alter the biblical text.** Splitting a verse into speaker segments must preserve the original text exactly (concatenated segments == source verse).
+- **Preserve the meaning and wording of Scripture.** Adapting it to chat format allows minimal presentational edits (e.g. removing quote marks around speech, or redundant attributions like "(disse ela)" when the speaker is already shown). Never change, add or remove words that carry meaning.
 - UI language is Portuguese (pt-BR) for now; keep strings easy to localize later.
 
 ## Architecture
@@ -32,7 +32,7 @@ An open-source Bible in chat format. Free forever, no ads, no tricks. Built to m
   ```
 - `data/bible/{lang}/books.json`: books in canonical order (`book` slug, display `name`, `testament`). Chapter counts are derived from the chapter files.
 - `data/bible/{lang}/characters.json` (optional): speakers (`id`, `name`, `icon`). `narrator` is built in; every other `speaker` id used in chapter files must exist here.
-- Speaker annotation edits go through `scripts/blivre/split_segments.py` (patch files), see `scripts/blivre/plan.md`.
+- Speaker annotation follows the `split-speakers` skill (`.claude/skills/split-speakers/`).
 - Don't read all JSON files to understand the data; sample a few.
 - Bíblia Livre requires attribution; keep the credits visible in the app.
 
