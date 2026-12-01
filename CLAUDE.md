@@ -30,7 +30,8 @@ An open-source Bible in chat format. Free forever, no ads, no tricks. Built to m
   { "book": "genesis", "chapter": 1,
     "verses": [{ "verse": 3, "segments": [{ "speaker": "narrator", "text": "E disse Deus:" }, { "speaker": "god", "text": "Haja luz;" }] }] }
   ```
-- `data/bible/{lang}/init.json`: book list (`book`, `name`, `chapters`, `verseCount`) and optional `characters` (`id`, `name`, `icon`). `narrator` is built in; every other `speaker` id used in chapter files must exist in `characters`.
+- `data/bible/{lang}/books.json`: books in canonical order (`book` slug, display `name`, `testament`). Chapter counts are derived from the chapter files.
+- `data/bible/{lang}/characters.json` (optional): speakers (`id`, `name`, `icon`). `narrator` is built in; every other `speaker` id used in chapter files must exist here.
 - Speaker annotation edits go through `scripts/blivre/split_segments.py` (patch files), see `scripts/blivre/plan.md`.
 - Don't read all JSON files to understand the data; sample a few.
 - Bíblia Livre requires attribution; keep the credits visible in the app.

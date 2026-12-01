@@ -13,7 +13,7 @@ import { t } from "../../../../lib/i18n.js";
 
 export function getStaticPaths() {
   return getEditions().flatMap(({ lang, version }) =>
-    getBooks(lang).flatMap((book) =>
+    getBooks(lang, version).flatMap((book) =>
       Array.from({ length: book.chapters }, (_, i) => ({
         params: { lang, version, book: book.book, chapter: String(i + 1) },
         props: { book, chapter: i + 1 },
@@ -34,7 +34,7 @@ const verses = data.verses.map((v) => ({
     const character = characters[segment.speaker];
     if (!character) {
       throw new Error(
-        `Unknown speaker "${segment.speaker}" in ${lang}/${version}/${book.book}/${chapter}.json verse ${v.verse}. Add it to ${lang}/init.json characters.`,
+        `Unknown speaker "${segment.speaker}" in ${lang}/${version}/${book.book}/${chapter}.json verse ${v.verse}. Add it to data/bible/${lang}/characters.json.`,
       );
     }
     return {
@@ -49,7 +49,7 @@ const verses = data.verses.map((v) => ({
 const title = `${book.name} ${chapter}`;
 const fullText = data.verses.flatMap((v) => v.segments.map((seg) => seg.text)).join(" ");
 const description = fullText.length > 160 ? `${fullText.slice(0, 157).trimEnd()}…` : fullText;
-const { prev, next } = neighbours(lang, book.book, chapter);
+const { prev, next } = neighbours(lang, version, book.book, chapter);
 ---
 
 <Layout

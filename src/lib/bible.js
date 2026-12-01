@@ -1,11 +1,11 @@
 // Build-time access to the Bible JSON in data/bible.
 // Runs only in Node while Astro builds the pages; nothing here ships to the browser.
-import { readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const DATA_ROOT = join(process.cwd(), "data", "bible");
 
-// The narrator is always available, even when init.json defines no characters.
+// The narrator is always available, even without a characters.json.
 const NARRATOR = { id: "narrator", name: "", icon: "narrator.png" };
 
 export const DEFAULT_LANGUAGE = "pt-br";
@@ -20,8 +20,6 @@ export const LANGUAGES = {
   },
 };
 
-const OLD_TESTAMENT_BOOKS = 39;
-
 const cache = new Map();
 
 function readJson(...parts) {
@@ -30,24 +28,44 @@ function readJson(...parts) {
   return cache.get(path);
 }
 
-export function getInit(lang) {
-  return readJson(lang, "init.json");
+// Number of chapters, counted from the chapter files. Fails the build on gaps.
+function countChapters(lang, version, book) {
+  const dir = join(DATA_ROOT, lang, version, book);
+  const numbers = readdirSync(dir)
+    .filter((file) => /^\d+\.json$/.test(file))
+    .map((file) => Number.parseInt(file, 10))
+    .sort((a, b) => a - b);
+  numbers.forEach((n, i) => {
+    if (n !== i + 1) throw new Error(`Missing chapter ${i + 1} in ${dir}`);
+  });
+  if (numbers.length === 0) throw new Error(`No chapter files in ${dir}`);
+  return numbers.length;
 }
 
-export function getBooks(lang) {
-  return getInit(lang).books;
+// Books in canonical order: { book, name, testament, chapters }.
+export function getBooks(lang, version) {
+  const key = `books:${lang}/${version}`;
+  if (!cache.has(key)) {
+    const books = readJson(lang, "books.json").map((book) => ({
+      ...book,
+      chapters: countChapters(lang, version, book.book),
+    }));
+    cache.set(key, books);
+  }
+  return cache.get(key);
 }
 
-export function getTestaments(lang) {
-  const books = getBooks(lang);
+export function getTestaments(lang, version) {
+  const books = getBooks(lang, version);
   return {
-    old: books.slice(0, OLD_TESTAMENT_BOOKS),
-    new: books.slice(OLD_TESTAMENT_BOOKS),
+    old: books.filter((b) => b.testament === "old"),
+    new: books.filter((b) => b.testament === "new"),
   };
 }
 
 export function getCharacters(lang) {
-  const characters = getInit(lang).characters ?? [];
+  const file = join(DATA_ROOT, lang, "characters.json");
+  const characters = existsSync(file) ? readJson(lang, "characters.json") : [];
   return { narrator: NARRATOR, ...Object.fromEntries(characters.map((c) => [c.id, c])) };
 }
 
@@ -75,8 +93,8 @@ export function chapterUrl(lang, version, book, chapter) {
 }
 
 // Previous/next chapter, crossing book boundaries.
-export function neighbours(lang, book, chapter) {
-  const books = getBooks(lang);
+export function neighbours(lang, version, book, chapter) {
+  const books = getBooks(lang, version);
   const index = books.findIndex((b) => b.book === book);
   const current = books[index];
   let prev = null;
