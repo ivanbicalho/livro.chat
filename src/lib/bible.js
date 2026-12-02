@@ -5,8 +5,10 @@ import { join } from "node:path";
 
 const DATA_ROOT = join(process.cwd(), "data", "bible");
 
+const SPEAKERS_IMG_DIR = join(process.cwd(), "public", "img", "speakers");
+
 // The narrator is always available, even without a characters.json.
-const NARRATOR = { id: "narrator", name: "", icon: "narrator.png" };
+const NARRATOR = { id: "narrator", name: "" };
 
 export const DEFAULT_LANGUAGE = "pt-br";
 
@@ -63,10 +65,17 @@ export function getTestaments(lang, version) {
   };
 }
 
+// Avatar for a speaker: public/img/speakers/{id}.png once it exists, otherwise the default one.
+function speakerIcon(id) {
+  const file = existsSync(join(SPEAKERS_IMG_DIR, `${id}.png`)) ? `${id}.png` : "default.png";
+  return `/img/speakers/${file}`;
+}
+
+// Speakers by id: { id, name, icon }.
 export function getCharacters(lang) {
   const file = join(DATA_ROOT, lang, "characters.json");
-  const characters = existsSync(file) ? readJson(lang, "characters.json") : [];
-  return { narrator: NARRATOR, ...Object.fromEntries(characters.map((c) => [c.id, c])) };
+  const characters = [NARRATOR, ...(existsSync(file) ? readJson(lang, "characters.json") : [])];
+  return Object.fromEntries(characters.map((c) => [c.id, { ...c, icon: speakerIcon(c.id) }]));
 }
 
 export function getChapter(lang, version, book, chapter) {
