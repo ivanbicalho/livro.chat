@@ -40,7 +40,7 @@ const verses = data.verses.map((v) => ({
     return {
       text: segment.text,
       name: character.name,
-      icon: character.icon ? `/img/${character.icon}` : "",
+      icon: character.icon,
       side: segment.speaker === "narrator" ? "left" : "right",
     };
   }),
