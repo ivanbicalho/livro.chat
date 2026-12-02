@@ -1,136 +1,67 @@
 ---
 name: split-speakers
-description: Split Bible verses into speaker segments (narrator vs. who is speaking) in data/bible/**/*.json. Use when asked to annotate, split or tag speakers / dialogue in a book or chapter.
+description: Turn one Bible chapter JSON (data/bible/**/<book>/<chapter>.json) into a conversation by splitting each verse into speaker segments, registering new speakers with a researched appearance profile, and writing the chapter's background image brief. Use when asked to split, annotate or tag speakers/dialogue in a chapter.
+argument-hint: <path to chapter json, e.g. data/bible/pt-br/blivre/1corintios/1.json>
 ---
 
-# Splitting speaker segments in data/bible/pt-br/blivre/**/*.json
+# Split speakers in one chapter
 
-Goal: every chapter file under `data/bible/pt-br/blivre/<book>/<chapter>.json`
-should match the target shape below — direct speech pulled out of the
-`narrator` segment into its own segment, tagged with an english lowercase
-`speaker` id (e.g. `god`, `adam`, `eve`, `moses`).
+Input: `$ARGUMENTS` (one chapter file). If no path was given, ask for one.
 
-## Target shape
+Each run produces up to three kinds of output:
 
-```json
-{
-    "book": "genesis",
-    "chapter": 1,
-    "verses": [
-        {
-            "verse": 1,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "No princípio criou Deus os céus e a terra."
-                }
-            ]
-        },
-        {
-            "verse": 2,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E a terra estava desordenada e vazia, e as trevas estavam sobre a face do abismo, e o Espírito de Deus se movia sobre a face das águas."
-                }
-            ]
-        },
-        {
-            "verse": 3,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E disse Deus:"
-                },
-                {
-                    "speaker": "god",
-                    "text": "Haja luz;"
-                },
-                {
-                    "speaker": "narrator",
-                    "text": "e houve luz."
-                }
-            ]
-        },
-        {
-            "verse": 4,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E viu Deus que a luz era boa: e separou Deus a luz das trevas."
-                }
-            ]
-        },
-        {
-            "verse": 5,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E chamou Deus à luz Dia, e às trevas chamou Noite: e foi a tarde e a manhã o primeiro dia."
-                }
-            ]
-        },
-        {
-            "verse": 6,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E disse Deus:"
-                },
-                {
-                    "speaker": "god",
-                    "text": "Haja expansão em meio das águas, e separe as águas das águas."
-                }
-            ]
-        },
-        {
-            "verse": 7,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E fez Deus a expansão, e separou as águas que estavam debaixo da expansão, das águas que estavam sobre a expansão: e foi assim."
-                }
-            ]
-        },
-        {
-            "verse": 8,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E chamou Deus à expansão Céus: e foi a tarde e a manhã, o dia segundo."
-                }
-            ]
-        },
-        {
-            "verse": 9,
-            "segments": [
-                {
-                    "speaker": "narrator",
-                    "text": "E disse Deus:"
-                },
-                {
-                    "speaker": "god",
-                    "text": "Juntem-se as águas que estão debaixo dos céus em um lugar, e descubra-se a porção seca;"
-                },
-                {
-                    "speaker": "narrator",
-                    "text": "e foi assim."
-                }
-            ]
-        }
-    ]
-}
-```
+| Output | Path | When |
+|---|---|---|
+| Chapter with speaker segments | the input file | always |
+| Speaker registry entry | `data/bible/{lang}/characters.json` | for each new speaker |
+| Speaker appearance profile | `public/img/speakers/{id}.md` | for each new speaker |
+| Chapter background brief | `public/img/background/{book}-{chapter}.md` | once per chapter |
+| Progress entry | `data/bible/{lang}/.progress` | at the end of every run |
 
-## Tool
+The `.md` profiles and briefs are prompts for another model that will later generate the images: the avatar `public/img/speakers/{id}.png` and the background `public/img/background/{book}-{chapter}.png`. The site picks up an avatar automatically once its `.png` exists; until then it shows `default.png`.
 
-Use `split_segments.py` (in this skill's folder), not manual JSON edits, for every change:
+## Progress file
 
-```
-python3 .claude/skills/split-speakers/split_segments.py <patch.json> [--dry-run]
-```
+`data/bible/{lang}/.progress` has one line per chapter, in canonical order: `[ ] genesis 2` (pending) or `[x] genesis 1` (processed). The book is the folder name.
 
-Patch shape:
+## Workflow
+
+0. **Check progress first.** Find the chapter's line in `data/bible/{lang}/.progress`. If it is `[x]`, **stop**: tell the user it was already processed and change nothing. Never process a chapter marked `[x]`.
+1. **Read the context.**
+   - The input chapter file.
+   - `data/bible/{lang}/characters.json` (create it as `[]` if missing) and the existing files in `public/img/speakers/`. Reuse existing ids, never create a second id for the same person.
+   - `data/bible/{lang}/books.json` for the book's display name.
+   - When a verse continues speech from the previous chapter, read the end of the previous chapter file to know who is speaking.
+2. **Decide the segments** for every verse, following the conventions below.
+3. **Apply them with the script**, never by editing the JSON by hand. Write a patch to a scratch directory outside the repo and run:
+   ```
+   python3 .claude/skills/split-speakers/split_segments.py <patch.json> --dry-run
+   python3 .claude/skills/split-speakers/split_segments.py <patch.json>
+   ```
+   Use `"force": true` only for the allowed presentational edits (see conventions), and check the printed diff.
+4. **Review the result**, then fix and review again until it's clean:
+   1. **Mechanical check.** Run the checker. It compares the chapter with the original `scripts/blivre/bliv-n4_vpl.txt` and checks the segments:
+      ```
+      python3 .claude/skills/split-speakers/check_chapter.py <chapter.json>
+      ```
+      Every `ERROR` must be fixed. Every `WARN` must be either fixed or confirmed as intended (e.g. an allowed presentational edit, or "chamou Deus à luz Dia", which is naming, not speech).
+   2. **Independent semantic review.** Start the `speaker-reviewer` agent (Agent tool, `subagent_type: "speaker-reviewer"`) with only the chapter path. It reviews the split with a fresh context, without your reasoning, and returns a `CHECKED` line, `FINDINGS` and `QUESTIONS`. Don't tell it what you decided or why.
+      - If `CHECKED` doesn't show all required steps (chapter, checker, source verses, rules), or the verdict is `INCOMPLETE`, the review doesn't count: run it again, once. If it fails again, tell the user.
+      - Skip it only when the chapter has no dialogue to judge: every segment has the same speaker (e.g. a letter all attributed to its author, or narration only) **and** the checker shows no "contains direct speech" warning.
+   3. **Act on the findings.** Fix every `high` finding and every `medium` one you agree with, using a new patch through `split_segments.py` (never by hand). For a finding you reject, note why for the summary. `low` findings are optional.
+   4. **Ask about real doubts.** For the reviewer's `QUESTIONS`, and anything else really unclear (an odd source text, a case the conventions don't cover, a disputed attribution), don't guess: show the user the verse and the options with AskUserQuestion, and apply their decision. If it creates a new rule, add it to the conventions in this skill.
+   5. **Re-check.** After any fix, run the checker again. Run the reviewer again only if the fixes changed more than a few verses.
+5. **Register each new speaker** in `characters.json`: `{ "id": "paul", "name": "Paulo" }` (`name` in the chapter's language). Keep the array sorted by id.
+6. **Write each new speaker profile** (see [Speaker profile](#speaker-profile)), after researching it.
+7. **Write the background brief** for the chapter if `public/img/background/{book}-{chapter}.md` doesn't exist yet (see [Background brief](#background-brief)).
+8. **Validate**: `npm run build` must pass (it fails on unknown speaker ids).
+9. **Mark the chapter as done** in `data/bible/{lang}/.progress`, only after the build passes, changing only its line from `[ ]` to `[x]`:
+   ```
+   sed -i '' 's/^\[ \] {book} {chapter}$/[x] {book} {chapter}/' data/bible/{lang}/.progress
+   ```
+   (`sed -i` without `''` on Linux.) Then show the user a short summary: verses changed, new speakers, files created, reviewer findings (fixed and rejected, with why), and any uncertain attributions.
+
+## Patch format
 
 ```json
 {
@@ -150,183 +81,115 @@ Patch shape:
       "file": "data/bible/pt-br/blivre/genesis/2.json",
       "verse": 23,
       "action": "setSpeaker",
-      "segmentIndex": 1,
       "speaker": "adam"
     }
   ]
 }
 ```
 
-- `book`/`chapter` on an operation are optional sanity checks against the
-  file's own fields.
-- Default action is `split` when `segments` is present, otherwise
-  `setSpeaker`.
-- `split` replaces a verse's whole `segments` array. The script rejects the
-  write unless the joined text of the new segments matches the joined text of
-  the old segments (ignoring quote characters/whitespace) — pass
-  `"force": true` on the operation for an intentional text change (e.g.
-  dropping a redundant `"(disse ela)"` attribution aside), which prints the
-  diff as a warning instead of failing.
-- `setSpeaker` only relabels one segment's `speaker` (`segmentIndex`, or
-  omit it if the verse has exactly one segment) without touching text.
-- One patch file can batch operations across many verses/files; the script
-  loads each file once, applies all ops, then writes once.
+- `split` (default when `segments` is present) replaces a verse's segments. The script refuses the write if the joined text changes (quote marks and whitespace are ignored), unless the operation has `"force": true`.
+- `setSpeaker` relabels one segment (`segmentIndex`, or none if the verse has a single segment) without touching text.
+- `book`/`chapter` are optional sanity checks. One patch can hold every operation of the chapter.
 
-## Per-chapter workflow
+## Segment conventions
 
-1. Read the chapter file (or a batch of chapters) to find verses containing
-   reported speech (`disse`, `respondeu`, `clamou`, `falou`, quotation marks,
-   etc.).
-2. Decide the split for each such verse (see conventions below) — usually a
-   narrator lead-in segment (`"E disse Deus:"`) plus one or more speaker
-   segments, and a trailing narrator segment if the sentence resumes
-   narration.
-3. Write a scratch patch JSON (in a scratch directory outside the repo) with one `split`/
-   `setSpeaker` operation per changed verse for that chapter (or batch of
-   chapters/book).
-4. Run the script with `--dry-run` first if the change set is large or
-   uncertain, then run for real.
-5. Validate the resulting file(s): `python3 -m json.tool <file>`.
-6. Spot-check a diff (`git diff -- <file>`) before moving to the next
-   chapter/book.
-7. Present a batch (e.g. one chapter, or a handful of short chapters) to the
-   user for review before continuing, per their preference for incremental
-   review.
+- Keep the narrator's lead-in (`"E disse Deus:"`, `"Respondeu Jesus:"`) as its own `narrator` segment, colon included, followed by the speaker's segment.
+- If speech continues into the next verse without a new lead-in, start that verse directly with the speaker segment. Split off narration that resumes (`"e foi assim."`) as a trailing `narrator` segment.
+- Nested quotes (a speaker quoting Scripture or someone else) stay inside the outer speaker's segment.
+- Narrator comments that follow a speech without a new lead-in (Gn 2:24 "Portanto, deixará o homem...") stay `narrator`, unless the text itself marks them as speech, even if another passage quotes them as someone's words.
+- Verses that mention speech without quoting words (`"Caim falou a seu irmão Abel"`) stay narrator-only.
+- **Letters** (Romanos to Judas): the letter is the author speaking. Attribute the author's text to the author (`paul`, `peter`, `james`, `john`, `jude`). Co-senders named in the greeting (Sóstenes, Timóteo) don't get their own segments.
+- **Prophetic oracles**: text introduced by "Assim diz o SENHOR" is `god`; the prophet's own words are the prophet.
+- **Allowed presentational edits** (with `"force": true`), per CLAUDE.md: remove quote marks that wrap a whole speech segment, and remove redundant attribution asides like `"(disse ela)"` when the speaker is already shown. Never change, add or remove words that carry meaning.
+- If an attribution is genuinely uncertain, keep it `narrator` and mention it in the summary instead of guessing.
 
-## Speaker naming conventions
+## Speaker ids
 
-- Always english, lowercase, no spaces (use `_` if a multi-word id is truly
-  needed, but prefer a single word).
-- `narrator` for all non-quoted narration.
-- `god` for "Deus" / "SENHOR" / "SENHOR Deus" speaking.
-- Named humans use their common english name: `adam`, `eve`, `cain`, `abel`,
-  `lamech`, `noah`, `abraham`, `sarah`, `moses`, `pharaoh`, etc. Introduce a
-  new id the first time that person speaks and reuse it consistently across
-  chapters/books.
-- Unnamed speakers get a descriptive id in english, e.g. `serpent`,
-  `angel`, `servant`, `messenger`. If the same unnamed role recurs and is
-  distinguishable (e.g. "an angel of the LORD" vs a generic messenger), keep
-  ids consistent within a book; don't over-differentiate.
-- A person referred to before they're formally named (e.g. "a mulher" before
-  she's called "Eva") still gets their eventual name as the speaker id for
-  consistency (`eve`), not a generic placeholder like `woman`.
-- Crowds/groups speaking in unison can share one id relevant to the group,
-  e.g. `people`, `disciples`, `pharisees` — do not invent one id per member
-  unless individuals are distinguished in the text.
-- `data/bible/pt-br/characters.json` is the registry of speaker ids. Reuse
-  existing ids, and add every new id there (`id`, Portuguese display `name`,
-  `icon`, e.g. `default.png`) or the Astro build fails.
+- English, lowercase, one word when possible (`_` if needed): `god`, `jesus`, `paul`, `moses`, `pharaoh`.
+- `narrator` is built in. Don't add it to `characters.json`.
+- Unnamed speakers get a descriptive id: `serpent`, `angel`, `servant`. Don't over-differentiate.
+- A person speaking before being named in the text still gets their eventual name (`eve`, not `woman`).
+- Groups speaking together share one id: `people`, `disciples`, `pharisees`.
 
-## Segment-splitting conventions
+## Speaker profile
 
-- Keep the narrator's lead-in phrase (`"E disse Deus:"`, `"E respondeu-lhe o
-  SENHOR:"`, etc.) as its own `narrator` segment, including the trailing
-  colon, immediately followed by the speaker's segment(s).
-- When a quote continues into a following verse without a new "disse"-style
-  marker, don't repeat a narrator lead-in — start that verse directly with
-  the speaker segment, and split off any narrator words that resume the
-  narration (e.g. `"e foi assim."`) as a trailing segment.
-- Strip wrapping curly quotes (`“ ” ‘ ’` and guillemets `« »`) around direct
-  speech; the `speaker` field now conveys that, so the raw quote marks are
-  redundant. Plain straight quotes should also be stripped when they only
-  wrap a full quoted segment.
-- Nested quotes (a speaker quoting someone else's earlier words, or quoting
-  themselves) are **not** split into an extra segment — keep them under the
-  outer speaker.
-- Mid-sentence attribution asides like `"(disse ela)"` / `", disse ele,"` are
-  dropped entirely (use `"force": true`) rather than kept as their own
-  narrator segment, to avoid awkward fragmentation.
-- Verses that mention speech happening but don't quote actual words (e.g.
-  `"Caim falou a seu irmão Abel"` with no reported words) are left as
-  narrator-only — nothing to split.
-- Never change wording/spelling of the source text when splitting (verified
-  automatically by the script's text-match check); only reposition text
-  across segments and strip redundant quote marks/attribution asides.
+File: `public/img/speakers/{id}.md`. It is the brief for a portrait avatar (head and shoulders, a small round image), so it describes only what is visible.
 
-## Book processing order
+### Research before writing
 
-Old Testament (folder name → book):
+Scripture rarely describes appearance, so build the profile from evidence, in this order:
 
-1. genesis
-2. exodo
-3. levitico
-4. numeros
-5. deuteronomio
-6. josue
-7. juizes
-8. rute
-9. 1samuel
-10. 2samuel
-11. 1reis
-12. 2reis
-13. 1cronicas
-14. 2cronicas
-15. esdras
-16. neemias
-17. ester
-18. jo (Jó / Job — not to be confused with `joao`/John)
-19. salmos
-20. proverbios
-21. eclesiastes
-22. canticos
-23. isaias
-24. jeremias
-25. lamentacoes
-26. ezequiel
-27. daniel
-28. oseias
-29. joel
-30. amos
-31. obadias
-32. jonas
-33. miqueias
-34. naum
-35. habacuque
-36. sofonias
-37. ageu
-38. zacarias
-39. malaquias
+1. **The Bible itself.** Search the whole text for the person, using their Portuguese name and variants: `grep -rl "Paulo" data/bible/pt-br/blivre`. Look for age, origin, tribe, occupation, status, physical details and objects associated with them (David "era ruivo, de bela aparência", Esau "ruivo, e todo ele peludo", Zacchaeus "era pequeno de altura", John the Baptist wore "roupa de pelos de camelo e um cinto de couro").
+2. **Historical and archaeological context**, with WebSearch/WebFetch when available: the people group, region and period (e.g. "1st-century Jewish men's clothing Judea", "Egyptian New Kingdom pharaoh regalia"), typical complexion and features of that population, and the objects of their role.
+3. **Tradition.** Early descriptions and long-standing iconography (e.g. the 2nd-century *Acts of Paul and Thecla* describes Paul as short and bald, with a large nose and joined eyebrows). Use it to fill gaps, and say that it's tradition.
+4. **Model knowledge** for anything left, kept consistent with the above.
 
-New Testament:
+Prefer historically plausible over Western-art conventions: most people in the Bible were Middle Eastern or North African, with olive to brown skin and dark hair and eyes, unless a source says otherwise. If no web tools are available, use what you know and say so in the sources.
 
-40. mateus
-41. marcos
-42. lucas
-43. joao
-44. atos
-45. romanos
-46. 1corintios
-47. 2corintios
-48. galatas
-49. efesios
-50. filipenses
-51. colossenses
-52. 1tessalonicenses
-53. 2tessalonicenses
-54. 1timoteo
-55. 2timoteo
-56. tito
-57. filemom
-58. hebreus
-59. tiago
-60. 1pedro
-61. 2pedro
-62. 1joao
-63. 2joao
-64. 3joao
-65. judas
-66. apocalipse
+### Writing rules (profiles and background briefs)
 
-Books with mostly narrative/dialogue (Genesis, Exodus, Samuel/Kings,
-Gospels, Acts) need the most splitting work; epistles are almost entirely a
-single speaker (the author) addressing readers directly and rarely need any
-split beyond an occasional quoted OT verse or reported saying.
+- **Write in Portuguese (pt-BR)**, including field labels. Keep proper names and source titles as they are.
+- **Concise and direct.** One line per field, short phrases instead of sentences. Add as many details as the evidence supports, but each detail appears once: no repeating it across fields or in the basis section, no filler, no explanations the image model doesn't need.
+- **Base** lists only the references behind the less obvious choices, one short line each.
 
-## Progress tracking
+### Template
 
-Update this section as books are completed:
+```markdown
+# Paulo (paul)
 
-- [ ] genesis
-- [ ] exodo
-- [ ] ... (rest of Old Testament)
-- [ ] ... (New Testament)
+Época e origem: [período, região, povo]
+Papel: [ofício ou posição, no que afeta a aparência]
+Idade no retrato: [idade aproximada]
+Pele: [descrição]
+Cabelo: [descrição]
+Olhos: [descrição]
+Rosto: [traços marcantes]
+Corpo: [descrição]
+Barba: [descrição, ou "nenhuma"]
+Roupas e acessórios: [roupas e objetos historicamente adequados]
+Expressão: [expressão calma e característica]
+
+## Base
+- Escritura: [referência: o que diz, ex. "1Sm 16:12: ruivo, de bela aparência"]
+- História: [o que vem do contexto histórico]
+- Tradição: [o que vem da tradição, se houver]
+
+## Fontes
+- [título](url)
+```
+
+Special cases:
+- **`god`**: never a human face. Describe a symbolic avatar instead (radiant light, fire, a cloud), and say so in the profile.
+- **`jesus`**: a 1st-century Galilean Jewish man, based on historical context rather than European art.
+- **Groups and unnamed speakers** (`people`, `angel`, `serpent`): describe one representative figure or symbol, grounded in the text.
+
+## Background brief
+
+File: `public/img/background/{book}-{chapter}.md`, using the book's folder name (`genesis-1.md`, `1corintios-1.md`). One per chapter. It is the brief for the image behind the chat bubbles of that chapter.
+
+Base it on the chapter's main setting or theme, researched like the profiles (places, landscape, architecture and objects of the period). Requirements for the image:
+- A place, landscape or symbolic scene, **without people in the foreground** and without God depicted as a person.
+- **No text, letters or numbers.**
+- Calm, muted and low in contrast, with little detail in the middle, so that chat bubbles stay readable on top of it.
+- Portrait orientation that still works when cropped, for mobile screens.
+
+Follow the same writing rules as the profiles (Portuguese, concise, no repetition).
+
+```markdown
+# 1 Coríntios 1
+
+Resumo: [uma frase]
+Cena: [o que a imagem mostra]
+Local e época: [lugar, período, arquitetura, paisagem]
+Elementos: [3 a 5 elementos visuais ligados ao capítulo]
+Luz e clima: [hora do dia, atmosfera]
+Cores: [poucas cores suaves]
+Composição: [onde fica o detalhe, deixando o meio calmo]
+Evitar: [o que não pode aparecer]
+
+## Base
+- [versículo: elemento que inspirou]
+
+## Fontes
+- [título](url)
+```
