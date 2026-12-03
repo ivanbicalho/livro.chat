@@ -84,4 +84,11 @@ export function initChapterPicker(picker) {
     versesStep.hidden = true;
     chaptersStep.hidden = false;
   });
+
+  // A chapter tapped while the page was still loading (see ChapterGrid.astro).
+  const queue = window.chapterPickerQueue;
+  if (queue?.pending && chaptersStep.contains(queue.pending)) {
+    showVerses(queue.pending);
+    queue.pending = null;
+  }
 }

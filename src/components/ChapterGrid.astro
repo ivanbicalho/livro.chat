@@ -50,7 +50,32 @@ const verses = verseCounts(lang, version, book.book);
   </div>
 </div>
 
+<script is:inline>
+  // Runs as soon as the grid is parsed. The picker module only runs once the whole page has
+  // loaded, so on a slow connection a chapter tapped before then would open straight at verse 1.
+  // Hold that tap for the picker; if its script never runs, follow the link as usual.
+  (function () {
+    if (window.chapterPickerQueue) return;
+    var queue = (window.chapterPickerQueue = { ready: false, pending: null });
+    var loaded = false;
+    document.addEventListener("click", function (event) {
+      if (queue.ready || loaded) return;
+      var link = event.target.closest && event.target.closest('[data-step="chapters"] .chapter-btn');
+      if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      queue.pending = link;
+    });
+    // Fires after the module scripts have run (or failed to load).
+    document.addEventListener("DOMContentLoaded", function () {
+      loaded = true;
+      if (!queue.ready && queue.pending) location.href = queue.pending.href;
+    });
+  })();
+</script>
+
 <script>
   import { initChapterPicker } from "../scripts/chapter-picker.js";
   document.querySelectorAll(".chapter-picker").forEach(initChapterPicker);
+  const queue = window.chapterPickerQueue;
+  if (queue) queue.ready = true;
 </script>
