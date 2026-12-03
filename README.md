@@ -61,6 +61,7 @@ src/layouts/         Shared page layout (header, meta tags, footer)
 src/lib/             Build-time data access and UI strings
 src/styles/          Global CSS
 public/              Static assets (images, favicon)
+image-briefs/        Prompts for generating avatars and chapter backgrounds (not deployed)
 scripts/blivre/      Original Bíblia Livre source file and its JSON converter
 .claude/skills/      Procedures used with Claude Code (e.g. speaker splitting)
 ```
@@ -75,6 +76,10 @@ npm run dev       # local dev server
 npm run build     # production build to dist/
 npm run preview   # preview the production build
 ```
+
+## Deployment
+
+The site is served by [Cloudflare](https://developers.cloudflare.com/workers/static-assets/) as static assets (config in `wrangler.jsonc`). Every merge to `main` builds the site, deploys it to https://livro.chat and creates a GitHub release named `vYYYY.MM.DD.N` with the merged changes. Pull requests run a build check.
 
 ## Bible text
 
