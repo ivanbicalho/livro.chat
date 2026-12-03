@@ -14,11 +14,11 @@ Each run produces up to three kinds of output:
 |---|---|---|
 | Chapter with speaker segments | the input file | always |
 | Speaker registry entry | `data/bible/{lang}/characters.json` | for each new speaker |
-| Speaker appearance profile | `public/img/speakers/{id}.md` | for each new speaker |
-| Chapter background brief | `public/img/background/{book}-{chapter}.md` | once per chapter |
+| Speaker appearance profile | `image-briefs/speakers/{id}.md` | for each new speaker |
+| Chapter background brief | `image-briefs/background/{book}-{chapter}.md` | once per chapter |
 | Progress entry | `data/bible/{lang}/.progress` | at the end of every run |
 
-The `.md` profiles and briefs are prompts for another model that will later generate the images: the avatar `public/img/speakers/{id}.png` and the background `public/img/background/{book}-{chapter}.png`. The site picks up an avatar automatically once its `.png` exists; until then it shows `default.png`.
+The `.md` profiles and briefs live outside `public/` so they are never deployed. They are prompts for another model that will later generate the images: the avatar `public/img/speakers/{id}.png` and the background `public/img/background/{book}-{chapter}.png`. The site picks up an avatar automatically once its `.png` exists; until then it shows a coloured initial. The narrator has no avatar and needs no profile.
 
 ## Progress file
 
@@ -29,7 +29,7 @@ The `.md` profiles and briefs are prompts for another model that will later gene
 0. **Check progress first.** Find the chapter's line in `data/bible/{lang}/.progress`. If it is `[x]`, **stop**: tell the user it was already processed and change nothing. Never process a chapter marked `[x]`.
 1. **Read the context.**
    - The input chapter file.
-   - `data/bible/{lang}/characters.json` (create it as `[]` if missing) and the existing files in `public/img/speakers/`. Reuse existing ids, never create a second id for the same person.
+   - `data/bible/{lang}/characters.json` (create it as `[]` if missing) and the existing profiles in `image-briefs/speakers/`. Reuse existing ids, never create a second id for the same person.
    - `data/bible/{lang}/books.json` for the book's display name.
    - When a verse continues speech from the previous chapter, read the end of the previous chapter file to know who is speaking.
 2. **Decide the segments** for every verse, following the conventions below.
@@ -53,7 +53,7 @@ The `.md` profiles and briefs are prompts for another model that will later gene
    5. **Re-check.** After any fix, run the checker again. Run the reviewer again only if the fixes changed more than a few verses.
 5. **Register each new speaker** in `characters.json`: `{ "id": "paul", "name": "Paulo" }` (`name` in the chapter's language). Keep the array sorted by id.
 6. **Write each new speaker profile** (see [Speaker profile](#speaker-profile)), after researching it.
-7. **Write the background brief** for the chapter if `public/img/background/{book}-{chapter}.md` doesn't exist yet (see [Background brief](#background-brief)).
+7. **Write the background brief** for the chapter if `image-briefs/background/{book}-{chapter}.md` doesn't exist yet (see [Background brief](#background-brief)).
 8. **Validate**: `npm run build` must pass (it fails on unknown speaker ids).
 9. **Mark the chapter as done** in `data/bible/{lang}/.progress`, only after the build passes, changing only its line from `[ ]` to `[x]`:
    ```
@@ -113,7 +113,7 @@ The `.md` profiles and briefs are prompts for another model that will later gene
 
 ## Speaker profile
 
-File: `public/img/speakers/{id}.md`. It is the brief for a portrait avatar (head and shoulders, a small round image), so it describes only what is visible.
+File: `image-briefs/speakers/{id}.md`. It is the brief for a portrait avatar (head and shoulders, a small round image), so it describes only what is visible.
 
 ### Research before writing
 
@@ -165,7 +165,7 @@ Special cases:
 
 ## Background brief
 
-File: `public/img/background/{book}-{chapter}.md`, using the book's folder name (`genesis-1.md`, `1corintios-1.md`). One per chapter. It is the brief for the image behind the chat bubbles of that chapter.
+File: `image-briefs/background/{book}-{chapter}.md`, using the book's folder name (`genesis-1.md`, `1corintios-1.md`). One per chapter. It is the brief for the image behind the chat bubbles of that chapter.
 
 Base it on the chapter's main setting or theme, researched like the profiles (places, landscape, architecture and objects of the period). Requirements for the image:
 - A place, landscape or symbolic scene, **without people in the foreground** and without God depicted as a person.
