@@ -1,0 +1,71 @@
+---
+// The list of books, styled like a chat app's list of conversations.
+// A search box (JS only) filters it; typing a reference like "jo 3:16" turns the matching
+// rows into links to that chapter and verse.
+import Icon from "./Icon.astro";
+import { getTestaments, bookUrl, bookAbbr, searchKey } from "../lib/bible.js";
+import { t, fill } from "../lib/i18n.js";
+
+const { lang, version, currentBook = null } = Astro.props;
+const s = t(lang);
+const testaments = getTestaments(lang, version);
+const sections = [
+  { id: "old", title: s.oldTestament, books: testaments.old },
+  { id: "new", title: s.newTestament, books: testaments.new },
+];
+const chapterCount = (n) => (n === 1 ? s.chapterCountOne : fill(s.chapterCount, { n }));
+---
+
+<div class="book-list" data-lang={lang} data-version={version}>
+  <div class="search js-only">
+    <label class="search-field">
+      <Icon name="search" size={20} />
+      <span class="visually-hidden">{s.searchLabel}</span>
+      <input
+        type="search"
+        class="search-input"
+        placeholder={s.searchPlaceholder}
+        autocomplete="off"
+        autocorrect="off"
+        spellcheck="false"
+        enterkeyhint="go"
+      />
+    </label>
+  </div>
+
+  <p class="no-results" hidden>{s.noResults}</p>
+
+  {sections.map((section) => (
+    <section class="book-section" aria-labelledby={`books-${section.id}`}>
+      <h2 class="list-heading" id={`books-${section.id}`}>{section.title}</h2>
+      <ul class="book-rows" role="list">
+        {section.books.map((book) => (
+          <li>
+            <a
+              class:list={["book-row", { current: book.book === currentBook }]}
+              href={bookUrl(lang, version, book.book)}
+              aria-current={book.book === currentBook ? "page" : undefined}
+              data-book={book.book}
+              data-name={book.name}
+              data-key={`${searchKey(book.name)} ${book.book}`}
+              data-chapters={book.chapters}
+            >
+              <span class={`book-avatar ${section.id}`} aria-hidden="true">{bookAbbr(book.name)}</span>
+              <span class="book-info">
+                <span class="book-name">{book.name}</span>
+                <span class="book-meta">{chapterCount(book.chapters)}</span>
+                <span class="book-meta book-go" hidden data-template={s.goTo}></span>
+              </span>
+              <span class="book-badge" hidden data-template={s.lastReadShort}></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>
+
+<script>
+  import { initBookList } from "../scripts/book-list.js";
+  document.querySelectorAll(".book-list").forEach(initBookList);
+</script>

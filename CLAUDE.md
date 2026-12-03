@@ -32,7 +32,7 @@ An open-source Bible in chat format. Free forever, no ads, no tricks. Built to m
   ```
 - `data/bible/{lang}/books.json`: books in canonical order (`book` slug, display `name`, `testament`). Chapter counts are derived from the chapter files.
 - `data/bible/{lang}/characters.json` (optional): speakers (`id`, `name`). `narrator` is built in; every other `speaker` id used in chapter files must exist here.
-- Images: avatars at `public/img/speakers/{id}.png` (falls back to `default.png`), chapter backgrounds at `public/img/background/{book}-{chapter}.png`. Each has a `.md` brief next to it describing the image to generate.
+- Images: avatars at `public/img/speakers/{id}.png` (until one exists, a coloured initial is shown; the narrator has no avatar), chapter backgrounds at `public/img/background/{book}-{chapter}.png` (shown as the chat wallpaper and OG image once they exist). Each has a `.md` brief next to it describing the image to generate.
 - Speaker annotation follows the `split-speakers` skill (`.claude/skills/split-speakers/`).
 - Don't read all JSON files to understand the data; sample a few.
 - Bíblia Livre requires attribution; keep the credits visible in the app.

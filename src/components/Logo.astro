@@ -1,0 +1,13 @@
+---
+// Livro.Chat mark: a chat bubble with a cross. Same drawing as public/favicon.svg.
+const { size = 32 } = Astro.props;
+---
+
+<svg class="logo" width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect width="32" height="32" rx="9" fill="var(--primary, #1f6f63)" />
+  <path
+    d="M7 10a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-6l-5 4.5V20.8A4 4 0 0 1 7 17z"
+    fill="#fff"
+  />
+  <path d="M16 8.5v10M12.5 12h7" stroke="var(--primary, #1f6f63)" stroke-width="2" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,49 @@
+---
+// Top bar of a book or chapter page, like the header of an open conversation.
+import Icon from "./Icon.astro";
+import { t } from "../lib/i18n.js";
+
+const {
+  lang,
+  back,
+  title,
+  subtitle,
+  avatar,
+  testament,
+  // Where the title leads; with `opens`, JS opens that dialog instead.
+  titleHref = null,
+  opens = null,
+  // Extra words for screen readers after the visible title, e.g. "Choose the chapter".
+  titleHint = null,
+} = Astro.props;
+const s = t(lang);
+const TitleTag = titleHref ? "a" : "div";
+---
+
+<header class="app-bar">
+  <a class="icon-btn back-btn" href={back} aria-label={s.back}>
+    <Icon name="back" />
+  </a>
+  <TitleTag
+    class:list={["app-bar-title", { clickable: titleHref }]}
+    href={titleHref}
+    data-opens={opens}
+    aria-haspopup={opens ? "dialog" : undefined}
+  >
+    <span class={`book-avatar ${testament}`} aria-hidden="true">{avatar}</span>
+    <div class="app-bar-text">
+      <h1 class="app-bar-heading">
+        {title}
+        {opens && <Icon name="forward" size={16} class="title-caret" />}
+      </h1>
+      <span class="app-bar-sub">{subtitle}</span>
+      {titleHint && <span class="visually-hidden">{titleHint}</span>}
+    </div>
+  </TitleTag>
+  <div class="app-bar-actions">
+    <slot />
+    <button type="button" class="icon-btn js-only" data-opens=".settings-dialog" aria-label={s.settings}>
+      <Icon name="settings" />
+    </button>
+  </div>
+</header>

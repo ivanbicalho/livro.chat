@@ -1,0 +1,56 @@
+---
+// Chapter picker for one book: numbered chapter buttons, then (with JS) that chapter's verses,
+// so a reader can jump straight to book/chapter/verse. Without JS each chapter is a plain link.
+// JS also marks the chapter the reader stopped at.
+import Icon from "./Icon.astro";
+import { chapterUrl, verseCounts } from "../lib/bible.js";
+import { t } from "../lib/i18n.js";
+
+const { lang, version, book, current = null, heading = false } = Astro.props;
+const s = t(lang);
+const verses = verseCounts(lang, version, book.book);
+---
+
+<div class="chapter-picker" data-lang={lang} data-version={version} data-book={book.book}>
+  <div class="picker-step" data-step="chapters">
+    {heading && <h2 class="grid-heading">{s.chooseChapter}</h2>}
+    <ol class="chapter-grid" role="list">
+      {verses.map((count, i) => (
+        <li>
+          <a
+            class:list={["chapter-btn", { current: i + 1 === current }]}
+            href={chapterUrl(lang, version, book.book, i + 1)}
+            aria-current={i + 1 === current ? "page" : undefined}
+            aria-label={`${s.chapter} ${i + 1}`}
+            data-chapter={i + 1}
+            data-verses={count}
+          >
+            {i + 1}
+          </a>
+        </li>
+      ))}
+    </ol>
+  </div>
+
+  <div class="picker-step" data-step="verses" hidden>
+    <div class="verse-step-header">
+      <button type="button" class="icon-btn" data-back aria-label={s.backToChapters}>
+        <Icon name="back" />
+      </button>
+      <div class="verse-step-text">
+        <h2 class="verse-step-title" tabindex="-1" data-template={`${book.name} {n}`}></h2>
+        <span class="verse-step-sub">{s.chooseVerse}</span>
+      </div>
+    </div>
+    <a class="from-start" href="#">
+      <Icon name="book" size={20} />
+      {s.fromStart}
+    </a>
+    <ol class="chapter-grid verse-grid" role="list" data-label={s.verse}></ol>
+  </div>
+</div>
+
+<script>
+  import { initChapterPicker } from "../scripts/chapter-picker.js";
+  document.querySelectorAll(".chapter-picker").forEach(initChapterPicker);
+</script>

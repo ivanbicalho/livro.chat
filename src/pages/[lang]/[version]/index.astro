@@ -1,7 +1,9 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
-import { getEditions, getTestaments, bookUrl } from "../../../lib/bible.js";
-import { t } from "../../../lib/i18n.js";
+import Logo from "../../../components/Logo.astro";
+import Icon from "../../../components/Icon.astro";
+import { getEditions, getTestaments, chapterUrl, versionName } from "../../../lib/bible.js";
+import { t, fill } from "../../../lib/i18n.js";
 
 export function getStaticPaths() {
   return getEditions().map(({ lang, version }) => ({ params: { lang, version } }));
@@ -10,21 +12,61 @@ export function getStaticPaths() {
 const { lang, version } = Astro.params;
 const s = t(lang);
 const testaments = getTestaments(lang, version);
-const sections = [
-  { title: s.oldTestament, books: testaments.old },
-  { title: s.newTestament, books: testaments.new },
-];
+const starts = [
+  { label: s.oldTestament, book: testaments.old[0] },
+  { label: s.newTestament, book: testaments.new[0] },
+].filter((start) => start.book);
 ---
 
-<Layout lang={lang} version={version} title="Livro.Chat">
-  {sections.map((section) => (
-    <section class="grid-view">
-      <h2 class="section-title">{section.title}</h2>
-      <div class="circle-grid">
-        {section.books.map((book) => (
-          <a class="circle-btn book-btn" href={bookUrl(lang, version, book.book)}>{book.name}</a>
+<Layout lang={lang} version={version} title={`Livro.Chat — ${s.tagline}`} page="home">
+  <section class="welcome">
+    <div class="welcome-hero">
+      <Logo size={64} />
+      <h1 class="welcome-title">Livro.Chat</h1>
+      <p class="welcome-text">{s.welcomeText}</p>
+    </div>
+
+    <a class="continue-card js-only" href="#" hidden data-lang={lang} data-version={version}>
+      <span class="continue-icon"><Icon name="book" /></span>
+      <span class="continue-text">
+        <span class="continue-label">{s.continueReading}</span>
+        <span class="continue-ref" data-template={s.lastRead}></span>
+      </span>
+      <Icon name="forward" />
+    </a>
+
+    <div class="start-links">
+      <span class="start-heading">{s.startReading}</span>
+      <div class="start-buttons">
+        {starts.map((start) => (
+          <a class="start-btn" href={chapterUrl(lang, version, start.book.book, 1)}>
+            <span class="start-name">{start.book.name} 1</span>
+            <span class="start-sub">{start.label}</span>
+          </a>
         ))}
       </div>
-    </section>
-  ))}
+    </div>
+
+    <footer class="credits">
+      <p>{fill(s.credits, { version: versionName(lang, version) })} {s.freeForever}</p>
+      <p><a href="https://github.com/ivanbicalho/livro.chat">{s.sourceCode}</a></p>
+    </footer>
+  </section>
 </Layout>
+
+<script>
+  import { readProgress, fill } from "../../../scripts/progress.js";
+
+  const card = document.querySelector(".continue-card");
+  if (card) {
+    const { last } = readProgress(card.dataset.lang, card.dataset.version);
+    if (last) {
+      const ref = card.querySelector(".continue-ref");
+      ref.textContent = fill(ref.dataset.template, {
+        ref: `${last.name} ${last.chapter}${last.verse > 1 ? `:${last.verse}` : ""}`,
+      });
+      card.href = last.url + (last.verse > 1 ? `#${last.verse}` : "");
+      card.hidden = false;
+    }
+  }
+</script>

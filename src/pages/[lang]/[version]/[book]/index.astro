@@ -1,7 +1,9 @@
 ---
 import Layout from "../../../../layouts/Layout.astro";
-import { getEditions, getBooks, chapterUrl } from "../../../../lib/bible.js";
-import { t } from "../../../../lib/i18n.js";
+import AppBar from "../../../../components/AppBar.astro";
+import ChapterGrid from "../../../../components/ChapterGrid.astro";
+import { getEditions, getBooks, bookAbbr } from "../../../../lib/bible.js";
+import { t, fill } from "../../../../lib/i18n.js";
 
 export function getStaticPaths() {
   return getEditions().flatMap(({ lang, version }) =>
@@ -15,23 +17,30 @@ export function getStaticPaths() {
 const { lang, version } = Astro.params;
 const { book } = Astro.props;
 const s = t(lang);
-const chapters = Array.from({ length: book.chapters }, (_, i) => i + 1);
+const testament = book.testament === "old" ? s.oldTestament : s.newTestament;
+const count = book.chapters === 1 ? s.chapterCountOne : fill(s.chapterCount, { n: book.chapters });
 ---
 
 <Layout
   lang={lang}
   version={version}
   title={`${book.name} — Livro.Chat`}
-  description={`${book.name}: ${book.chapters} ${s.chapters.toLowerCase()}.`}
+  description={`${book.name}: ${count}. ${s.siteDescription}`}
   subpath={`${book.book}/`}
-  back={`/${lang}/${version}/`}
-  crumb={book.name}
+  page="book"
+  currentBook={book.book}
 >
-  <section class="grid-view">
-    <div class="circle-grid">
-      {chapters.map((n) => (
-        <a class="circle-btn chapter-btn" href={chapterUrl(lang, version, book.book, n)}>{n}</a>
-      ))}
-    </div>
+  <AppBar
+    slot="header"
+    lang={lang}
+    back={`/${lang}/${version}/`}
+    title={book.name}
+    subtitle={`${testament} · ${count}`}
+    avatar={bookAbbr(book.name)}
+    testament={book.testament}
+  />
+
+  <section class="book-page">
+    <ChapterGrid lang={lang} version={version} book={book} heading />
   </section>
 </Layout>

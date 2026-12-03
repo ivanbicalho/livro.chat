@@ -1,0 +1,84 @@
+---
+// Reading settings: text size and theme, saved in this browser only.
+// Language and version pickers appear only when there is more than one to choose from.
+import Icon from "./Icon.astro";
+import { LANGUAGES, versionName } from "../lib/bible.js";
+import { t } from "../lib/i18n.js";
+
+const { lang, version, subpath = "" } = Astro.props;
+const s = t(lang);
+const languages = Object.keys(LANGUAGES);
+const versions = Object.keys(LANGUAGES[lang].versions);
+const themes = [
+  { value: "auto", label: s.themeAuto },
+  { value: "light", label: s.themeLight },
+  { value: "dark", label: s.themeDark },
+];
+---
+
+<dialog class="sheet settings-dialog" aria-labelledby="settings-title">
+  <div class="sheet-header">
+    <h2 class="sheet-title" id="settings-title">{s.settings}</h2>
+    <button type="button" class="icon-btn" data-close aria-label={s.close}>
+      <Icon name="close" />
+    </button>
+  </div>
+
+  <div class="setting">
+    <span class="setting-label" id="size-label">{s.textSize}</span>
+    <div class="size-control" role="group" aria-labelledby="size-label">
+      <button type="button" class="size-btn" data-size="-1" aria-label={s.smaller}>
+        <span class="size-small">A</span>
+      </button>
+      <div class="size-steps" aria-hidden="true">
+        {[0, 1, 2, 3, 4].map((i) => <span class="size-step" data-step={i} />)}
+      </div>
+      <button type="button" class="size-btn" data-size="1" aria-label={s.larger}>
+        <span class="size-large">A</span>
+      </button>
+    </div>
+  </div>
+
+  <fieldset class="setting">
+    <legend class="setting-label">{s.theme}</legend>
+    <div class="segmented">
+      {themes.map((theme) => (
+        <label class="segment">
+          <input type="radio" name="theme" value={theme.value} />
+          <span>{theme.label}</span>
+        </label>
+      ))}
+    </div>
+  </fieldset>
+
+  {languages.length > 1 && (
+    <label class="setting">
+      <span class="setting-label">{s.language}</span>
+      <select class="select js-nav">
+        {languages.map((code) => (
+          <option value={`/${code}/${LANGUAGES[code].defaultVersion}/`} selected={code === lang}>
+            {t(code).languageName}
+          </option>
+        ))}
+      </select>
+    </label>
+  )}
+
+  {versions.length > 1 && (
+    <label class="setting">
+      <span class="setting-label">{s.version}</span>
+      <select class="select js-nav">
+        {versions.map((v) => (
+          <option value={`/${lang}/${v}/${subpath}`} selected={v === version}>
+            {versionName(lang, v)}
+          </option>
+        ))}
+      </select>
+    </label>
+  )}
+</dialog>
+
+<script>
+  import { initSettings } from "../scripts/settings.js";
+  initSettings(document.querySelector(".settings-dialog"));
+</script>

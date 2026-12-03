@@ -5,7 +5,9 @@ import { join } from "node:path";
 
 const DATA_ROOT = join(process.cwd(), "data", "bible");
 
-const SPEAKERS_IMG_DIR = join(process.cwd(), "public", "img", "speakers");
+const PUBLIC_DIR = join(process.cwd(), "public");
+const SPEAKERS_IMG_DIR = join(PUBLIC_DIR, "img", "speakers");
+const BACKGROUND_IMG_DIR = join(PUBLIC_DIR, "img", "background");
 
 // The narrator is always available, even without a characters.json.
 const NARRATOR = { id: "narrator", name: "" };
@@ -65,21 +67,58 @@ export function getTestaments(lang, version) {
   };
 }
 
-// Avatar for a speaker: public/img/speakers/{id}.png once it exists, otherwise the default one.
+// Avatar for a speaker: public/img/speakers/{id}.png once it exists, otherwise null
+// (the page then draws a coloured circle with the speaker's initial).
 function speakerIcon(id) {
-  const file = existsSync(join(SPEAKERS_IMG_DIR, `${id}.png`)) ? `${id}.png` : "default.png";
-  return `/img/speakers/${file}`;
+  return existsSync(join(SPEAKERS_IMG_DIR, `${id}.png`)) ? `/img/speakers/${id}.png` : null;
 }
 
-// Speakers by id: { id, name, icon }.
+// Hues for speaker bubbles, far enough apart to tell speakers apart in one chapter.
+const SPEAKER_HUES = [42, 212, 340, 268, 18, 190, 300, 96, 232, 0];
+
+// Stable hue per speaker id, so a speaker keeps its colour across chapters.
+function speakerHue(id) {
+  let hash = 0;
+  for (const char of id) hash = (hash * 31 + char.codePointAt(0)) >>> 0;
+  return SPEAKER_HUES[hash % SPEAKER_HUES.length];
+}
+
+// Speakers by id: { id, name, icon, hue }.
 export function getCharacters(lang) {
   const file = join(DATA_ROOT, lang, "characters.json");
   const characters = [NARRATOR, ...(existsSync(file) ? readJson(lang, "characters.json") : [])];
-  return Object.fromEntries(characters.map((c) => [c.id, { ...c, icon: speakerIcon(c.id) }]));
+  return Object.fromEntries(
+    characters.map((c) => [c.id, { ...c, icon: speakerIcon(c.id), hue: speakerHue(c.id) }]),
+  );
+}
+
+// Chapter background image (public/img/background/{book}-{chapter}.png), or null while it doesn't exist.
+export function chapterBackground(book, chapter) {
+  const file = `${book}-${chapter}.png`;
+  return existsSync(join(BACKGROUND_IMG_DIR, file)) ? `/img/background/${file}` : null;
+}
+
+// Short label for a book's avatar: "Gênesis" → "Gê", "1 Coríntios" → "1Co".
+export function bookAbbr(name) {
+  const match = name.match(/^(\d)\s*(.*)$/);
+  const [prefix, rest] = match ? [match[1], match[2]] : ["", name];
+  const letters = rest.replace(/[^\p{L}]/gu, "");
+  return prefix + letters.charAt(0).toUpperCase() + letters.charAt(1).toLowerCase();
+}
+
+// Lowercase, accent-free text for client-side matching ("Êxodo" → "exodo").
+export function searchKey(text) {
+  return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/\s+/g, "");
 }
 
 export function getChapter(lang, version, book, chapter) {
   return readJson(lang, version, book, `${chapter}.json`);
+}
+
+// Number of verses in each chapter of a book, in chapter order: [31, 25, 24, …].
+export function verseCounts(lang, version, book) {
+  const { chapters } = getBooks(lang, version).find((b) => b.book === book);
+  return Array.from({ length: chapters }, (_, i) => getChapter(lang, version, book, i + 1).verses.length);
 }
 
 // Every (lang, version) pair the site is built for.
