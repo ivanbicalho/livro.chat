@@ -1,5 +1,8 @@
 ---
 import Layout from "../../../../layouts/Layout.astro";
+import AppBar from "../../../../components/AppBar.astro";
+import ChapterGrid from "../../../../components/ChapterGrid.astro";
+import Icon from "../../../../components/Icon.astro";
 import {
   getEditions,
   getBooks,
@@ -7,9 +10,12 @@ import {
   getCharacters,
   bookUrl,
   chapterUrl,
+  chapterBackground,
   neighbours,
+  bookAbbr,
+  versionName,
 } from "../../../../lib/bible.js";
-import { t } from "../../../../lib/i18n.js";
+import { t, fill } from "../../../../lib/i18n.js";
 
 export function getStaticPaths() {
   return getEditions().flatMap(({ lang, version }) =>
@@ -28,28 +34,34 @@ const s = t(lang);
 const data = getChapter(lang, version, book.book, chapter);
 const characters = getCharacters(lang);
 
-const verses = data.verses.map((v) => ({
-  verse: v.verse,
-  messages: v.segments.map((segment) => {
+// One chat message per segment. Consecutive messages from the same speaker form a run:
+// the first of a run shows the speaker's avatar and name, like a group chat.
+const messages = data.verses.flatMap((v) =>
+  v.segments.map((segment, i) => {
     const character = characters[segment.speaker];
     if (!character) {
       throw new Error(
         `Unknown speaker "${segment.speaker}" in ${lang}/${version}/${book.book}/${chapter}.json verse ${v.verse}. Add it to data/bible/${lang}/characters.json.`,
       );
     }
-    return {
-      text: segment.text,
-      name: character.name,
-      icon: character.icon,
-      side: segment.speaker === "narrator" ? "left" : "right",
-    };
+    return { verse: v.verse, firstOfVerse: i === 0, text: segment.text, speaker: character };
   }),
-}));
+);
+messages.forEach((msg, i) => {
+  msg.firstOfRun = i === 0 || messages[i - 1].speaker.id !== msg.speaker.id;
+  msg.lastOfRun = i === messages.length - 1 || messages[i + 1].speaker.id !== msg.speaker.id;
+  msg.isNarrator = msg.speaker.id === "narrator";
+});
 
 const title = `${book.name} ${chapter}`;
 const fullText = data.verses.flatMap((v) => v.segments.map((seg) => seg.text)).join(" ");
 const description = fullText.length > 160 ? `${fullText.slice(0, 157).trimEnd()}…` : fullText;
 const { prev, next } = neighbours(lang, version, book.book, chapter);
+const prevUrl = prev && chapterUrl(lang, version, prev.book.book, prev.chapter);
+const nextUrl = next && chapterUrl(lang, version, next.book.book, next.chapter);
+const background = chapterBackground(book.book, chapter);
+const edition = versionName(lang, version);
+const initial = (name) => name.charAt(0).toUpperCase();
 ---
 
 <Layout
@@ -58,34 +70,132 @@ const { prev, next } = neighbours(lang, version, book.book, chapter);
   title={`${title} — Livro.Chat`}
   description={description}
   subpath={`${book.book}/${chapter}/`}
-  back={bookUrl(lang, version, book.book)}
-  crumb={`${book.name} · ${s.chapter} ${chapter}`}
+  page="chapter"
+  currentBook={book.book}
+  image={background}
+  prefetch={nextUrl ? [nextUrl] : []}
 >
-  <h1 class="visually-hidden">{title}</h1>
+  <AppBar
+    slot="header"
+    lang={lang}
+    back={bookUrl(lang, version, book.book)}
+    title={title}
+    subtitle={`${edition} · ${fill(s.verseCount, { n: data.verses.length })}`}
+    avatar={bookAbbr(book.name)}
+    testament={book.testament}
+    titleHref={bookUrl(lang, version, book.book)}
+    opens=".chapter-dialog"
+    titleHint={s.chooseChapter}
+  />
 
-  <section class="chat">
-    {verses.map((v) => v.messages.map((msg, i) => (
-      <div class={`message ${msg.side}`} id={i === 0 ? String(v.verse) : undefined}>
-        {msg.icon && <img class="avatar" src={msg.icon} alt={msg.name} width="36" height="36" />}
-        <div class:list={["bubble", { narrator: !msg.name }]}>
-          {msg.name && <span class="sender">{msg.name}</span>}
-          <p class="text">{msg.text}</p>
-          <span class="verse">{s.verseAbbr} {v.verse}</span>
+  {background && <div class="wallpaper" style={`background-image: url(${background})`} aria-hidden="true" />}
+
+  <article
+    class="chat"
+    data-lang={lang}
+    data-version={version}
+    data-book={book.book}
+    data-book-name={book.name}
+    data-chapter={chapter}
+    data-edition={edition}
+    data-url={chapterUrl(lang, version, book.book, chapter)}
+  >
+    <div class="chip chip-title">{title}</div>
+
+    <div class="hint">
+      <span>{s.tapHint}</span>
+      <button type="button" class="hint-close">{s.gotIt}</button>
+    </div>
+
+    {messages.map((msg) => (
+      <div
+        class:list={[
+          "msg",
+          msg.isNarrator ? "narrator" : "speaker",
+          { "run-start": msg.firstOfRun, "run-end": msg.lastOfRun },
+        ]}
+        id={msg.firstOfVerse ? String(msg.verse) : undefined}
+        data-verse={msg.verse}
+        style={msg.isNarrator ? undefined : `--hue: ${msg.speaker.hue}`}
+      >
+        {!msg.isNarrator && (
+          msg.firstOfRun ? (
+            msg.speaker.icon ? (
+              <img class="avatar" src={msg.speaker.icon} alt="" width="34" height="34" loading="lazy" />
+            ) : (
+              <span class="avatar avatar-initial" aria-hidden="true">{initial(msg.speaker.name)}</span>
+            )
+          ) : (
+            <span class="avatar-spacer" aria-hidden="true" />
+          )
+        )}
+        <div class="bubble">
+          {!msg.isNarrator && msg.firstOfRun && <span class="sender">{msg.speaker.name}</span>}
+          <p class="text">
+            {msg.firstOfVerse && <sup class="vnum">{msg.verse}</sup>}
+            {msg.text}
+          </p>
         </div>
       </div>
-    )))}
-  </section>
+    ))}
 
-  <nav class="chapter-nav">
-    {prev ? (
-      <a class="chapter-nav-link" href={chapterUrl(lang, version, prev.book.book, prev.chapter)} rel="prev">
-        {s.previous} <span class="chapter-nav-target">{prev.book.name} {prev.chapter}</span>
-      </a>
-    ) : <span />}
-    {next && (
-      <a class="chapter-nav-link" href={chapterUrl(lang, version, next.book.book, next.chapter)} rel="next">
-        <span class="chapter-nav-target">{next.book.name} {next.chapter}</span> {s.next}
-      </a>
-    )}
-  </nav>
+    <div class="chip chip-end">{fill(s.endOfChapter, { ref: title })}</div>
+
+    <nav class="chapter-nav" aria-label={s.chapters}>
+      {next && (
+        <a class="nav-card next" href={nextUrl} rel="next">
+          <span class="nav-card-text">
+            <span class="nav-card-label">{s.nextChapter}</span>
+            <span class="nav-card-ref">{next.book.name} {next.chapter}</span>
+          </span>
+          <Icon name="forward" />
+        </a>
+      )}
+      {prev && (
+        <a class="nav-card prev" href={prevUrl} rel="prev">
+          <Icon name="back" />
+          <span class="nav-card-text">
+            <span class="nav-card-label">{s.previousChapter}</span>
+            <span class="nav-card-ref">{prev.book.name} {prev.chapter}</span>
+          </span>
+        </a>
+      )}
+    </nav>
+
+    <p class="credits">{fill(s.credits, { version: edition })}</p>
+  </article>
+
+  <div class="action-bar js-only" hidden role="toolbar" aria-label={s.verse}>
+    <button type="button" class="icon-btn" data-action="clear" aria-label={s.clearSelection}>
+      <Icon name="close" />
+    </button>
+    <span class="action-ref" aria-live="polite"></span>
+    <button type="button" class="action-btn" data-action="copy">
+      <Icon name="copy" size={20} /><span>{s.copy}</span>
+    </button>
+    <button type="button" class="action-btn primary" data-action="share">
+      <Icon name="share" size={20} /><span>{s.share}</span>
+    </button>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-copied={s.copied}></div>
+
+  <dialog class="sheet chapter-dialog" aria-labelledby="chapter-dialog-title">
+    <div class="sheet-header">
+      <h2 class="sheet-title" id="chapter-dialog-title">{book.name}</h2>
+      <button type="button" class="icon-btn" data-close aria-label={s.close}>
+        <Icon name="close" />
+      </button>
+    </div>
+    <ChapterGrid lang={lang} version={version} book={book} current={chapter} />
+    <a class="sheet-link" href={`/${lang}/${version}/`}>
+      <Icon name="book" size={20} />
+      {s.allBooks}
+    </a>
+  </dialog>
 </Layout>
+
+<script>
+  import { initChapter } from "../../../../scripts/chapter.js";
+  initChapter(document.querySelector(".chat"));
+</script>
