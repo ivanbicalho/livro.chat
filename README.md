@@ -76,6 +76,10 @@ npm run build     # production build to dist/
 npm run preview   # preview the production build
 ```
 
+## Deployment
+
+The site is served by [Cloudflare](https://developers.cloudflare.com/workers/static-assets/) as static assets (config in `wrangler.jsonc`). Every merge to `main` builds the site, deploys it to https://livro.chat and creates a GitHub release named `vYYYY.MM.DD.N` with the merged changes. Pull requests run a build check.
+
 ## Bible text
 
 The Portuguese text is the **[Bíblia Livre (BLIVRE)](https://ebible.org/porbr2018/copyright.htm)**, a free translation by Diego Santos, Mario Sérgio and Marco Teles, released under the Creative Commons Attribution license. Many thanks to its translators for making Scripture freely available.
