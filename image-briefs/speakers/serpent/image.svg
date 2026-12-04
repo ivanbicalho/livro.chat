@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+    <stop offset="0" stop-color="#5d6b44"/><stop offset="0.6" stop-color="#2f3b25"/><stop offset="1" stop-color="#161e12"/>
+  </radialGradient>
+  <filter id="leaves" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="11"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.2  0 0 0 0 0.1  2.4 0 0 0 -1.0"/>
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+  <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2c3a1c"/><stop offset="0.45" stop-color="#5a6a2e"/><stop offset="0.7" stop-color="#7a8238"/><stop offset="1" stop-color="#3a4620"/>
+  </linearGradient>
+  <linearGradient id="belly" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#b89a5c"/><stop offset="1" stop-color="#d8bf84"/>
+  </linearGradient>
+  <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7c8a3a"/><stop offset="0.6" stop-color="#55652a"/><stop offset="1" stop-color="#3a4820"/>
+  </linearGradient>
+  <filter id="scales" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="turbulence" baseFrequency="0.09" numOctaves="1" seed="6" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.16  0 0 0 0 0.06  3 0 0 0 -0.9" result="c"/>
+    <feComposite in="c" in2="SourceGraphic" operator="in"/>
+  </filter>
+  <radialGradient id="eye" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#f6c44a"/><stop offset="1" stop-color="#b87412"/></radialGradient>
+  <radialGradient id="vig" cx="50%" cy="45%" r="70%"><stop offset="0.6" stop-color="#0c120a" stop-opacity="0"/><stop offset="1" stop-color="#0c120a" stop-opacity="0.5"/></radialGradient>
+  <filter id="b3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b8" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="b12" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" filter="url(#leaves)"/>
+<!-- a fig hanging in the blurred foliage, upper left -->
+<g filter="url(#b8)" opacity="0.7">
+  <ellipse cx="128" cy="150" rx="70" ry="40" fill="#3e5030" transform="rotate(-25 128 150)"/>
+  <path d="M150 168 C134 170 126 190 132 206 C138 222 160 224 168 208 C174 194 168 174 150 168 Z" fill="#6a4a5e"/>
+</g>
+<!-- body rising from the lower edge in an S curve -->
+<path id="neck" d="M150 512 C150 440 220 420 250 380 C282 336 250 300 236 268 L300 252 C320 296 352 344 318 404 C296 444 248 462 250 512 Z"/>
+<use href="#neck" fill="url(#body)"/>
+<use href="#neck" fill="#000" filter="url(#scales)" opacity="0.8"/>
+<!-- belly scales on the inner side of the curve -->
+<path d="M236 268 C250 300 282 336 250 380 C232 404 196 420 176 450 L196 456 C212 430 252 412 270 382 C294 340 266 302 254 266 Z" fill="url(#belly)" opacity="0.9"/>
+<g stroke="#8a7240" stroke-width="2" opacity="0.6">
+  <line x1="246" y1="290" x2="262" y2="286"/><line x1="256" y1="312" x2="274" y2="310"/><line x1="262" y1="336" x2="280" y2="338"/>
+  <line x1="258" y1="360" x2="276" y2="366"/><line x1="246" y1="382" x2="262" y2="392"/><line x1="226" y1="400" x2="240" y2="412"/>
+  <line x1="204" y1="418" x2="216" y2="432"/><line x1="186" y1="438" x2="198" y2="450"/>
+</g>
+<!-- golden sheen along the back -->
+<path d="M300 256 C318 300 346 344 316 400" stroke="#d8c06a" stroke-width="5" fill="none" opacity="0.4" filter="url(#b3)"/>
+<!-- head: narrow viper head, seen in three-quarter, facing left -->
+<path id="headp" d="M232 270 C214 262 196 244 178 236 C158 226 140 210 146 192 C152 174 178 166 210 166 C246 166 286 172 306 196 C318 212 316 240 300 256 C280 274 252 278 232 270 Z"/>
+<use href="#headp" fill="url(#head)"/>
+<use href="#headp" fill="#000" filter="url(#scales)" opacity="0.6"/>
+<!-- jaw line and light lower jaw -->
+<path d="M150 204 C176 222 210 236 246 244 C270 248 292 246 304 238" stroke="#2a3416" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M156 210 C182 230 214 246 244 252 C262 256 284 254 298 248 C282 270 250 276 230 268 C208 260 186 238 156 210 Z" fill="#c8ae70" opacity="0.75"/>
+<!-- brow ridge and back stripe -->
+<path d="M196 176 C220 168 250 170 274 182" stroke="#3a4820" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+<path d="M226 178 C246 186 266 196 282 212 C290 222 296 236 298 252" stroke="#2c3818" stroke-width="10" fill="none" opacity="0.5" filter="url(#b3)"/>
+<!-- nostril -->
+<ellipse cx="160" cy="196" rx="4" ry="2.5" fill="#1a2210"/>
+<!-- eye: amber with vertical pupil -->
+<ellipse cx="216" cy="192" rx="16" ry="14" fill="#1e2610"/>
+<ellipse cx="216" cy="192" rx="12.5" ry="11" fill="url(#eye)"/>
+<ellipse cx="216" cy="192" rx="2.6" ry="9.5" fill="#120c04"/>
+<circle cx="211" cy="187" r="2.6" fill="#fff8e0" opacity="0.9"/>
+<!-- soft highlight on the head -->
+<path d="M180 180 C206 172 236 172 262 178" stroke="#c8d080" stroke-width="5" fill="none" opacity="0.3" filter="url(#b3)"/>
+<rect width="512" height="512" fill="url(#vig)"/>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <radialGradient id="bg" cx="38%" cy="30%" r="85%">
+    <stop offset="0" stop-color="#f3dfa6"/><stop offset="0.35" stop-color="#b9b56e"/>
+    <stop offset="0.7" stop-color="#5f7a43"/><stop offset="1" stop-color="#2e4428"/>
+  </radialGradient>
+  <filter id="leaves" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="5"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.24  0 0 0 0 0.38  0 0 0 0 0.2  2.2 0 0 0 -0.95"/>
+    <feGaussianBlur stdDeviation="6"/>
+  </filter>
+  <radialGradient id="skin" cx="42%" cy="35%" r="70%">
+    <stop offset="0" stop-color="#d49a6c"/><stop offset="0.55" stop-color="#b6784c"/><stop offset="1" stop-color="#875234"/>
+  </radialGradient>
+  <linearGradient id="body" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#b47048"/><stop offset="1" stop-color="#7d452a"/>
+  </linearGradient>
+  <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7a4a2c"/><stop offset="0.5" stop-color="#a86c44"/><stop offset="1" stop-color="#b6784c"/>
+  </linearGradient>
+  <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22170f"/><stop offset="1" stop-color="#0e0906"/>
+  </linearGradient>
+  <filter id="fur" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.09 0.025" numOctaves="3" seed="2" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0.45 0 0 0 0.16  0.34 0 0 0 0.09  0.22 0 0 0 0.04  0 0 0 0 1" result="c"/>
+    <feComposite in="c" in2="SourceGraphic" operator="in"/>
+  </filter>
+  <filter id="hairtex" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.02 0.11" numOctaves="2" seed="9" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0.35 0 0 0 0.05  0.25 0 0 0 0.03  0.18 0 0 0 0.02  0 0 0 0 1" result="c"/>
+    <feComposite in="c" in2="SourceGraphic" operator="in" result="t"/>
+    <feComponentTransfer in="t" result="t2"><feFuncA type="linear" slope="0.25"/></feComponentTransfer>
+    <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="t2"/></feMerge>
+  </filter>
+  <clipPath id="hairclip"><path d="M150 230 C140 140 190 92 258 92 C330 92 374 140 366 232 C376 280 386 318 378 352 C384 368 376 384 362 380 C354 392 336 388 332 374 C322 380 312 372 314 360 L198 360 C200 374 190 382 180 374 C176 388 158 392 150 380 C136 384 128 368 136 352 C128 318 140 280 150 230 Z"/></clipPath>
+  <radialGradient id="vig" cx="50%" cy="45%" r="70%"><stop offset="0.6" stop-color="#132010" stop-opacity="0"/><stop offset="1" stop-color="#132010" stop-opacity="0.45"/></radialGradient>
+  <filter id="b2"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="b6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="b14" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+<clipPath id="evehair"><path d="M140 220 C130 130 186 82 256 82 C326 82 384 130 372 222 C392 262 374 300 392 340 C410 380 388 420 408 460 C418 484 404 512 404 512 L108 512 C108 512 94 484 104 460 C124 420 102 380 120 340 C138 300 120 262 140 220 Z"/></clipPath>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" filter="url(#leaves)" opacity="0.8"/>
+<!-- long hair behind, down past the shoulders -->
+<path d="M140 220 C130 130 186 82 256 82 C326 82 384 130 372 222 C392 262 374 300 392 340 C410 380 388 420 408 460 C418 484 404 512 404 512 L108 512 C108 512 94 484 104 460 C124 420 102 380 120 340 C138 300 120 262 140 220 Z" fill="url(#hair)"/>
+<g clip-path="url(#evehair)"><path d="M173 161 Q191 185 171 209 Q153 234 176 260 Q194 288 163 317 Q145 341 154 365 Q172 390 149 414" stroke="#4a3324" stroke-width="2.3" fill="none" opacity="0.38" stroke-linecap="round"/><path d="M174 252 Q192 281 164 309 Q146 333 154 357 Q172 384 153 411 Q135 440 145 469 Q163 492 133 516" stroke="#4a3324" stroke-width="2.9" fill="none" opacity="0.52" stroke-linecap="round"/><path d="M158 170 Q176 193 155 216 Q137 245 142 274 Q160 299 137 323 Q119 350 125 377 Q143 406 113 435" stroke="#4a3324" stroke-width="2.8" fill="none" opacity="0.45" stroke-linecap="round"/><path d="M153 197 Q171 222 156 247 Q138 270 146 293 Q164 320 151 347 Q133 374 151 400 Q169 425 148 450" stroke="#4a3324" stroke-width="3.5" fill="none" opacity="0.40" stroke-linecap="round"/><path d="M163 172 Q181 197 157 221 Q139 250 156 278 Q174 304 155 331 Q137 354 143 378 Q161 402 148 426" stroke="#4a3324" stroke-width="3.1" fill="none" opacity="0.50" stroke-linecap="round"/><path d="M173 186 Q191 212 175 238 Q157 266 181 294 Q199 323 169 353 Q151 383 160 412 Q178 437 166 462" stroke="#4a3324" stroke-width="3.4" fill="none" opacity="0.54" stroke-linecap="round"/><path d="M163 254 Q181 282 157 311 Q139 335 157 359 Q175 382 154 406 Q136 436 153 465 Q171 488 152 511" stroke="#4a3324" stroke-width="2.1" fill="none" opacity="0.39" stroke-linecap="round"/><path d="M143 190 Q161 213 143 236 Q125 262 129 288 Q147 311 131 334 Q113 357 136 381 Q154 405 129 428" stroke="#4a3324" stroke-width="2.1" fill="none" opacity="0.47" stroke-linecap="round"/><path d="M172 260 Q190 286 176 313 Q158 338 166 364 Q184 390 153 416 Q135 442 154 467 Q172 493 159 518" stroke="#4a3324" stroke-width="2.4" fill="none" opacity="0.57" stroke-linecap="round"/><path d="M372 205 Q354 229 366 254 Q384 278 365 302 Q347 331 364 360 Q382 383 361 406 Q343 432 373 459" stroke="#4a3324" stroke-width="3.5" fill="none" opacity="0.45" stroke-linecap="round"/><path d="M376 222 Q358 250 385 278 Q403 301 389 325 Q371 354 387 383 Q405 412 399 441 Q381 469 400 496" stroke="#4a3324" stroke-width="3.2" fill="none" opacity="0.51" stroke-linecap="round"/><path d="M371 208 Q353 236 378 263 Q396 293 377 322 Q359 345 390 368 Q408 398 404 428 Q386 451 411 473" stroke="#4a3324" stroke-width="3.3" fill="none" opacity="0.38" stroke-linecap="round"/><path d="M379 223 Q361 247 374 271 Q392 298 381 324 Q363 354 390 383 Q408 406 388 428 Q370 451 401 474" stroke="#4a3324" stroke-width="3.3" fill="none" opacity="0.38" stroke-linecap="round"/><path d="M371 236 Q353 263 382 289 Q400 313 394 337 Q376 362 401 387 Q419 416 413 444 Q395 470 416 497" stroke="#4a3324" stroke-width="2.0" fill="none" opacity="0.36" stroke-linecap="round"/><path d="M359 204 Q341 231 370 258 Q388 283 367 308 Q349 335 376 361 Q394 390 370 419 Q352 442 381 465" stroke="#4a3324" stroke-width="2.8" fill="none" opacity="0.45" stroke-linecap="round"/><path d="M369 184 Q351 210 368 237 Q386 260 381 283 Q363 310 378 337 Q396 364 389 390 Q371 419 392 448" stroke="#4a3324" stroke-width="3.2" fill="none" opacity="0.37" stroke-linecap="round"/><path d="M374 172 Q356 200 375 229 Q393 258 377 286 Q359 315 374 344 Q392 368 372 391 Q354 416 376 441" stroke="#4a3324" stroke-width="2.8" fill="none" opacity="0.58" stroke-linecap="round"/><path d="M365 151 Q347 177 365 204 Q383 232 369 260 Q351 283 373 306 Q391 335 372 363 Q354 392 373 420" stroke="#4a3324" stroke-width="3.5" fill="none" opacity="0.51" stroke-linecap="round"/></g>
+<!-- neck -->
+<path d="M218 300 L294 300 L292 372 C280 388 232 388 220 372 Z" fill="url(#neck)"/>
+<!-- skin tunic covering shoulders to the neck -->
+<path id="tunic" d="M30 512 C36 446 80 410 150 398 C186 392 206 382 216 368 C236 384 276 384 296 368 C306 382 326 392 362 398 C432 410 476 446 482 512 Z"/>
+<use href="#tunic" fill="#7a5634"/>
+<use href="#tunic" fill="#7a5634" filter="url(#fur)"/>
+<path d="M216 368 C236 386 276 386 296 368" fill="none" stroke="#3d2816" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+<!-- hair falling in front of the shoulders -->
+<path d="M152 296 C134 336 160 370 140 410 C124 446 150 474 136 506 C162 480 182 440 176 400 C172 366 190 330 180 296 Z" fill="url(#hair)" />
+<path d="M360 296 C378 336 352 370 372 410 C388 446 362 474 376 506 C350 480 330 440 336 400 C340 366 322 330 332 296 Z" fill="url(#hair)" />
+<!-- ears (mostly hidden) -->
+<ellipse cx="180" cy="252" rx="11" ry="22" fill="#a86c44"/>
+<ellipse cx="332" cy="252" rx="11" ry="22" fill="#96603c"/>
+<!-- face: oval, softer jaw -->
+<path d="M182 222 C182 162 214 132 256 132 C298 132 330 162 330 222 C330 268 320 302 302 326 C288 344 272 352 256 352 C240 352 224 344 210 326 C192 302 182 268 182 222 Z" fill="url(#skin)"/>
+<ellipse cx="214" cy="270" rx="20" ry="13" fill="#d07a5a" opacity="0.28" filter="url(#b6)"/>
+<ellipse cx="298" cy="270" rx="20" ry="13" fill="#c06a50" opacity="0.28" filter="url(#b6)"/>
+<path d="M318 210 C324 250 318 296 296 326" stroke="#7a4429" stroke-width="14" fill="none" opacity="0.3" filter="url(#b6)"/>
+<!-- lips, full -->
+<path d="M234 306 C244 300 252 302 256 305 C260 302 268 300 278 306 C268 312 244 312 234 306 Z" fill="#9a4a3a"/>
+<path d="M234 306 C244 322 268 322 278 306 C268 312 244 312 234 306 Z" fill="#b05a46"/>
+<path d="M234 306 C246 310 266 310 278 306" stroke="#5a2a1c" stroke-width="2" fill="none" stroke-linecap="round"/>
+<!-- nose -->
+<path d="M253 222 C251 242 248 258 243 268 C249 275 263 275 269 268" stroke="#875234" stroke-width="2.6" fill="none" stroke-linecap="round" opacity="0.7"/>
+<ellipse cx="250" cy="244" rx="4" ry="16" fill="#e4ae86" opacity="0.35" filter="url(#b2)"/>
+<!-- eyes, large -->
+<g>
+  <path d="M206 228 C216 216 234 214 244 226 C234 236 216 236 206 228 Z" fill="#f3e6d8"/>
+  <circle cx="225" cy="225" r="9.5" fill="#3b2416"/><circle cx="225" cy="225" r="4.5" fill="#120a06"/><circle cx="228" cy="222" r="2.4" fill="#fff"/>
+  <path d="M202 228 C212 212 234 210 246 225" stroke="#1e130c" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M268 226 C278 214 296 216 306 228 C296 236 278 236 268 226 Z" fill="#f3e6d8"/>
+  <circle cx="287" cy="225" r="9.5" fill="#3b2416"/><circle cx="287" cy="225" r="4.5" fill="#120a06"/><circle cx="290" cy="222" r="2.4" fill="#fff"/>
+  <path d="M266 225 C278 210 300 212 310 228" stroke="#1e130c" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<!-- eyebrows: dark and full -->
+<path d="M202 204 C214 194 232 192 244 198" stroke="#1e140d" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+<path d="M268 198 C280 192 298 194 310 204" stroke="#1e140d" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+<!-- hair over the forehead, centre part -->
+<path d="M172 250 C160 160 200 106 256 106 C312 106 352 160 340 250 C334 214 322 182 300 162 C286 150 270 144 258 142 C246 144 228 150 212 162 C190 182 178 214 172 250 Z" fill="url(#hair)" />
+<path d="M256 108 C256 120 257 132 258 142" stroke="#4a3324" stroke-width="2" fill="none" opacity="0.6"/>
+<path d="M182 230 C182 176 210 140 248 134" stroke="#f0c48a" stroke-width="6" fill="none" opacity="0.22" filter="url(#b6)"/>
+<rect width="512" height="512" fill="url(#vig)"/>
+</svg>

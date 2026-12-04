@@ -4,11 +4,35 @@
         "name": "Adão"
     },
     {
+        "id": "cain",
+        "name": "Caim"
+    },
+    {
+        "id": "eve",
+        "name": "Eva"
+    },
+    {
         "id": "god",
         "name": "Deus"
     },
     {
+        "id": "lamech",
+        "name": "Lameque (pai de Noé)"
+    },
+    {
+        "id": "lamech_cain",
+        "name": "Lameque (descendente de Caim)"
+    },
+    {
+        "id": "noah",
+        "name": "Noé"
+    },
+    {
         "id": "paul",
         "name": "Paulo"
+    },
+    {
+        "id": "serpent",
+        "name": "Serpente"
     }
 ]
