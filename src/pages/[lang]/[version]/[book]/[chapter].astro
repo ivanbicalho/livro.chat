@@ -47,10 +47,15 @@ const messages = data.verses.flatMap((v) =>
     return { verse: v.verse, firstOfVerse: i === 0, text: segment.text, speaker: character };
   }),
 );
+// The first time each speaker talks in the chapter, they "enter" with a large avatar and their name,
+// so a detailed portrait can be seen; after that a small avatar marks each run.
+const entered = new Set();
 messages.forEach((msg, i) => {
   msg.firstOfRun = i === 0 || messages[i - 1].speaker.id !== msg.speaker.id;
   msg.lastOfRun = i === messages.length - 1 || messages[i + 1].speaker.id !== msg.speaker.id;
   msg.isNarrator = msg.speaker.id === "narrator";
+  msg.entrance = !msg.isNarrator && !entered.has(msg.speaker.id);
+  entered.add(msg.speaker.id);
 });
 
 const title = `${book.name} ${chapter}`;
@@ -72,7 +77,8 @@ const initial = (name) => name.charAt(0).toUpperCase();
   subpath={`${book.book}/${chapter}/`}
   page="chapter"
   currentBook={book.book}
-  image={background}
+  image={background?.og}
+  intro={Boolean(background)}
   prefetch={nextUrl ? [nextUrl] : []}
 >
   <AppBar
@@ -88,7 +94,11 @@ const initial = (name) => name.charAt(0).toUpperCase();
     titleHint={s.chooseChapter}
   />
 
-  {background && <div class="wallpaper" style={`background-image: url(${background})`} aria-hidden="true" />}
+  {background && (
+    <div class="wallpaper" style={`--wallpaper: url(${background.wallpaper})`} aria-hidden="true">
+      <div class="wallpaper-image"></div>
+    </div>
+  )}
 
   <article
     class="chat"
@@ -108,6 +118,17 @@ const initial = (name) => name.charAt(0).toUpperCase();
     </div>
 
     {messages.map((msg) => (
+      <Fragment>
+      {msg.entrance && (
+        <div class="entrance" style={`--hue: ${msg.speaker.hue}`}>
+          {msg.speaker.icon ? (
+            <img class="entrance-avatar" src={msg.speaker.icon.src} srcset={msg.speaker.icon.srcset} sizes="88px" alt="" width="88" height="88" />
+          ) : (
+            <span class="entrance-avatar avatar-initial" aria-hidden="true">{initial(msg.speaker.name)}</span>
+          )}
+          <span class="entrance-name">{msg.speaker.name}</span>
+        </div>
+      )}
       <div
         class:list={[
           "msg",
@@ -119,9 +140,9 @@ const initial = (name) => name.charAt(0).toUpperCase();
         style={msg.isNarrator ? undefined : `--hue: ${msg.speaker.hue}`}
       >
         {!msg.isNarrator && (
-          msg.firstOfRun ? (
+          msg.firstOfRun && !msg.entrance ? (
             msg.speaker.icon ? (
-              <img class="avatar" src={msg.speaker.icon} alt="" width="34" height="34" loading="lazy" />
+              <img class="avatar" src={msg.speaker.icon.src} srcset={msg.speaker.icon.srcset} sizes="40px" alt="" width="40" height="40" loading="lazy" />
             ) : (
               <span class="avatar avatar-initial" aria-hidden="true">{initial(msg.speaker.name)}</span>
             )
@@ -130,13 +151,14 @@ const initial = (name) => name.charAt(0).toUpperCase();
           )
         )}
         <div class="bubble">
-          {!msg.isNarrator && msg.firstOfRun && <span class="sender">{msg.speaker.name}</span>}
+          {!msg.isNarrator && msg.firstOfRun && !msg.entrance && <span class="sender">{msg.speaker.name}</span>}
           <p class="text">
             {msg.firstOfVerse && <sup class="vnum">{msg.verse}</sup>}
             {msg.text}
           </p>
         </div>
       </div>
+      </Fragment>
     ))}
 
     <div class="chip chip-end">{fill(s.endOfChapter, { ref: title })}</div>
