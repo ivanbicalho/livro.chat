@@ -1,6 +1,6 @@
 ---
 name: split-speakers
-description: Turn one Bible chapter JSON (data/bible/**/<book>/<chapter>.json) into a conversation by splitting each verse into speaker segments, registering new speakers with a researched appearance profile, and writing the chapter's background image brief. Use when asked to split, annotate or tag speakers/dialogue in a chapter.
+description: Turn one Bible chapter JSON (data/bible/**/<book>/<chapter>.json) into a conversation by splitting each verse into speaker segments, registering new speakers with a researched appearance profile, writing the chapter's background image brief, and generating the avatar and background images from those briefs. Use when asked to split, annotate or tag speakers/dialogue in a chapter.
 argument-hint: <path to chapter json, e.g. data/bible/pt-br/blivre/1corintios/1.json>
 ---
 
@@ -8,7 +8,7 @@ argument-hint: <path to chapter json, e.g. data/bible/pt-br/blivre/1corintios/1.
 
 Input: `$ARGUMENTS` (one chapter file). If no path was given, ask for one.
 
-Each run produces up to three kinds of output:
+Each run produces these outputs:
 
 | Output | Path | When |
 |---|---|---|
@@ -16,9 +16,11 @@ Each run produces up to three kinds of output:
 | Speaker registry entry | `data/bible/{lang}/characters.json` | for each new speaker |
 | Speaker appearance profile | `image-briefs/speakers/{id}/brief.md` | for each new speaker |
 | Chapter background brief | `image-briefs/background/{book}-{chapter}/brief.md` | once per chapter |
+| Speaker avatar | `image-briefs/speakers/{id}/image.svg` (or `.webp`), `public/img/speakers/{id}-*.webp` | for each speaker brief without an image |
+| Chapter background | `image-briefs/background/{book}-{chapter}/image.svg` (or `.webp`), `public/img/background/{book}-{chapter}*` | if the chapter has no background image yet |
 | Progress entry | `data/bible/{lang}/.progress` | at the end of every run |
 
-The `.md` profiles and briefs live outside `public/` so they are never deployed. They are the input of the `generate-image` skill, which later makes the images: the speaker's avatar and the chapter's background, in `public/img/`. The site picks up an avatar automatically once its images exist; until then it shows a coloured initial. The narrator has no avatar and needs no profile.
+The `.md` profiles and briefs live outside `public/` so they are never deployed. They are the input of the `generate-image` skill, which this skill runs at the end to make the images: the speaker's avatar and the chapter's background, in `public/img/`. The site picks up an image automatically once it exists; until then a speaker shows a coloured initial. The narrator has no avatar and needs no profile.
 
 ## Progress file
 
@@ -54,12 +56,17 @@ The `.md` profiles and briefs live outside `public/` so they are never deployed.
 5. **Register each new speaker** in `characters.json`: `{ "id": "paul", "name": "Paulo" }` (`name` in the chapter's language). Keep the array sorted by id.
 6. **Write each new speaker profile** (see [Speaker profile](#speaker-profile)), after researching it.
 7. **Write the background brief** for the chapter if `image-briefs/background/{book}-{chapter}/brief.md` doesn't exist yet (see [Background brief](#background-brief)).
-8. **Validate**: `npm run build` must pass (it fails on unknown speaker ids).
-9. **Mark the chapter as done** in `data/bible/{lang}/.progress`, only after the build passes, changing only its line from `[ ]` to `[x]`:
+8. **Generate the images** from the briefs, by running the `generate-image` skill (Skill tool) once per image and following its workflow:
+   - the chapter background (`generate-image` with `{book}-{chapter}`), if `image-briefs/background/{book}-{chapter}/` has no `image.svg` or `image.webp` yet;
+   - each speaker in the chapter (not `narrator`) whose `image-briefs/speakers/{id}/` has a brief but no `image.svg` or `image.webp` yet: always the new speakers, and any earlier one still missing its image.
+
+   Never replace an existing image here: skip it, and mention in the summary if its brief looks outdated. Render and review each image as that skill says before moving on.
+9. **Validate**: `npm run build` must pass (it fails on unknown speaker ids).
+10. **Mark the chapter as done** in `data/bible/{lang}/.progress`, only after the build passes, changing only its line from `[ ]` to `[x]`:
    ```
    sed -i '' 's/^\[ \] {book} {chapter}$/[x] {book} {chapter}/' data/bible/{lang}/.progress
    ```
-   (`sed -i` without `''` on Linux.) Then show the user a short summary: verses changed, new speakers, files created, reviewer findings (fixed and rejected, with why), and any uncertain attributions.
+   (`sed -i` without `''` on Linux.) Then show the user a short summary: verses changed, new speakers, files created (briefs and images, with sizes), reviewer findings (fixed and rejected, with why), and any uncertain attributions.
 
 ## Patch format
 
@@ -113,7 +120,7 @@ The `.md` profiles and briefs live outside `public/` so they are never deployed.
 
 ## Speaker profile
 
-File: `image-briefs/speakers/{id}/brief.md` (one folder per speaker, where the `generate-image` skill later keeps the image's source too). It is the brief for a portrait avatar (head and shoulders, a small round image), so it describes only what is visible.
+File: `image-briefs/speakers/{id}/brief.md` (one folder per speaker, where the `generate-image` skill keeps the image's source too). It is the brief for a portrait avatar (head and shoulders, a small round image), so it describes only what is visible.
 
 ### Research before writing
 
