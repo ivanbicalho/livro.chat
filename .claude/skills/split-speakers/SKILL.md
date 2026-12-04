@@ -105,6 +105,7 @@ The `.md` profiles and briefs live outside `public/` so they are never deployed.
 - Nested quotes (a speaker quoting Scripture or someone else) stay inside the outer speaker's segment.
 - Narrator comments that follow a speech without a new lead-in (Gn 2:24 "Portanto, deixará o homem...") stay `narrator`, unless the text itself marks them as speech, even if another passage quotes them as someone's words.
 - Verses that mention speech without quoting words (`"Caim falou a seu irmão Abel"`) stay narrator-only.
+- Proverbs and popular sayings with no speaker (Gn 10:9 `"pelo qual se diz: Assim como Ninrode..."`) stay narrator.
 - **Letters** (Romanos to Judas): the letter is the author speaking. Attribute the author's text to the author (`paul`, `peter`, `james`, `john`, `jude`). Co-senders named in the greeting (Sóstenes, Timóteo) don't get their own segments.
 - **Prophetic oracles**: text introduced by "Assim diz o SENHOR" is `god`; the prophet's own words are the prophet.
 - **Allowed presentational edits** (with `"force": true`), per CLAUDE.md: remove quote marks that wrap a whole speech segment, and remove redundant attribution asides like `"(disse ela)"` when the speaker is already shown. Never change, add or remove words that carry meaning.
