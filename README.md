@@ -61,7 +61,7 @@ src/layouts/         Shared page layout (header, meta tags, footer)
 src/lib/             Build-time data access and UI strings
 src/styles/          Global CSS
 public/              Static assets (images, favicon)
-image-briefs/        Prompts for generating avatars and chapter backgrounds (not deployed)
+image-briefs/        One folder per avatar and chapter background: its brief and source (not deployed)
 scripts/blivre/      Original Bíblia Livre source file and its JSON converter
 .claude/skills/      Procedures used with Claude Code (e.g. speaker splitting)
 ```
