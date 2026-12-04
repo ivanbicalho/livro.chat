@@ -67,10 +67,15 @@ export function getTestaments(lang, version) {
   };
 }
 
-// Avatar for a speaker: public/img/speakers/{id}.png once it exists, otherwise null
-// (the page then draws a coloured circle with the speaker's initial).
+// Avatar for a speaker once its images exist (made by the generate-image skill), otherwise null:
+// the page then draws a coloured circle with the speaker's initial. { src, srcset }.
 function speakerIcon(id) {
-  return existsSync(join(SPEAKERS_IMG_DIR, `${id}.png`)) ? `/img/speakers/${id}.png` : null;
+  const url = (size) => `/img/speakers/${id}-${size}.webp`;
+  if (!existsSync(join(SPEAKERS_IMG_DIR, `${id}-128.webp`))) return null;
+  return {
+    src: url(128),
+    srcset: [128, 288].map((size) => `${url(size)} ${size}w`).join(", "),
+  };
 }
 
 // Hues for speaker bubbles, far enough apart to tell speakers apart in one chapter.
@@ -92,10 +97,12 @@ export function getCharacters(lang) {
   );
 }
 
-// Chapter background image (public/img/background/{book}-{chapter}.png), or null while it doesn't exist.
+// Chapter background once its images exist (made by the generate-image skill), otherwise null:
+// { wallpaper, og }, the WebP behind the chat and the link-preview JPEG.
 export function chapterBackground(book, chapter) {
-  const file = `${book}-${chapter}.png`;
-  return existsSync(join(BACKGROUND_IMG_DIR, file)) ? `/img/background/${file}` : null;
+  const name = `${book}-${chapter}`;
+  if (!existsSync(join(BACKGROUND_IMG_DIR, `${name}.webp`))) return null;
+  return { wallpaper: `/img/background/${name}.webp`, og: `/img/background/${name}-og.jpg` };
 }
 
 // Short label for a book's avatar: "Gênesis" → "Gê", "1 Coríntios" → "1Co".

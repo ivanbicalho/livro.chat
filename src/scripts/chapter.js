@@ -76,6 +76,20 @@ export function initChapter(chat) {
     });
   }
 
+  // --- Background intro (class "intro", set by the inline script in Layout.astro):
+  // any tap, scroll or key shows the conversation at once.
+  const root = document.documentElement;
+  if (root.classList.contains("intro")) {
+    const skip = () => {
+      root.classList.remove("intro");
+      ["pointerdown", "wheel", "touchmove", "keydown"].forEach((type) => removeEventListener(type, skip));
+    };
+    ["pointerdown", "wheel", "touchmove", "keydown"].forEach((type) =>
+      addEventListener(type, skip, { passive: true }),
+    );
+    chat.lastElementChild?.addEventListener("animationend", skip, { once: true });
+  }
+
   // --- One-time hint about tapping messages.
   // Shown by the inline script in Layout.astro (class "show-hint") until dismissed.
   const dismissHint = () => {
@@ -136,7 +150,8 @@ export function initChapter(chat) {
   }
 
   chat.addEventListener("click", (event) => {
-    const msg = event.target.closest(".msg");
+    // A speaker's entrance (large avatar and name) belongs to the message right after it.
+    const msg = event.target.closest(".msg") ?? event.target.closest(".entrance")?.nextElementSibling;
     if (!msg || event.target.closest("a, button")) return;
     // Let people select text with the mouse or a long press without toggling the verse.
     if (!window.getSelection().isCollapsed) return;
