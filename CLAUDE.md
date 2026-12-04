@@ -40,6 +40,8 @@ An open-source Bible in chat format. Free forever, no ads, no tricks. Built to m
 ## Git workflow
 
 - **Never commit directly to `main`.** Always create a branch before making changes (e.g. `feat/...`, `fix/...`, `docs/...`, `chore/...`).
+- **Each new work item gets a new branch from an up-to-date `main`**: check out `main`, pull, then branch.
+- **Before starting a new item, check the current branch.** If it has uncommitted changes, or commits not in `main` without a pull request, alert the user and let them decide what to do before switching.
 - Keep commits small and focused, with clear messages.
 - Changes reach `main` only through a pull request.
 - **Never commit on your own.** Leave changes uncommitted in the working directory so the user can review and commit them. Commit only when explicitly asked.
