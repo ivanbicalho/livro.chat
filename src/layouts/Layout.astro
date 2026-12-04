@@ -19,6 +19,8 @@ const {
   page,
   currentBook = null,
   image = null,
+  // Chapters with a background: play the background intro when the page opens.
+  intro = false,
   prefetch = [],
 } = Astro.props;
 
@@ -29,7 +31,7 @@ const ogImage = image ? new URL(image, Astro.site) : null;
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-intro={intro || undefined}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -61,6 +63,10 @@ const ogImage = image ? new URL(image, Astro.site) : null;
           // Chapter tip, until dismissed once (decided here so it doesn't shift the page later).
           if (!localStorage.getItem("livro.chat:hint-seen")) root.classList.add("show-hint");
         } catch (e) {}
+        // Background intro: the scene first, then the conversation fades in over it.
+        if (root.hasAttribute("data-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          root.classList.add("intro");
+        }
       })();
     </script>
   </head>
