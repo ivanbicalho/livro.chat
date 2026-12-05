@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Deus a Jacó: Levanta-te, sobe a Betel, e fica ali; e faze ali um altar ao Deus que te apareceu quando fugias de teu irmão Esaú."
+                    "text": "E disse Deus a Jacó:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te, sobe a Betel, e fica ali; e faze ali um altar ao Deus que te apareceu quando fugias de teu irmão Esaú."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jacó disse à sua família e a todos os que com ele estavam: Tirai os deuses alheios que há entre vós, e limpai-vos, e mudai vossas roupas."
+                    "text": "Então Jacó disse à sua família e a todos os que com ele estavam:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Tirai os deuses alheios que há entre vós, e limpai-vos, e mudai vossas roupas."
                 }
             ]
         },
@@ -24,7 +32,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E levantemo-nos, e subamos a Betel; e farei ali altar ao Deus que me respondeu no dia de minha angústia, e foi comigo no caminho que andei."
                 }
             ]
@@ -88,7 +96,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Deus: Teu nome é Jacó; não se chamará mais teu nome Jacó, mas sim Israel será teu nome: e chamou seu nome Israel."
+                    "text": "E disse-lhe Deus:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Teu nome é Jacó; não se chamará mais teu nome Jacó, mas sim Israel será teu nome:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e chamou seu nome Israel."
                 }
             ]
         },
@@ -97,7 +113,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Deus: Eu sou o Deus Todo-Poderoso: cresce e multiplica-te; uma nação e conjunto de nações procederá de ti, e reis sairão de teus lombos:"
+                    "text": "E disse-lhe Deus:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou o Deus Todo-Poderoso: cresce e multiplica-te; uma nação e conjunto de nações procederá de ti, e reis sairão de teus lombos:"
                 }
             ]
         },
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a terra que eu dei a Abraão e a Isaque, a darei a ti: e à tua descendência depois de ti darei a terra."
                 }
             ]
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu, que quando havia trabalho em seu parto, disse-lhe a parteira: Não temas, que também terás este filho."
+                    "text": "E aconteceu, que quando havia trabalho em seu parto, disse-lhe a parteira:"
+                },
+                {
+                    "speaker": "midwife",
+                    "text": "Não temas, que também terás este filho."
                 }
             ]
         },

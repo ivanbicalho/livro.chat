@@ -79,7 +79,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o chefe dos copeiros falou a Faraó, dizendo: Lembro-me hoje de minhas faltas:"
+                    "text": "Então o chefe dos copeiros falou a Faraó, dizendo:"
+                },
+                {
+                    "speaker": "cupbearer",
+                    "text": "Lembro-me hoje de minhas faltas:"
                 }
             ]
         },
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cupbearer",
                     "text": "Faraó se irou contra seus servos, e a mim me lançou à prisão da casa do capitão dos da guarda, a mim e ao chefe dos padeiros:"
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cupbearer",
                     "text": "E eu e ele vimos um sonho uma mesma noite: cada um sonhou conforme a interpretação de seu sonho."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cupbearer",
                     "text": "E estava ali conosco um jovem hebreu, servente do capitão dos da guarda; e o contamos a ele, e ele nos interpretou nossos sonhos, e interpretou a cada um conforme seu sonho."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cupbearer",
                     "text": "E aconteceu que como ele nos interpretou, assim foi: a mim me fez voltar a meu posto, e fez enforcar ao outro."
                 }
             ]
@@ -133,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Faraó a José: Eu tive um sonho, e não há quem o interprete; mas ouvi dizer de ti, que ouves sonhos para os interpretar."
+                    "text": "E disse Faraó a José:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Eu tive um sonho, e não há quem o interprete; mas ouvi dizer de ti, que ouves sonhos para os interpretar."
                 }
             ]
         },
@@ -142,7 +150,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu José a Faraó, dizendo: Não está em mim; Deus será o que responda paz a Faraó."
+                    "text": "E respondeu José a Faraó, dizendo:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Não está em mim; Deus será o que responda paz a Faraó."
                 }
             ]
         },
@@ -151,7 +163,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó disse a José: Em meu sonho parecia-me que estava à beira do rio:"
+                    "text": "Então Faraó disse a José:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Em meu sonho parecia-me que estava à beira do rio:"
                 }
             ]
         },
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E que do rio subiam sete vacas de gordas carnes e bela aparência, que pastavam entre os juncos:"
                 }
             ]
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E que outras sete vacas subiam depois delas, magras e de muito feio aspecto; tão abatidas, que não vi outras semelhantes em toda a terra do Egito em feiura:"
                 }
             ]
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E as vacas magras e feias devoravam as sete primeiras vacas gordas:"
                 }
             ]
@@ -186,7 +202,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E entravam em suas entranhas, mas não se conhecia que houvesse entrado nelas, porque sua aparência era ainda má, como de antes. E eu despertei."
                 }
             ]
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "Vi também sonhando, que sete espigas subiam em uma mesma haste, cheias e belas;"
                 }
             ]
@@ -204,7 +220,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E que outras sete espigas miúdas, definhadas, abatidas do vento oriental, subiam depois delas:"
                 }
             ]
@@ -213,7 +229,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E as espigas miúdas devoravam as sete espigas belas: e disse-o aos magos, mas não há quem o interprete a mim."
                 }
             ]
@@ -223,7 +239,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então respondeu José a Faraó: O sonho de Faraó é um mesmo: Deus mostrou a Faraó o que vai fazer."
+                    "text": "Então respondeu José a Faraó:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "O sonho de Faraó é um mesmo: Deus mostrou a Faraó o que vai fazer."
                 }
             ]
         },
@@ -231,7 +251,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "As sete vacas belas são sete anos, e as espigas belas são sete anos; o sonho é um mesmo."
                 }
             ]
@@ -240,7 +260,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Também as sete vacas magras e feias que subiam atrás elas, são sete anos; e as sete espigas miúdas e definhadas do vento oriental serão sete anos de fome."
                 }
             ]
@@ -249,7 +269,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Isto é o que respondo a Faraó. O que Deus vai fazer, mostrou-o a Faraó."
                 }
             ]
@@ -258,7 +278,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Eis que vêm sete anos de grande fartura toda a terra do Egito:"
                 }
             ]
@@ -267,7 +287,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E se levantarão depois eles sete anos de fome; e toda a fartura será esquecida na terra do Egito; e a fome consumirá a terra;"
                 }
             ]
@@ -276,7 +296,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E aquela abundância não mais será vista por causa da fome seguinte, a qual será gravíssima."
                 }
             ]
@@ -285,7 +305,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E o suceder o sonho a Faraó duas vezes, significa que a coisa é firme da parte de Deus, e que Deus se apressa a fazê-la."
                 }
             ]
@@ -294,7 +314,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Portanto, providencie Faraó agora um homem prudente e sábio, e ponha-o sobre a terra do Egito."
                 }
             ]
@@ -303,7 +323,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Faça isto Faraó, e ponha governadores sobre esta terra, e tome a quinta parte da terra do Egito nos sete anos da fartura;"
                 }
             ]
@@ -312,7 +332,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E juntem toda a provisão destes bons anos que vêm, e acumulem o trigo sob a mão de Faraó para mantimento das cidades; e guardem-no."
                 }
             ]
@@ -321,7 +341,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E esteja aquela provisão em depósito para esta terra, para os sete anos de fome que serão na terra do Egito; e esta terra não perecerá de fome."
                 }
             ]
@@ -340,7 +360,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Faraó a seus servos: Acharemos outro homem como este, em quem haja espírito de Deus?"
+                    "text": "E disse Faraó a seus servos:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Acharemos outro homem como este, em quem haja espírito de Deus?"
                 }
             ]
         },
@@ -349,7 +373,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Faraó a José: Pois que Deus te fez saber tudo isto, não há entendido nem sábio como tu:"
+                    "text": "E disse Faraó a José:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Pois que Deus te fez saber tudo isto, não há entendido nem sábio como tu:"
                 }
             ]
         },
@@ -357,7 +385,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "Tu serás sobre minha casa, e pelo que disseres se governará todo o meu povo; somente no trono serei eu maior que tu."
                 }
             ]
@@ -367,7 +395,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais Faraó a José: Eis que te pus sobre toda a terra do Egito."
+                    "text": "Disse mais Faraó a José:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Eis que te pus sobre toda a terra do Egito."
                 }
             ]
         },
@@ -394,7 +426,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Faraó a José: Eu sou Faraó; e sem ti ninguém levantará sua mão nem seu pé toda a terra do Egito."
+                    "text": "E disse Faraó a José:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Eu sou Faraó; e sem ti ninguém levantará sua mão nem seu pé toda a terra do Egito."
                 }
             ]
         },
@@ -457,7 +493,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamou José o nome do primogênito Manassés; porque disse: Deus me fez esquecer todo o meu sofrimento, e toda a casa de meu pai."
+                    "text": "E chamou José o nome do primogênito Manassés; porque disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Deus me fez esquecer todo o meu sofrimento, e toda a casa de meu pai."
                 }
             ]
         },
@@ -466,7 +506,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o nome do segundo chamou-o Efraim; porque disse: “Deus me fez frutífero na terra de minha aflição”."
+                    "text": "E o nome do segundo chamou-o Efraim; porque disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Deus me fez frutífero na terra de minha aflição."
                 }
             ]
         },
@@ -493,7 +537,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando se sentiu a fome toda a terra do Egito, o povo clamou a Faraó por pão. E disse Faraó a todos os egípcios: Ide a José, e fazei o que ele vos disser."
+                    "text": "E quando se sentiu a fome toda a terra do Egito, o povo clamou a Faraó por pão. E disse Faraó a todos os egípcios:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Ide a José, e fazei o que ele vos disser."
                 }
             ]
         },

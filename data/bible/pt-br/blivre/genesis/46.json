@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou Deus a Israel em visões de noite, e disse: Jacó, Jacó. E ele respondeu: Eis-me aqui."
+                    "text": "E falou Deus a Israel em visões de noite, e disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Jacó, Jacó."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Eis-me aqui."
                 }
             ]
         },
@@ -25,7 +37,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Eu sou Deus, o Deus de teu pai; não temas de descer ao Egito, porque eu te farei ali em grande nação."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou Deus, o Deus de teu pai; não temas de descer ao Egito, porque eu te farei ali em grande nação."
                 }
             ]
         },
@@ -33,7 +49,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu descerei contigo ao Egito, e eu também te farei voltar; e José porá sua mão sobre teus olhos."
                 }
             ]
@@ -268,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Israel disse a José: Morra eu agora, já que vi teu rosto, pois ainda vives."
+                    "text": "Então Israel disse a José:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Morra eu agora, já que vi teu rosto, pois ainda vives."
                 }
             ]
         },
@@ -277,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E José disse a seus irmãos, e à casa de seu pai: Subirei e farei saber a Faraó, e lhe direi: Meus irmãos e a casa de meu pai, que estavam na terra de Canaã, vieram a mim;"
+                    "text": "E José disse a seus irmãos, e à casa de seu pai:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Subirei e farei saber a Faraó, e lhe direi: Meus irmãos e a casa de meu pai, que estavam na terra de Canaã, vieram a mim;"
                 }
             ]
         },
@@ -285,7 +309,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E os homens são pastores de ovelhas, porque são homens criadores de gado: e trouxeram suas ovelhas e suas vacas, e tudo o que tinham."
                 }
             ]
@@ -294,7 +318,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E quando Faraó vos chamar e disser: qual é vosso ofício?"
                 }
             ]
@@ -303,7 +327,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Então direis: Homens de criação de gado foram teus servos desde nossa juventude até agora, nós e nossos pais; a fim que moreis na terra de Gósen, porque os egípcios abominam todo pastor de ovelhas."
                 }
             ]

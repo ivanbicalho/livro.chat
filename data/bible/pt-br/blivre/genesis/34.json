@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou Siquém a Hamor seu pai, dizendo: Toma-me por mulher esta moça."
+                    "text": "E falou Siquém a Hamor seu pai, dizendo:"
+                },
+                {
+                    "speaker": "shechem",
+                    "text": "Toma-me por mulher esta moça."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Hamor falou com eles, dizendo: A alma de meu filho Siquém se apegou à vossa filha; rogo-vos que a deis por mulher."
+                    "text": "E Hamor falou com eles, dizendo:"
+                },
+                {
+                    "speaker": "hamor",
+                    "text": "A alma de meu filho Siquém se apegou à vossa filha; rogo-vos que a deis por mulher."
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hamor",
                     "text": "E aparentai-vos conosco; dai-nos vossas filhas, e tomai vós as nossas."
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hamor",
                     "text": "E habitai conosco; porque a terra estará diante de vós; morai e negociai nela, e tomai nela possessão."
                 }
             ]
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Siquém também disse a seu pai e a seus irmãos: Ache eu favor em vossos olhos, e darei o que me disserdes."
+                    "text": "Siquém também disse a seu pai e a seus irmãos:"
+                },
+                {
+                    "speaker": "shechem",
+                    "text": "Ache eu favor em vossos olhos, e darei o que me disserdes."
                 }
             ]
         },
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shechem",
                     "text": "Aumentai muito a exigência de meu dote e presentes, que eu darei quanto me disserdes, e dá-me a moça por mulher."
                 }
             ]
@@ -124,7 +136,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhes: Não podemos fazer isto de dar nossa irmã a homem que tem prepúcio; porque entre nós é abominação."
+                    "text": "E disseram-lhes:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Não podemos fazer isto de dar nossa irmã a homem que tem prepúcio; porque entre nós é abominação."
                 }
             ]
         },
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Mas com esta condição vos consentiremos: se haveis de ser como nós, que se circuncide entre vós todo homem;"
                 }
             ]
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Então vos daremos nossas filhas, e tomaremos nós as vossas; e habitaremos convosco, e seremos um povo."
                 }
             ]
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Mas se não nos prestardes ouvido para vos circuncidar, tomaremos nossa filha, e nos iremos."
                 }
             ]
@@ -186,7 +202,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hamor_shechem",
                     "text": "Estes homens são pacíficos conosco, e habitarão nesta terra, e comercializarão nela; pois eis que a terra é bastante ampla para eles; nós tomaremos suas filhas por mulheres, e lhes daremos as nossas."
                 }
             ]
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hamor_shechem",
                     "text": "Mas com esta condição nos estes homens consentirão em habitar conosco, para que sejamos um povo: se se circuncidar em nós todo homem, assim como eles são circuncidados."
                 }
             ]
@@ -204,7 +220,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hamor_shechem",
                     "text": "Seus gados, e sua riqueza e todos seus animais, serão nossas; somente concordemos com eles, e habitarão conosco."
                 }
             ]
@@ -268,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Jacó a Simeão e a Levi: Vós me perturbastes em fazer-me detestável aos moradores desta terra, os cananeus e os ferezeus; e tendo eu poucos homens, se juntarão contra mim, e me ferirão, e serei destruído eu e minha casa."
+                    "text": "Então disse Jacó a Simeão e a Levi:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Vós me perturbastes em fazer-me detestável aos moradores desta terra, os cananeus e os ferezeus; e tendo eu poucos homens, se juntarão contra mim, e me ferirão, e serei destruído eu e minha casa."
                 }
             ]
         },
@@ -277,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam Havia ele de tratar à nossa irmã como à uma prostituta?"
+                    "text": "E eles responderam"
+                },
+                {
+                    "speaker": "simeon_levi",
+                    "text": "Havia ele de tratar à nossa irmã como à uma prostituta?"
                 }
             ]
         }

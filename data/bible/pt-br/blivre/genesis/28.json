@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Isaque chamou a Jacó, e o abençoou, e mandou-lhe dizendo: Não tomes mulher das filhas de Canaã."
+                    "text": "Então Isaque chamou a Jacó, e o abençoou, e mandou-lhe dizendo:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Não tomes mulher das filhas de Canaã."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "Levanta-te, vai a Padã-Arã, à casa de Betuel, pai de tua mãe, e toma ali mulher das filhas de Labão, irmão de tua mãe."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "E o Deus Todo-Poderoso te abençoe e te faça frutificar, e te multiplique, até vir a ser congregação de povos;"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "E te dê a bênção de Abraão, e à tua descendência contigo, para que herdes a terra de tuas peregrinações, que Deus deu a Abraão."
                 }
             ]
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E viu Esaú como Isaque havia abençoado a Jacó, e lhe havia enviado a Padã-Arã, para tomar para si mulher dali; e que quando lhe abençoou, lhe havia mandado, dizendo: Não tomarás mulher das filhas de Canaã;"
+                    "text": "E viu Esaú como Isaque havia abençoado a Jacó, e lhe havia enviado a Padã-Arã, para tomar para si mulher dali; e que quando lhe abençoou, lhe havia mandado, dizendo:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Não tomarás mulher das filhas de Canaã;"
                 }
             ]
         },
@@ -115,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que o SENHOR estava no alto dela, e disse: “Eu sou o SENHOR, o Deus de teu pai Abraão, e o Deus de Isaque; a terra em que estás deitado, eu a darei a ti e à tua descendência."
+                    "text": "E eis que o SENHOR estava no alto dela, e disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou o SENHOR, o Deus de teu pai Abraão, e o Deus de Isaque; a terra em que estás deitado, eu a darei a ti e à tua descendência."
                 }
             ]
         },
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a tua descendência será como o pó da terra, e te estenderás ao ocidente, ao oriente, ao norte, e ao sul; e todas as famílias da terra serão abençoadas em ti e na tua descendência."
                 }
             ]
@@ -132,8 +144,8 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eis que eu estou contigo, e te guardarei por onde quer que fores, e te farei voltar a esta terra; porque não te deixarei, até que eu tenha feito o que te disse.”"
+                    "speaker": "god",
+                    "text": "E eis que eu estou contigo, e te guardarei por onde quer que fores, e te farei voltar a esta terra; porque não te deixarei, até que eu tenha feito o que te disse."
                 }
             ]
         },
@@ -142,7 +154,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jacó despertou-se de seu sonho, e disse: “Certamente o SENHOR está neste lugar, e eu não sabia.”"
+                    "text": "Jacó despertou-se de seu sonho, e disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Certamente o SENHOR está neste lugar, e eu não sabia."
                 }
             ]
         },
@@ -151,7 +167,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E teve medo, e disse: “Quão temível é este lugar! Não é outra coisa, senão casa de Deus e porta do céu.”"
+                    "text": "E teve medo, e disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Quão temível é este lugar! Não é outra coisa, senão casa de Deus e porta do céu."
                 }
             ]
         },
@@ -178,7 +198,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó fez um voto, dizendo: “Se Deus for comigo, e me guardar nesta viagem que vou, e me der pão para comer e roupa para vestir,"
+                    "text": "E Jacó fez um voto, dizendo:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Se Deus for comigo, e me guardar nesta viagem que vou, e me der pão para comer e roupa para vestir,"
                 }
             ]
         },
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "e se eu voltar em paz à casa de meu pai, o SENHOR será meu Deus,"
                 }
             ]
@@ -195,7 +219,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "e esta pedra que pus por coluna será casa de Deus; e de tudo o que me deres, darei a ti o dízimo."
                 }
             ]

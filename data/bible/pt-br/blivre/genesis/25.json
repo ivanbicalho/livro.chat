@@ -196,7 +196,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos se combatiam dentro dela; e disse: Se é assim para que vivo eu? E foi consultar ao SENHOR."
+                    "text": "E os filhos se combatiam dentro dela; e disse:"
+                },
+                {
+                    "speaker": "rebekah",
+                    "text": "Se é assim para que vivo eu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foi consultar ao SENHOR."
                 }
             ]
         },
@@ -205,7 +213,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhe o SENHOR: Duas nações há em teu ventre, E dois povos serão divididos desde tuas entranhas: E um povo será mais forte que o outro povo, e o maior servirá ao menor."
+                    "text": "E respondeu-lhe o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Duas nações há em teu ventre, E dois povos serão divididos desde tuas entranhas: E um povo será mais forte que o outro povo, e o maior servirá ao menor."
                 }
             ]
         },
@@ -268,7 +280,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse a Jacó: Rogo-te que me dês a comer disso vermelho, pois estou muito cansado. Portanto foi chamado seu nome Edom."
+                    "text": "Disse a Jacó:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Rogo-te que me dês a comer disso vermelho, pois estou muito cansado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Portanto foi chamado seu nome Edom."
                 }
             ]
         },
@@ -277,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó respondeu: Vende-me neste dia tua primogenitura."
+                    "text": "E Jacó respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Vende-me neste dia tua primogenitura."
                 }
             ]
         },
@@ -286,7 +310,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Esaú: Eis que vou morrer; para que, pois, me servirá a primogenitura?"
+                    "text": "Então disse Esaú:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Eis que vou morrer; para que, pois, me servirá a primogenitura?"
                 }
             ]
         },
@@ -295,7 +323,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jacó: Jura-me hoje. E ele lhe jurou, e vendeu a Jacó sua primogenitura."
+                    "text": "E disse Jacó:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Jura-me hoje."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe jurou, e vendeu a Jacó sua primogenitura."
                 }
             ]
         },

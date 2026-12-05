@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abraham",
                     "text": "Peregrino e estrangeiro sou entre vós; dá-me propriedade de sepultura convosco, e sepultarei minha falecida de diante de mim."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hittites",
                     "text": "Ouve-nos, senhor meu, és um príncipe de Deus entre nós; no melhor de nossas sepulturas sepulta a tua falecida; nenhum de nós te impedirá sua sepultura, para que enterres tua falecida."
                 }
             ]
@@ -70,7 +70,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou com eles, dizendo: Se queres que eu sepulte minha falecida de diante de mim, ouvi-me, e intercedei por mim com Efrom, filho de Zoar,"
+                    "text": "E falou com eles, dizendo:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Se queres que eu sepulte minha falecida de diante de mim, ouvi-me, e intercedei por mim com Efrom, filho de Zoar,"
                 }
             ]
         },
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abraham",
                     "text": "Para que me dê a caverna de Macpela, que tem na extremidade de sua propriedade: que por seu justo preço a dê a mim, para possessão de sepultura em meio de vós."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephron",
                     "text": "Não, senhor meu, ouve-me: eu te dou a propriedade, e te dou também a caverna que está nela; diante dos filhos de meu povo a dou a ti; sepulta tua falecida."
                 }
             ]
@@ -115,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu a Efrom aos ouvidos do povo da terra, dizendo: Antes, se for do teu agrado, rogo-te que me ouças; eu darei o preço da propriedade, toma-o de mim, e sepultarei nela minha falecida."
+                    "text": "E respondeu a Efrom aos ouvidos do povo da terra, dizendo:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Antes, se for do teu agrado, rogo-te que me ouças; eu darei o preço da propriedade, toma-o de mim, e sepultarei nela minha falecida."
                 }
             ]
         },
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephron",
                     "text": "Senhor meu, escuta-me: a terra vale quatrocentos siclos de prata: que é isto entre mim e ti? Enterra, pois, tua falecida."
                 }
             ]

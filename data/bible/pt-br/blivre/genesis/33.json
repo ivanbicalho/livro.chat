@@ -43,7 +43,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantou seus olhos, e viu as mulheres e os filhos, e disse: Quem são estes que estão contigo? E ele respondeu: São os filhos que Deus deu a teu servo."
+                    "text": "E levantou seus olhos, e viu as mulheres e os filhos, e disse:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Quem são estes que estão contigo?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "São os filhos que Deus deu a teu servo."
                 }
             ]
         },
@@ -70,7 +82,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Qual é a tua intenção com todos estes grupos que encontrei? E ele respondeu: Achar favor aos olhos de meu senhor."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Qual é a tua intenção com todos estes grupos que encontrei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Achar favor aos olhos de meu senhor."
                 }
             ]
         },
@@ -79,7 +103,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Esaú: Tenho o bastante, meu irmão; seja para ti o que é teu."
+                    "text": "E disse Esaú:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Tenho o bastante, meu irmão; seja para ti o que é teu."
                 }
             ]
         },
@@ -88,7 +116,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jacó: Não, eu te rogo, se achei agora favor em teus olhos, toma meu presente de minha mão, pois vi teu rosto como se houvesse visto o rosto de Deus; e me aceitaste."
+                    "text": "E disse Jacó:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Não, eu te rogo, se achei agora favor em teus olhos, toma meu presente de minha mão, pois vi teu rosto como se houvesse visto o rosto de Deus; e me aceitaste."
                 }
             ]
         },
@@ -96,8 +128,12 @@
             "verse": 11,
             "segments": [
                 {
+                    "speaker": "jacob",
+                    "text": "Toma, eu te rogo, minha dádiva que te é trazida; porque Deus me fez misericórdia, e tudo o que há aqui é meu."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Toma, eu te rogo, minha dádiva que te é trazida; porque Deus me fez misericórdia, e tudo o que há aqui é meu. E insistiu com ele, e tomou-a."
+                    "text": "E insistiu com ele, e tomou-a."
                 }
             ]
         },
@@ -106,7 +142,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Anda, e vamos; e eu irei adiante de ti."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Anda, e vamos; e eu irei adiante de ti."
                 }
             ]
         },
@@ -115,7 +155,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Meu senhor sabe que os meninos são tenros, e que tenho ovelhas e vacas de cria; e se as cansam, em um dia morrerão todas as ovelhas."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Meu senhor sabe que os meninos são tenros, e que tenho ovelhas e vacas de cria; e se as cansam, em um dia morrerão todas as ovelhas."
                 }
             ]
         },
@@ -123,7 +167,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Passe agora meu senhor diante de seu servo, e eu me irei pouco a pouco ao passo do gado que vai adiante de mim, e à passagem dos meninos, até que chegue a meu senhor a Seir."
                 }
             ]
@@ -133,7 +177,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Esaú disse: Deixarei agora contigo da gente que vem comigo. E ele disse: Para que isto? ache eu favor aos olhos de meu senhor."
+                    "text": "E Esaú disse:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Deixarei agora contigo da gente que vem comigo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Para que isto? ache eu favor aos olhos de meu senhor."
                 }
             ]
         },

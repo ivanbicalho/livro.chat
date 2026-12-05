@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que quando acabaram de comer o trigo que trouxeram do Egito, disse-lhes seu pai: Voltai, e comprai para nós um pouco de alimento."
+                    "text": "E aconteceu que quando acabaram de comer o trigo que trouxeram do Egito, disse-lhes seu pai:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Voltai, e comprai para nós um pouco de alimento."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Judá, dizendo: Aquele homem nos advertiu com ânimo decidido, dizendo: Não vereis meu rosto sem vosso irmão convosco."
+                    "text": "E respondeu Judá, dizendo:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Aquele homem nos advertiu com ânimo decidido, dizendo: Não vereis meu rosto sem vosso irmão convosco."
                 }
             ]
         },
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judah",
                     "text": "Se enviares a nosso irmão conosco, desceremos e te compraremos alimento:"
                 }
             ]
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judah",
                     "text": "Porém se não lhe enviares, não desceremos: porque aquele homem nos disse: Não vereis meu rosto sem vosso irmão convosco."
                 }
             ]
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Israel: Por que me fizestes tanto mal, declarando ao homem que tínheis mais irmão?"
+                    "text": "E disse Israel:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Por que me fizestes tanto mal, declarando ao homem que tínheis mais irmão?"
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Aquele homem nos perguntou expressamente por nós, e por nossa parentela, dizendo: Vive ainda vosso pai? Tendes outro irmão? E lhe declaramos conforme estas palavras. Podíamos nós saber que havia de dizer: Fazei vir a vosso irmão?"
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Aquele homem nos perguntou expressamente por nós, e por nossa parentela, dizendo: Vive ainda vosso pai? Tendes outro irmão? E lhe declaramos conforme estas palavras. Podíamos nós saber que havia de dizer: Fazei vir a vosso irmão?"
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Judá disse a Israel seu pai: Envia ao jovem comigo, e nos levantaremos e iremos, a fim que vivamos e não morramos nós, e tu, e nossos filhos."
+                    "text": "Então Judá disse a Israel seu pai:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Envia ao jovem comigo, e nos levantaremos e iremos, a fim que vivamos e não morramos nós, e tu, e nossos filhos."
                 }
             ]
         },
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judah",
                     "text": "Eu sou fiador dele; a mim me pedirás conta dele; se eu não o devolver a ti e o puser diante de ti, serei para ti o culpado todos os dias:"
                 }
             ]
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judah",
                     "text": "Que se não nos tivéssemos detido, certo agora teríamos já voltado duas vezes."
                 }
             ]
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Israel seu pai lhes respondeu: Pois que assim é, fazei-o; tomai do melhor da terra em vossos vasos, e levai àquele homem um presente, um pouco de bálsamo, e um pouco de mel, aromas e mirra, nozes e amêndoas."
+                    "text": "Então Israel seu pai lhes respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Pois que assim é, fazei-o; tomai do melhor da terra em vossos vasos, e levai àquele homem um presente, um pouco de bálsamo, e um pouco de mel, aromas e mirra, nozes e amêndoas."
                 }
             ]
         },
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E tomai em vossas mãos dobrado dinheiro, e levai em vossa mão o dinheiro que voltou nas bocas de vossos sacos; talvez tenha sido erro."
                 }
             ]
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Tomai também a vosso irmão, e levantai-vos, e voltai àquele homem."
                 }
             ]
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E o Deus Todo-Poderoso vos dê misericórdias diante daquele homem, e vos solte ao outro vosso irmão, e a este Benjamim. E se eu tiver de ser privado de meus filhos, assim seja."
                 }
             ]
@@ -142,7 +166,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E viu José a Benjamim com eles, e disse ao mordomo de sua casa: Mete em casa a esses homens, e degola um animal, e prepara-o; porque estes homens comerão comigo ao meio-dia."
+                    "text": "E viu José a Benjamim com eles, e disse ao mordomo de sua casa:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Mete em casa a esses homens, e degola um animal, e prepara-o; porque estes homens comerão comigo ao meio-dia."
                 }
             ]
         },
@@ -160,7 +188,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aqueles homens tiveram temor, quando foram metidos na casa de José, e diziam: Pelo dinheiro que voltou em nossos sacos a primeira vez nos trouxeram aqui, para virem contra nós, e nos atacar, e tomar por servos a nós, e a nossos asnos."
+                    "text": "E aqueles homens tiveram temor, quando foram metidos na casa de José, e diziam:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Pelo dinheiro que voltou em nossos sacos a primeira vez nos trouxeram aqui, para virem contra nós, e nos atacar, e tomar por servos a nós, e a nossos asnos."
                 }
             ]
         },
@@ -178,7 +210,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram: Ai, senhor meu, nós em realidade de verdade descemos ao princípio a comprar alimentos:"
+                    "text": "E disseram:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Ai, senhor meu, nós em realidade de verdade descemos ao princípio a comprar alimentos:"
                 }
             ]
         },
@@ -186,7 +222,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "E aconteceu que quando viemos ao lugar de parada e abrimos nossos sacos, eis que o dinheiro de cada um estava na boca de seu saco, nosso dinheiro em seu justo peso; e o devolvemos em nossas mãos."
                 }
             ]
@@ -195,7 +231,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Trouxemos também em nossas mãos outro dinheiro para comprar alimentos: nós não sabemos quem pôs nosso dinheiro em nossos sacos."
                 }
             ]
@@ -205,7 +241,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Paz a vós, não temais; vosso Deus e o Deus de vosso pai vos deu o tesouro em vossos sacos: vosso dinheiro veio a mim. E tirou a Simeão a eles."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "steward",
+                    "text": "Paz a vós, não temais; vosso Deus e o Deus de vosso pai vos deu o tesouro em vossos sacos: vosso dinheiro veio a mim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tirou a Simeão a eles."
                 }
             ]
         },
@@ -241,7 +285,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele lhes perguntou como estavam, e disse: Vosso pai, o ancião que dissestes, passa bem? Vive ainda?"
+                    "text": "Então ele lhes perguntou como estavam, e disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Vosso pai, o ancião que dissestes, passa bem? Vive ainda?"
                 }
             ]
         },
@@ -250,7 +298,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Bem vai a teu servo nosso pai; ainda vive. E se inclinaram, e fizeram reverência."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Bem vai a teu servo nosso pai; ainda vive."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E se inclinaram, e fizeram reverência."
                 }
             ]
         },
@@ -259,7 +315,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantando ele seus olhos viu Benjamim seu irmão, filho de sua mãe, e disse: É este vosso irmão mais novo, de quem me falastes? E disse: Deus tenha misericórdia de ti, filho meu."
+                    "text": "E levantando ele seus olhos viu Benjamim seu irmão, filho de sua mãe, e disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "É este vosso irmão mais novo, de quem me falastes?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Deus tenha misericórdia de ti, filho meu."
                 }
             ]
         },
@@ -277,7 +345,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lavou seu rosto, e saiu fora, e controlou-se, e disse: Ponde pão."
+                    "text": "E lavou seu rosto, e saiu fora, e controlou-se, e disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Ponde pão."
                 }
             ]
         },

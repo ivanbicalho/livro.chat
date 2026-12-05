@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E José veio, e fez saber a Faraó, e disse: Meu pai e meus irmãos, e suas ovelhas e suas vacas, com tudo o que têm, vieram da terra de Canaã, e eis que, estão na terra de Gósen."
+                    "text": "E José veio, e fez saber a Faraó, e disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Meu pai e meus irmãos, e suas ovelhas e suas vacas, com tudo o que têm, vieram da terra de Canaã, e eis que, estão na terra de Gósen."
                 }
             ]
         },
@@ -25,7 +29,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Faraó disse a seus irmãos: Qual é vosso ofício? E eles responderam a Faraó: Pastores de ovelhas são teus servos, tanto nós como nossos pais."
+                    "text": "E Faraó disse a seus irmãos:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Qual é vosso ofício?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam a Faraó:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Pastores de ovelhas são teus servos, tanto nós como nossos pais."
                 }
             ]
         },
@@ -34,7 +50,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram ademais a Faraó: Por morar nesta terra viemos; porque não há pasto para as ovelhas de teus servos, pois a fome é grave na terra de Canaã: portanto, te rogamos agora que habitem teus servos na terra de Gósen."
+                    "text": "Disseram ademais a Faraó:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Por morar nesta terra viemos; porque não há pasto para as ovelhas de teus servos, pois a fome é grave na terra de Canaã: portanto, te rogamos agora que habitem teus servos na terra de Gósen."
                 }
             ]
         },
@@ -43,7 +63,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó falou a José, dizendo: Teu pai e teus irmãos vieram a ti;"
+                    "text": "Então Faraó falou a José, dizendo:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Teu pai e teus irmãos vieram a ti;"
                 }
             ]
         },
@@ -51,7 +75,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "A terra do Egito diante de ti está; no melhor da terra faze habitar a teu pai e a teus irmãos; habitem na terra de Gósen; e se entendes que há entre eles homens competentes, põe-os por administradores do meu gado."
                 }
             ]
@@ -70,7 +94,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Faraó a Jacó: Quantos são os dias dos anos de tua vida?"
+                    "text": "E disse Faraó a Jacó:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Quantos são os dias dos anos de tua vida?"
                 }
             ]
         },
@@ -79,7 +107,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó respondeu a Faraó: Os dias dos anos de minha peregrinação são cento e trinta anos; poucos e maus foram os dias dos anos de minha vida, e não chegaram aos dias dos anos da vida de meus pais nos dias de sua peregrinação."
+                    "text": "E Jacó respondeu a Faraó:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Os dias dos anos de minha peregrinação são cento e trinta anos; poucos e maus foram os dias dos anos de minha vida, e não chegaram aos dias dos anos da vida de meus pais nos dias de sua peregrinação."
                 }
             ]
         },
@@ -133,7 +165,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acabado o dinheiro da terra do Egito e da terra de Canaã, veio todo Egito a José dizendo: Dá-nos pão: por que morreremos diante de ti, por haver-se acabado o dinheiro?"
+                    "text": "E acabado o dinheiro da terra do Egito e da terra de Canaã, veio todo Egito a José dizendo:"
+                },
+                {
+                    "speaker": "egyptians",
+                    "text": "Dá-nos pão: por que morreremos diante de ti, por haver-se acabado o dinheiro?"
                 }
             ]
         },
@@ -142,7 +178,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E José disse: Dai vossos gados, e eu vos darei por vossos gados, se se acabou o dinheiro."
+                    "text": "E José disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Dai vossos gados, e eu vos darei por vossos gados, se se acabou o dinheiro."
                 }
             ]
         },
@@ -160,7 +200,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acabado aquele ano, vieram a ele o segundo ano, e lhe disseram: Não encobriremos a nosso senhor que o dinheiro certamente se acabou; também o gado é já de nosso senhor; nada restou diante de nosso senhor a não ser nossos corpos e nossa terra."
+                    "text": "E acabado aquele ano, vieram a ele o segundo ano, e lhe disseram:"
+                },
+                {
+                    "speaker": "egyptians",
+                    "text": "Não encobriremos a nosso senhor que o dinheiro certamente se acabou; também o gado é já de nosso senhor; nada restou diante de nosso senhor a não ser nossos corpos e nossa terra."
                 }
             ]
         },
@@ -168,7 +212,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "egyptians",
                     "text": "Por que morreremos diante de teus olhos, tanto nós como nossa terra? Compra a nós e a nossa terra por pão, e seremos nós e nossa terra servos de Faraó; e dá-nos semente para que vivamos e não morramos, e não seja assolada a terra."
                 }
             ]
@@ -205,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E José disse ao povo: Eis que comprei hoje vós e vossa terra para Faraó: vede aqui semente, e semeareis a terra."
+                    "text": "E José disse ao povo:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eis que comprei hoje vós e vossa terra para Faraó: vede aqui semente, e semeareis a terra."
                 }
             ]
         },
@@ -213,7 +261,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E será que dos frutos dareis o quinto a Faraó, e as quatro partes serão vossas para semear as terras, e para vosso mantimento, e dos que estão em vossas casas, e para que comam vossos meninos."
                 }
             ]
@@ -223,7 +271,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: A vida nos deste: achemos favor aos olhos de meu senhor, e sejamos servos de Faraó."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "egyptians",
+                    "text": "A vida nos deste: achemos favor aos olhos de meu senhor, e sejamos servos de Faraó."
                 }
             ]
         },
@@ -259,7 +311,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E achegaram-se os dias de Israel para morrer, e chamou a José seu filho, e lhe disse: Se achei agora favor em teus olhos, rogo-te que ponhas tua mão debaixo de minha coxa, e farás comigo misericórdia e verdade; rogo-te que não me enterres no Egito;"
+                    "text": "E achegaram-se os dias de Israel para morrer, e chamou a José seu filho, e lhe disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Se achei agora favor em teus olhos, rogo-te que ponhas tua mão debaixo de minha coxa, e farás comigo misericórdia e verdade; rogo-te que não me enterres no Egito;"
                 }
             ]
         },
@@ -267,8 +323,16 @@
             "verse": 30,
             "segments": [
                 {
+                    "speaker": "jacob",
+                    "text": "Mas quando dormir com meus pais, me levarás de Egito, e me sepultarás no sepulcro deles."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Mas quando dormir com meus pais, me levarás de Egito, e me sepultarás no sepulcro deles. E ele respondeu: Eu farei como tu dizes."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eu farei como tu dizes."
                 }
             ]
         },
@@ -277,7 +341,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Jura-me isso. E ele lhe jurou. Então Israel se inclinou sobre a cabeceira da cama."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Jura-me isso."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe jurou. Então Israel se inclinou sobre a cabeceira da cama."
                 }
             ]
         }

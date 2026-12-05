@@ -70,7 +70,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Judá disse a Onã: Deita-te com mulher de teu irmão, e casa-te com ela, e suscita descendência a teu irmão."
+                    "text": "Então Judá disse a Onã:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Deita-te com mulher de teu irmão, e casa-te com ela, e suscita descendência a teu irmão."
                 }
             ]
         },
@@ -97,7 +101,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Judá disse a Tamar sua nora: Fica-te viúva em casa de teu pai, até que cresça Selá meu filho; porque disse: Para que não aconteça que morra ele também como seus irmãos. E foi-se Tamar, e ficou em casa de seu pai."
+                    "text": "E Judá disse a Tamar sua nora:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Fica-te viúva em casa de teu pai, até que cresça Selá meu filho;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque disse:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Para que não aconteça que morra ele também como seus irmãos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foi-se Tamar, e ficou em casa de seu pai."
                 }
             ]
         },
@@ -142,7 +162,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E desviou-se do caminho até ela, e disse-lhe: Eia, pois, agora deitarei contigo; porque não sabia que era sua nora; e ela disse: Que me darás, se deitares comigo?"
+                    "text": "E desviou-se do caminho até ela, e disse-lhe:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Eia, pois, agora deitarei contigo;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque não sabia que era sua nora; e ela disse:"
+                },
+                {
+                    "speaker": "tamar",
+                    "text": "Que me darás, se deitares comigo?"
                 }
             ]
         },
@@ -151,7 +183,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele respondeu: Eu te enviarei do gado um cabrito das cabras. E ela disse: Terás de me dar penhor até que o envies."
+                    "text": "Ele respondeu:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Eu te enviarei do gado um cabrito das cabras."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "tamar",
+                    "text": "Terás de me dar penhor até que o envies."
                 }
             ]
         },
@@ -160,7 +204,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele disse: Que penhor te darei? Ela respondeu: Teu anel, e teu manto, e teu bordão que tens em tua mão. E ele lhe deu, e se deitou com ela, a qual concebeu dele."
+                    "text": "Então ele disse:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Que penhor te darei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ela respondeu:"
+                },
+                {
+                    "speaker": "tamar",
+                    "text": "Teu anel, e teu manto, e teu bordão que tens em tua mão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe deu, e se deitou com ela, a qual concebeu dele."
                 }
             ]
         },
@@ -187,7 +247,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntou aos homens daquele lugar, dizendo: Onde está a prostituta das águas junto ao caminho? E eles lhe disseram: Não esteve aqui prostituta."
+                    "text": "E perguntou aos homens daquele lugar, dizendo:"
+                },
+                {
+                    "speaker": "hirah",
+                    "text": "Onde está a prostituta das águas junto ao caminho?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "timnah_men",
+                    "text": "Não esteve aqui prostituta."
                 }
             ]
         },
@@ -196,7 +268,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele se voltou a Judá, e disse: Não a achei; e também os homens do lugar disseram: Aqui não esteve prostituta."
+                    "text": "Então ele se voltou a Judá, e disse:"
+                },
+                {
+                    "speaker": "hirah",
+                    "text": "Não a achei; e também os homens do lugar disseram: Aqui não esteve prostituta."
                 }
             ]
         },
@@ -205,7 +281,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Judá disse: Tome ela dessas coisas para si, para que não sejamos menosprezados: eis que eu enviei este cabrito, e tu não a achaste."
+                    "text": "E Judá disse:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Tome ela dessas coisas para si, para que não sejamos menosprezados: eis que eu enviei este cabrito, e tu não a achaste."
                 }
             ]
         },
@@ -214,7 +294,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que ao fim de uns três meses foi dado aviso a Judá, dizendo: Tamar tua nora cometeu imoralidade sexual, e além disso está grávida das promiscuidades. E Judá disse: Tirai-a, e seja queimada."
+                    "text": "E aconteceu que ao fim de uns três meses foi dado aviso a Judá, dizendo: Tamar tua nora cometeu imoralidade sexual, e além disso está grávida das promiscuidades. E Judá disse:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Tirai-a, e seja queimada."
                 }
             ]
         },
@@ -223,7 +307,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela quando a tiravam, enviou a dizer a seu sogro: Do homem a quem pertence estas coisas, estou grávida: e disse mais: Olha agora a quem pertence estas coisas, o anel, e o manto, e o bordão."
+                    "text": "E ela quando a tiravam, enviou a dizer a seu sogro:"
+                },
+                {
+                    "speaker": "tamar",
+                    "text": "Do homem a quem pertence estas coisas, estou grávida:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e disse mais:"
+                },
+                {
+                    "speaker": "tamar",
+                    "text": "Olha agora a quem pertence estas coisas, o anel, e o manto, e o bordão."
                 }
             ]
         },
@@ -232,7 +328,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Judá os reconheceu, e disse: Mais justa é que eu, porquanto não a dei a Selá meu filho. E nunca mais a conheceu."
+                    "text": "Então Judá os reconheceu, e disse:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Mais justa é que eu, porquanto não a dei a Selá meu filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E nunca mais a conheceu."
                 }
             ]
         },
@@ -250,7 +354,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sucedeu, quando dava à luz, que tirou a mão um, e a parteira tomou e amarrou à sua mão um fio de escarlate, dizendo: Este saiu primeiro."
+                    "text": "E sucedeu, quando dava à luz, que tirou a mão um, e a parteira tomou e amarrou à sua mão um fio de escarlate, dizendo:"
+                },
+                {
+                    "speaker": "midwife",
+                    "text": "Este saiu primeiro."
                 }
             ]
         },
@@ -259,7 +367,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém foi que voltando ele a recolher a mão, eis que seu irmão saiu; e ela disse: Como fizeste sobre ti rompimento? E chamou seu nome Perez."
+                    "text": "Porém foi que voltando ele a recolher a mão, eis que seu irmão saiu; e ela disse:"
+                },
+                {
+                    "speaker": "midwife",
+                    "text": "Como fizeste sobre ti rompimento?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E chamou seu nome Perez."
                 }
             ]
         },
