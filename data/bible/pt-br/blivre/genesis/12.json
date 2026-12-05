@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O SENHOR disse a Abrão: “Sai da tua terra, e da tua parentela, e da casa de teu pai, para terra que eu te mostrarei."
+                    "text": "O SENHOR disse a Abrão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Sai da tua terra, e da tua parentela, e da casa de teu pai, para terra que eu te mostrarei."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E farei de ti uma grande nação, e te abençoarei, e engrandecerei o teu nome, e tu serás uma bênção."
                 }
             ]
@@ -24,8 +28,8 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E abençoarei os que te abençoarem, e amaldiçoarei os que te amaldiçoarem; e em ti todas as famílias da terra serão benditas.”"
+                    "speaker": "god",
+                    "text": "E abençoarei os que te abençoarem, e amaldiçoarei os que te amaldiçoarem; e em ti todas as famílias da terra serão benditas."
                 }
             ]
         },
@@ -61,7 +65,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR apareceu a Abrão, e lhe disse: À tua descendência darei esta terra. E ele edificou ali um altar ao SENHOR, que lhe havia aparecido."
+                    "text": "E o SENHOR apareceu a Abrão, e lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "À tua descendência darei esta terra."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele edificou ali um altar ao SENHOR, que lhe havia aparecido."
                 }
             ]
         },
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que quando estava para entrar no Egito, disse a Sarai sua mulher: Eis que, agora conheço que és mulher bela à vista;"
+                    "text": "E aconteceu que quando estava para entrar no Egito, disse a Sarai sua mulher:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Eis que, agora conheço que és mulher bela à vista;"
                 }
             ]
         },
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abraham",
                     "text": "E será que quando te houverem visto os egípcios, dirão: Sua mulher é: e matarão a mim, e a ti te preservarão a vida."
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abraham",
                     "text": "Agora, pois, dize que és minha irmã, para que eu vá bem por tua causa, e viva minha alma por causa de ti."
                 }
             ]
@@ -160,7 +176,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó chamou a Abrão e lhe disse: Que é isto que fizeste comigo? Por que não me declaraste que era tua mulher?"
+                    "text": "Então Faraó chamou a Abrão e lhe disse:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Que é isto que fizeste comigo? Por que não me declaraste que era tua mulher?"
                 }
             ]
         },
@@ -168,7 +188,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "Por que disseste: “É minha irmã”, pondo-me em risco de tomá-la para mim por mulher? Agora, pois, eis aqui tua mulher, toma-a e vai-te."
                 }
             ]

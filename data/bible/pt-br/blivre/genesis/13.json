@@ -70,7 +70,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Abrão disse a Ló: Não haja agora briga entre mim e ti, entre meus pastores e os teus, porque somos irmãos."
+                    "text": "Então Abrão disse a Ló:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Não haja agora briga entre mim e ti, entre meus pastores e os teus, porque somos irmãos."
                 }
             ]
         },
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abraham",
                     "text": "Não está toda a terra diante de ti? Eu te rogo que te separes de mim. Se fores à esquerda, eu irei à direita: e se tu à direita, eu irei à esquerda."
                 }
             ]
@@ -124,7 +128,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Abrão, depois que Ló se separou dele: Levanta agora teus olhos, e olha desde o lugar onde estás até o norte, e ao sul, e ao oriente e ao ocidente;"
+                    "text": "E o SENHOR disse a Abrão, depois que Ló se separou dele:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta agora teus olhos, e olha desde o lugar onde estás até o norte, e ao sul, e ao oriente e ao ocidente;"
                 }
             ]
         },
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque toda a terra que vês, a darei a ti e à tua descendência para sempre."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E farei tua descendência como o pó da terra: que se alguém puder contar o pó da terra, também tua descendência será contada."
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Levanta-te, vai pela terra ao longo dela e à sua largura; porque a ti a tenho de dar."
                 }
             ]

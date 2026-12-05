@@ -1,7 +1,15 @@
 [
     {
+        "id": "abraham",
+        "name": "Abraão"
+    },
+    {
         "id": "adam",
         "name": "Adão"
+    },
+    {
+        "id": "angel",
+        "name": "Anjo do SENHOR"
     },
     {
         "id": "cain",
@@ -16,6 +24,14 @@
         "name": "Deus"
     },
     {
+        "id": "hagar",
+        "name": "Agar"
+    },
+    {
+        "id": "king_sodom",
+        "name": "Rei de Sodoma"
+    },
+    {
         "id": "lamech",
         "name": "Lameque (pai de Noé)"
     },
@@ -24,12 +40,28 @@
         "name": "Lameque (descendente de Caim)"
     },
     {
+        "id": "melchizedek",
+        "name": "Melquisedeque"
+    },
+    {
         "id": "noah",
         "name": "Noé"
     },
     {
         "id": "paul",
         "name": "Paulo"
+    },
+    {
+        "id": "people",
+        "name": "Povo"
+    },
+    {
+        "id": "pharaoh",
+        "name": "Faraó"
+    },
+    {
+        "id": "sarah",
+        "name": "Sara"
     },
     {
         "id": "serpent",

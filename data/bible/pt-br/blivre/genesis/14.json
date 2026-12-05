@@ -169,7 +169,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E abençoou-lhe, e disse: Bendito seja Abrão do Deus altíssimo, possuidor dos céus e da terra;"
+                    "text": "E abençoou-lhe, e disse:"
+                },
+                {
+                    "speaker": "melchizedek",
+                    "text": "Bendito seja Abrão do Deus altíssimo, possuidor dos céus e da terra;"
                 }
             ]
         },
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "melchizedek",
                     "text": "E bendito seja o Deus altíssimo, que entregou teus inimigos em tua mão."
                 }
             ]
@@ -187,7 +191,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei de Sodoma disse a Abrão: Dá-me as pessoas, e toma para ti a riqueza."
+                    "text": "Então o rei de Sodoma disse a Abrão:"
+                },
+                {
+                    "speaker": "king_sodom",
+                    "text": "Dá-me as pessoas, e toma para ti a riqueza."
                 }
             ]
         },
@@ -196,7 +204,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Abrão ao rei de Sodoma: Levantei minha mão ao SENHOR Deus altíssimo, possuidor dos céus e da terra,"
+                    "text": "E respondeu Abrão ao rei de Sodoma:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Levantei minha mão ao SENHOR Deus altíssimo, possuidor dos céus e da terra,"
                 }
             ]
         },
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abraham",
                     "text": "Que desde um fio até a correia de um calçado, nada tomarei de tudo o que é teu, para que não digas: Eu enriqueci a Abrão:"
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abraham",
                     "text": "Tirando somente o que os rapazes comeram, e a porção dos homens que foram comigo, Aner, Escol, e Manre; eles tomem a sua parte."
                 }
             ]

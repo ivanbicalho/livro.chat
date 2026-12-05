@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois destas coisas a palavra do SENHOR veio a Abrão em visão, dizendo: Não temas, Abrão; eu sou o teu escudo; a tua recompensa será muito grande."
+                    "text": "Depois destas coisas a palavra do SENHOR veio a Abrão em visão, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não temas, Abrão; eu sou o teu escudo; a tua recompensa será muito grande."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Abrão respondeu: Senhor DEUS, que me darás, sendo que não tenho filho, e o herdeiro da minha casa é Eliézer de Damasco?"
+                    "text": "Abrão respondeu:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Senhor DEUS, que me darás, sendo que não tenho filho, e o herdeiro da minha casa é Eliézer de Damasco?"
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais Abrão: Eis que não me deste descendência, e eis que meu herdeiro é um nascido em minha casa."
+                    "text": "Disse mais Abrão:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Eis que não me deste descendência, e eis que meu herdeiro é um nascido em minha casa."
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo a palavra do SENHOR veio a ele dizendo: Não esse não herdará de ti, mas sim o que sairá de tuas entranhas será o que de ti herdará."
+                    "text": "E logo a palavra do SENHOR veio a ele dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não esse não herdará de ti, mas sim o que sairá de tuas entranhas será o que de ti herdará."
                 }
             ]
         },
@@ -43,7 +59,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tirou-lhe fora, e disse: Olha agora aos céus, e conta as estrelas, se as podes contar. E lhe disse: Assim será tua descendência."
+                    "text": "E tirou-lhe fora, e disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Olha agora aos céus, e conta as estrelas, se as podes contar."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Assim será tua descendência."
                 }
             ]
         },
@@ -61,7 +89,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Eu sou o SENHOR, que te tirei de Ur dos caldeus, para dar-te a herdar esta terra."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou o SENHOR, que te tirei de Ur dos caldeus, para dar-te a herdar esta terra."
                 }
             ]
         },
@@ -70,7 +102,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Senhor DEUS, com que saberei que a vou herdar?"
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Senhor DEUS, com que saberei que a vou herdar?"
                 }
             ]
         },
@@ -79,7 +115,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe disse: Separa-me uma bezerra de três anos, e uma cabra de três anos, e um carneiro de três anos, uma rolinha também, e um pombinho."
+                    "text": "E lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Separa-me uma bezerra de três anos, e uma cabra de três anos, e um carneiro de três anos, uma rolinha também, e um pombinho."
                 }
             ]
         },
@@ -115,7 +155,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse a Abrão: Tem certeza que a tua descendência será peregrina em terra que não é sua, e serão escravizados e afligidos por quatrocentos anos."
+                    "text": "Então disse a Abrão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tem certeza que a tua descendência será peregrina em terra que não é sua, e serão escravizados e afligidos por quatrocentos anos."
                 }
             ]
         },
@@ -123,7 +167,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas também a nação a quem servirão, eu julgarei; e depois disto sairão com grande riqueza."
                 }
             ]
@@ -132,7 +176,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu, porém, virás aos teus pais em paz, e serás sepultado em boa velhice."
                 }
             ]
@@ -141,7 +185,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E na quarta geração voltarão para cá; porque ainda não está completa a maldade dos amorreus até aqui."
                 }
             ]
@@ -160,7 +204,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naquele dia fez o SENHOR um pacto com Abrão dizendo: À tua descendência darei esta terra desde o rio do Egito até o rio grande, o rio Eufrates;"
+                    "text": "Naquele dia fez o SENHOR um pacto com Abrão dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "À tua descendência darei esta terra desde o rio do Egito até o rio grande, o rio Eufrates;"
                 }
             ]
         },
@@ -168,7 +216,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Os queneus, e os quenezeus, e os cadmoneus,"
                 }
             ]
@@ -177,7 +225,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os heteus, e os perizeus, e os refains,"
                 }
             ]
@@ -186,7 +234,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os amorreus, e os cananeus, e os girgaseus, e os jebuseus."
                 }
             ]
