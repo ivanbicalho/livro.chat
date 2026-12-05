@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu depois disto, que a mulher de seu senhor pôs seus olhos em José, e disse: Dorme comigo."
+                    "text": "E aconteceu depois disto, que a mulher de seu senhor pôs seus olhos em José, e disse:"
+                },
+                {
+                    "speaker": "potiphar_wife",
+                    "text": "Dorme comigo."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele não quis, e disse à mulher de seu senhor: Eis que meu senhor não sabe comigo o que há em casa, e pôs em minha mão tudo o que tem:"
+                    "text": "E ele não quis, e disse à mulher de seu senhor:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eis que meu senhor não sabe comigo o que há em casa, e pôs em minha mão tudo o que tem:"
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Não há outro maior que eu nesta casa, e nenhuma coisa me há reservado a não ser a ti, porquanto tu és sua mulher; como, pois, faria eu este grande mal e pecaria contra Deus?"
                 }
             ]
@@ -106,7 +114,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E pegou-o ela por sua roupa, dizendo: Dorme comigo. Então ele deixou sua roupa nas mãos dela, e fugiu, e saiu-se fora."
+                    "text": "E pegou-o ela por sua roupa, dizendo:"
+                },
+                {
+                    "speaker": "potiphar_wife",
+                    "text": "Dorme comigo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então ele deixou sua roupa nas mãos dela, e fugiu, e saiu-se fora."
                 }
             ]
         },
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chamou aos de casa, e falou-lhes dizendo: Olhai que ele nos trouxe um hebreu, para que fizesse zombaria de nós: veio ele a mim para dormir comigo, e eu dei grandes vozes;"
+                    "text": "Chamou aos de casa, e falou-lhes dizendo:"
+                },
+                {
+                    "speaker": "potiphar_wife",
+                    "text": "Olhai que ele nos trouxe um hebreu, para que fizesse zombaria de nós: veio ele a mim para dormir comigo, e eu dei grandes vozes;"
                 }
             ]
         },
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "potiphar_wife",
                     "text": "E vendo que eu erguia a voz e gritava, deixou junto a mim sua roupa, e fugiu, e saiu-se fora."
                 }
             ]
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhe falou ela semelhantes palavras, dizendo: O servo hebreu que nos trouxeste, veio a mim para desonrar-me;"
+                    "text": "Então lhe falou ela semelhantes palavras, dizendo:"
+                },
+                {
+                    "speaker": "potiphar_wife",
+                    "text": "O servo hebreu que nos trouxeste, veio a mim para desonrar-me;"
                 }
             ]
         },
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "potiphar_wife",
                     "text": "E quando eu levantei minha voz e gritei, ele deixou sua roupa junto a mim, e fugiu fora."
                 }
             ]
@@ -169,7 +193,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sucedeu que quando ouviu seu senhor as palavras que sua mulher lhe falara, dizendo: Assim me tratou teu servo; acendeu-se seu furor."
+                    "text": "E sucedeu que quando ouviu seu senhor as palavras que sua mulher lhe falara, dizendo:"
+                },
+                {
+                    "speaker": "potiphar_wife",
+                    "text": "Assim me tratou teu servo;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "acendeu-se seu furor."
                 }
             ]
         },

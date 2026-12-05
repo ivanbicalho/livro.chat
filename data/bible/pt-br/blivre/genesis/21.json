@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Sara: Deus me fez rir, e qualquer um que o ouvir, se rirá comigo."
+                    "text": "Então disse Sara:"
+                },
+                {
+                    "speaker": "sarah",
+                    "text": "Deus me fez rir, e qualquer um que o ouvir, se rirá comigo."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acrescentou: Quem diria a Abraão que Sara havia de dar de mamar a filhos? pois que lhe dei um filho em sua velhice."
+                    "text": "E acrescentou:"
+                },
+                {
+                    "speaker": "sarah",
+                    "text": "Quem diria a Abraão que Sara havia de dar de mamar a filhos? pois que lhe dei um filho em sua velhice."
                 }
             ]
         },
@@ -88,7 +96,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Portanto disse a Abraão: Expulsa a esta serva e a seu filho; que o filho desta serva não herdará com meu filho, com Isaque."
+                    "text": "Portanto disse a Abraão:"
+                },
+                {
+                    "speaker": "sarah",
+                    "text": "Expulsa a esta serva e a seu filho; que o filho desta serva não herdará com meu filho, com Isaque."
                 }
             ]
         },
@@ -106,7 +118,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Deus a Abraão: Não te pareça grave por causa do jovem e de tua serva; em tudo o que te disser Sara, ouve sua voz, porque em Isaque será chamada tua descendência."
+                    "text": "Então disse Deus a Abraão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não te pareça grave por causa do jovem e de tua serva; em tudo o que te disser Sara, ouve sua voz, porque em Isaque será chamada tua descendência."
                 }
             ]
         },
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E também do filho da serva farei nação, porque é descendência tua."
                 }
             ]
@@ -142,7 +158,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi-se e sentou-se em frente, afastando-se como um tiro de arco; porque dizia: Não verei quando o jovem morrer: e sentou-se em frente, e levantou sua voz e chorou."
+                    "text": "E foi-se e sentou-se em frente, afastando-se como um tiro de arco; porque dizia:"
+                },
+                {
+                    "speaker": "hagar",
+                    "text": "Não verei quando o jovem morrer:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e sentou-se em frente, e levantou sua voz e chorou."
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouviu Deus a voz do jovem; e o anjo de Deus chamou a Agar desde o céu, e lhe disse: Que tens, Agar? Não temas; porque Deus ouviu a voz do jovem onde está."
+                    "text": "E ouviu Deus a voz do jovem; e o anjo de Deus chamou a Agar desde o céu, e lhe disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Que tens, Agar? Não temas; porque Deus ouviu a voz do jovem onde está."
                 }
             ]
         },
@@ -159,7 +187,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "Levanta-te, ergue ao jovem, e pegue-o por tua mão, porque farei dele uma grande nação."
                 }
             ]
@@ -196,7 +224,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu naquele mesmo tempo que falou Abimeleque, e Ficol, príncipe de seu exército, a Abraão dizendo: Deus é contigo em tudo quanto fazes."
+                    "text": "E aconteceu naquele mesmo tempo que falou Abimeleque, e Ficol, príncipe de seu exército, a Abraão dizendo:"
+                },
+                {
+                    "speaker": "abimelech_party",
+                    "text": "Deus é contigo em tudo quanto fazes."
                 }
             ]
         },
@@ -204,7 +236,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abimelech_party",
                     "text": "Agora, pois, jura-me aqui por Deus, que não tratarás com falsidade a mim, nem a meu filho, nem a meu neto; mas sim que conforme a bondade que eu fiz contigo, farás tu comigo e com a terra onde peregrinaste."
                 }
             ]
@@ -214,7 +246,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Abraão: Eu jurarei."
+                    "text": "E respondeu Abraão:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Eu jurarei."
                 }
             ]
         },
@@ -232,7 +268,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Abimeleque: Não sei quem tenha feito isto, nem tampouco tu me fizeste saber, nem eu o ouvi até hoje."
+                    "text": "E respondeu Abimeleque:"
+                },
+                {
+                    "speaker": "abimelech",
+                    "text": "Não sei quem tenha feito isto, nem tampouco tu me fizeste saber, nem eu o ouvi até hoje."
                 }
             ]
         },
@@ -259,7 +299,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Abimeleque a Abraão: Que significam essas sete cordeiras que puseste à parte?"
+                    "text": "E disse Abimeleque a Abraão:"
+                },
+                {
+                    "speaker": "abimelech",
+                    "text": "Que significam essas sete cordeiras que puseste à parte?"
                 }
             ]
         },
@@ -268,7 +312,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Que estas sete cordeiras tomarás de minha mão, para que me sejam em testemunho de que eu cavei este poço."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Que estas sete cordeiras tomarás de minha mão, para que me sejam em testemunho de que eu cavei este poço."
                 }
             ]
         },

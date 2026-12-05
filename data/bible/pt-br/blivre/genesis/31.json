@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouvia ele as palavras dos filhos de Labão que diziam: Jacó tomou tudo o que era de nosso pai; e do que era de nosso pai adquiriu toda esta grandeza."
+                    "text": "E ouvia ele as palavras dos filhos de Labão que diziam:"
+                },
+                {
+                    "speaker": "laban_sons",
+                    "text": "Jacó tomou tudo o que era de nosso pai; e do que era de nosso pai adquiriu toda esta grandeza."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Também o SENHOR disse a Jacó: Volta-te à terra de teus pais, e à tua parentela; que eu serei contigo."
+                    "text": "Também o SENHOR disse a Jacó:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Volta-te à terra de teus pais, e à tua parentela; que eu serei contigo."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Vejo que o semblante de vosso pai não é para comigo como antes: mas o Deus de meu pai tem sido comigo."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Vejo que o semblante de vosso pai não é para comigo como antes: mas o Deus de meu pai tem sido comigo."
                 }
             ]
         },
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E vós sabeis que com todas minhas forças servi a vosso pai:"
                 }
             ]
@@ -60,7 +72,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E vosso pai me enganou, e me mudou o salário dez vezes: mas Deus não lhe permitiu que me fizesse mal."
                 }
             ]
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Se ele dizia assim: Os pintados serão teu salário; então todas as ovelhas geravam pintados: e se dizia assim: Os listrados serão teu salário; então todas as ovelhas geravam listrados."
                 }
             ]
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Assim tirou Deus o gado de vosso pai, e deu-o a mim."
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E sucedeu que ao tempo que as ovelhas se aqueciam, levantei eu meus olhos e vi em sonhos, e eis que os machos que cobriam às fêmeas eram listrados, pintados e malhados."
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E disse-me o anjo de Deus em sonhos: Jacó. E eu disse: Eis-me aqui."
                 }
             ]
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E ele disse: Levanta agora teus olhos, e verás todos os machos que cobrem às ovelhas são listrados, pintados e malhados; porque eu vi tudo o que Labão te fez."
                 }
             ]
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Eu sou o Deus de Betel, onde tu ungiste a coluna, e onde me fizeste um voto. Levanta-te agora, e sai desta terra, e volta-te à terra de teu nascimento."
                 }
             ]
@@ -124,7 +136,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Raquel e Lia, e disseram-lhe: Temos ainda parte ou herança na casa de nosso pai?"
+                    "text": "E respondeu Raquel e Lia, e disseram-lhe:"
+                },
+                {
+                    "speaker": "rachel_leah",
+                    "text": "Temos ainda parte ou herança na casa de nosso pai?"
                 }
             ]
         },
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rachel_leah",
                     "text": "Não nos tem já como por estranhas, pois que nos vendeu, e ainda consumiu de todo nosso valor?"
                 }
             ]
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rachel_leah",
                     "text": "Porque toda a riqueza que Deus tirou a nosso pai, nossa é e de nossos filhos: agora, pois, faze tudo o que Deus te disse."
                 }
             ]
@@ -214,7 +230,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio Deus a Labão arameu em sonhos aquela noite, e lhe disse: Guarda-te que não fales a Jacó descomedidamente."
+                    "text": "E veio Deus a Labão arameu em sonhos aquela noite, e lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Guarda-te que não fales a Jacó descomedidamente."
                 }
             ]
         },
@@ -232,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Labão a Jacó: Que fizeste, que me furtaste o coração, e trouxeste a minhas filhas como prisioneiras de guerra?"
+                    "text": "E disse Labão a Jacó:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Que fizeste, que me furtaste o coração, e trouxeste a minhas filhas como prisioneiras de guerra?"
                 }
             ]
         },
@@ -240,7 +264,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "Por que te escondeste para fugir, e me furtaste, e não me deste notícia, para que eu te enviasse com alegria e com cantares, com tamborim e harpa?"
                 }
             ]
@@ -249,7 +273,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "Que ainda não me deixaste beijar meus filhos e minhas filhas. Agora loucamente fizeste."
                 }
             ]
@@ -258,7 +282,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "Poder há em minha mão para fazer-vos mal; mas o Deus de vosso pai me falou de noite dizendo: Guarda-te que não fales a Jacó descomedidamente."
                 }
             ]
@@ -267,7 +291,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "E já que te ias, porque tinhas saudade da casa de teu pai, por que me furtaste meus deuses?"
                 }
             ]
@@ -277,7 +301,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó respondeu, e disse a Labão: Pois tive medo; porque disse, que talvez me tirasse à força tuas filhas."
+                    "text": "E Jacó respondeu, e disse a Labão:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Pois tive medo; porque disse, que talvez me tirasse à força tuas filhas."
                 }
             ]
         },
@@ -285,8 +313,12 @@
             "verse": 32,
             "segments": [
                 {
+                    "speaker": "jacob",
+                    "text": "Em quem achares teus deuses, não viva: diante de nossos irmãos reconhece o que eu tiver teu, e leva-o."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Em quem achares teus deuses, não viva: diante de nossos irmãos reconhece o que eu tiver teu, e leva-o. Jacó não sabia que Raquel havia os furtado."
+                    "text": "Jacó não sabia que Raquel havia os furtado."
                 }
             ]
         },
@@ -313,7 +345,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse a seu pai: Não se ire meu senhor, porque não me posso levantar diante de ti; pois estou com o costume das mulheres. E ele buscou, mas não achou os ídolos."
+                    "text": "E ela disse a seu pai:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Não se ire meu senhor, porque não me posso levantar diante de ti; pois estou com o costume das mulheres."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele buscou, mas não achou os ídolos."
                 }
             ]
         },
@@ -322,7 +362,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jacó se irou, e brigou com Labão; e respondeu Jacó e disse a Labão: Que transgressão é a minha? Qual é meu pecado, que com tanto ardor vieste a me perseguir?"
+                    "text": "Então Jacó se irou, e brigou com Labão; e respondeu Jacó e disse a Labão:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Que transgressão é a minha? Qual é meu pecado, que com tanto ardor vieste a me perseguir?"
                 }
             ]
         },
@@ -330,7 +374,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Depois que apalpaste todos os meus móveis, acaso achaste algum dos objetos de tua casa? Põe-o aqui diante de meus irmãos e teus, e julguem entre nós ambos."
                 }
             ]
@@ -339,7 +383,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Estes vinte anos estive contigo; tuas ovelhas e tuas cabras nunca abortaram, nem eu comi carneiro de tuas ovelhas."
                 }
             ]
@@ -348,7 +392,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Nunca te trouxe o arrebatado pelas feras; eu pagava o dano; o furtado tanto de dia como de noite, de minha mão o exigias."
                 }
             ]
@@ -357,7 +401,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "De dia me consumia o calor, e de noite a geada, e o sono se fugia de meus olhos."
                 }
             ]
@@ -366,7 +410,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Assim estive vinte anos em tua casa: catorze anos te servi por tuas duas filhas, e seis anos por teu gado; e mudaste meu salário dez vezes."
                 }
             ]
@@ -375,7 +419,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Se o Deus de meu pai, o Deus de Abraão, e o temor de Isaque, não fossem comigo, certamente me enviarias agora vazio; Deus viu minha aflição e o trabalho de minhas mãos, e repreendeu-te de noite."
                 }
             ]
@@ -385,7 +429,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Labão, e disse a Jacó: As filhas são filhas minhas, e os filhos, filhos meus são, e as ovelhas são minhas ovelhas, e tudo o que tu vês é meu; e que posso eu fazer hoje a estas minhas filhas, ou a seus filhos que elas geraram?"
+                    "text": "E respondeu Labão, e disse a Jacó:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "As filhas são filhas minhas, e os filhos, filhos meus são, e as ovelhas são minhas ovelhas, e tudo o que tu vês é meu; e que posso eu fazer hoje a estas minhas filhas, ou a seus filhos que elas geraram?"
                 }
             ]
         },
@@ -393,7 +441,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "Vem, pois, agora, façamos aliança eu e tu; e seja em testemunho entre mim e ti."
                 }
             ]
@@ -412,7 +460,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jacó a seus irmãos: Recolhei pedras. E tomaram pedras e fizeram um amontoado; e comeram ali sobre aquele amontoado."
+                    "text": "E disse Jacó a seus irmãos:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Recolhei pedras."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tomaram pedras e fizeram um amontoado; e comeram ali sobre aquele amontoado."
                 }
             ]
         },
@@ -430,7 +486,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque Labão disse: Este amontoado é testemunha hoje entre mim e entre ti; por isso foi chamado seu nome Galeede."
+                    "text": "Porque Labão disse:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Este amontoado é testemunha hoje entre mim e entre ti;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "por isso foi chamado seu nome Galeede."
                 }
             ]
         },
@@ -439,7 +503,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Mispá, porquanto disse: Vigie o SENHOR entre mim e entre ti, quando nos separarmos um do outro."
+                    "text": "E Mispá, porquanto disse:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Vigie o SENHOR entre mim e entre ti, quando nos separarmos um do outro."
                 }
             ]
         },
@@ -447,7 +515,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "Se afligires minhas filhas, ou se tomares outras mulheres além de minhas filhas, ninguém está conosco; olha, Deus é testemunha entre mim e ti."
                 }
             ]
@@ -457,7 +525,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais Labão a Jacó: Eis que este amontoado, e eis que esta coluna, que erigi entre mim e ti."
+                    "text": "Disse mais Labão a Jacó:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Eis que este amontoado, e eis que esta coluna, que erigi entre mim e ti."
                 }
             ]
         },
@@ -465,7 +537,7 @@
             "verse": 52,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "Testemunha seja este amontoado, e testemunha seja esta coluna, que nem eu passarei contra ti este amontoado, nem tu passarás contra mim este amontoado nem esta coluna, para o mal."
                 }
             ]
@@ -474,8 +546,12 @@
             "verse": 53,
             "segments": [
                 {
+                    "speaker": "laban",
+                    "text": "O Deus de Abraão, e o Deus de Naor julgue entre nós, o Deus de seus pais."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "O Deus de Abraão, e o Deus de Naor julgue entre nós, o Deus de seus pais. E Jacó jurou pelo temor de Isaque seu pai."
+                    "text": "E Jacó jurou pelo temor de Isaque seu pai."
                 }
             ]
         },

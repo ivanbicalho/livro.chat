@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E apareceu-lhe o SENHOR, e disse-lhe: Não desças ao Egito: habita na terra que eu te disser;"
+                    "text": "E apareceu-lhe o SENHOR, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não desças ao Egito: habita na terra que eu te disser;"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Habita nesta terra, e serei contigo, e te abençoarei; porque a ti e à tua descendência darei todas estas terras, e confirmarei o juramento que jurei a Abraão teu pai:"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E multiplicarei tua descendência como as estrelas do céu, e darei à tua descendência todas estas terras; e todas as nações da terra serão abençoadas em tua descendência."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porquanto ouviu Abraão minha voz, e guardou meu preceito, meus mandamentos, meus estatutos e minhas leis."
                 }
             ]
@@ -61,7 +65,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os homens daquele lugar lhe perguntaram acerca de sua mulher; e ele respondeu: É minha irmã; porque teve medo de dizer: É minha mulher; que talvez, disse, os homens do lugar me matem por causa de Rebeca; porque era de belo aspecto."
+                    "text": "E os homens daquele lugar lhe perguntaram acerca de sua mulher; e ele respondeu:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "É minha irmã;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque teve medo de dizer: É minha mulher;"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "que talvez os homens do lugar me matem por causa de Rebeca;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque era de belo aspecto."
                 }
             ]
         },
@@ -79,7 +99,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamou Abimeleque a Isaque, e disse: Eis que ela é certamente tua mulher: como, pois, disseste: É minha irmã? E Isaque lhe respondeu: Porque disse: Talvez eu morra por causa dela."
+                    "text": "E chamou Abimeleque a Isaque, e disse:"
+                },
+                {
+                    "speaker": "abimelech",
+                    "text": "Eis que ela é certamente tua mulher: como, pois, disseste: É minha irmã?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Isaque lhe respondeu:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Porque disse: Talvez eu morra por causa dela."
                 }
             ]
         },
@@ -88,7 +120,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Abimeleque disse: Por que nos fizeste isto? Por pouco haveria dormido alguém do povo com tua mulher, e haverias trazido sobre nós o pecado."
+                    "text": "E Abimeleque disse:"
+                },
+                {
+                    "speaker": "abimelech",
+                    "text": "Por que nos fizeste isto? Por pouco haveria dormido alguém do povo com tua mulher, e haverias trazido sobre nós o pecado."
                 }
             ]
         },
@@ -97,7 +133,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Abimeleque mandou a todo o povo, dizendo: O que tocar a este homem ou a sua mulher certamente morrerá."
+                    "text": "Então Abimeleque mandou a todo o povo, dizendo:"
+                },
+                {
+                    "speaker": "abimelech",
+                    "text": "O que tocar a este homem ou a sua mulher certamente morrerá."
                 }
             ]
         },
@@ -142,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Abimeleque a Isaque: Aparta-te de nós, porque muito mais poderoso que nós te fizeste."
+                    "text": "E disse Abimeleque a Isaque:"
+                },
+                {
+                    "speaker": "abimelech",
+                    "text": "Aparta-te de nós, porque muito mais poderoso que nós te fizeste."
                 }
             ]
         },
@@ -178,7 +222,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os pastores de Gerar brigaram com os pastores de Isaque, dizendo: A água é nossa: por isso chamou o nome do poço Eseque, porque haviam brigado com ele."
+                    "text": "E os pastores de Gerar brigaram com os pastores de Isaque, dizendo:"
+                },
+                {
+                    "speaker": "gerar_herdsmen",
+                    "text": "A água é nossa:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "por isso chamou o nome do poço Eseque, porque haviam brigado com ele."
                 }
             ]
         },
@@ -196,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E apartou-se dali, e abriu outro poço, e não brigaram sobre ele: e chamou seu nome Reobote, e disse: Porque agora nos fez alargar o SENHOR e frutificaremos na terra."
+                    "text": "E apartou-se dali, e abriu outro poço, e não brigaram sobre ele: e chamou seu nome Reobote, e disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Porque agora nos fez alargar o SENHOR e frutificaremos na terra."
                 }
             ]
         },
@@ -214,7 +270,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E apareceu-lhe o SENHOR aquela noite, e disse: Eu sou o Deus de Abraão teu pai: não temas, que eu sou contigo, e eu te abençoarei, e multiplicarei tua descendência por causa do meu servo Abraão."
+                    "text": "E apareceu-lhe o SENHOR aquela noite, e disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou o Deus de Abraão teu pai: não temas, que eu sou contigo, e eu te abençoarei, e multiplicarei tua descendência por causa do meu servo Abraão."
                 }
             ]
         },
@@ -241,7 +301,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Isaque: Por que vindes a mim, pois que haveis me odiado, e me expulsastes dentre vós?"
+                    "text": "E disse-lhes Isaque:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Por que vindes a mim, pois que haveis me odiado, e me expulsastes dentre vós?"
                 }
             ]
         },
@@ -250,7 +314,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Vimos que o SENHOR é contigo; e dissemos: Haja agora juramento entre nós, entre nós e ti, e faremos aliança contigo:"
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "abimelech_party",
+                    "text": "Vimos que o SENHOR é contigo; e dissemos: Haja agora juramento entre nós, entre nós e ti, e faremos aliança contigo:"
                 }
             ]
         },
@@ -258,7 +326,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abimelech_party",
                     "text": "Que não nos faças mal, como nós não te tocamos, y como somente te fizemos bem, e te enviamos em paz: tu agora, bendito do SENHOR."
                 }
             ]
@@ -286,7 +354,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E naquele dia sucedeu que vieram os criados de Isaque, e deram-lhe notícias acerca do poço que haviam aberto, e lhe disseram: Achamos água."
+                    "text": "E naquele dia sucedeu que vieram os criados de Isaque, e deram-lhe notícias acerca do poço que haviam aberto, e lhe disseram:"
+                },
+                {
+                    "speaker": "isaac_servants",
+                    "text": "Achamos água."
                 }
             ]
         },

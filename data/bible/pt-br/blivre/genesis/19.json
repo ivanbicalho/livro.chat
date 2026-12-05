@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Agora, pois, meus senhores, vos rogo que venhais à casa de vosso servo e vos hospedeis, e lavareis vossos pés: e pela manhã vos levantareis, e seguireis vosso caminho. E eles responderam: Não, que na praça nos ficaremos esta noite."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "lot",
+                    "text": "Agora, pois, meus senhores, vos rogo que venhais à casa de vosso servo e vos hospedeis, e lavareis vossos pés: e pela manhã vos levantareis, e seguireis vosso caminho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "angels",
+                    "text": "Não, que na praça nos ficaremos esta noite."
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamaram a Ló, e lhe disseram: Onde estão os homens que vieram a ti esta noite? tira-os a nós, para que os conheçamos."
+                    "text": "E chamaram a Ló, e lhe disseram:"
+                },
+                {
+                    "speaker": "sodomites",
+                    "text": "Onde estão os homens que vieram a ti esta noite? tira-os a nós, para que os conheçamos."
                 }
             ]
         },
@@ -61,7 +77,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Eu vos rogo, meus irmãos, que não façais tal maldade."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "lot",
+                    "text": "Eu vos rogo, meus irmãos, que não façais tal maldade."
                 }
             ]
         },
@@ -69,7 +89,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lot",
                     "text": "Eis aqui agora eu tenho duas filhas que não conheceram homem; eu as tirarei fora para vós, e fazei delas como bem vos parecer: somente a estes homens não façais nada, pois que vieram à sombra de meu telhado."
                 }
             ]
@@ -79,7 +99,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Sai daí: e acrescentaram: Veio este aqui para habitar como um estrangeiro, e haverá de levantar-se como juiz? Agora te faremos mais mal que a eles. E faziam grande violência ao homem, a Ló, e se aproximaram para romper as portas."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "sodomites",
+                    "text": "Sai daí:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e acrescentaram:"
+                },
+                {
+                    "speaker": "sodomites",
+                    "text": "Veio este aqui para habitar como um estrangeiro, e haverá de levantar-se como juiz? Agora te faremos mais mal que a eles."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E faziam grande violência ao homem, a Ló, e se aproximaram para romper as portas."
                 }
             ]
         },
@@ -106,7 +142,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram os homens a Ló: Tens aqui alguém mais? Genros, e teus filhos e tuas filhas, e tudo o que tens na cidade, tira-o deste lugar:"
+                    "text": "E disseram os homens a Ló:"
+                },
+                {
+                    "speaker": "angels",
+                    "text": "Tens aqui alguém mais? Genros, e teus filhos e tuas filhas, e tudo o que tens na cidade, tira-o deste lugar:"
                 }
             ]
         },
@@ -114,7 +154,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angels",
                     "text": "Porque vamos destruir este lugar, porquanto o clamor deles subiu demais diante do SENHOR; portanto o SENHOR nos enviou para destruí-lo."
                 }
             ]
@@ -124,7 +164,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então saiu Ló, e falou a seus genros, os que haviam de se casar com suas filhas, e lhes disse: Levantai-vos, saí deste lugar; porque o SENHOR vai destruir esta cidade. Mas pareceu a seus genros como que se ridicularizava."
+                    "text": "Então saiu Ló, e falou a seus genros, os que haviam de se casar com suas filhas, e lhes disse:"
+                },
+                {
+                    "speaker": "lot",
+                    "text": "Levantai-vos, saí deste lugar; porque o SENHOR vai destruir esta cidade."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas pareceu a seus genros como que se ridicularizava."
                 }
             ]
         },
@@ -133,7 +181,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao raiar a alva, os anjos davam pressa a Ló, dizendo: Levanta-te, toma tua mulher, e teus dois filhas que se acham aqui, para que não pereças no castigo da cidade."
+                    "text": "E ao raiar a alva, os anjos davam pressa a Ló, dizendo:"
+                },
+                {
+                    "speaker": "angels",
+                    "text": "Levanta-te, toma tua mulher, e teus dois filhas que se acham aqui, para que não pereças no castigo da cidade."
                 }
             ]
         },
@@ -151,7 +203,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi que quando os tirou fora, disse: Escapa por tua vida; não olhes atrás de ti, nem pares toda esta planície; escapa ao monte, não seja que pereças."
+                    "text": "E foi que quando os tirou fora, disse:"
+                },
+                {
+                    "speaker": "angels",
+                    "text": "Escapa por tua vida; não olhes atrás de ti, nem pares toda esta planície; escapa ao monte, não seja que pereças."
                 }
             ]
         },
@@ -160,7 +216,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ló lhes disse: Não, eu vos rogo, senhores meus;"
+                    "text": "E Ló lhes disse:"
+                },
+                {
+                    "speaker": "lot",
+                    "text": "Não, eu vos rogo, senhores meus;"
                 }
             ]
         },
@@ -168,7 +228,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lot",
                     "text": "Eis que agora achou teu servo favor em teus olhos, e engrandeceste tua misericórdia que fizeste comigo dando-me a vida; mas eu não poderei escapar ao monte, não seja caso que me alcance o mal e morra."
                 }
             ]
@@ -177,7 +237,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lot",
                     "text": "Eis que agora esta cidade está próxima para fugir ali, a qual é pequena; escaparei agora ali, (não é ela pequena?) e viverá minha alma."
                 }
             ]
@@ -187,7 +247,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe respondeu: Eis que recebi também tua súplica sobre isto, e não destruirei a cidade de que falaste."
+                    "text": "E lhe respondeu:"
+                },
+                {
+                    "speaker": "angels",
+                    "text": "Eis que recebi também tua súplica sobre isto, e não destruirei a cidade de que falaste."
                 }
             ]
         },
@@ -195,8 +259,12 @@
             "verse": 22,
             "segments": [
                 {
+                    "speaker": "angels",
+                    "text": "Apressa-te, escapa-te ali; porque nada poderei fazer até que ali tenhas chegado."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Apressa-te, escapa-te ali; porque nada poderei fazer até que ali tenhas chegado. Por isto foi chamado o nome da cidade, Zoar."
+                    "text": "Por isto foi chamado o nome da cidade, Zoar."
                 }
             ]
         },
@@ -277,7 +345,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então a maior disse à menor: Nosso pai é velho, e não resta homem na terra que entre a nós conforme o costume de toda a terra:"
+                    "text": "Então a maior disse à menor:"
+                },
+                {
+                    "speaker": "lot_daughter",
+                    "text": "Nosso pai é velho, e não resta homem na terra que entre a nós conforme o costume de toda a terra:"
                 }
             ]
         },
@@ -285,7 +357,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lot_daughter",
                     "text": "Vem, demos a beber vinho a nosso pai, e durmamos com ele, e conservaremos de nosso pai geração."
                 }
             ]
@@ -304,7 +376,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O dia seguinte disse a maior à menor: Eis que eu dormi a noite passada com meu pai; demos a ele de beber vinho também esta noite, e entra e dorme com ele, para que conservemos de nosso pai geração."
+                    "text": "O dia seguinte disse a maior à menor:"
+                },
+                {
+                    "speaker": "lot_daughter",
+                    "text": "Eis que eu dormi a noite passada com meu pai; demos a ele de beber vinho também esta noite, e entra e dorme com ele, para que conservemos de nosso pai geração."
                 }
             ]
         },

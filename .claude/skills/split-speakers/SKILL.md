@@ -19,12 +19,24 @@ Each run produces these outputs:
 | Speaker avatar | `image-briefs/speakers/{id}/image.svg` (or `.webp`), `public/img/speakers/{id}-*.webp` | for each speaker brief without an image |
 | Chapter background | `image-briefs/background/{book}-{chapter}/image.svg` (or `.webp`), `public/img/background/{book}-{chapter}*` | if the chapter has no background image yet |
 | Progress entry | `data/bible/{lang}/.progress` | at the end of every run |
+| Items to review later | `data/bible/{lang}/.review` | for each rejected finding, uncertain attribution or outdated image |
 
 The `.md` profiles and briefs live outside `public/` so they are never deployed. They are the input of the `generate-image` skill, which this skill runs at the end to make the images: the speaker's avatar and the chapter's background, in `public/img/`. The site picks up an image automatically once it exists; until then a speaker shows a coloured initial. The narrator has no avatar and needs no profile.
 
 ## Progress file
 
 `data/bible/{lang}/.progress` has one line per chapter, in canonical order: `[ ] genesis 2` (pending) or `[x] genesis 1` (processed). The book is the folder name.
+
+## Review file
+
+`data/bible/{lang}/.review` lists what to look at again later: decisions taken without full certainty that a person should check. One item per line, always written in the language of the Bible text (Portuguese for `pt-br`), starting with the place, using the usual book abbreviation:
+
+```
+Gn 24:30: as palavras de Rebeca ficaram numa bolha própria no meio da frase do narrador; alternativa: versículo inteiro como narrador.
+Gn 20 e Gn 26: o mesmo id `abimelech` é usado para o rei de Gerar nos dois capítulos; talvez sejam reis diferentes.
+```
+
+Each line says what was decided and, when there is one, the alternative. Keep the lines in canonical order. When an item is resolved, delete its line. Don't add items for warnings that are plainly fine (a checker false positive, a convention applied as written).
 
 ## Workflow
 
@@ -50,7 +62,7 @@ The `.md` profiles and briefs live outside `public/` so they are never deployed.
    2. **Independent semantic review.** Start the `speaker-reviewer` agent (Agent tool, `subagent_type: "speaker-reviewer"`) with only the chapter path. It reviews the split with a fresh context, without your reasoning, and returns a `CHECKED` line, `FINDINGS` and `QUESTIONS`. Don't tell it what you decided or why.
       - If `CHECKED` doesn't show all required steps (chapter, checker, source verses, rules), or the verdict is `INCOMPLETE`, the review doesn't count: run it again, once. If it fails again, tell the user.
       - Skip it only when the chapter has no dialogue to judge: every segment has the same speaker (e.g. a letter all attributed to its author, or narration only) **and** the checker shows no "contains direct speech" warning.
-   3. **Act on the findings.** Fix every `high` finding and every `medium` one you agree with, using a new patch through `split_segments.py` (never by hand). For a finding you reject, note why for the summary. `low` findings are optional.
+   3. **Act on the findings.** Fix every `high` finding and every `medium` one you agree with, using a new patch through `split_segments.py` (never by hand). For a finding you reject, add it to the [review file](#review-file) with why, and mention it in the summary. `low` findings are optional.
    4. **Ask about real doubts.** For the reviewer's `QUESTIONS`, and anything else really unclear (an odd source text, a case the conventions don't cover, a disputed attribution), don't guess: show the user the verse and the options with AskUserQuestion, and apply their decision. If it creates a new rule, add it to the conventions in this skill.
    5. **Re-check.** After any fix, run the checker again. Run the reviewer again only if the fixes changed more than a few verses.
 5. **Register each new speaker** in `characters.json`: `{ "id": "paul", "name": "Paulo" }` (`name` in the chapter's language). Keep the array sorted by id.
@@ -60,13 +72,13 @@ The `.md` profiles and briefs live outside `public/` so they are never deployed.
    - the chapter background (`generate-image` with `{book}-{chapter}`), if `image-briefs/background/{book}-{chapter}/` has no `image.svg` or `image.webp` yet;
    - each speaker in the chapter (not `narrator`) whose `image-briefs/speakers/{id}/` has a brief but no `image.svg` or `image.webp` yet: always the new speakers, and any earlier one still missing its image.
 
-   Never replace an existing image here: skip it, and mention in the summary if its brief looks outdated. Render and review each image as that skill says before moving on.
+   Never replace an existing image here: skip it, and mention in the summary and in the review file if its brief looks outdated (e.g. an id reused for a different person). Render and review each image as that skill says before moving on.
 9. **Validate**: `npm run build` must pass (it fails on unknown speaker ids).
 10. **Mark the chapter as done** in `data/bible/{lang}/.progress`, only after the build passes, changing only its line from `[ ]` to `[x]`:
    ```
    sed -i '' 's/^\[ \] {book} {chapter}$/[x] {book} {chapter}/' data/bible/{lang}/.progress
    ```
-   (`sed -i` without `''` on Linux.) Then show the user a short summary: verses changed, new speakers, files created (briefs and images, with sizes), reviewer findings (fixed and rejected, with why), and any uncertain attributions.
+   (`sed -i` without `''` on Linux.) Then show the user a short summary: verses changed, new speakers, files created (briefs and images, with sizes), reviewer findings (fixed and rejected, with why), and any uncertain attributions. Everything in the summary that someone should check later must also be in the review file.
 
 ## Patch format
 
@@ -105,13 +117,16 @@ The `.md` profiles and briefs live outside `public/` so they are never deployed.
 - Nested quotes (a speaker quoting Scripture or someone else) stay inside the outer speaker's segment.
 - Narrator comments that follow a speech without a new lead-in (Gn 2:24 "Portanto, deixará o homem...") stay `narrator`, unless the text itself marks them as speech, even if another passage quotes them as someone's words.
 - Verses that mention speech without quoting words (`"Caim falou a seu irmão Abel"`) stay narrator-only.
+- Impersonal reports with no named speaker (Gn 38:13 "foi dado aviso a Tamar, dizendo: ...", Gn 41:43 "proclamaram diante dele: ...") stay narrator.
 - Proverbs and popular sayings with no speaker (Gn 10:9 `"pelo qual se diz: Assim como Ninrode..."`) stay narrator.
 - **Letters** (Romanos to Judas): the letter is the author speaking. Attribute the author's text to the author (`paul`, `peter`, `james`, `john`, `jude`). Co-senders named in the greeting (Sóstenes, Timóteo) don't get their own segments.
 - **"O anjo do SENHOR"** is `angel`, following each lead-in literally, even when the passage later calls him the LORD (Gn 16:13).
+- **Groups of heavenly visitors** (the three men of Gn 18:9, the two angels of Gn 19, as a pair or one alone) are `angels`, separate from `angel`.
+- **Several people speaking together** ("Labão e Betuel responderam", "Abimeleque e Ficol... dizendo") get a group id (`rebekah_family`, `abimelech_party`), even when one of them is named first. The leader's own id is only for words he says alone.
 - Inner speech ("disse em seu coração") is the speaker's segment, like spoken words.
 - **Prophetic oracles**: text introduced by "Assim diz o SENHOR" is `god`; the prophet's own words are the prophet.
 - **Allowed presentational edits** (with `"force": true`), per CLAUDE.md: remove quote marks that wrap a whole speech segment, and remove redundant attribution asides like `"(disse ela)"` when the speaker is already shown. Never change, add or remove words that carry meaning.
-- If an attribution is genuinely uncertain, keep it `narrator` and mention it in the summary instead of guessing.
+- If an attribution is genuinely uncertain, keep it `narrator` and add it to the review file instead of guessing. Other judgement calls the conventions don't settle (a group id used for one unnamed member, speech without a lead-in) go there too.
 
 ## Speaker ids
 

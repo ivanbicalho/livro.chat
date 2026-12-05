@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E passados os dias de seu luto, falou José aos da casa de Faraó, dizendo: Se achei agora favor em vossos olhos, vos rogo que faleis aos ouvidos de Faraó, dizendo:"
+                    "text": "E passados os dias de seu luto, falou José aos da casa de Faraó, dizendo:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Se achei agora favor em vossos olhos, vos rogo que faleis aos ouvidos de Faraó, dizendo:"
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Meu pai me fez jurar dizendo: Eis que eu morro; em meu sepulcro que eu cavei para mim na terra de Canaã, ali me sepultarás; rogo, pois, que vá eu agora, e sepultarei a meu pai, e voltarei."
                 }
             ]
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Faraó disse: Vai, e sepulta a teu pai, como ele te fez jurar."
+                    "text": "E Faraó disse:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Vai, e sepulta a teu pai, como ele te fez jurar."
                 }
             ]
         },
@@ -97,7 +105,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo os moradores da terra, os cananeus, o pranto na eira de Atade, disseram: Pranto grande é este dos egípcios: por isso foi chamado seu nome Abel-Mizraim, que está à outra parte do Jordão."
+                    "text": "E vendo os moradores da terra, os cananeus, o pranto na eira de Atade, disseram:"
+                },
+                {
+                    "speaker": "canaanites",
+                    "text": "Pranto grande é este dos egípcios:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "por isso foi chamado seu nome Abel-Mizraim, que está à outra parte do Jordão."
                 }
             ]
         },
@@ -133,7 +149,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo os irmãos de José que seu pai era morto, disseram: Talvez José nos odeie, e nos retribua de todo o mal que lhe fizemos."
+                    "text": "E vendo os irmãos de José que seu pai era morto, disseram:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Talvez José nos odeie, e nos retribua de todo o mal que lhe fizemos."
                 }
             ]
         },
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviaram a dizer a José: Teu pai mandou antes de sua morte, dizendo:"
+                    "text": "E enviaram a dizer a José:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Teu pai mandou antes de sua morte, dizendo:"
                 }
             ]
         },
@@ -150,8 +174,12 @@
             "verse": 17,
             "segments": [
                 {
+                    "speaker": "jacob_sons",
+                    "text": "Assim direis a José: Rogo-te que perdoes agora a maldade de teus irmãos e seu pecado, porque mal te trataram: portanto agora te rogamos que perdoes a maldade dos servos do Deus de teu pai."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Assim direis a José: Rogo-te que perdoes agora a maldade de teus irmãos e seu pecado, porque mal te trataram: portanto agora te rogamos que perdoes a maldade dos servos do Deus de teu pai. E José chorou enquanto falavam."
+                    "text": "E José chorou enquanto falavam."
                 }
             ]
         },
@@ -160,7 +188,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vieram também seus irmãos, e prostraram-se diante dele, e disseram: Eis-nos aqui por teus servos."
+                    "text": "E vieram também seus irmãos, e prostraram-se diante dele, e disseram:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Eis-nos aqui por teus servos."
                 }
             ]
         },
@@ -169,7 +201,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhes José: Não temais: estou eu em lugar de Deus?"
+                    "text": "E respondeu-lhes José:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Não temais: estou eu em lugar de Deus?"
                 }
             ]
         },
@@ -177,7 +213,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Vós pensastes mal sobre mim, mas Deus o encaminhou para o bem, para fazer o que vemos hoje, para manter em vida muito povo."
                 }
             ]
@@ -186,8 +222,12 @@
             "verse": 21,
             "segments": [
                 {
+                    "speaker": "joseph",
+                    "text": "Agora, pois, não tenhais medo; eu sustentarei a vós e a vossos filhos."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Agora, pois, não tenhais medo; eu sustentarei a vós e a vossos filhos. Assim os consolou, e lhes falou ao coração."
+                    "text": "Assim os consolou, e lhes falou ao coração."
                 }
             ]
         },
@@ -214,7 +254,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E José disse a seus irmãos: Eu me morro; mas Deus certamente vos visitará, e vos fará subir desta terra à terra que jurou a Abraão, a Isaque, e a Jacó."
+                    "text": "E José disse a seus irmãos:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eu me morro; mas Deus certamente vos visitará, e vos fará subir desta terra à terra que jurou a Abraão, a Isaque, e a Jacó."
                 }
             ]
         },
@@ -223,7 +267,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E fez jurar José aos filhos de Israel, dizendo: Deus certamente vos visitará, e fareis levar daqui meus ossos."
+                    "text": "E fez jurar José aos filhos de Israel, dizendo:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Deus certamente vos visitará, e fareis levar daqui meus ossos."
                 }
             ]
         },

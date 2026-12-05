@@ -7,7 +7,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu, depois dessas coisas, que Deus provou Abraão, e disse-lhe: Abraão. E ele respondeu: Eis-me aqui."
+                    "text": "E aconteceu, depois dessas coisas, que Deus provou Abraão, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Abraão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Eis-me aqui."
                 }
             ]
         },
@@ -16,7 +28,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Toma agora teu filho, teu único, Isaque, a quem amas, e vai à terra de Moriá, e oferece-o ali em holocausto sobre um dos montes que eu te direi."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Toma agora teu filho, teu único, Isaque, a quem amas, e vai à terra de Moriá, e oferece-o ali em holocausto sobre um dos montes que eu te direi."
                 }
             ]
         },
@@ -43,7 +59,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Abraão a seus servos: Esperai aqui com o asno, e eu e o jovem iremos até ali, e adoraremos, e voltaremos a vós."
+                    "text": "Então disse Abraão a seus servos:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Esperai aqui com o asno, e eu e o jovem iremos até ali, e adoraremos, e voltaremos a vós."
                 }
             ]
         },
@@ -61,7 +81,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então falou Isaque a Abraão seu pai, e disse: Meu pai. e ele respondeu: Eis-me aqui, meu filho. E ele disse: Eis aqui o fogo e a lenha; mas onde está o cordeiro para o holocausto?"
+                    "text": "Então falou Isaque a Abraão seu pai, e disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Meu pai."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e ele respondeu:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Eis-me aqui, meu filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Eis aqui o fogo e a lenha; mas onde está o cordeiro para o holocausto?"
                 }
             ]
         },
@@ -70,7 +110,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Abraão: Deus se proverá de cordeiro para o holocausto, filho meu. E iam juntos."
+                    "text": "E respondeu Abraão:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Deus se proverá de cordeiro para o holocausto, filho meu."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E iam juntos."
                 }
             ]
         },
@@ -97,7 +145,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o anjo do SENHOR lhe gritou do céu, e disse: Abraão, Abraão. E ele respondeu: Eis-me aqui."
+                    "text": "Então o anjo do SENHOR lhe gritou do céu, e disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Abraão, Abraão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Eis-me aqui."
                 }
             ]
         },
@@ -106,7 +166,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Não estendas tua mão sobre o jovem, nem lhe faças nada; que já conheço que temes a Deus, pois que não me recusaste o teu filho, o teu único;"
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Não estendas tua mão sobre o jovem, nem lhe faças nada; que já conheço que temes a Deus, pois que não me recusaste o teu filho, o teu único;"
                 }
             ]
         },
@@ -142,7 +206,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Por mim mesmo jurei, diz o SENHOR, que porquanto fizeste isto, e não me recusaste teu filho, teu único;"
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Por mim mesmo jurei, diz o SENHOR, que porquanto fizeste isto, e não me recusaste teu filho, teu único;"
                 }
             ]
         },
@@ -150,7 +218,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "certamente te abençoarei, e multiplicarei tua descendência como as estrelas do céu, e como a areia que está na beira do mar; e tua descendência possuirá as portas de seus inimigos:"
                 }
             ]
@@ -159,7 +227,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "Em tua descendência serão abençoadas todas as nações da terra, porquanto obedeceste à minha voz."
                 }
             ]

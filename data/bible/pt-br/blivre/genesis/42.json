@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo Jacó que no Egito havia alimentos, disse a seus filhos: Por que estais olhando uns para os outros?"
+                    "text": "E vendo Jacó que no Egito havia alimentos, disse a seus filhos:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Por que estais olhando uns para os outros?"
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Eis que, eu ouvi que há alimentos no Egito; descei ali, e comprai dali para nós, para que possamos viver, e não nos morramos."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Eis que, eu ouvi que há alimentos no Egito; descei ali, e comprai dali para nós, para que possamos viver, e não nos morramos."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jacó não enviou a Benjamim irmão de José com seus irmãos; porque disse: Não seja acaso que lhe aconteça algum desastre."
+                    "text": "Mas Jacó não enviou a Benjamim irmão de José com seus irmãos; porque disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Não seja acaso que lhe aconteça algum desastre."
                 }
             ]
         },
@@ -61,7 +73,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E José quando viu seus irmãos, reconheceu-os; mas fez que não os conhecesse, e falou-lhes asperamente, e lhes disse: De onde viestes? Eles responderam: Da terra de Canaã, para comprar alimentos."
+                    "text": "E José quando viu seus irmãos, reconheceu-os; mas fez que não os conhecesse, e falou-lhes asperamente, e lhes disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "De onde viestes?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Eles responderam:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Da terra de Canaã, para comprar alimentos."
                 }
             ]
         },
@@ -79,7 +103,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então se lembrou José dos sonhos que havia tido deles, e disse-lhes: Sois espias; viestes ver a fraqueza desta terra."
+                    "text": "Então se lembrou José dos sonhos que havia tido deles, e disse-lhes:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Sois espias; viestes ver a fraqueza desta terra."
                 }
             ]
         },
@@ -88,7 +116,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe responderam: Não, meu senhor; teus servos vieram comprar alimentos."
+                    "text": "E eles lhe responderam:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Não, meu senhor; teus servos vieram comprar alimentos."
                 }
             ]
         },
@@ -96,7 +128,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Todos nós somos filhos de um homem; somos homens honestos; teus servos nunca foram espias."
                 }
             ]
@@ -106,7 +138,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Não; viestes ver a fraqueza desta terra."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Não; viestes ver a fraqueza desta terra."
                 }
             ]
         },
@@ -115,7 +151,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Teus servos somos doze irmãos, filhos de um homem na terra de Canaã; e eis que o menor está hoje com nosso pai, e outro desapareceu."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Teus servos somos doze irmãos, filhos de um homem na terra de Canaã; e eis que o menor está hoje com nosso pai, e outro desapareceu."
                 }
             ]
         },
@@ -124,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E José lhes disse: Isso é o que vos disse, afirmando que sois espias;"
+                    "text": "E José lhes disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Isso é o que vos disse, afirmando que sois espias;"
                 }
             ]
         },
@@ -132,7 +176,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Nisto sereis provados: Vive Faraó que não saireis daqui, a não ser quando vosso irmão menor vier aqui."
                 }
             ]
@@ -141,7 +185,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Enviai um de vós, e traga a vosso irmão; e vós ficai presos, e vossas palavras serão provadas, se há verdade convosco: e se não, vive Faraó, que sois espias."
                 }
             ]
@@ -160,7 +204,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao terceiro dia disse-lhes José: Fazei isto, e vivei; eu temo a Deus;"
+                    "text": "E ao terceiro dia disse-lhes José:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Fazei isto, e vivei; eu temo a Deus;"
                 }
             ]
         },
@@ -168,7 +216,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Se sois homens honestos, fique preso na casa de vosso cárcere um de vossos irmãos; e vós ide, levai o alimento para a fome de vossa casa;"
                 }
             ]
@@ -177,8 +225,12 @@
             "verse": 20,
             "segments": [
                 {
+                    "speaker": "joseph",
+                    "text": "Porém haveis de trazer-me a vosso irmão mais novo, e serão comprovadas vossas palavras, e não morrereis."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Porém haveis de trazer-me a vosso irmão mais novo, e serão comprovadas vossas palavras, e não morrereis. E eles o fizeram assim."
+                    "text": "E eles o fizeram assim."
                 }
             ]
         },
@@ -187,7 +239,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E diziam um ao outro: Verdadeiramente pecamos contra nosso irmão, que vimos a angústia de sua alma quando nos rogava, e não o ouvimos; por isso veio sobre nós esta angústia."
+                    "text": "E diziam um ao outro:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Verdadeiramente pecamos contra nosso irmão, que vimos a angústia de sua alma quando nos rogava, e não o ouvimos; por isso veio sobre nós esta angústia."
                 }
             ]
         },
@@ -196,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Rúben lhes respondeu, dizendo: Não vos falei eu e disse: Não pequeis contra o jovem; e não escutastes? Eis que também o sangue dele é requerido."
+                    "text": "Então Rúben lhes respondeu, dizendo:"
+                },
+                {
+                    "speaker": "reuben",
+                    "text": "Não vos falei eu e disse: Não pequeis contra o jovem; e não escutastes? Eis que também o sangue dele é requerido."
                 }
             ]
         },
@@ -250,7 +310,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a seus irmãos: Meu dinheiro se me foi devolvido, e ainda ei-lo aqui em meu saco. Alarmou-se, então, o coração deles e, espantados, disseram um ao outro: Que é isto que Deus nos fez?"
+                    "text": "E disse a seus irmãos:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Meu dinheiro se me foi devolvido, e ainda ei-lo aqui em meu saco."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Alarmou-se, então, o coração deles e, espantados, disseram um ao outro:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Que é isto que Deus nos fez?"
                 }
             ]
         },
@@ -267,7 +339,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Aquele homem, senhor da terra, nos falou asperamente, e nos tratou como espias da terra:"
                 }
             ]
@@ -276,7 +348,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "E nós lhe dissemos: Somos homens honestos, nunca fomos espias:"
                 }
             ]
@@ -285,7 +357,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Somos doze irmãos, filhos de nosso pai; um desapareceu, e o menor está hoje com nosso pai na terra de Canaã."
                 }
             ]
@@ -294,7 +366,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "E aquele homem, senhor da terra, nos disse: Nisto conhecerei que sois homens honestos; deixai comigo um de vossos irmãos, e tomai para a fome de vossas casas, e ide,"
                 }
             ]
@@ -303,7 +375,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "E trazei-me a vosso irmão o mais novo, para que eu saiba que não sois espias, mas sim homens honestos: assim vos darei a vosso irmão, e negociareis na terra."
                 }
             ]
@@ -322,7 +394,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então seu pai Jacó lhes disse: Vós me privastes de meus filhos; José desapareceu, nem Simeão tampouco, e a Benjamim o levareis; contra mim são todas estas coisas."
+                    "text": "Então seu pai Jacó lhes disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Vós me privastes de meus filhos; José desapareceu, nem Simeão tampouco, e a Benjamim o levareis; contra mim são todas estas coisas."
                 }
             ]
         },
@@ -331,7 +407,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Rúben falou a seu pai, dizendo: Podes matar meus dois filhos, se eu não o devolver a ti; entrega-o em minha mão, que eu o devolverei a ti."
+                    "text": "E Rúben falou a seu pai, dizendo:"
+                },
+                {
+                    "speaker": "reuben",
+                    "text": "Podes matar meus dois filhos, se eu não o devolver a ti; entrega-o em minha mão, que eu o devolverei a ti."
                 }
             ]
         },
@@ -340,7 +420,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Não descerá meu filho convosco; que seu irmão é morto, e ele somente restou; e se lhe acontecer algum desastre no caminho por onde vades, fareis descer meus cabelos brancos com tristeza ao Xeol."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Não descerá meu filho convosco; que seu irmão é morto, e ele somente restou; e se lhe acontecer algum desastre no caminho por onde vades, fareis descer meus cabelos brancos com tristeza ao Xeol."
                 }
             ]
         }

@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Não podia já José se conter diante de todos os que estavam ao seu lado, e clamou: Fazei sair de minha presença a todos. E não ficou ninguém com ele, ao dar-se a conhecer José a seus irmãos."
+                    "text": "Não podia já José se conter diante de todos os que estavam ao seu lado, e clamou:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Fazei sair de minha presença a todos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E não ficou ninguém com ele, ao dar-se a conhecer José a seus irmãos."
                 }
             ]
         },
@@ -25,7 +33,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse José a seus irmãos: Eu sou José: vive ainda meu pai? E seus irmãos não puderam lhe responder, porque estavam perturbados diante dele."
+                    "text": "E disse José a seus irmãos:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eu sou José: vive ainda meu pai?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E seus irmãos não puderam lhe responder, porque estavam perturbados diante dele."
                 }
             ]
         },
@@ -34,7 +50,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse José a seus irmãos: Achegai-vos agora a mim. E eles se achegaram. E ele disse: Eu sou José vosso irmão o que vendestes para o Egito."
+                    "text": "Então disse José a seus irmãos:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Achegai-vos agora a mim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles se achegaram. E ele disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eu sou José vosso irmão o que vendestes para o Egito."
                 }
             ]
         },
@@ -42,7 +70,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Agora, pois, não vos entristeçais, nem vos pese de haver me vendido aqui; que para preservação de vida me enviou Deus diante de vós:"
                 }
             ]
@@ -51,7 +79,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Que já houve dois anos de fome em meio da terra, e ainda restam cinco anos em que nem haverá arada nem colheita."
                 }
             ]
@@ -60,7 +88,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E Deus me enviou adiante de vós, para que vós restásseis na terra, e para vos dar vida por meio de grande salvamento."
                 }
             ]
@@ -69,7 +97,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Assim, pois, não me enviastes vós aqui, mas sim Deus, que me pôs por pai de Faraó, e por senhor de toda sua casa, e por governador de toda a terra do Egito."
                 }
             ]
@@ -78,7 +106,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Apressai-vos, ide a meu pai e dizei-lhe: Assim diz teu filho José: Deus me pôs por senhor de todo Egito; vem a mim, não te detenhas:"
                 }
             ]
@@ -87,7 +115,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E habitarás na terra de Gósen, e estarás perto de mim, tu e teus filhos, e os filhos de teus filhos, teus gados e tuas vacas, e tudo o que tens."
                 }
             ]
@@ -96,7 +124,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E ali te alimentarei, pois ainda restam cinco anos de fome, para que não pereças de pobreza tu e tua casa, e tudo o que tens:"
                 }
             ]
@@ -105,7 +133,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "E eis que, vossos olhos veem, e os olhos de meu irmão Benjamim, que meu boca vos fala."
                 }
             ]
@@ -114,7 +142,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Fareis pois saber a meu pai toda minha glória no Egito, e tudo o que vistes: e apressai-vos, e trazei a meu pai aqui."
                 }
             ]
@@ -151,7 +179,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Faraó a José: Dize a teus irmãos: Fazei isto: carregai vossos animais, e ide, voltai à terra de Canaã;"
+                    "text": "E disse Faraó a José:"
+                },
+                {
+                    "speaker": "pharaoh",
+                    "text": "Dize a teus irmãos: Fazei isto: carregai vossos animais, e ide, voltai à terra de Canaã;"
                 }
             ]
         },
@@ -159,7 +191,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E tomai a vosso pai e vossas famílias, e vinde a mim, que eu vos darei o bom da terra do Egito e comereis a gordura da terra."
                 }
             ]
@@ -168,7 +200,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E tu manda: Fazei isto: tomai para vós da terra do Egito carros para vossos filhos e vossas mulheres; e tomai a vosso pai, e vinde."
                 }
             ]
@@ -177,7 +209,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh",
                     "text": "E não se vos dê nada de vossos pertences, porque o bem da terra do Egito será vosso."
                 }
             ]
@@ -214,7 +246,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E despediu a seus irmãos, e foram-se. E ele lhes disse: Não brigais pelo caminho."
+                    "text": "E despediu a seus irmãos, e foram-se. E ele lhes disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Não brigais pelo caminho."
                 }
             ]
         },
@@ -232,7 +268,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E deram-lhe as novas, dizendo: José vive ainda; e ele é senhor toda a terra do Egito. E seu coração se desmaiou; pois não cria neles."
+                    "text": "E deram-lhe as novas, dizendo:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "José vive ainda; e ele é senhor toda a terra do Egito."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E seu coração se desmaiou; pois não cria neles."
                 }
             ]
         },
@@ -250,7 +294,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Israel: Basta; José meu filho vive ainda: irei, e lhe verei antes que eu morra."
+                    "text": "Então disse Israel:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Basta; José meu filho vive ainda: irei, e lhe verei antes que eu morra."
                 }
             ]
         }

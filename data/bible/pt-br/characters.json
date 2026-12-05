@@ -1,5 +1,13 @@
 [
     {
+        "id": "abimelech",
+        "name": "Abimeleque"
+    },
+    {
+        "id": "abimelech_party",
+        "name": "Abimeleque e seus homens"
+    },
+    {
         "id": "abraham",
         "name": "Abraão"
     },
@@ -12,12 +20,52 @@
         "name": "Anjo do SENHOR"
     },
     {
+        "id": "angels",
+        "name": "Anjos"
+    },
+    {
+        "id": "baker",
+        "name": "Chefe dos padeiros"
+    },
+    {
         "id": "cain",
         "name": "Caim"
     },
     {
+        "id": "canaanites",
+        "name": "Cananeus"
+    },
+    {
+        "id": "cupbearer",
+        "name": "Chefe dos copeiros"
+    },
+    {
+        "id": "cupbearer_baker",
+        "name": "Copeiro e padeiro"
+    },
+    {
+        "id": "egyptians",
+        "name": "Egípcios"
+    },
+    {
+        "id": "ephron",
+        "name": "Efrom"
+    },
+    {
+        "id": "esau",
+        "name": "Esaú"
+    },
+    {
         "id": "eve",
         "name": "Eva"
+    },
+    {
+        "id": "field_man",
+        "name": "Homem no campo"
+    },
+    {
+        "id": "gerar_herdsmen",
+        "name": "Pastores de Gerar"
     },
     {
         "id": "god",
@@ -28,8 +76,64 @@
         "name": "Agar"
     },
     {
+        "id": "hamor",
+        "name": "Hamor"
+    },
+    {
+        "id": "hamor_shechem",
+        "name": "Hamor e Siquém"
+    },
+    {
+        "id": "haran_shepherds",
+        "name": "Pastores de Harã"
+    },
+    {
+        "id": "hirah",
+        "name": "Hira"
+    },
+    {
+        "id": "hittites",
+        "name": "Filhos de Hete"
+    },
+    {
+        "id": "isaac",
+        "name": "Isaque"
+    },
+    {
+        "id": "isaac_servants",
+        "name": "Servos de Isaque"
+    },
+    {
+        "id": "jacob",
+        "name": "Jacó"
+    },
+    {
+        "id": "jacob_messengers",
+        "name": "Mensageiros de Jacó"
+    },
+    {
+        "id": "jacob_sons",
+        "name": "Filhos de Jacó"
+    },
+    {
+        "id": "joseph",
+        "name": "José"
+    },
+    {
+        "id": "judah",
+        "name": "Judá"
+    },
+    {
         "id": "king_sodom",
         "name": "Rei de Sodoma"
+    },
+    {
+        "id": "laban",
+        "name": "Labão"
+    },
+    {
+        "id": "laban_sons",
+        "name": "Filhos de Labão"
     },
     {
         "id": "lamech",
@@ -40,8 +144,24 @@
         "name": "Lameque (descendente de Caim)"
     },
     {
+        "id": "leah",
+        "name": "Lia"
+    },
+    {
+        "id": "lot",
+        "name": "Ló"
+    },
+    {
+        "id": "lot_daughter",
+        "name": "Filha mais velha de Ló"
+    },
+    {
         "id": "melchizedek",
         "name": "Melquisedeque"
+    },
+    {
+        "id": "midwife",
+        "name": "Parteira"
     },
     {
         "id": "noah",
@@ -60,11 +180,67 @@
         "name": "Faraó"
     },
     {
+        "id": "potiphar_wife",
+        "name": "Mulher de Potifar"
+    },
+    {
+        "id": "rachel",
+        "name": "Raquel"
+    },
+    {
+        "id": "rachel_leah",
+        "name": "Raquel e Lia"
+    },
+    {
+        "id": "rebekah",
+        "name": "Rebeca"
+    },
+    {
+        "id": "rebekah_family",
+        "name": "Família de Rebeca"
+    },
+    {
+        "id": "reuben",
+        "name": "Rúben"
+    },
+    {
         "id": "sarah",
         "name": "Sara"
     },
     {
         "id": "serpent",
         "name": "Serpente"
+    },
+    {
+        "id": "servant",
+        "name": "Servo de Abraão"
+    },
+    {
+        "id": "shechem",
+        "name": "Siquém"
+    },
+    {
+        "id": "simeon_levi",
+        "name": "Simeão e Levi"
+    },
+    {
+        "id": "sodomites",
+        "name": "Homens de Sodoma"
+    },
+    {
+        "id": "steward",
+        "name": "Mordomo de José"
+    },
+    {
+        "id": "tamar",
+        "name": "Tamar"
+    },
+    {
+        "id": "timnah_men",
+        "name": "Homens do lugar"
+    },
+    {
+        "id": "wrestler",
+        "name": "O homem que lutou com Jacó"
     }
 ]

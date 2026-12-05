@@ -16,7 +16,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jacó quando os viu: Este é o acampamento de Deus; e chamou o nome daquele lugar Maanaim."
+                    "text": "E disse Jacó quando os viu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Este é o acampamento de Deus;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e chamou o nome daquele lugar Maanaim."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandou-lhes dizendo: Assim direis a mim senhor Esaú: Assim diz teu servo Jacó: Com Labão morei, e detive-me até agora;"
+                    "text": "E mandou-lhes dizendo:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Assim direis a mim senhor Esaú: Assim diz teu servo Jacó: Com Labão morei, e detive-me até agora;"
                 }
             ]
         },
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E tenho vacas, e asnos, e ovelhas, e servos, e servas; e envio a dizê-lo a meu senhor, para achar favor em teus olhos."
                 }
             ]
@@ -52,7 +64,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os mensageiros voltaram a Jacó, dizendo: Viemos a teu irmão Esaú, e ele também veio a receber-te, e quatrocentos homens com ele."
+                    "text": "E os mensageiros voltaram a Jacó, dizendo:"
+                },
+                {
+                    "speaker": "jacob_messengers",
+                    "text": "Viemos a teu irmão Esaú, e ele também veio a receber-te, e quatrocentos homens com ele."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Se vier Esaú a um grupo e o ferir, o outro grupo escapará."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Se vier Esaú a um grupo e o ferir, o outro grupo escapará."
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jacó: Deus de meu pai Abraão, e Deus de meu pai Isaque, o SENHOR, que me disseste: Volta-te à tua terra e à tua parentela, e eu te farei bem."
+                    "text": "E disse Jacó:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Deus de meu pai Abraão, e Deus de meu pai Isaque, o SENHOR, que me disseste: Volta-te à tua terra e à tua parentela, e eu te farei bem."
                 }
             ]
         },
@@ -87,7 +111,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Menor sou que todas as misericórdias, e que toda a verdade que usaste para com teu servo; que com meu bordão passei este Jordão, e agora estou sobre dois grupos."
                 }
             ]
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Livra-me agora da mão de meu irmão, da mão de Esaú, porque o temo; não venha talvez, e me fira a mãe com os filhos."
                 }
             ]
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "E tu disseste: Eu te farei bem, e tornarei tua descendência como a areia do mar, que não se pode contar de tão numerosa."
                 }
             ]
@@ -142,7 +166,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E entregou-o em mão de seus servos, cada manada à parte; e disse a seus servos: Passai diante de mim, e ponde espaço entre manada e manada."
+                    "text": "E entregou-o em mão de seus servos, cada manada à parte; e disse a seus servos:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Passai diante de mim, e ponde espaço entre manada e manada."
                 }
             ]
         },
@@ -151,7 +179,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandou ao primeiro, dizendo: Se meu irmão Esaú te encontrar, e te perguntar, dizendo De quem és? E: Para onde vais? E: para quem é isto que levas diante de ti?"
+                    "text": "E mandou ao primeiro, dizendo:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Se meu irmão Esaú te encontrar, e te perguntar, dizendo De quem és? E: Para onde vais? E: para quem é isto que levas diante de ti?"
                 }
             ]
         },
@@ -159,7 +191,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Então dirás: Presente é de teu servo Jacó, que envia a meu senhor Esaú; e eis que também ele vem atrás de nós."
                 }
             ]
@@ -169,7 +201,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandou também ao segundo, e ao terceiro, e a todos os que iam atrás aquelas manadas, dizendo: Conforme isto falareis a Esaú, quando o achardes."
+                    "text": "E mandou também ao segundo, e ao terceiro, e a todos os que iam atrás aquelas manadas, dizendo:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Conforme isto falareis a Esaú, quando o achardes."
                 }
             ]
         },
@@ -177,8 +213,16 @@
             "verse": 20,
             "segments": [
                 {
+                    "speaker": "jacob",
+                    "text": "E direis também: Eis que teu servo Jacó vem atrás de nós."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E direis também: Eis que teu servo Jacó vem atrás de nós. Porque disse: Apaziguarei sua ira com o presente que vai adiante de mim, e depois verei seu rosto; talvez lhe serei aceito."
+                    "text": "Porque disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Apaziguarei sua ira com o presente que vai adiante de mim, e depois verei seu rosto; talvez lhe serei aceito."
                 }
             ]
         },
@@ -232,7 +276,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Deixa-me, que raia a alva. E ele disse: Não te deixarei, se não me abençoares."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "wrestler",
+                    "text": "Deixa-me, que raia a alva."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Não te deixarei, se não me abençoares."
                 }
             ]
         },
@@ -241,7 +297,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Qual é teu nome? E ele respondeu: Jacó."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "wrestler",
+                    "text": "Qual é teu nome?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Jacó."
                 }
             ]
         },
@@ -250,7 +318,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Não se dirá mais teu nome Jacó, mas sim Israel: porque lutaste com Deus e com os homens, e venceste."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "wrestler",
+                    "text": "Não se dirá mais teu nome Jacó, mas sim Israel: porque lutaste com Deus e com os homens, e venceste."
                 }
             ]
         },
@@ -259,7 +331,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jacó lhe perguntou, e disse: Declara-me agora teu nome. E ele respondeu: Por que perguntas por meu nome? E abençoou-o ali."
+                    "text": "Então Jacó lhe perguntou, e disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Declara-me agora teu nome."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "wrestler",
+                    "text": "Por que perguntas por meu nome?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E abençoou-o ali."
                 }
             ]
         },
@@ -268,7 +356,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamou Jacó o nome daquele lugar Peniel: porque vi a Deus face a face, e foi livrada minha alma."
+                    "text": "E chamou Jacó o nome daquele lugar Peniel:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "porque vi a Deus face a face, e foi livrada minha alma."
                 }
             ]
         },

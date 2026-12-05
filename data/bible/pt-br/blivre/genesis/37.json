@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Ouvi agora este sonho que sonhei:"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Ouvi agora este sonho que sonhei:"
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Eis que atávamos feixes no meio do campo, e eis que meu feixe se levantava, e estava em pé, e que vossos feixes estavam ao redor, e se inclinavam ao meu."
                 }
             ]
@@ -70,7 +74,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E responderam-lhe seus irmãos: Reinarás tu sobre nós, ou serás tu senhor sobre nós? E o odiaram ainda mais por causa de seus sonhos e de suas palavras."
+                    "text": "E responderam-lhe seus irmãos:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Reinarás tu sobre nós, ou serás tu senhor sobre nós?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o odiaram ainda mais por causa de seus sonhos e de suas palavras."
                 }
             ]
         },
@@ -79,7 +91,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sonhou ainda outro sonho, e contou-o a seus irmãos, dizendo: Eis que sonhei outro sonho, e eis que o sol e a lua e onze estrelas se inclinavam a mim."
+                    "text": "E sonhou ainda outro sonho, e contou-o a seus irmãos, dizendo:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eis que sonhei outro sonho, e eis que o sol e a lua e onze estrelas se inclinavam a mim."
                 }
             ]
         },
@@ -88,7 +104,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E contou-o a seu pai e a seus irmãos: e seu pai lhe repreendeu, e disse-lhe: Que sonho é este que sonhaste? Viremos eu e tua mãe, e teus irmãos, a nos inclinarmos a ti em terra?"
+                    "text": "E contou-o a seu pai e a seus irmãos: e seu pai lhe repreendeu, e disse-lhe:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Que sonho é este que sonhaste? Viremos eu e tua mãe, e teus irmãos, a nos inclinarmos a ti em terra?"
                 }
             ]
         },
@@ -115,7 +135,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Israel a José: Teus irmãos apascentam as ovelhas em Siquém: vem, e te enviarei a eles. E ele respondeu: Eis-me aqui."
+                    "text": "E disse Israel a José:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Teus irmãos apascentam as ovelhas em Siquém: vem, e te enviarei a eles."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Eis-me aqui."
                 }
             ]
         },
@@ -124,7 +156,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Vai agora, olha como estão teus irmãos e como estão as ovelhas, e traze-me a resposta. E enviou-o do vale de Hebrom, e chegou a Siquém."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Vai agora, olha como estão teus irmãos e como estão as ovelhas, e traze-me a resposta."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E enviou-o do vale de Hebrom, e chegou a Siquém."
                 }
             ]
         },
@@ -133,7 +173,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E achou-o um homem, andando ele perdido pelo campo, e perguntou-lhe aquele homem, dizendo: Que buscas?"
+                    "text": "E achou-o um homem, andando ele perdido pelo campo, e perguntou-lhe aquele homem, dizendo:"
+                },
+                {
+                    "speaker": "field_man",
+                    "text": "Que buscas?"
                 }
             ]
         },
@@ -142,7 +186,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Busco a meus irmãos: rogo-te que me mostres onde apascentam."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Busco a meus irmãos: rogo-te que me mostres onde apascentam."
                 }
             ]
         },
@@ -151,7 +199,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aquele homem respondeu: Já se foram daqui; eu lhes ouvi dizer: Vamos a Dotã. Então José foi atrás de seus irmãos, e achou-os em Dotã."
+                    "text": "E aquele homem respondeu:"
+                },
+                {
+                    "speaker": "field_man",
+                    "text": "Já se foram daqui; eu lhes ouvi dizer: Vamos a Dotã."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então José foi atrás de seus irmãos, e achou-os em Dotã."
                 }
             ]
         },
@@ -169,7 +225,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram um ao outro: Eis que vem o sonhador;"
+                    "text": "E disseram um ao outro:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Eis que vem o sonhador;"
                 }
             ]
         },
@@ -177,7 +237,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob_sons",
                     "text": "Agora, pois, vinde, e o matemos e o lancemos em uma cisterna, e diremos: Alguma fera selvagem o devorou: e veremos que serão seus sonhos."
                 }
             ]
@@ -187,7 +247,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Rúben ouviu isto, livrou-o de suas mãos e disse: Não o matemos."
+                    "text": "E quando Rúben ouviu isto, livrou-o de suas mãos e disse:"
+                },
+                {
+                    "speaker": "reuben",
+                    "text": "Não o matemos."
                 }
             ]
         },
@@ -196,7 +260,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Rúben: Não derrameis sangue; lançai-o nesta cisterna que está no deserto, e não ponhais mão nele; para livrá-lo assim de suas mãos, para fazê-lo virar a seu pai."
+                    "text": "E disse-lhes Rúben:"
+                },
+                {
+                    "speaker": "reuben",
+                    "text": "Não derrameis sangue; lançai-o nesta cisterna que está no deserto, e não ponhais mão nele;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "para livrá-lo assim de suas mãos, para fazê-lo virar a seu pai."
                 }
             ]
         },
@@ -232,7 +304,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Judá disse a seus irmãos: Que proveito há em que matemos a nosso irmão e encubramos sua morte?"
+                    "text": "Então Judá disse a seus irmãos:"
+                },
+                {
+                    "speaker": "judah",
+                    "text": "Que proveito há em que matemos a nosso irmão e encubramos sua morte?"
                 }
             ]
         },
@@ -240,8 +316,12 @@
             "verse": 27,
             "segments": [
                 {
+                    "speaker": "judah",
+                    "text": "Vinde, e o vendamos aos ismaelitas, e não seja nossa mão sobre ele; que nosso irmão é nossa carne."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Vinde, e o vendamos aos ismaelitas, e não seja nossa mão sobre ele; que nosso irmão é nossa carne. E seus irmãos concordaram com ele."
+                    "text": "E seus irmãos concordaram com ele."
                 }
             ]
         },
@@ -268,7 +348,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltou a seus irmãos e disse: O jovem não aparece; e eu, aonde irei eu?"
+                    "text": "E voltou a seus irmãos e disse:"
+                },
+                {
+                    "speaker": "reuben",
+                    "text": "O jovem não aparece; e eu, aonde irei eu?"
                 }
             ]
         },
@@ -286,7 +370,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviaram a roupa de cores e trouxeram-na a seu pai, e disseram: Achamos isto, reconhece agora se é ou não a roupa de teu filho."
+                    "text": "E enviaram a roupa de cores e trouxeram-na a seu pai, e disseram:"
+                },
+                {
+                    "speaker": "jacob_sons",
+                    "text": "Achamos isto, reconhece agora se é ou não a roupa de teu filho."
                 }
             ]
         },
@@ -295,7 +383,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele a reconheceu, e disse: A roupa de meu filho é; alguma fera selvagem o devorou; José foi despedaçado."
+                    "text": "E ele a reconheceu, e disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "A roupa de meu filho é; alguma fera selvagem o devorou; José foi despedaçado."
                 }
             ]
         },
@@ -313,7 +405,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantaram-se todos os seus filhos e todas as suas filhas para consolá-lo; mas ele não quis receber consolação, e disse: Porque eu tenho de descer ao meu filho com luto ao Xeol. E seu pai chorou por ele."
+                    "text": "E levantaram-se todos os seus filhos e todas as suas filhas para consolá-lo; mas ele não quis receber consolação, e disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Porque eu tenho de descer ao meu filho com luto ao Xeol."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E seu pai chorou por ele."
                 }
             ]
         },

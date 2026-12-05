@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele perguntou àqueles oficiais de Faraó, que estavam com ele na prisão da casa de seu senhor, dizendo: Por que parecem hoje mal vossos semblantes?"
+                    "text": "E ele perguntou àqueles oficiais de Faraó, que estavam com ele na prisão da casa de seu senhor, dizendo:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Por que parecem hoje mal vossos semblantes?"
                 }
             ]
         },
@@ -70,7 +74,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Tivemos um sonho, e não há quem o declare. Então lhes disse José: Não são de Deus as interpretações? Contai-o a mim agora."
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "cupbearer_baker",
+                    "text": "Tivemos um sonho, e não há quem o declare."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então lhes disse José:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Não são de Deus as interpretações? Contai-o a mim agora."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o chefe dos copeiros contou seu sonho a José, e disse-lhe: Eu sonhava que via uma vide diante de mim,"
+                    "text": "Então o chefe dos copeiros contou seu sonho a José, e disse-lhe:"
+                },
+                {
+                    "speaker": "cupbearer",
+                    "text": "Eu sonhava que via uma vide diante de mim,"
                 }
             ]
         },
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cupbearer",
                     "text": "E na vide três sarmentos; e ela como que brotava, e surgia sua flor, vindo a amadurecer seus cachos de uvas:"
                 }
             ]
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cupbearer",
                     "text": "E que o copo de Faraó estava em minha mão, e tomava eu as uvas, e as espremia no copo de Faraó, e dava eu o copo em mão de Faraó."
                 }
             ]
@@ -106,7 +126,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe José: Esta é sua declaração: Os três sarmentos são três dias:"
+                    "text": "E disse-lhe José:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Esta é sua declaração: Os três sarmentos são três dias:"
                 }
             ]
         },
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Ao fim de três dias Faraó te fará levantar a cabeça, e te restituirá a teu posto: e darás o copo a Faraó em sua mão, como costumavas quando eras seu copeiro."
                 }
             ]
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Lembra-te, pois, de mim para contigo quando tiveres esse bem, e rogo-te que uses comigo de misericórdia, e faças menção de mim a Faraó, e me tires desta prisão:"
                 }
             ]
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Porque furtado fui da terra dos hebreus; e tampouco fiz aqui para que me houvessem de pôr no cárcere."
                 }
             ]
@@ -142,7 +166,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo o chefe dos padeiros que havia interpretado para o bem, disse a José: Também eu sonhava que via três cestos brancos sobre minha cabeça;"
+                    "text": "E vendo o chefe dos padeiros que havia interpretado para o bem, disse a José:"
+                },
+                {
+                    "speaker": "baker",
+                    "text": "Também eu sonhava que via três cestos brancos sobre minha cabeça;"
                 }
             ]
         },
@@ -150,7 +178,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "baker",
                     "text": "E no cesto mais alto havia de todos os alimentos de Faraó, obra de padeiro; e que as aves as comiam do cesto de sobre minha cabeça."
                 }
             ]
@@ -160,7 +188,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então respondeu José, e disse: Esta é sua declaração: Os três cestos três dias são;"
+                    "text": "Então respondeu José, e disse:"
+                },
+                {
+                    "speaker": "joseph",
+                    "text": "Esta é sua declaração: Os três cestos três dias são;"
                 }
             ]
         },
@@ -168,7 +200,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joseph",
                     "text": "Ao fim de três dias tirará Faraó tua cabeça de sobre ti, e te fará enforcar na forca, e as aves comerão tua carne de sobre ti."
                 }
             ]

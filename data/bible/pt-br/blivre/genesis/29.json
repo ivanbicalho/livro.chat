@@ -34,7 +34,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Jacó: Irmãos meus, de onde sois? E eles responderam: De Harã somos."
+                    "text": "E disse-lhes Jacó:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Irmãos meus, de onde sois?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "haran_shepherds",
+                    "text": "De Harã somos."
                 }
             ]
         },
@@ -43,7 +55,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Conheceis a Labão, filho de Naor? E eles disseram: Sim, nós o conhecemos."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Conheceis a Labão, filho de Naor?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "haran_shepherds",
+                    "text": "Sim, nós o conhecemos."
                 }
             ]
         },
@@ -52,7 +76,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Ele está bem? E eles disseram: Está bem; e eis que Raquel sua filha vem com o gado."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Ele está bem?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "haran_shepherds",
+                    "text": "Está bem; e eis que Raquel sua filha vem com o gado."
                 }
             ]
         },
@@ -61,7 +97,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Eis que ainda é cedo do dia; não é hora de recolher o gado; dai de beber às ovelhas, e ide apascentá-las."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Eis que ainda é cedo do dia; não é hora de recolher o gado; dai de beber às ovelhas, e ide apascentá-las."
                 }
             ]
         },
@@ -70,7 +110,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Não podemos, até que se juntem todos os gados, e removam a pedra de sobre a boca do poço, para que demos de beber às ovelhas."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "haran_shepherds",
+                    "text": "Não podemos, até que se juntem todos os gados, e removam a pedra de sobre a boca do poço, para que demos de beber às ovelhas."
                 }
             ]
         },
@@ -124,7 +168,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Labão lhe disse: Certamente és osso meu e carne minha. E esteve com ele durante um mês."
+                    "text": "E Labão lhe disse:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Certamente és osso meu e carne minha."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E esteve com ele durante um mês."
                 }
             ]
         },
@@ -133,7 +185,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Labão a Jacó: Por ser tu meu irmão, me hás de servir de graça? Declara-me o que será teu salário."
+                    "text": "Então disse Labão a Jacó:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Por ser tu meu irmão, me hás de servir de graça? Declara-me o que será teu salário."
                 }
             ]
         },
@@ -160,7 +216,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó amou a Raquel, e disse: Eu te servirei sete anos por Raquel tua filha mais nova."
+                    "text": "E Jacó amou a Raquel, e disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Eu te servirei sete anos por Raquel tua filha mais nova."
                 }
             ]
         },
@@ -169,7 +229,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Labão respondeu: Melhor é que a dê a ti, que não que a dê a outro homem: fica-te comigo."
+                    "text": "E Labão respondeu:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Melhor é que a dê a ti, que não que a dê a outro homem: fica-te comigo."
                 }
             ]
         },
@@ -187,7 +251,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jacó a Labão: Dá-me minha mulher, porque meu tempo é cumprido para que me deite com ela."
+                    "text": "E disse Jacó a Labão:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Dá-me minha mulher, porque meu tempo é cumprido para que me deite com ela."
                 }
             ]
         },
@@ -223,7 +291,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vinda a manhã, eis que era Lia: e ele disse a Labão: Que é isto que me fizeste? Não te servi por Raquel? Por que, pois, me enganaste?"
+                    "text": "E vinda a manhã, eis que era Lia: e ele disse a Labão:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Que é isto que me fizeste? Não te servi por Raquel? Por que, pois, me enganaste?"
                 }
             ]
         },
@@ -232,7 +304,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Labão respondeu: Não se faz assim em nosso lugar, que se dê a mais nova antes da mais velha."
+                    "text": "E Labão respondeu:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Não se faz assim em nosso lugar, que se dê a mais nova antes da mais velha."
                 }
             ]
         },
@@ -240,7 +316,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "laban",
                     "text": "Cumpre a semana desta, e se te dará também a outra, pelo serviço que fizeres comigo por outros sete anos."
                 }
             ]
@@ -286,7 +362,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E concebeu Lia, e deu à luz um filho, e chamou seu nome Rúben, porque disse: Já que olhou o SENHOR minha aflição; agora, portanto, meu marido me amará."
+                    "text": "E concebeu Lia, e deu à luz um filho, e chamou seu nome Rúben, porque disse:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Já que olhou o SENHOR minha aflição; agora, portanto, meu marido me amará."
                 }
             ]
         },
@@ -295,7 +375,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E concebeu outra vez, e deu à luz um filho, e disse: Porquanto ouviu o SENHOR que eu era mal-amada, me deu também este. E chamou seu nome Simeão."
+                    "text": "E concebeu outra vez, e deu à luz um filho, e disse:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Porquanto ouviu o SENHOR que eu era mal-amada, me deu também este."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E chamou seu nome Simeão."
                 }
             ]
         },
@@ -304,7 +392,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E concebeu outra vez, e deu à luz um filho, e disse: Agora esta vez meu marido se apegará a mim, porque lhe dei três filhos; portanto, chamou seu nome Levi."
+                    "text": "E concebeu outra vez, e deu à luz um filho, e disse:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Agora esta vez meu marido se apegará a mim, porque lhe dei três filhos;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "portanto, chamou seu nome Levi."
                 }
             ]
         },
@@ -313,7 +409,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E concebeu outra vez, e deu à luz um filho, e disse: Esta vez louvarei ao SENHOR; por isto chamou seu nome Judá; e deixou de dar à luz."
+                    "text": "E concebeu outra vez, e deu à luz um filho, e disse:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Esta vez louvarei ao SENHOR;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "por isto chamou seu nome Judá; e deixou de dar à luz."
                 }
             ]
         }

@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo Raquel que não dava filhos a Jacó, teve inveja de sua irmã, e dizia a Jacó: Dá-me filhos, ou senão, morro."
+                    "text": "E vendo Raquel que não dava filhos a Jacó, teve inveja de sua irmã, e dizia a Jacó:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Dá-me filhos, ou senão, morro."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó se irritava contra Raquel, e dizia: Estou eu em lugar de Deus, que te impediu o fruto de teu ventre?"
+                    "text": "E Jacó se irritava contra Raquel, e dizia:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Estou eu em lugar de Deus, que te impediu o fruto de teu ventre?"
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse: Eis aqui minha serva Bila; deita-te com ela, e dará à luz sobre meus joelhos, e eu também terei filhos por meio dela."
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Eis aqui minha serva Bila; deita-te com ela, e dará à luz sobre meus joelhos, e eu também terei filhos por meio dela."
                 }
             ]
         },
@@ -52,7 +64,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Raquel: Julgou-me Deus, e também ouviu minha voz, e deu-me um filho. Portanto chamou seu nome Dã."
+                    "text": "E disse Raquel:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Julgou-me Deus, e também ouviu minha voz, e deu-me um filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Portanto chamou seu nome Dã."
                 }
             ]
         },
@@ -70,7 +90,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Raquel: Com lutas de Deus disputei com minha irmã, e venci. E chamou seu nome Naftali."
+                    "text": "E disse Raquel:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Com lutas de Deus disputei com minha irmã, e venci."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E chamou seu nome Naftali."
                 }
             ]
         },
@@ -97,7 +125,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Lia: Veio a boa sorte. E chamou seu nome Gade."
+                    "text": "E disse Lia:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Veio a boa sorte."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E chamou seu nome Gade."
                 }
             ]
         },
@@ -115,7 +151,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Lia: Para alegria minha; porque as mulheres me chamarão de feliz; e chamou seu nome Aser."
+                    "text": "E disse Lia:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Para alegria minha; porque as mulheres me chamarão de feliz;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e chamou seu nome Aser."
                 }
             ]
         },
@@ -124,7 +168,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi Rúben em tempo da colheita dos trigos, e achou mandrágoras no campo, e trouxe-as a sua mãe Lia; e disse Raquel a Lia: Rogo-te que me dês das mandrágoras de teu filho."
+                    "text": "E foi Rúben em tempo da colheita dos trigos, e achou mandrágoras no campo, e trouxe-as a sua mãe Lia; e disse Raquel a Lia:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Rogo-te que me dês das mandrágoras de teu filho."
                 }
             ]
         },
@@ -133,7 +181,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela respondeu: É pouco que tenhas tomado meu marido, mas também levarás as mandrágoras de meu filho? E disse Raquel: Ele, pois, dormirá contigo esta noite pelas mandrágoras de teu filho."
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "É pouco que tenhas tomado meu marido, mas também levarás as mandrágoras de meu filho?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse Raquel:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Ele, pois, dormirá contigo esta noite pelas mandrágoras de teu filho."
                 }
             ]
         },
@@ -142,7 +202,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Jacó voltava do campo à tarde, Lia saiu ao encontro dele, e lhe disse: Deitarás comigo, porque em verdade te aluguei em troca das mandrágoras de meu filho. E dormiu com ela naquela noite."
+                    "text": "E quando Jacó voltava do campo à tarde, Lia saiu ao encontro dele, e lhe disse:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Deitarás comigo, porque em verdade te aluguei em troca das mandrágoras de meu filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E dormiu com ela naquela noite."
                 }
             ]
         },
@@ -160,7 +228,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Lia: Deus me deu minha recompensa, porque dei minha serva a meu marido; por isso chamou seu nome Issacar."
+                    "text": "E disse Lia:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Deus me deu minha recompensa, porque dei minha serva a meu marido;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "por isso chamou seu nome Issacar."
                 }
             ]
         },
@@ -178,7 +254,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Lia: Deus me deu uma boa dádiva: agora meu marido morará comigo, porque lhe dei seis filhos; e chamou seu nome Zebulom."
+                    "text": "E disse Lia:"
+                },
+                {
+                    "speaker": "leah",
+                    "text": "Deus me deu uma boa dádiva: agora meu marido morará comigo, porque lhe dei seis filhos;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e chamou seu nome Zebulom."
                 }
             ]
         },
@@ -205,7 +289,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E concebeu, e deu à luz um filho: e disse: Deus tirou minha humilhação;"
+                    "text": "E concebeu, e deu à luz um filho: e disse:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Deus tirou minha humilhação;"
                 }
             ]
         },
@@ -214,7 +302,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamou seu nome José, dizendo: Acrescente-me o SENHOR outro filho."
+                    "text": "E chamou seu nome José, dizendo:"
+                },
+                {
+                    "speaker": "rachel",
+                    "text": "Acrescente-me o SENHOR outro filho."
                 }
             ]
         },
@@ -223,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu, quando Raquel havia dado à luz a José, que Jacó disse a Labão: Permite-me ir embora, e irei a meu lugar, e à minha terra."
+                    "text": "E aconteceu, quando Raquel havia dado à luz a José, que Jacó disse a Labão:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Permite-me ir embora, e irei a meu lugar, e à minha terra."
                 }
             ]
         },
@@ -231,7 +327,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Dá-me minhas mulheres e meus filhos, pelas quais servi contigo, e deixa-me ir; pois tu sabes os serviços que te fiz."
                 }
             ]
@@ -241,7 +337,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Labão lhe respondeu: Ache eu agora favor em teus olhos, e fica-te; experimentei que o SENHOR me abençoou por tua causa."
+                    "text": "E Labão lhe respondeu:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Ache eu agora favor em teus olhos, e fica-te; experimentei que o SENHOR me abençoou por tua causa."
                 }
             ]
         },
@@ -250,7 +350,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Define-me teu salário, que eu o darei."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Define-me teu salário, que eu o darei."
                 }
             ]
         },
@@ -259,7 +363,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Tu sabes como te servi, e como esteve teu gado comigo;"
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Tu sabes como te servi, e como esteve teu gado comigo;"
                 }
             ]
         },
@@ -267,7 +375,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Porque pouco tinhas antes de minha vinda, e cresceu em grande número; e o SENHOR te abençoou com minha chegada: e agora quando tenho de fazer eu também por minha própria casa?"
                 }
             ]
@@ -277,7 +385,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Que te darei? E respondeu Jacó: Não me dês nada; se fizeres por mim isto, voltarei a apascentar tuas ovelhas."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Que te darei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondeu Jacó:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Não me dês nada; se fizeres por mim isto, voltarei a apascentar tuas ovelhas."
                 }
             ]
         },
@@ -285,7 +405,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Eu passarei hoje por todas tuas ovelhas, pondo à parte todas as reses manchadas e de cor variada, e todas as reses de cor escura entre as ovelhas, e as manchadas e de cor variada entre as cabras; e isto será meu salário."
                 }
             ]
@@ -294,7 +414,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Assim responderá por mim minha justiça amanhã quando me vier meu salário diante de ti: toda a que não for pintada nem manchada nas cabras e de cor escura nas ovelhas minhas, se me há de ter para furto."
                 }
             ]
@@ -304,7 +424,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Labão: Eis que seja como tu dizes."
+                    "text": "E disse Labão:"
+                },
+                {
+                    "speaker": "laban",
+                    "text": "Eis que seja como tu dizes."
                 }
             ]
         },

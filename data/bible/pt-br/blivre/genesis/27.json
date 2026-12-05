@@ -7,7 +7,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que quando havia Isaque envelhecido, e seus olhos se ofuscaram ficando sem vista, chamou a Esaú, seu filho o maior, e disse-lhe: Meu filho. E ele respondeu: Eis-me aqui."
+                    "text": "E aconteceu que quando havia Isaque envelhecido, e seus olhos se ofuscaram ficando sem vista, chamou a Esaú, seu filho o maior, e disse-lhe:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Meu filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Eis-me aqui."
                 }
             ]
         },
@@ -16,7 +28,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Eis que já sou velho, não sei o dia de minha morte:"
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Eis que já sou velho, não sei o dia de minha morte:"
                 }
             ]
         },
@@ -24,7 +40,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "Toma, pois, agora tuas armas, tua aljava e teu arco, e sai ao campo, e pega-me caça;"
                 }
             ]
@@ -33,7 +49,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "E faze-me um guisado, como eu gosto, e traze-o a mim, e comerei: para que te abençoe minha alma antes que morra."
                 }
             ]
@@ -52,7 +68,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Rebeca falou a Jacó seu filho, dizendo: Eis que eu ouvi a teu pai que falava com Esaú teu irmão, dizendo:"
+                    "text": "Então Rebeca falou a Jacó seu filho, dizendo:"
+                },
+                {
+                    "speaker": "rebekah",
+                    "text": "Eis que eu ouvi a teu pai que falava com Esaú teu irmão, dizendo:"
                 }
             ]
         },
@@ -60,7 +80,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rebekah",
                     "text": "Traze-me caça, e faze-me um guisado, para que coma, e te abençoe diante do SENHOR antes que eu morra."
                 }
             ]
@@ -69,7 +89,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rebekah",
                     "text": "Agora, pois, filho meu, obedece à minha voz no que te mando;"
                 }
             ]
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rebekah",
                     "text": "Vai agora ao gado, e traze-me dali dois bons cabritos das cabras, e farei deles iguarias para teu pai, como ele gosta;"
                 }
             ]
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rebekah",
                     "text": "E tu as levarás a teu pai, e comerá, para que te abençoe antes de sua morte."
                 }
             ]
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó disse a Rebeca sua mãe: Eis que Esaú meu irmão é homem peludo, e eu liso:"
+                    "text": "E Jacó disse a Rebeca sua mãe:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Eis que Esaú meu irmão é homem peludo, e eu liso:"
                 }
             ]
         },
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jacob",
                     "text": "Talvez meu pai me apalpe, e me terá por enganador, e trarei sobre mim maldição e não bênção."
                 }
             ]
@@ -115,7 +139,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sua mãe respondeu: Filho meu, sobre mim tua maldição: somente obedece à minha voz, e vai e traze-os a mim."
+                    "text": "E sua mãe respondeu:"
+                },
+                {
+                    "speaker": "rebekah",
+                    "text": "Filho meu, sobre mim tua maldição: somente obedece à minha voz, e vai e traze-os a mim."
                 }
             ]
         },
@@ -160,7 +188,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele foi a seu pai, e disse: Meu pai: e ele respondeu: Eis-me aqui, quem és, filho meu?"
+                    "text": "E ele foi a seu pai, e disse:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Meu pai:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e ele respondeu:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Eis-me aqui, quem és, filho meu?"
                 }
             ]
         },
@@ -169,7 +209,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jacó disse a seu pai: Eu sou Esaú teu primogênito; fiz como me disseste: levanta-te agora, e senta, e come de minha caça, para que me abençoe tua alma."
+                    "text": "E Jacó disse a seu pai:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Eu sou Esaú teu primogênito; fiz como me disseste: levanta-te agora, e senta, e come de minha caça, para que me abençoe tua alma."
                 }
             ]
         },
@@ -178,7 +222,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Isaque disse a seu filho: Como é que a achaste tão depressa, filho meu? E ele respondeu: Porque o SENHOR teu Deus fez que se encontrasse diante de mim."
+                    "text": "Então Isaque disse a seu filho:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Como é que a achaste tão depressa, filho meu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Porque o SENHOR teu Deus fez que se encontrasse diante de mim."
                 }
             ]
         },
@@ -187,7 +243,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Isaque disse a Jacó: Aproxima-te agora, e te apalparei, filho meu, para [que eu saiba] se és meu filho Esaú ou não."
+                    "text": "E Isaque disse a Jacó:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Aproxima-te agora, e te apalparei, filho meu, para [que eu saiba] se és meu filho Esaú ou não."
                 }
             ]
         },
@@ -196,7 +256,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chegou-se Jacó a seu pai Isaque; e ele lhe apalpou, e disse: A voz é a voz de Jacó, mas as mãos, as mãos de Esaú."
+                    "text": "E chegou-se Jacó a seu pai Isaque; e ele lhe apalpou, e disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "A voz é a voz de Jacó, mas as mãos, as mãos de Esaú."
                 }
             ]
         },
@@ -214,7 +278,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: És tu meu filho Esaú? E ele respondeu: Eu sou."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "És tu meu filho Esaú?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jacob",
+                    "text": "Eu sou."
                 }
             ]
         },
@@ -223,7 +299,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Aproxima-a a mim, e comerei da caça de meu filho, para que te abençoe minha alma; e ele a aproximou, e comeu: trouxe-lhe também vinho, e bebeu."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Aproxima-a a mim, e comerei da caça de meu filho, para que te abençoe minha alma;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e ele a aproximou, e comeu: trouxe-lhe também vinho, e bebeu."
                 }
             ]
         },
@@ -232,7 +316,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Isaque seu pai: Aproxima-te agora, e beija-me, filho meu."
+                    "text": "E disse-lhe Isaque seu pai:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Aproxima-te agora, e beija-me, filho meu."
                 }
             ]
         },
@@ -241,7 +329,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele se chegou, e lhe beijou; e cheirou Isaque o cheiro de suas roupas, e lhe abençoou, e disse: Eis que o cheiro de meu filho é como o cheiro do campo que o SENHOR abençoou;"
+                    "text": "E ele se chegou, e lhe beijou; e cheirou Isaque o cheiro de suas roupas, e lhe abençoou, e disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Eis que o cheiro de meu filho é como o cheiro do campo que o SENHOR abençoou;"
                 }
             ]
         },
@@ -249,7 +341,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "Deus, pois, te dê do orvalho do céu, e das gorduras da terra, e abundância de trigo e de mosto."
                 }
             ]
@@ -258,7 +350,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "Sirvam-te povos, E nações se inclinem a ti: Sê senhor de teus irmãos, e inclinem-se a ti os filhos de tua mãe; malditos os que te amaldiçoarem, e benditos os que te abençoarem."
                 }
             ]
@@ -277,7 +369,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E também ele fez guisado, e trouxe a seu pai, e disse-lhe: Levante-se meu pai, e coma da caça de seu filho, para que me abençoe tua alma."
+                    "text": "E também ele fez guisado, e trouxe a seu pai, e disse-lhe:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Levante-se meu pai, e coma da caça de seu filho, para que me abençoe tua alma."
                 }
             ]
         },
@@ -286,7 +382,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Isaque seu pai lhe disse: Quem és tu? E ele disse: Eu sou teu filho, teu primogênito, Esaú."
+                    "text": "Então Isaque seu pai lhe disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Quem és tu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Eu sou teu filho, teu primogênito, Esaú."
                 }
             ]
         },
@@ -295,7 +403,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Estremeceu-se Isaque com grande estremecimento, e disse: Quem é o que veio aqui, que agarrou caça, e me trouxe, e comi de tudo antes que viesses? Eu o abençoei, e será bendito."
+                    "text": "E Estremeceu-se Isaque com grande estremecimento, e disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Quem é o que veio aqui, que agarrou caça, e me trouxe, e comi de tudo antes que viesses? Eu o abençoei, e será bendito."
                 }
             ]
         },
@@ -304,7 +416,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Esaú ouviu as palavras de seu pai clamou com uma muito grande e muito amarga exclamação, e lhe disse: Abençoa também a mim, meu pai."
+                    "text": "Quando Esaú ouviu as palavras de seu pai clamou com uma muito grande e muito amarga exclamação, e lhe disse:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Abençoa também a mim, meu pai."
                 }
             ]
         },
@@ -313,7 +429,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Veio teu irmão com engano, e tomou tua bênção."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Veio teu irmão com engano, e tomou tua bênção."
                 }
             ]
         },
@@ -322,7 +442,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Bem chamaram seu nome Jacó, que já me enganou duas vezes; tirou minha primogenitura, e eis que agora tomou minha bênção. E disse: Não guardaste bênção para mim?"
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Bem chamaram seu nome Jacó, que já me enganou duas vezes; tirou minha primogenitura, e eis que agora tomou minha bênção."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Não guardaste bênção para mim?"
                 }
             ]
         },
@@ -331,7 +463,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Isaque respondeu e disse a Esaú: Eis que eu o pus por senhor teu, e lhe dei por servos a todos os seus irmãos: de trigo e de vinho lhe provi: que, pois, farei a ti agora, filho meu?"
+                    "text": "Isaque respondeu e disse a Esaú:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Eis que eu o pus por senhor teu, e lhe dei por servos a todos os seus irmãos: de trigo e de vinho lhe provi: que, pois, farei a ti agora, filho meu?"
                 }
             ]
         },
@@ -340,7 +476,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Esaú respondeu a seu pai: Não tens mais que uma só bênção, meu pai? Abençoa também a mim, meu pai. E levantou Esaú sua voz, e chorou."
+                    "text": "E Esaú respondeu a seu pai:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Não tens mais que uma só bênção, meu pai? Abençoa também a mim, meu pai."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E levantou Esaú sua voz, e chorou."
                 }
             ]
         },
@@ -349,7 +493,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Isaque seu pai falou e disse-lhe: Eis que será tua habitação sem gorduras da terra, E sem orvalho dos céus de acima;"
+                    "text": "Então Isaque seu pai falou e disse-lhe:"
+                },
+                {
+                    "speaker": "isaac",
+                    "text": "Eis que será tua habitação sem gorduras da terra, E sem orvalho dos céus de acima;"
                 }
             ]
         },
@@ -357,7 +505,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaac",
                     "text": "E por tua espada viverás, e a teu irmão servirás: E sucederá quando te dominares, Que descarregarás seu jugo de teu pescoço."
                 }
             ]
@@ -367,7 +515,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E odiou Esaú a Jacó pela bênção com que lhe havia abençoado, e disse em seu coração: Chegarão os dias do luto de meu pai, e eu matarei a Jacó meu irmão."
+                    "text": "E odiou Esaú a Jacó pela bênção com que lhe havia abençoado, e disse em seu coração:"
+                },
+                {
+                    "speaker": "esau",
+                    "text": "Chegarão os dias do luto de meu pai, e eu matarei a Jacó meu irmão."
                 }
             ]
         },
@@ -376,7 +528,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foram ditas a Rebeca as palavras de Esaú seu filho mais velho: e ela enviou e chamou a Jacó seu filho mais novo, e disse-lhe: Eis que, Esaú teu irmão se consola acerca de ti com a ideia de matar-te."
+                    "text": "E foram ditas a Rebeca as palavras de Esaú seu filho mais velho: e ela enviou e chamou a Jacó seu filho mais novo, e disse-lhe:"
+                },
+                {
+                    "speaker": "rebekah",
+                    "text": "Eis que, Esaú teu irmão se consola acerca de ti com a ideia de matar-te."
                 }
             ]
         },
@@ -384,7 +540,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rebekah",
                     "text": "Agora, pois, filho meu, obedece à minha voz; levanta-te, e foge-te a Labão meu irmão, a Harã."
                 }
             ]
@@ -393,7 +549,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rebekah",
                     "text": "E mora com ele alguns dias, até que a ira de teu irmão se diminua;"
                 }
             ]
@@ -402,7 +558,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rebekah",
                     "text": "Até que se aplaque a ira de teu irmão contra ti, e se esqueça do que lhe fizeste: eu enviarei então, e te trarei dali: por que serei privada de vós ambos em um dia?"
                 }
             ]
@@ -412,7 +568,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Rebeca a Isaque: Desgosto tenho de minha vida, por causa das filhas de Hete. Se Jacó toma mulher das filhas de Hete, como estas, das filhas desta terra, para que quero a vida?"
+                    "text": "E disse Rebeca a Isaque:"
+                },
+                {
+                    "speaker": "rebekah",
+                    "text": "Desgosto tenho de minha vida, por causa das filhas de Hete. Se Jacó toma mulher das filhas de Hete, como estas, das filhas desta terra, para que quero a vida?"
                 }
             ]
         }
