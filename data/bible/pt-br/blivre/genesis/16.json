@@ -16,7 +16,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois, Sarai a Abrão: Já vês que o SENHOR me fez estéril: rogo-te que entres a minha serva; talvez terei filhos dela. E atendeu Abrão ao dito de Sarai."
+                    "text": "Disse, pois, Sarai a Abrão:"
+                },
+                {
+                    "speaker": "sarah",
+                    "text": "Já vês que o SENHOR me fez estéril: rogo-te que entres a minha serva; talvez terei filhos dela."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E atendeu Abrão ao dito de Sarai."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Sarai disse a Abrão: Minha afronta seja sobre ti; eu pus minha serva em teus braços, e vendo-se grávida, me olha com desprezo; julgue o SENHOR entre mim e ti."
+                    "text": "Então Sarai disse a Abrão:"
+                },
+                {
+                    "speaker": "sarah",
+                    "text": "Minha afronta seja sobre ti; eu pus minha serva em teus braços, e vendo-se grávida, me olha com desprezo; julgue o SENHOR entre mim e ti."
                 }
             ]
         },
@@ -52,7 +64,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Abrão a Sarai: Eis aí tua serva em tua mão, faze com ela o que bem te parecer. E quando Sarai a afligiu, fugiu de sua presença."
+                    "text": "E respondeu Abrão a Sarai:"
+                },
+                {
+                    "speaker": "abraham",
+                    "text": "Eis aí tua serva em tua mão, faze com ela o que bem te parecer."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E quando Sarai a afligiu, fugiu de sua presença."
                 }
             ]
         },
@@ -70,7 +90,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe disse: Agar, serva de Sarai, de onde vens tu, e para onde vais? E ela respondeu: Fujo de diante de Sarai, minha senhora."
+                    "text": "E lhe disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Agar, serva de Sarai, de onde vens tu, e para onde vais?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "hagar",
+                    "text": "Fujo de diante de Sarai, minha senhora."
                 }
             ]
         },
@@ -79,7 +111,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe o anjo do SENHOR: Volta à tua senhora, e põe-te submissa sob a mão dela."
+                    "text": "E disse-lhe o anjo do SENHOR:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Volta à tua senhora, e põe-te submissa sob a mão dela."
                 }
             ]
         },
@@ -88,7 +124,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe também o anjo do SENHOR: Multiplicarei tanto tua linhagem, que não será contada por causa da multidão."
+                    "text": "Disse-lhe também o anjo do SENHOR:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Multiplicarei tanto tua linhagem, que não será contada por causa da multidão."
                 }
             ]
         },
@@ -97,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe ainda o anjo do SENHOR: Eis que concebeste, e darás à luz um filho, e chamarás seu nome Ismael, porque o SENHOR ouviu a tua aflição."
+                    "text": "Disse-lhe ainda o anjo do SENHOR:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Eis que concebeste, e darás à luz um filho, e chamarás seu nome Ismael, porque o SENHOR ouviu a tua aflição."
                 }
             ]
         },
@@ -105,7 +149,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "E ele será homem como um jumento selvagem; sua mão será contra todos, as mãos de todos serão contra ele, e habitará à margem de todos os seus irmãos."
                 }
             ]
@@ -115,7 +159,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então chamou o nome do SENHOR que com ela falava: Tu és o Deus da vista; porque disse: Não vi também aqui ao que me vê?"
+                    "text": "Então chamou o nome do SENHOR que com ela falava:"
+                },
+                {
+                    "speaker": "hagar",
+                    "text": "Tu és o Deus da vista;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque disse:"
+                },
+                {
+                    "speaker": "hagar",
+                    "text": "Não vi também aqui ao que me vê?"
                 }
             ]
         },

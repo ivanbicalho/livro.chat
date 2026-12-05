@@ -25,7 +25,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram uns aos outros: Vinde, façamos tijolos e o cozamos com fogo. E foi-lhes os tijolos em lugar de pedra, e o betume em lugar de argamassa."
+                    "text": "E disseram uns aos outros:"
+                },
+                {
+                    "speaker": "people",
+                    "text": "Vinde, façamos tijolos e o cozamos com fogo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foi-lhes os tijolos em lugar de pedra, e o betume em lugar de argamassa."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram: Vamos, edifiquemo-nos uma cidade e uma torre, cuja ponta chegue ao céu; e façamo-nos um nome, para que não sejamos espalhados sobre a face de toda a terra."
+                    "text": "E disseram:"
+                },
+                {
+                    "speaker": "people",
+                    "text": "Vamos, edifiquemo-nos uma cidade e uma torre, cuja ponta chegue ao céu; e façamo-nos um nome, para que não sejamos espalhados sobre a face de toda a terra."
                 }
             ]
         },
@@ -52,7 +64,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o SENHOR: Eis que o povo é um, e todos estes têm uma língua; e começaram a agir, e nada lhes restringirá agora do que pensaram fazer."
+                    "text": "E disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que o povo é um, e todos estes têm uma língua; e começaram a agir, e nada lhes restringirá agora do que pensaram fazer."
                 }
             ]
         },
@@ -60,7 +76,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora, pois, desçamos, e confundamos ali suas línguas, para que ninguém entenda a fala de seu companheiro."
                 }
             ]
