@@ -24,12 +24,19 @@ export const LANGUAGES = {
   },
 };
 
+// Each file is read once per build. The dev server skips the cache, so edits to data/bible
+// (which it doesn't watch) show on the next page load without a restart.
 const cache = new Map();
+
+function cached(key, load) {
+  if (import.meta.env.DEV) return load();
+  if (!cache.has(key)) cache.set(key, load());
+  return cache.get(key);
+}
 
 function readJson(...parts) {
   const path = join(DATA_ROOT, ...parts);
-  if (!cache.has(path)) cache.set(path, JSON.parse(readFileSync(path, "utf8")));
-  return cache.get(path);
+  return cached(path, () => JSON.parse(readFileSync(path, "utf8")));
 }
 
 // Number of chapters, counted from the chapter files. Fails the build on gaps.
@@ -48,15 +55,12 @@ function countChapters(lang, version, book) {
 
 // Books in canonical order: { book, name, testament, chapters }.
 export function getBooks(lang, version) {
-  const key = `books:${lang}/${version}`;
-  if (!cache.has(key)) {
-    const books = readJson(lang, "books.json").map((book) => ({
+  return cached(`books:${lang}/${version}`, () =>
+    readJson(lang, "books.json").map((book) => ({
       ...book,
       chapters: countChapters(lang, version, book.book),
-    }));
-    cache.set(key, books);
-  }
-  return cache.get(key);
+    })),
+  );
 }
 
 export function getTestaments(lang, version) {
