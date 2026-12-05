@@ -956,7 +956,7 @@ html:not(.js) .js-only {
   box-shadow: var(--shadow-sm);
 }
 
-/* A speaker's first message in the chapter: large avatar and name above it, on the speaker's side. */
+/* A run of messages from a speaker with a portrait: large avatar and name above it, on the speaker's side. */
 .entrance {
   display: flex;
   flex-direction: row-reverse;
@@ -978,10 +978,6 @@ html:not(.js) .js-only {
   box-shadow:
     0 0 0 3px light-dark(hsl(var(--hue) 70% 93%), hsl(var(--hue) 32% 22%)),
     var(--shadow-lg);
-}
-
-.entrance-avatar.avatar-initial {
-  font-size: 2.2rem;
 }
 
 .entrance-name {

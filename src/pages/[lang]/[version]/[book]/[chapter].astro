@@ -47,16 +47,16 @@ const messages = data.verses.flatMap((v) =>
     return { verse: v.verse, firstOfVerse: i === 0, text: segment.text, speaker: character };
   }),
 );
-// The first time each speaker talks in the chapter, they "enter" with a large avatar and their name,
-// so a detailed portrait can be seen; after that a small avatar marks each run.
-const entered = new Set();
+// Each run of a speaker with a portrait opens with a large avatar and their name above it ("entrance"),
+// so the portrait can be seen; a speaker without one gets a small coloured initial beside the bubble.
 messages.forEach((msg, i) => {
   msg.firstOfRun = i === 0 || messages[i - 1].speaker.id !== msg.speaker.id;
   msg.lastOfRun = i === messages.length - 1 || messages[i + 1].speaker.id !== msg.speaker.id;
   msg.isNarrator = msg.speaker.id === "narrator";
-  msg.entrance = !msg.isNarrator && !entered.has(msg.speaker.id);
-  entered.add(msg.speaker.id);
+  msg.entrance = !msg.isNarrator && msg.firstOfRun && Boolean(msg.speaker.icon);
 });
+// Only the first entrance image loads eagerly; later ones reuse it or load as they scroll in.
+const firstEntrance = messages.find((msg) => msg.entrance);
 
 const title = `${book.name} ${chapter}`;
 const fullText = data.verses.flatMap((v) => v.segments.map((seg) => seg.text)).join(" ");
@@ -121,11 +121,7 @@ const initial = (name) => name.charAt(0).toUpperCase();
       <Fragment>
       {msg.entrance && (
         <div class="entrance" style={`--hue: ${msg.speaker.hue}`}>
-          {msg.speaker.icon ? (
-            <img class="entrance-avatar" src={msg.speaker.icon.src} srcset={msg.speaker.icon.srcset} sizes="88px" alt="" width="88" height="88" />
-          ) : (
-            <span class="entrance-avatar avatar-initial" aria-hidden="true">{initial(msg.speaker.name)}</span>
-          )}
+          <img class="entrance-avatar" src={msg.speaker.icon.src} srcset={msg.speaker.icon.srcset} sizes="88px" alt="" width="88" height="88" loading={msg === firstEntrance ? undefined : "lazy"} />
           <span class="entrance-name">{msg.speaker.name}</span>
         </div>
       )}
@@ -141,11 +137,7 @@ const initial = (name) => name.charAt(0).toUpperCase();
       >
         {!msg.isNarrator && (
           msg.firstOfRun && !msg.entrance ? (
-            msg.speaker.icon ? (
-              <img class="avatar" src={msg.speaker.icon.src} srcset={msg.speaker.icon.srcset} sizes="40px" alt="" width="40" height="40" loading="lazy" />
-            ) : (
-              <span class="avatar avatar-initial" aria-hidden="true">{initial(msg.speaker.name)}</span>
-            )
+            <span class="avatar avatar-initial" aria-hidden="true">{initial(msg.speaker.name)}</span>
           ) : (
             <span class="avatar-spacer" aria-hidden="true" />
           )
