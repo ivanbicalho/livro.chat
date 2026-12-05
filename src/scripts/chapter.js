@@ -43,11 +43,14 @@ export function initChapter(chat) {
   const { lang, version, book, bookName, chapter, edition, url } = chat.dataset;
   const chapterNumber = Number(chapter);
   const verseAnchors = [...chat.querySelectorAll(".msg[id]")];
+  const root = document.documentElement;
+  // Opened at a verse with the intro playing: the inline script in Layout.astro keeps the "#12" here.
+  const introVerse = root.dataset.introVerse;
 
   // --- Reading progress: remember this chapter and the verse at the top of the screen.
   const remember = (verse) =>
     saveProgress(lang, version, { book, name: bookName, chapter: chapterNumber, verse, url });
-  remember(Number(location.hash.slice(1)) || 1);
+  remember(Number((introVerse || location.hash).slice(1)) || 1);
 
   let scrollTimer;
   window.addEventListener(
@@ -78,7 +81,6 @@ export function initChapter(chat) {
 
   // --- Background intro (classes "intro" and "intro-play", set by the inline script in Layout.astro):
   // any tap, scroll or key shows the conversation at once.
-  const root = document.documentElement;
   if (root.classList.contains("intro")) {
     const skip = () => {
       root.classList.remove("intro", "intro-play");
@@ -88,6 +90,33 @@ export function initChapter(chat) {
       addEventListener(type, skip, { passive: true }),
     );
     chat.lastElementChild?.addEventListener("animationend", skip, { once: true });
+  }
+
+  // Opened at a verse: the intro plays from the top, then the page goes to the verse as the messages
+  // come in (or at once, if the intro is skipped or gave up waiting for the picture).
+  if (introVerse) {
+    delete root.dataset.introVerse;
+    const target = document.getElementById(decodeURIComponent(introVerse.slice(1)));
+    if (target) {
+      // Messages arrive one after another from the verse (and its speaker's entrance) on.
+      const children = [...chat.children];
+      const first = children.indexOf(
+        target.previousElementSibling?.matches(".entrance") ? target.previousElementSibling : target,
+      );
+      children.forEach((el, i) => el.style.setProperty("--i", Math.min(Math.max(i - first, 0), 8)));
+    }
+    const arrive = () => {
+      observer.disconnect();
+      target?.removeEventListener("animationstart", arrive);
+      location.replace(introVerse);
+    };
+    const observer = new MutationObserver(() => {
+      if (!root.classList.contains("intro")) arrive();
+    });
+    if (root.classList.contains("intro")) {
+      observer.observe(root, { attributeFilter: ["class"] });
+      target?.addEventListener("animationstart", arrive);
+    } else arrive();
   }
 
   // --- Next chapter's wallpaper, fetched once this page has fully loaded.
