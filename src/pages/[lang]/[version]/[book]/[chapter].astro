@@ -65,6 +65,9 @@ const { prev, next } = neighbours(lang, version, book.book, chapter);
 const prevUrl = prev && chapterUrl(lang, version, prev.book.book, prev.chapter);
 const nextUrl = next && chapterUrl(lang, version, next.book.book, next.chapter);
 const background = chapterBackground(book.book, chapter);
+// The next chapter's wallpaper is fetched once this page has loaded (scripts/chapter.js),
+// so its intro can start at once without slowing down this one.
+const nextBackground = next && chapterBackground(next.book.book, next.chapter);
 const edition = versionName(lang, version);
 const initial = (name) => name.charAt(0).toUpperCase();
 ---
@@ -78,7 +81,7 @@ const initial = (name) => name.charAt(0).toUpperCase();
   page="chapter"
   currentBook={book.book}
   image={background?.og}
-  intro={Boolean(background)}
+  intro={background?.wallpaper}
   prefetch={nextUrl ? [nextUrl] : []}
 >
   <AppBar
@@ -109,6 +112,7 @@ const initial = (name) => name.charAt(0).toUpperCase();
     data-chapter={chapter}
     data-edition={edition}
     data-url={chapterUrl(lang, version, book.book, chapter)}
+    data-next-wallpaper={nextBackground?.wallpaper}
   >
     <div class="chip chip-title">{title}</div>
 

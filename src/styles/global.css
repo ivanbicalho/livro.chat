@@ -813,27 +813,55 @@ html:not(.js) .js-only {
   }
 }
 
-/* Intro (html.intro, each time a chapter opens): the scene shows clearly with the chapter title,
-   then the veil comes down and the conversation fades in over it, all within about a second. */
-.intro .wallpaper-image {
-  animation: wallpaper-settle 1s ease-out both;
+/* The picture fades in once it has loaded (html.wallpaper-wait until then, see Layout.astro),
+   instead of painting in pieces on a slow connection. */
+.wallpaper::before,
+.wallpaper-image {
+  transition: opacity 0.7s ease-out;
 }
 
-.intro .wallpaper::after {
-  animation: fade-in 0.4s ease-in-out 0.35s both;
+.wallpaper-wait .wallpaper::before,
+.wallpaper-wait .wallpaper-image {
+  opacity: 0;
 }
 
-.intro .chat > * {
-  animation: message-in 0.4s ease-out 0.6s both;
+/* Intro, each time a chapter opens. While the picture loads (html.intro), only the chapter title
+   shows. Once it is ready (html.intro-play), the scene fades in clearly and slowly settles, then the
+   veil comes down and the first messages arrive one after another. Any tap, scroll or key skips it. */
+.intro:not(.intro-play) .wallpaper::after,
+.intro:not(.intro-play) .chat > :not(.chip-title) {
+  opacity: 0;
 }
 
 .intro .chat > .chip-title {
-  animation-delay: 0.1s;
+  animation: fade-in 0.3s ease-out both;
 }
+
+.intro-scene .wallpaper-image {
+  animation: wallpaper-settle 2.6s ease-out both;
+}
+
+.intro-play .wallpaper::after {
+  animation: fade-in 0.6s ease-in-out 1.4s both;
+}
+
+.intro-play .chat > :not(.chip-title) {
+  --i: 8;
+  animation: message-in 0.45s ease-out calc(1.7s + var(--i) * 0.07s) both;
+}
+
+.intro-play .chat > :nth-child(2) { --i: 0; }
+.intro-play .chat > :nth-child(3) { --i: 1; }
+.intro-play .chat > :nth-child(4) { --i: 2; }
+.intro-play .chat > :nth-child(5) { --i: 3; }
+.intro-play .chat > :nth-child(6) { --i: 4; }
+.intro-play .chat > :nth-child(7) { --i: 5; }
+.intro-play .chat > :nth-child(8) { --i: 6; }
+.intro-play .chat > :nth-child(9) { --i: 7; }
 
 @keyframes wallpaper-settle {
   from {
-    transform: scale(1.06);
+    transform: scale(1.08);
   }
 }
 
