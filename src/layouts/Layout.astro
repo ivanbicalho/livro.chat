@@ -19,8 +19,8 @@ const {
   page,
   currentBook = null,
   image = null,
-  // Chapters with a background: play the background intro when the page opens.
-  intro = false,
+  // Chapters with a background: its wallpaper URL. The page loads it first and plays the intro.
+  intro = null,
   prefetch = [],
 } = Astro.props;
 
@@ -49,6 +49,7 @@ const ogImage = image ? new URL(image, Astro.site) : null;
     <meta property="og:description" content={pageDescription} />
     <meta property="og:url" content={canonical} />
     {ogImage && <meta property="og:image" content={ogImage} />}
+    {intro && <link rel="preload" as="image" href={intro} fetchpriority="high" />}
     {prefetch.map((href) => <link rel="prefetch" href={href} />)}
     <script is:inline>
       // Before first paint: mark JS as available and apply saved reading settings (see scripts/settings.js).
@@ -63,9 +64,36 @@ const ogImage = image ? new URL(image, Astro.site) : null;
           // Chapter tip, until dismissed once (decided here so it doesn't shift the page later).
           if (!localStorage.getItem("livro.chat:hint-seen")) root.classList.add("show-hint");
         } catch (e) {}
-        // Background intro: the scene first, then the conversation fades in over it.
-        if (root.hasAttribute("data-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-          root.classList.add("intro");
+        // Background intro: wait for the scene, show it clearly, then the conversation comes in over it.
+        // "wallpaper-wait" keeps the picture hidden until it has loaded, so it fades in instead of
+        // painting in pieces. "intro" holds back the messages (the title stays) until the picture is
+        // ready, then "intro-play" runs the animation ("intro-scene" for the picture, which a skip leaves running). On a slow connection the reader doesn't wait:
+        // after INTRO_WAIT ms the text shows at once and the picture fades in behind it when it arrives.
+        // No intro when opening at a verse (#12) or with reduced motion.
+        var wallpaper = root.getAttribute("data-intro");
+        if (wallpaper) {
+          var INTRO_WAIT = 1500;
+          var waiting = !matchMedia("(prefers-reduced-motion: reduce)").matches && location.hash.length < 2;
+          root.classList.add("wallpaper-wait");
+          if (waiting) root.classList.add("intro");
+          var ready = function (ok) {
+            root.classList.remove("wallpaper-wait");
+            if (waiting && ok && root.classList.contains("intro")) root.classList.add("intro-play", "intro-scene");
+            else root.classList.remove("intro");
+            waiting = false;
+          };
+          var picture = new Image();
+          picture.src = wallpaper;
+          (picture.decode ? picture.decode() : Promise.reject()).then(
+            function () { ready(true); },
+            function () { picture.complete && picture.naturalWidth ? ready(true) : (picture.onload = function () { ready(true); }); },
+          );
+          setTimeout(function () {
+            if (waiting) {
+              waiting = false;
+              root.classList.remove("intro");
+            }
+          }, INTRO_WAIT);
         }
       })();
     </script>

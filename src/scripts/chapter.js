@@ -76,18 +76,31 @@ export function initChapter(chat) {
     });
   }
 
-  // --- Background intro (class "intro", set by the inline script in Layout.astro):
+  // --- Background intro (classes "intro" and "intro-play", set by the inline script in Layout.astro):
   // any tap, scroll or key shows the conversation at once.
   const root = document.documentElement;
   if (root.classList.contains("intro")) {
     const skip = () => {
-      root.classList.remove("intro");
+      root.classList.remove("intro", "intro-play");
       ["pointerdown", "wheel", "touchmove", "keydown"].forEach((type) => removeEventListener(type, skip));
     };
     ["pointerdown", "wheel", "touchmove", "keydown"].forEach((type) =>
       addEventListener(type, skip, { passive: true }),
     );
     chat.lastElementChild?.addEventListener("animationend", skip, { once: true });
+  }
+
+  // --- Next chapter's wallpaper, fetched once this page has fully loaded.
+  const nextWallpaper = chat.dataset.nextWallpaper;
+  if (nextWallpaper) {
+    const prefetch = () => {
+      const link = document.createElement("link");
+      link.rel = "prefetch";
+      link.href = nextWallpaper;
+      document.head.append(link);
+    };
+    if (document.readyState === "complete") prefetch();
+    else addEventListener("load", prefetch, { once: true });
   }
 
   // --- One-time hint about tapping messages.
