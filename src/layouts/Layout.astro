@@ -69,13 +69,21 @@ const ogImage = image ? new URL(image, Astro.site) : null;
         // painting in pieces. "intro" holds back the messages (the title stays) until the picture is
         // ready, then "intro-play" runs the animation ("intro-scene" for the picture, which a skip leaves running). On a slow connection the reader doesn't wait:
         // after INTRO_WAIT ms the text shows at once and the picture fades in behind it when it arrives.
-        // No intro when opening at a verse (#12) or with reduced motion.
+        // No intro with reduced motion. Opening at a verse (#12), the intro plays from the top of the
+        // chapter: the verse leaves the address until then (so the browser doesn't jump there first),
+        // and scripts/chapter.js goes to it as the messages come in.
         var wallpaper = root.getAttribute("data-intro");
         if (wallpaper) {
           var INTRO_WAIT = 1500;
-          var waiting = !matchMedia("(prefers-reduced-motion: reduce)").matches && location.hash.length < 2;
+          var waiting = !matchMedia("(prefers-reduced-motion: reduce)").matches;
           root.classList.add("wallpaper-wait");
-          if (waiting) root.classList.add("intro");
+          if (waiting) {
+            root.classList.add("intro");
+            if (location.hash.length > 1) {
+              root.setAttribute("data-intro-verse", location.hash);
+              history.replaceState(history.state, "", location.pathname + location.search);
+            }
+          }
           var ready = function (ok) {
             root.classList.remove("wallpaper-wait");
             if (waiting && ok && root.classList.contains("intro")) root.classList.add("intro-play", "intro-scene");
