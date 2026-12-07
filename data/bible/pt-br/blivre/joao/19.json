@@ -25,7 +25,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E diziam: Tenhas alegria, Rei dos Judeus! E davam-lhe bofetadas."
+                    "text": "E diziam:"
+                },
+                {
+                    "speaker": "soldiers",
+                    "text": "Tenhas alegria, Rei dos Judeus!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E davam-lhe bofetadas."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Saiu pois Pilatos outra vez fora, e disse-lhes: Eis que eu o trago para fora [até] vós, para que saibais que nenhum crime acho nele."
+                    "text": "Saiu pois Pilatos outra vez fora, e disse-lhes:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Eis que eu o trago para fora [até] vós, para que saibais que nenhum crime acho nele."
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus foi pois trazido para fora, levando a coroa de espinhos, e a roupa vermelha-roxa. E [Pilatos] disse-lhes: Eis aqui o homem."
+                    "text": "Jesus foi pois trazido para fora, levando a coroa de espinhos, e a roupa vermelha-roxa. E [Pilatos] disse-lhes:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Eis aqui o homem."
                 }
             ]
         },
@@ -52,7 +68,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando então os chefes dos sacerdotes e os trabalhadores o viram, eles clamaram, dizendo: Crucifica [-o] ! Crucifica [-o] ! Disse-lhes Pilatos: Tomai-o vós, e crucificai [-o] ; porque eu nenhum crime acho nele."
+                    "text": "Quando então os chefes dos sacerdotes e os trabalhadores o viram, eles clamaram, dizendo:"
+                },
+                {
+                    "speaker": "chief_priests_officers",
+                    "text": "Crucifica [-o] ! Crucifica [-o] !"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse-lhes Pilatos:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Tomai-o vós, e crucificai [-o] ; porque eu nenhum crime acho nele."
                 }
             ]
         },
@@ -61,7 +89,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam-lhe os Judeus: Nós temos Lei, e segundo nossa Lei ele deve morrer, porque se fez Filho de Deus."
+                    "text": "Responderam-lhe os Judeus:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Nós temos Lei, e segundo nossa Lei ele deve morrer, porque se fez Filho de Deus."
                 }
             ]
         },
@@ -79,7 +111,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E entrou outra vez no tribunal, e disse a Jesus: De onde és tu? Mas Jesus não lhe deu resposta."
+                    "text": "E entrou outra vez no tribunal, e disse a Jesus:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "De onde és tu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas Jesus não lhe deu resposta."
                 }
             ]
         },
@@ -88,7 +128,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe pois Pilatos: Não falas comigo? Não sabes que tenho poder para te crucificar, e tenho poder para te soltar?"
+                    "text": "Disse-lhe pois Pilatos:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Não falas comigo? Não sabes que tenho poder para te crucificar, e tenho poder para te soltar?"
                 }
             ]
         },
@@ -97,7 +141,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Nenhum poder terias contra mim, se não te fosse dado de cima; portanto o que me entregou a ti tem maior pecado."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nenhum poder terias contra mim, se não te fosse dado de cima; portanto o que me entregou a ti tem maior pecado."
                 }
             ]
         },
@@ -106,7 +154,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Desde então Pilatos procurava soltá-lo; mas os Judeus clamavam, dizendo: Se soltas a este, não és amigo de César; qualquer que se faz Rei, contradiz a César."
+                    "text": "Desde então Pilatos procurava soltá-lo; mas os Judeus clamavam, dizendo:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Se soltas a este, não és amigo de César; qualquer que se faz Rei, contradiz a César."
                 }
             ]
         },
@@ -124,7 +176,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E era a preparação da páscoa, e quase à hora sexta, e disse aos Judeus: Eis aqui vosso Rei!"
+                    "text": "E era a preparação da páscoa, e quase à hora sexta, e disse aos Judeus:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Eis aqui vosso Rei!"
                 }
             ]
         },
@@ -133,7 +189,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas eles bradaram: Tira, tira, crucifica-o! Disse-lhes Pilatos: Crucificarei a vosso Rei?Responderam os chefes dos sacerdotes: Não temos [outro] rei, a não ser César."
+                    "text": "Mas eles bradaram:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Tira, tira, crucifica-o!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse-lhes Pilatos:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Crucificarei a vosso Rei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Responderam os chefes dos sacerdotes:"
+                },
+                {
+                    "speaker": "chief_priests",
+                    "text": "Não temos [outro] rei, a não ser César."
                 }
             ]
         },
@@ -187,7 +263,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Diziam pois os chefes dos sacerdotes dos judeus a Pilatos: Não escrevas: Rei dos Judeus, mas que disse: Sou Rei dos Judeus."
+                    "text": "Diziam pois os chefes dos sacerdotes dos judeus a Pilatos:"
+                },
+                {
+                    "speaker": "chief_priests",
+                    "text": "Não escrevas: Rei dos Judeus, mas que disse: Sou Rei dos Judeus."
                 }
             ]
         },
@@ -196,7 +276,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Pilatos: O que escrevi, escrevi."
+                    "text": "Respondeu Pilatos:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "O que escrevi, escrevi."
                 }
             ]
         },
@@ -214,7 +298,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram pois uns aos outros: Não a partamos, mas lancemos sortes sobre ela, de quem será; para que se cumprisse a Escritura, que diz: Entre si partiram minhas roupas, e sobre minha veste lançaram sortes. Os soldados, pois, fizeram isto."
+                    "text": "Disseram pois uns aos outros:"
+                },
+                {
+                    "speaker": "soldiers",
+                    "text": "Não a partamos, mas lancemos sortes sobre ela, de quem será;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "para que se cumprisse a Escritura, que diz: Entre si partiram minhas roupas, e sobre minha veste lançaram sortes. Os soldados, pois, fizeram isto."
                 }
             ]
         },
@@ -232,7 +324,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo Jesus a [sua] mãe, e ao discípulo a quem amava, que ali estava, disse a sua mãe: Mulher, eis aí teu filho."
+                    "text": "E vendo Jesus a [sua] mãe, e ao discípulo a quem amava, que ali estava, disse a sua mãe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Mulher, eis aí teu filho."
                 }
             ]
         },
@@ -241,7 +337,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disse ao discípulo: Eis aí tua mãe. E desde aquela hora o discípulo a recebeu em sua [casa] ."
+                    "text": "Depois disse ao discípulo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eis aí tua mãe."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E desde aquela hora o discípulo a recebeu em sua [casa] ."
                 }
             ]
         },
@@ -250,7 +354,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disto, sabendo Jesus que já todas as coisas estavam feitas, para que a Escritura se cumprisse, ele disse: Tenho sede."
+                    "text": "Depois disto, sabendo Jesus que já todas as coisas estavam feitas, para que a Escritura se cumprisse, ele disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tenho sede."
                 }
             ]
         },
@@ -268,7 +376,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando pois Jesus tomou o vinagre, disse: Está consumado; e abaixando a cabeça, deu o Espírito."
+                    "text": "Quando pois Jesus tomou o vinagre, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Está consumado;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e abaixando a cabeça, deu o Espírito."
                 }
             ]
         },

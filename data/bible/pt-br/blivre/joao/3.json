@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Este veio a Jesus de noite, e disse-lhe: Rabi, bem sabemos que és Mestre vindo de Deus; porque ninguém pode fazer estes sinais que tu fazes, se Deus não for com ele."
+                    "text": "Este veio a Jesus de noite, e disse-lhe:"
+                },
+                {
+                    "speaker": "nicodemus",
+                    "text": "Rabi, bem sabemos que és Mestre vindo de Deus; porque ninguém pode fazer estes sinais que tu fazes, se Deus não for com ele."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus e disse-lhe: Em verdade, em verdade te digo, que aquele que não voltar a nascer, não pode ver o Reino de Deus."
+                    "text": "Respondeu Jesus e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade te digo, que aquele que não voltar a nascer, não pode ver o Reino de Deus."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Nicodemos lhe disse: Como pode o homem nascer, sendo [já] velho? Pode ele voltar a entrar no ventre de sua mãe, e nascer?"
+                    "text": "Nicodemos lhe disse:"
+                },
+                {
+                    "speaker": "nicodemus",
+                    "text": "Como pode o homem nascer, sendo [já] velho? Pode ele voltar a entrar no ventre de sua mãe, e nascer?"
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Em verdade, em verdade te digo, que aquele que não nascer de água e [do] Espírito, não pode entrar no Reino de Deus."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade te digo, que aquele que não nascer de água e [do] Espírito, não pode entrar no Reino de Deus."
                 }
             ]
         },
@@ -51,7 +67,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O que é nascido de carne, carne é; e o que é nascido do Espírito, espírito é."
                 }
             ]
@@ -60,7 +76,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Não te maravilhes de que te disse: necessário vos é voltar a nascer."
                 }
             ]
@@ -69,7 +85,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O vento sopra onde quer, e ouves o seu som; porém não sabes de onde vem, nem para onde vai; assim é todo aquele que é nascido do Espírito."
                 }
             ]
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Nicodemos respondeu, e disse-lhe: Como pode isto acontecer?"
+                    "text": "Nicodemos respondeu, e disse-lhe:"
+                },
+                {
+                    "speaker": "nicodemus",
+                    "text": "Como pode isto acontecer?"
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus respondeu, e disse-lhe: Tu és mestre de Israel, e isto não sabes?"
+                    "text": "Jesus respondeu, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu és mestre de Israel, e isto não sabes?"
                 }
             ]
         },
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade, em verdade te digo, que o que sabemos, falamos; e o que temos visto, testemunhamos; e não aceitais nosso testemunho."
                 }
             ]
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se eu vos disse coisas terrenas, e não credes, como crereis, se vos disser as celestiais?"
                 }
             ]
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ninguém subiu ao céu, a não ser o que desceu do céu: o Filho do homem."
                 }
             ]
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E como Moisés levantou a serpente no deserto, assim deve o Filho do homem ser levantado,"
                 }
             ]
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Para que todo aquele que nele crer tenha a vida eterna."
                 }
             ]
@@ -141,7 +165,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
                 }
             ]
@@ -150,7 +174,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque Deus não mandou seu Filho ao mundo para que condenasse ao mundo; mas sim para que o mundo por ele fosse salvo;"
                 }
             ]
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem nele crer não é condenado; mas quem não crê já está condenado; pois não tem crido no nome do unigênito Filho de Deus."
                 }
             ]
@@ -168,7 +192,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E esta é a condenação: que a luz veio ao mundo, e as pessoas amaram mais as trevas que a luz, porque suas obras eram más."
                 }
             ]
@@ -177,7 +201,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque todo aquele que faz o mal odeia a luz e não vem à luz, para que suas obras não sejam reprovadas."
                 }
             ]
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas quem pratica a verdade vem à luz, para que suas obras sejam manifestas, que são feitas em Deus."
                 }
             ]
@@ -232,7 +256,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vieram a João, e disseram-lhe: Rabi, aquele que estava contigo dalém do Jordão, ao qual tu deste testemunho, eis que batiza, e todos vem a ele."
+                    "text": "E vieram a João, e disseram-lhe:"
+                },
+                {
+                    "speaker": "john_disciples",
+                    "text": "Rabi, aquele que estava contigo dalém do Jordão, ao qual tu deste testemunho, eis que batiza, e todos vem a ele."
                 }
             ]
         },
@@ -241,7 +269,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "João respondeu, e disse: O ser humano não pode receber coisa alguma, se não lhe for dada do céu."
+                    "text": "João respondeu, e disse:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "O ser humano não pode receber coisa alguma, se não lhe for dada do céu."
                 }
             ]
         },
@@ -249,7 +281,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Vós mesmos me sois testemunhas, que disse: Eu não sou o Cristo; mas que sou enviado diante dele."
                 }
             ]
@@ -258,7 +290,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Aquele que tem a esposa, é o esposo; mas o amigo do esposo, que [o] apoia, e lhe ouve, alegra-se muito pela voz do esposo. Assim pois já este meu gozo é cumprido."
                 }
             ]
@@ -267,7 +299,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "A ele convém crescer, porém a mim diminuir."
                 }
             ]
@@ -276,7 +308,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Aquele que vem de cima, é sobre todos; aquele que [vem] da terra, da terra é, e da terra fala. Aquele que vem do céu é sobre todos."
                 }
             ]
@@ -285,7 +317,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "E daquilo que viu e ouviu, isto testemunha; e ninguém aceita seu testemunho."
                 }
             ]
@@ -294,7 +326,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Aquele que aceitou seu testemunho, esse selou que Deus é verdadeiro."
                 }
             ]
@@ -303,7 +335,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Porque aquele que Deus enviou, as palavras de Deus fala; porque não [lhe] dá Deus o Espírito por medida."
                 }
             ]
@@ -312,7 +344,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "O Pai ama ao Filho, e todas as coisas [lhe] deu em sua mão."
                 }
             ]
@@ -321,7 +353,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Aquele que crê no Filho tem vida eterna; porém aquele que é desobediente ao Filho não verá a vida [eterna] , mas a ira de Deus continua sobre ele."
                 }
             ]

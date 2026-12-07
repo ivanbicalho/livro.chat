@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Correu pois, e veio a Simão Pedro, e ao outro discípulo a quem Jesus amava, e disse-lhes: Tomaram o Senhor do sepulcro, e não sabemos onde o puseram."
+                    "text": "Correu pois, e veio a Simão Pedro, e ao outro discípulo a quem Jesus amava, e disse-lhes:"
+                },
+                {
+                    "speaker": "mary_magdalene",
+                    "text": "Tomaram o Senhor do sepulcro, e não sabemos onde o puseram."
                 }
             ]
         },
@@ -115,7 +119,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhe eles: Mulher, por que choras? Disse-lhes ela: Porque levaram a meu Senhor, e não sei onde o puseram."
+                    "text": "E disseram-lhe eles:"
+                },
+                {
+                    "speaker": "tomb_angels",
+                    "text": "Mulher, por que choras?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse-lhes ela:"
+                },
+                {
+                    "speaker": "mary_magdalene",
+                    "text": "Porque levaram a meu Senhor, e não sei onde o puseram."
                 }
             ]
         },
@@ -133,7 +149,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Jesus: Mulher, por que choras? A quem buscas? Ela, pensando que era o jardineiro, disse-lhe: Senhor, se tu o levaste, dize-me onde o puseste, e eu o levarei."
+                    "text": "Disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Mulher, por que choras? A quem buscas?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ela, pensando que era o jardineiro, disse-lhe:"
+                },
+                {
+                    "speaker": "mary_magdalene",
+                    "text": "Senhor, se tu o levaste, dize-me onde o puseste, e eu o levarei."
                 }
             ]
         },
@@ -142,7 +170,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Jesus: Maria! Ela, virando-se, disse-lhe: Rabôni! (que quer dizer Mestre)."
+                    "text": "Disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Maria!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ela, virando-se, disse-lhe:"
+                },
+                {
+                    "speaker": "mary_magdalene",
+                    "text": "Rabôni!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(que quer dizer Mestre)."
                 }
             ]
         },
@@ -151,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Jesus: Não me toques; porque ainda não subi para o meu Pai; porém vai a meus irmãos, e dize- lhes: Subo para meu Pai, e para vosso Pai; [para] meu Deus, e [para] vosso Deus."
+                    "text": "Disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não me toques; porque ainda não subi para o meu Pai; porém vai a meus irmãos, e dize- lhes: Subo para meu Pai, e para vosso Pai; [para] meu Deus, e [para] vosso Deus."
                 }
             ]
         },
@@ -169,7 +217,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Vinda pois já a tarde, o primeiro dia da semana, e fechadas as portas onde os Discípulos, por medo dos judeus, tinham se reunido, veio Jesus, e pôs-se no meio [deles] ,e disse-lhes: Tenhais paz!"
+                    "text": "Vinda pois já a tarde, o primeiro dia da semana, e fechadas as portas onde os Discípulos, por medo dos judeus, tinham se reunido, veio Jesus, e pôs-se no meio [deles] ,e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tenhais paz!"
                 }
             ]
         },
@@ -187,7 +239,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes pois Jesus outra vez: Tenhais Paz! Como o Pai me enviou, assim eu vos envio."
+                    "text": "Disse-lhes pois Jesus outra vez:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tenhais Paz! Como o Pai me enviou, assim eu vos envio."
                 }
             ]
         },
@@ -196,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havendo dito isto, soprou [sobre eles] ,e disse-lhes: Recebei o Espírito Santo."
+                    "text": "E havendo dito isto, soprou [sobre eles] ,e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Recebei o Espírito Santo."
                 }
             ]
         },
@@ -204,7 +264,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A quem quer que perdoardes os pecados, lhes são perdoados; [e] a quem quer que vós retiverdes [os pecados] ,[lhes] são retidos."
                 }
             ]
@@ -223,7 +283,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois os outros discípulos: Vimos ao Senhor. Porém ele lhes disse: Se em suas mãos não vir o sinal dos cravos, e não pôr meu dedo no lugar dos cravos, e não pôr minha mão em seu lado, em maneira nenhuma crerei."
+                    "text": "Disseram-lhe pois os outros discípulos:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Vimos ao Senhor."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém ele lhes disse:"
+                },
+                {
+                    "speaker": "thomas",
+                    "text": "Se em suas mãos não vir o sinal dos cravos, e não pôr meu dedo no lugar dos cravos, e não pôr minha mão em seu lado, em maneira nenhuma crerei."
                 }
             ]
         },
@@ -232,7 +304,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E oito dias depois, estavam os discípulos outra vez dentro, [e] com eles Tomé; e veio Jesus, fechadas já as portas, e pôs-se no meio, e disse: Tenhais paz!"
+                    "text": "E oito dias depois, estavam os discípulos outra vez dentro, [e] com eles Tomé; e veio Jesus, fechadas já as portas, e pôs-se no meio, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tenhais paz!"
                 }
             ]
         },
@@ -241,7 +317,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disse a Tomé: Põe teu dedo aqui, e vê minhas mãos; e chega tua mão, e toca-a em meu lado; e não sejas incrédulo, mas sim crente."
+                    "text": "Depois disse a Tomé:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Põe teu dedo aqui, e vê minhas mãos; e chega tua mão, e toca-a em meu lado; e não sejas incrédulo, mas sim crente."
                 }
             ]
         },
@@ -250,7 +330,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Tomé e disse-lhe: Senhor meu, e Deus meu!"
+                    "text": "E respondeu Tomé e disse-lhe:"
+                },
+                {
+                    "speaker": "thomas",
+                    "text": "Senhor meu, e Deus meu!"
                 }
             ]
         },
@@ -259,7 +343,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Jesus: Porque me viste, Tomé, creste; bem-aventurados aqueles que não virem, e crerem."
+                    "text": "Disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Porque me viste, Tomé, creste; bem-aventurados aqueles que não virem, e crerem."
                 }
             ]
         },

@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Levantando pois Jesus os olhos, e vendo que uma grande multidão vinha a ele, disse a Filipe: De onde comparemos pães, para que estes comam?"
+                    "text": "Levantando pois Jesus os olhos, e vendo que uma grande multidão vinha a ele, disse a Filipe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "De onde comparemos pães, para que estes comam?"
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhe Filipe: Duzentos dinheiros de pão não lhes bastarão, para que cada um deles tome um pouco."
+                    "text": "Respondeu-lhe Filipe:"
+                },
+                {
+                    "speaker": "philip",
+                    "text": "Duzentos dinheiros de pão não lhes bastarão, para que cada um deles tome um pouco."
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "andrew",
                     "text": "Um menino está aqui que tem cinco pães de cevada e dois peixinhos; mas que é isto entre tantos?"
                 }
             ]
@@ -88,7 +96,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jesus: Fazei sentar as pessoas; e havia muita erva naquele lugar. Sentaram-se, pois, os homens, em número de cinco mil."
+                    "text": "E disse Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Fazei sentar as pessoas;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e havia muita erva naquele lugar. Sentaram-se, pois, os homens, em número de cinco mil."
                 }
             ]
         },
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando já estiveram fartos, disse ele a seus discípulos: Recolhei os pedaços que sobraram, para que nada se perca."
+                    "text": "E quando já estiveram fartos, disse ele a seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Recolhei os pedaços que sobraram, para que nada se perca."
                 }
             ]
         },
@@ -124,7 +144,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Vendo, pois, aquelas pessoas o sinal que Jesus fizera, disseram: Este é verdadeiramente o Profeta que havia de vir ao mundo!"
+                    "text": "Vendo, pois, aquelas pessoas o sinal que Jesus fizera, disseram:"
+                },
+                {
+                    "speaker": "galilee_crowd",
+                    "text": "Este é verdadeiramente o Profeta que havia de vir ao mundo!"
                 }
             ]
         },
@@ -178,7 +202,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele lhes disse: Sou eu, não temais."
+                    "text": "Mas ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Sou eu, não temais."
                 }
             ]
         },
@@ -223,7 +251,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E achando-o do outro lado do mar, disseram: Rabi, quando chegaste aqui?"
+                    "text": "E achando-o do outro lado do mar, disseram:"
+                },
+                {
+                    "speaker": "galilee_crowd",
+                    "text": "Rabi, quando chegaste aqui?"
                 }
             ]
         },
@@ -232,7 +264,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhes Jesus, e disse: Em verdade, em verdade vos digo, que me buscais, não pelos sinais que vistes, mas pelo pão que comestes, e vos fartastes."
+                    "text": "Respondeu-lhes Jesus, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que me buscais, não pelos sinais que vistes, mas pelo pão que comestes, e vos fartastes."
                 }
             ]
         },
@@ -240,7 +276,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Trabalhai não [pela] comida que perece, mas sim [pela] comida que permanece para vida eterna, a qual o Filho do homem vos dará; porque Deus Pai a este selou."
                 }
             ]
@@ -250,7 +286,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois: Que faremos para trabalhar as obras de Deus?"
+                    "text": "Disseram-lhe pois:"
+                },
+                {
+                    "speaker": "galilee_crowd",
+                    "text": "Que faremos para trabalhar as obras de Deus?"
                 }
             ]
         },
@@ -259,7 +299,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus, e disse-lhes: Esta é a obra de Deus: que creiais naquele que ele enviou."
+                    "text": "Respondeu Jesus, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Esta é a obra de Deus: que creiais naquele que ele enviou."
                 }
             ]
         },
@@ -268,7 +312,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois: Que sinal, pois, fazes tu para que o vejamos, e em ti creiamos? O que tu operas?"
+                    "text": "Disseram-lhe pois:"
+                },
+                {
+                    "speaker": "galilee_crowd",
+                    "text": "Que sinal, pois, fazes tu para que o vejamos, e em ti creiamos? O que tu operas?"
                 }
             ]
         },
@@ -276,7 +324,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "galilee_crowd",
                     "text": "Nossos pais comeram o maná no deserto, como está escrito: Pão do céu ele lhes deu para comer."
                 }
             ]
@@ -286,7 +334,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus lhes disse: Em verdade, em verdade vos digo, que Moisés não vos deu o pão do céu; mas meu Pai vos dá o verdadeiro pão do céu."
+                    "text": "Então Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que Moisés não vos deu o pão do céu; mas meu Pai vos dá o verdadeiro pão do céu."
                 }
             ]
         },
@@ -294,7 +346,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque o pão de Deus é aquele que desce do céu e dá vida ao mundo."
                 }
             ]
@@ -304,7 +356,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois: Senhor, dá-nos sempre [d] este pão."
+                    "text": "Disseram-lhe pois:"
+                },
+                {
+                    "speaker": "galilee_crowd",
+                    "text": "Senhor, dá-nos sempre [d] este pão."
                 }
             ]
         },
@@ -313,7 +369,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes disse: Eu sou o pão da vida; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá sede."
+                    "text": "E Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu sou o pão da vida; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá sede."
                 }
             ]
         },
@@ -321,7 +381,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas já tenho vos dito que também me vistes, e não credes."
                 }
             ]
@@ -330,7 +390,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Tudo o que o Pai me dá virá a mim; e ao que vem a mim, em maneira nenhuma o lançarei fora."
                 }
             ]
@@ -339,7 +399,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque eu desci do céu, não para fazer minha vontade, mas sim a vontade daquele que me enviou;"
                 }
             ]
@@ -348,7 +408,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E esta é a vontade do Pai, que me enviou: que de tudo quanto me deu, nada perca, mas que eu o ressuscite no último dia."
                 }
             ]
@@ -357,7 +417,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E esta é a vontade daquele que me enviou, que todo aquele que vê ao Filho, e nele crê, tenha a vida eterna; e eu o ressuscitarei no último dia."
                 }
             ]
@@ -376,7 +436,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E diziam: Não é este Jesus o filho de José, cujos pai e mãe nós conhecemos? Como, pois, ele diz: Desci do céu?"
+                    "text": "E diziam:"
+                },
+                {
+                    "speaker": "capernaum_jews",
+                    "text": "Não é este Jesus o filho de José, cujos pai e mãe nós conhecemos? Como, pois, ele diz: Desci do céu?"
                 }
             ]
         },
@@ -385,7 +449,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu, então, Jesus, e disse-lhes: Não murmureis entre vós."
+                    "text": "Respondeu, então, Jesus, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não murmureis entre vós."
                 }
             ]
         },
@@ -393,7 +461,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ninguém pode vir a mim se o Pai que me enviou não o trouxer; e eu o ressuscitarei no último dia."
                 }
             ]
@@ -402,7 +470,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Escrito está nos profetas: E todos serão ensinados por Deus. Portanto todo aquele que do Pai ouviu e aprendeu, esse vem a mim."
                 }
             ]
@@ -411,7 +479,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Não que alguém tenha visto ao Pai, a não ser aquele que é de Deus; este tem visto ao Pai."
                 }
             ]
@@ -420,7 +488,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade, em verdade vos digo, que aquele que crê tem vida eterna."
                 }
             ]
@@ -429,7 +497,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou o pão da vida."
                 }
             ]
@@ -438,7 +506,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vossos pais comeram o maná no deserto, e morreram."
                 }
             ]
@@ -447,7 +515,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Este é o pão que desceu do céu, para que o ser humano coma dele e não morra."
                 }
             ]
@@ -456,7 +524,7 @@
             "verse": 51,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou o pão vivo, que desceu do céu; se alguém comer deste pão, para sempre viverá. E o pão que eu darei é minha carne, a qual darei pela vida do mundo."
                 }
             ]
@@ -466,7 +534,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Discutiam, pois, os Judeus entre si, dizendo: Como este pode nos dar [sua] carne para comer?"
+                    "text": "Discutiam, pois, os Judeus entre si, dizendo:"
+                },
+                {
+                    "speaker": "capernaum_jews",
+                    "text": "Como este pode nos dar [sua] carne para comer?"
                 }
             ]
         },
@@ -475,7 +547,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, então, lhes disse: Em verdade, em verdade vos digo, que se não comerdes a carne do Filho do homem e beberdes seu sangue, não tereis vida em vós mesmos."
+                    "text": "Jesus, então, lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que se não comerdes a carne do Filho do homem e beberdes seu sangue, não tereis vida em vós mesmos."
                 }
             ]
         },
@@ -483,7 +559,7 @@
             "verse": 54,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem come minha carne e bebe meu sangue tem vida eterna, e eu o ressuscitarei no último dia."
                 }
             ]
@@ -492,7 +568,7 @@
             "verse": 55,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque minha carne verdadeiramente é comida; e meu sangue verdadeiramente é bebida."
                 }
             ]
@@ -501,7 +577,7 @@
             "verse": 56,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem come minha carne e bebe meu sangue, em mim permanece, e eu nele."
                 }
             ]
@@ -510,7 +586,7 @@
             "verse": 57,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Como o Pai vivo me enviou, e eu vivo pelo Pai, assim quem come a mim também por mim viverá."
                 }
             ]
@@ -519,7 +595,7 @@
             "verse": 58,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Este é o pão que desceu do céu. Não como vossos pais, que comeram o maná e morreram; quem comer este pão viverá para sempre."
                 }
             ]
@@ -538,7 +614,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Muitos pois de seus discípulos, ao ouvirem [isto] , disseram: Dura é esta palavra; quem a pode ouvir?"
+                    "text": "Muitos pois de seus discípulos, ao ouvirem [isto] , disseram:"
+                },
+                {
+                    "speaker": "many_disciples",
+                    "text": "Dura é esta palavra; quem a pode ouvir?"
                 }
             ]
         },
@@ -547,7 +627,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Sabendo, pois, Jesus em si mesmo, que seus discípulos murmuravam disso, disse-lhes: Isto vos ofende?"
+                    "text": "Sabendo, pois, Jesus em si mesmo, que seus discípulos murmuravam disso, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Isto vos ofende?"
                 }
             ]
         },
@@ -555,7 +639,7 @@
             "verse": 62,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "[Que seria] pois, se vísseis ao Filho do homem subir aonde estava primeiro?"
                 }
             ]
@@ -564,7 +648,7 @@
             "verse": 63,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O Espírito é o que vivifica, a carne para nada aproveita; as palavras que eu vos digo são espírito e são vida."
                 }
             ]
@@ -573,8 +657,12 @@
             "verse": 64,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Mas há alguns de vós que não creem."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Mas há alguns de vós que não creem.Porque Jesus já sabia desde o princípio quem eram os que não criam, e quem era o que o entregaria."
+                    "text": "Porque Jesus já sabia desde o princípio quem eram os que não criam, e quem era o que o entregaria."
                 }
             ]
         },
@@ -583,7 +671,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia: Por isso tenho vos dito que ninguém pode vir a mim, se não lhe for concedido por meu Pai."
+                    "text": "E dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por isso tenho vos dito que ninguém pode vir a mim, se não lhe for concedido por meu Pai."
                 }
             ]
         },
@@ -601,7 +693,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, então, Jesus aos doze: Por acaso também vós quereis ir?"
+                    "text": "Disse, então, Jesus aos doze:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por acaso também vós quereis ir?"
                 }
             ]
         },
@@ -610,7 +706,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhe pois Simão Pedro: Senhor, a quem iremos? Tu tens as palavras da vida eterna;"
+                    "text": "Respondeu-lhe pois Simão Pedro:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, a quem iremos? Tu tens as palavras da vida eterna;"
                 }
             ]
         },
@@ -618,7 +718,7 @@
             "verse": 69,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E nós cremos e conhecemos que tu és o Santo de Deus ."
                 }
             ]
@@ -628,7 +728,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhes respondeu: Por acaso não [fui] eu que vos escolhi, os doze? Porém um de vós é um diabo."
+                    "text": "Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por acaso não [fui] eu que vos escolhi, os doze? Porém um de vós é um diabo."
                 }
             ]
         },

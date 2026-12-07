@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judas",
                     "text": "Por que se não vendeu este óleo perfumado por trezentos dinheiros, e se deu aos pobres?"
                 }
             ]
@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse pois Jesus: Deixa-a; para o dia de meu sepultamento guardou isto."
+                    "text": "Disse pois Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Deixa-a; para o dia de meu sepultamento guardou isto."
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque aos pobres sempre os tendes convosco; porém a mim não me tendes sempre."
                 }
             ]
@@ -115,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomaram ramos de plantas e lhe saíram ao encontro, e clamavam: Hosana! Bendito aquele que vem no nome do Senhor, o Rei de Israel!"
+                    "text": "Tomaram ramos de plantas e lhe saíram ao encontro, e clamavam:"
+                },
+                {
+                    "speaker": "passover_crowd",
+                    "text": "Hosana! Bendito aquele que vem no nome do Senhor, o Rei de Israel!"
                 }
             ]
         },
@@ -169,7 +177,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram pois os fariseus entre si: Vedes que nada aproveitais? Eis que o mundo vai após ele."
+                    "text": "Disseram pois os fariseus entre si:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Vedes que nada aproveitais? Eis que o mundo vai após ele."
                 }
             ]
         },
@@ -187,7 +199,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Estes pois vieram a Filipe, que era de Betsaida de Galileia, e rogaram-lhe, dizendo: Senhor, queríamos ver a Jesus."
+                    "text": "Estes pois vieram a Filipe, que era de Betsaida de Galileia, e rogaram-lhe, dizendo:"
+                },
+                {
+                    "speaker": "greeks",
+                    "text": "Senhor, queríamos ver a Jesus."
                 }
             ]
         },
@@ -205,7 +221,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus lhes respondeu, dizendo: Chegada é a hora em que o Filho do homem será glorificado."
+                    "text": "Porém Jesus lhes respondeu, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Chegada é a hora em que o Filho do homem será glorificado."
                 }
             ]
         },
@@ -213,7 +233,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade, em verdade vos digo, se o grão de trigo, ao cair na terra, não morrer, ele fica só; porém se morrer, dá muito fruto."
                 }
             ]
@@ -222,7 +242,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem ama sua vida a perderá; e quem neste mundo odeia sua vida, a guardará para a vida eterna."
                 }
             ]
@@ -231,7 +251,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se alguém me serve, siga-me; e onde eu estiver, ali estará também meu servo. E se alguém me servir, o Pai o honrará."
                 }
             ]
@@ -240,7 +260,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Agora minha alma está perturbada; e que direi? Pai, salva-me desta hora; mas por isso vim a esta hora."
                 }
             ]
@@ -249,8 +269,16 @@
             "verse": 28,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Pai, glorifica teu Nome."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Pai, glorifica teu Nome. Veio, pois, uma voz do céu, [que dizia] : E já [o] tenho glorificado, e outra vez [o] glorificarei."
+                    "text": "Veio, pois, uma voz do céu, [que dizia] :"
+                },
+                {
+                    "speaker": "god",
+                    "text": "E já [o] tenho glorificado, e outra vez [o] glorificarei."
                 }
             ]
         },
@@ -259,7 +287,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A multidão pois que ali estava, e [a] ouviu, dizia que havia sido trovão. Outros diziam: Algum anjo falou com ele."
+                    "text": "A multidão pois que ali estava, e [a] ouviu, dizia que havia sido trovão. Outros diziam:"
+                },
+                {
+                    "speaker": "passover_crowd",
+                    "text": "Algum anjo falou com ele."
                 }
             ]
         },
@@ -268,7 +300,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus e disse: Esta voz não veio por causa de mim, mas sim por causa de vós."
+                    "text": "Respondeu Jesus e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Esta voz não veio por causa de mim, mas sim por causa de vós."
                 }
             ]
         },
@@ -276,7 +312,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Agora é o juízo deste mundo; agora será lançado fora o príncipe deste mundo."
                 }
             ]
@@ -285,7 +321,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eu, quando for levantado da terra, trarei todos a mim."
                 }
             ]
@@ -304,7 +340,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhe a multidão: Temos ouvido da Lei que o Cristo permanece para sempre; e como tu dizes que convém que o Filho do homem seja levantado? Quem é este Filho do homem?"
+                    "text": "Respondeu-lhe a multidão:"
+                },
+                {
+                    "speaker": "passover_crowd",
+                    "text": "Temos ouvido da Lei que o Cristo permanece para sempre; e como tu dizes que convém que o Filho do homem seja levantado? Quem é este Filho do homem?"
                 }
             ]
         },
@@ -313,7 +353,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes pois Jesus: Ainda por um pouco de tempo a luz está convosco; andai enquanto tendes luz, para que as trevas vos não apanhem. E quem anda em trevas não sabe para onde vai."
+                    "text": "Disse-lhes pois Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ainda por um pouco de tempo a luz está convosco; andai enquanto tendes luz, para que as trevas vos não apanhem. E quem anda em trevas não sabe para onde vai."
                 }
             ]
         },
@@ -321,8 +365,12 @@
             "verse": 36,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Enquanto tendes luz, crede na luz, para que sejais filhos da luz."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Enquanto tendes luz, crede na luz, para que sejais filhos da luz.Estas coisas falou Jesus, e indo-se, escondeu-se deles."
+                    "text": "Estas coisas falou Jesus, e indo-se, escondeu-se deles."
                 }
             ]
         },
@@ -394,7 +442,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E exclamou Jesus, e disse: Quem crê em mim, não crê [somente] em mim, mas [também] naquele que me enviou."
+                    "text": "E exclamou Jesus, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem crê em mim, não crê [somente] em mim, mas [também] naquele que me enviou."
                 }
             ]
         },
@@ -402,7 +454,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quem vê a mim, vê a aquele que me enviou."
                 }
             ]
@@ -411,7 +463,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou a luz que vim ao mundo, para que todo aquele que crê em mim, não permaneça em trevas."
                 }
             ]
@@ -420,7 +472,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se alguém ouvir minhas palavras, e não crer, eu não o julgo; porque não vim para julgar o mundo, mas sim para salvar o mundo."
                 }
             ]
@@ -429,7 +481,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem me rejeitar e não receber minhas palavras, já tem quem o julgue: a palavra que eu tenho falado, essa o julgará no último dia."
                 }
             ]
@@ -438,7 +490,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque eu não tenho falado de mim mesmo; porém o Pai que me enviou, ele me deu mandamento do que devo dizer, e do que devo falar."
                 }
             ]
@@ -447,7 +499,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E sei que seu mandamento é vida eterna. Portanto o que eu falo, falo assim como o Pai tem me dito."
                 }
             ]

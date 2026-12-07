@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade, em verdade vos digo, que aquele que no curral das ovelhas não entra pela porta, mas sobe por outra parte, é ladrão, e assaltante."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas aquele que entra pela porta é o pastor de ovelhas."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A este o porteiro abre, e as ovelhas ouvem sua voz, e a suas ovelhas chama nome por nome, e as leva fora."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando tira fora suas ovelhas, vai adiante delas, e as ovelhas o seguem, porque conhecem sua voz."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas ao estranho em maneira nenhuma seguirão, ao invés disso dele fugirão; porque não conhecem a voz dos estranhos."
                 }
             ]
@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Voltou pois Jesus a lhes dizer: Em verdade, em verdade vos digo, que sou a porta das ovelhas."
+                    "text": "Voltou pois Jesus a lhes dizer:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que sou a porta das ovelhas."
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Todos quantos vieram antes de mim, são ladrões e assaltantes; mas as ovelhas não os ouviram."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou a porta; se alguém entrar por mim, será salvo; e entrará, e sairá, e achará pasto."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O ladrão não vem, senão para roubar, matar, e destruir; eu vim para que tenham vida, e [a] tenham em abundância."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou o bom Pastor; o bom Pastor dá sua vida pelas ovelhas."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas o contratado a dinheiro, e que não é o pastor, a quem as ovelhas não pertencem, vê o lobo vir, deixa as ovelhas, e foge; o lobo as captura, e dispersa as ovelhas."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o contratado foge, porque é contratado, e não tem cuidado das ovelhas."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou o bom Pastor, e conheço as minhas, e pelas minhas sou conhecido."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Como o Pai me conhece, assim também também eu conheço o Pai; e dou a minha vida pelas ovelhas."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ainda tenho outras ovelhas que não são deste curral; a estas também me convém trazer, e ouvirão minha voz, e haverá um rebanho, [e] um pastor."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por isso o Pai me ama, porque dou a minha vida para tomá-la de volta."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ninguém a tira de mim, mas eu de mim mesmo a dou; tenho poder para a dar, e tenho poder para tomá-la de volta. Este mandamento recebi de meu Pai."
                 }
             ]
@@ -178,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E muitos deles diziam: Ele tem demônio, e está fora de si; para que o ouvis?"
+                    "text": "E muitos deles diziam:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Ele tem demônio, e está fora de si; para que o ouvis?"
                 }
             ]
         },
@@ -187,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Outros diziam: Estas palavras não são de um endemoninhado; por acaso pode um demônio dar vista aos cegos?"
+                    "text": "Outros diziam:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Estas palavras não são de um endemoninhado; por acaso pode um demônio dar vista aos cegos?"
                 }
             ]
         },
@@ -214,7 +226,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Rodearam-no, então, os Judeus, e lhe disseram: Até quando farás nossa alma em dúvida? Se tu és o Cristo, dize-nos abertamente."
+                    "text": "Rodearam-no, então, os Judeus, e lhe disseram:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Até quando farás nossa alma em dúvida? Se tu és o Cristo, dize-nos abertamente."
                 }
             ]
         },
@@ -223,7 +239,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhes Jesus: Já vos tenho dito, e não credes. As obras que eu faço em nome de meu Pai, essas testemunham de mim."
+                    "text": "Respondeu-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Já vos tenho dito, e não credes. As obras que eu faço em nome de meu Pai, essas testemunham de mim."
                 }
             ]
         },
@@ -231,7 +251,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas vós não credes, porque não sois de minhas ovelhas, como já vos tenho dito."
                 }
             ]
@@ -240,7 +260,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Minhas ovelhas ouvem minha voz, e eu as conheço, e elas me seguem."
                 }
             ]
@@ -249,7 +269,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eu lhes dou a vida eterna, e para sempre não perecerão, e ninguém as arrancará de minha mão."
                 }
             ]
@@ -258,7 +278,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Meu Pai, que [as] deu para mim, é maior que todos; e ninguém pode arrancá-las da mão de meu Pai."
                 }
             ]
@@ -267,7 +287,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu e o Pai somos um."
                 }
             ]
@@ -286,7 +306,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhes Jesus: Muitas boas obras de meu Pai vos tenho mostrado; por qual obra destas me apedrejais?"
+                    "text": "Respondeu-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Muitas boas obras de meu Pai vos tenho mostrado; por qual obra destas me apedrejais?"
                 }
             ]
         },
@@ -295,7 +319,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam-lhe os judeus dizendo: Por boa obra não te apedrejamos, mas pela blasfêmia; e porque sendo tu homem, a ti mesmo te fazes Deus."
+                    "text": "Responderam-lhe os judeus dizendo:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Por boa obra não te apedrejamos, mas pela blasfêmia; e porque sendo tu homem, a ti mesmo te fazes Deus."
                 }
             ]
         },
@@ -304,7 +332,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhes Jesus: Não está escrito em vossa Lei: Eu disse: Sois deuses?"
+                    "text": "Respondeu-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não está escrito em vossa Lei: Eu disse: Sois deuses?"
                 }
             ]
         },
@@ -312,7 +344,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois se [a Lei] chamou deuses a aqueles, para quem a palavra de Deus foi feita, (e a Escritura não pode ser quebrada);"
                 }
             ]
@@ -321,7 +353,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "[A mim] ,a quem o Pai santificou, e ao mundo enviou, dizeis vós: Blasfemas; porque disse: Sou Filho de Deus?"
                 }
             ]
@@ -330,7 +362,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se não faço as obras de meu Pai, não creiais em mim."
                 }
             ]
@@ -339,7 +371,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém se eu as faço, e não credes em mim, crede nas obras; para que conheçais e creiais que o Pai está em mim, e eu nele."
                 }
             ]
@@ -367,7 +399,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E muitos vinham a ele, e diziam: Em verdade que nenhum sinal fez João; mas tudo quanto João disse deste era verdade."
+                    "text": "E muitos vinham a ele, e diziam:"
+                },
+                {
+                    "speaker": "jordan_crowd",
+                    "text": "Em verdade que nenhum sinal fez João; mas tudo quanto João disse deste era verdade."
                 }
             ]
         },
