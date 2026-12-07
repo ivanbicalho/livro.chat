@@ -14,3 +14,24 @@ Gn 39:19: as palavras da mulher de Potifar ("Assim me tratou teu servo;") ficara
 Gn 41: o id `pharaoh` também é usado para o faraó de José, mas o perfil e o avatar só citam o faraó de Gn 12.
 Gn 42:28: fala um dos irmãos, sem nome; foi atribuído ao grupo `jacob_sons`.
 Gn 49:32: atribuído a `jacob`, como fim do discurso; alternativa: nota do narrador.
+Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
+Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
+Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
+Jo 4:39: o resumo do testemunho da mulher ("Ele me disse tudo quanto eu tenho feito.") virou fala de `samaritan_woman`, pelo "dizendo:"; alternativa: versículo inteiro como narrador.
+Jo 6: a multidão e os judeus de Cafarnaum ganharam ids próprios (`galilee_crowd`, `capernaum_jews`) em vez de reutilizar `jews`; alternativa: `jews` também aqui.
+Jo 6:60: "muitos de seus discípulos" ganhou o novo id `many_disciples`, separado dos doze (`disciples`); alternativa: `disciples`.
+Jo 7:25-27: "alguns dos de Jerusalém" ganhou o novo id `jerusalem_people`, separado da multidão da festa (`feast_crowd`); alternativa: `feast_crowd`.
+Jo 7:45 e Jo 11:47: o mesmo id `council` ("Sacerdotes e fariseus") nas duas cenas; alternativa: ids diferentes por cena.
+Jo 9:23: "Por isso disseram seus pais: Ele tem idade..." ficou como narrador (o narrador repete a fala do v. 21); alternativa: separar a fala como `blind_man_parents`.
+Jo 9 e Jo 11 (imagens): nos avatares `blind_man_parents` e `martha_mary` a segunda pessoa (a mãe; Maria) aparece pequena, ao lado; conferir se lê bem no tamanho de 40px.
+Jo 10:20-21: os dois grupos de judeus que discordam entre si usam o mesmo id `jews`.
+Jo 11:3: a mensagem enviada pelas irmãs ("Senhor, eis que aquele a quem tu amas está doente.") virou fala do novo id `martha_mary`, embora tenha sido levada por um mensageiro.
+Jo 11:31-37: os judeus que consolavam Marta e Maria ganharam o novo id `mourners` em vez de `jews`; em Jo 11:34 o "Senhor, vem, e vê" ficou com eles; alternativa: `martha_mary`.
+Jo 11:56 e Jo 12:13-34: o mesmo id `passover_crowd` para os peregrinos da Páscoa no Templo, na entrada com ramos e no discurso de Jo 12:29-34; alternativa: ids separados por cena.
+Jo 12:28: a voz do céu foi atribuída a `god`.
+Jo 14:22: "Judas (não o Iscariotes)" ganhou o id `judas_james` (Judas de Tiago, Lc 6:16); o perfil cita a tradição que o identifica com Tadeu.
+Jo 18:5-7: quem responde "A Jesus Nazareno" (a tropa e os oficiais) ganhou o novo id `arresting_party`.
+Jo 19:3 e Jo 19:24: o mesmo id `soldiers` para os soldados que zombam de Jesus e os que repartem as roupas.
+Jo 20:13: os dois anjos do sepulcro ganharam o novo id `tomb_angels`, separado de `angels` (Gênesis).
+Jo 20:25 e Jo 21:3-5: "os outros discípulos" e os sete discípulos no mar de Tiberíades usam o id `disciples`.
+Jo (imagens): os avatares `disciples`, `many_disciples`, `two_disciples`, `john_disciples` e `jesus_brothers` são parecidos (homens jovens de barba; mudam o fundo, o manto e os vultos).

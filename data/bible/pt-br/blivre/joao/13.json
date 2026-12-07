@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Veio, pois, a Simão Pedro; e ele lhe disse: Senhor, tu a mim lavas meus pés?"
+                    "text": "Veio, pois, a Simão Pedro; e ele lhe disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, tu a mim lavas meus pés?"
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus, e disse-lhe: O que eu faço tu não o sabes agora; mas depois o entenderás."
+                    "text": "Respondeu Jesus, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que eu faço tu não o sabes agora; mas depois o entenderás."
                 }
             ]
         },
@@ -70,7 +78,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Pedro: Nunca lavarás meus pés. Respondeu-lhe então Jesus: Se eu não te lavar, não tens parte comigo."
+                    "text": "Disse-lhe Pedro:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Nunca lavarás meus pés."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Respondeu-lhe então Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se eu não te lavar, não tens parte comigo."
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Simão Pedro: Senhor, [lava] não só meus pés, mas também as mãos e a cabeça."
+                    "text": "Disse-lhe Simão Pedro:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, [lava] não só meus pés, mas também as mãos e a cabeça."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Jesus: Aquele que está lavado não necessita lavar, a não ser os pés, mas está todo limpo. E vós limpos estais, porém não todos."
+                    "text": "Disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Aquele que está lavado não necessita lavar, a não ser os pés, mas está todo limpo. E vós limpos estais, porém não todos."
                 }
             ]
         },
@@ -106,7 +134,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando então, tendo eles lavado os pés, e tomado suas roupas, voltou a se sentar [à mesa] ,e disse-lhes: Entendeis o que vos tenho feito?"
+                    "text": "Quando então, tendo eles lavado os pés, e tomado suas roupas, voltou a se sentar [à mesa] ,e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Entendeis o que vos tenho feito?"
                 }
             ]
         },
@@ -114,7 +146,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vós me chamais Mestre, e Senhor, e bem dizeis; que eu o sou;"
                 }
             ]
@@ -123,7 +155,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois se eu, o Senhor, e o Mestre, tenho lavado vossos pés, também vós deveis lavar vossos pés uns aos outros."
                 }
             ]
@@ -132,7 +164,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque vos tenho dado exemplo, para que como eu vos tenho feito, façais vós também."
                 }
             ]
@@ -141,7 +173,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade, em verdade vos digo, [que] o servo não é maior que seu senhor; nem enviado maior que aquele que o enviou."
                 }
             ]
@@ -150,7 +182,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se sabeis estas coisas, sereis bem-aventurados se as fizerdes."
                 }
             ]
@@ -159,7 +191,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Não digo de todos; bem sei eu aos que tenho escolhido; mas para que se cumpra a Escritura, [que diz] : O que come comigo, levantou contra mim seu calcanhar."
                 }
             ]
@@ -168,7 +200,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Desde agora, antes que se faça, digo-o a vós, para que, quando se fizer, creiais que eu sou."
                 }
             ]
@@ -177,7 +209,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade, em verdade vos digo, [que] se alguém receber ao [que] eu enviar, a mim me recebe; e quem a mim me receber, recebe a aquele que me enviou."
                 }
             ]
@@ -187,7 +219,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Havendo Jesus dito isto, perturbou-se em espírito, e testemunhou, e disse: Em verdade, em verdade vos digo, que um de vós me trairá."
+                    "text": "Havendo Jesus dito isto, perturbou-se em espírito, e testemunhou, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que um de vós me trairá."
                 }
             ]
         },
@@ -223,7 +259,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E declinando-se ele ao peito de Jesus, disse-lhe: Senhor, quem é?"
+                    "text": "E declinando-se ele ao peito de Jesus, disse-lhe:"
+                },
+                {
+                    "speaker": "beloved_disciple",
+                    "text": "Senhor, quem é?"
                 }
             ]
         },
@@ -232,7 +272,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Aquele a quem eu der o pedaço molhado de pão. E molhando o pedaço de pão, deu-o a Judas de Simão Iscariotes."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Aquele a quem eu der o pedaço molhado de pão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E molhando o pedaço de pão, deu-o a Judas de Simão Iscariotes."
                 }
             ]
         },
@@ -241,7 +289,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E após o pedaço de pão, entrou nele Satanás. Disse-lhe pois Jesus: O que fazes, faze-o depressa."
+                    "text": "E após o pedaço de pão, entrou nele Satanás. Disse-lhe pois Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que fazes, faze-o depressa."
                 }
             ]
         },
@@ -277,7 +329,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tendo, pois, ele saído, disse Jesus: Agora o Filho do homem é glorificado, e Deus é glorificado nele."
+                    "text": "Tendo, pois, ele saído, disse Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Agora o Filho do homem é glorificado, e Deus é glorificado nele."
                 }
             ]
         },
@@ -285,7 +341,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se Deus nele é glorificado, também Deus o glorificará em si mesmo, e logo o glorificará."
                 }
             ]
@@ -294,7 +350,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Filhinhos, ainda um pouco estou convosco. Vós me buscareis; e tal como eu aos Judeus: Para onde eu vou, vós não podeis vir; assim também o digo a vós agora."
                 }
             ]
@@ -303,7 +359,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Um novo mandamento vos dou: que vos ameis uns aos outros; tal como eu vos amei, também ameis vós uns aos outros."
                 }
             ]
@@ -312,7 +368,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Nisto todos conhecerão que sois meus discípulos: se vós tiverdes amor uns aos outros."
                 }
             ]
@@ -322,7 +378,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Simão Pedro: Senhor, para onde vais? Respondeu-lhe Jesus: Para onde eu vou tu não podes me seguir agora; porém depois me seguirás."
+                    "text": "Disse-lhe Simão Pedro:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, para onde vais?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Respondeu-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Para onde eu vou tu não podes me seguir agora; porém depois me seguirás."
                 }
             ]
         },
@@ -331,7 +399,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Pedro: Senhor, por que agora não posso te seguir? Por ti eu darei minha vida."
+                    "text": "Disse-lhe Pedro:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, por que agora não posso te seguir? Por ti eu darei minha vida."
                 }
             ]
         },
@@ -340,7 +412,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhe Jesus: Por mim darás tua vida? Em verdade, em verdade te digo, que o galo não cantará, até que três vezes me negues."
+                    "text": "Respondeu-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por mim darás tua vida? Em verdade, em verdade te digo, que o galo não cantará, até que três vezes me negues."
                 }
             ]
         }

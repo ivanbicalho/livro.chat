@@ -8,6 +8,8 @@ argument-hint: <path to chapter json, e.g. data/bible/pt-br/blivre/1corintios/1.
 
 Input: `$ARGUMENTS` (one chapter file). If no path was given, ask for one.
 
+**Once the split has started, never ask the user anything.** For every doubt, use your best judgement, apply your recommended option, and register it in the [review file](#review-file). The person reviews those items later.
+
 Each run produces these outputs:
 
 | Output | Path | When |
@@ -29,7 +31,7 @@ The `.md` profiles and briefs live outside `public/` so they are never deployed.
 
 ## Review file
 
-`data/bible/{lang}/.review` lists what to look at again later: decisions taken without full certainty that a person should check. One item per line, always written in the language of the Bible text (Portuguese for `pt-br`), starting with the place, using the usual book abbreviation:
+`data/bible/{lang}/.review` lists what to look at again later: every decision you took by yourself without a rule settling it, and everything you are not 100% sure of (attributions, new or reused ids, rejected findings, images). When in doubt whether to register something, register it. One item per line, always written in the language of the Bible text (Portuguese for `pt-br`), starting with the place, using the usual book abbreviation:
 
 ```
 Gn 24:30: as palavras de Rebeca ficaram numa bolha própria no meio da frase do narrador; alternativa: versículo inteiro como narrador.
@@ -43,7 +45,7 @@ Each line says what was decided and, when there is one, the alternative. Keep th
 0. **Check progress first.** Find the chapter's line in `data/bible/{lang}/.progress`. If it is `[x]`, **stop**: tell the user it was already processed and change nothing. Never process a chapter marked `[x]`.
 1. **Read the context.**
    - The input chapter file.
-   - `data/bible/{lang}/characters.json` (create it as `[]` if missing) and the existing profiles in `image-briefs/speakers/*/brief.md`. Reuse existing ids, never create a second id for the same person.
+   - `data/bible/{lang}/characters.json` (create it as `[]` if missing) and the existing profiles in `image-briefs/speakers/*/brief.md`. Reuse an existing id only under the rules in [Speaker ids](#speaker-ids); otherwise create a new one.
    - `data/bible/{lang}/books.json` for the book's display name.
    - When a verse continues speech from the previous chapter, read the end of the previous chapter file to know who is speaking.
 2. **Decide the segments** for every verse, following the conventions below.
@@ -60,10 +62,10 @@ Each line says what was decided and, when there is one, the alternative. Keep th
       ```
       Every `ERROR` must be fixed. Every `WARN` must be either fixed or confirmed as intended (e.g. an allowed presentational edit, or "chamou Deus à luz Dia", which is naming, not speech).
    2. **Independent semantic review.** Start the `speaker-reviewer` agent (Agent tool, `subagent_type: "speaker-reviewer"`) with only the chapter path. It reviews the split with a fresh context, without your reasoning, and returns a `CHECKED` line, `FINDINGS` and `QUESTIONS`. Don't tell it what you decided or why.
-      - If `CHECKED` doesn't show all required steps (chapter, checker, source verses, rules), or the verdict is `INCOMPLETE`, the review doesn't count: run it again, once. If it fails again, tell the user.
+      - If `CHECKED` doesn't show all required steps (chapter, checker, source verses, rules), or the verdict is `INCOMPLETE`, the review doesn't count: run it again, once. If it fails again, go on without it, and add to the review file that the chapter had no independent review.
       - Skip it only when the chapter has no dialogue to judge: every segment has the same speaker (e.g. a letter all attributed to its author, or narration only) **and** the checker shows no "contains direct speech" warning.
    3. **Act on the findings.** Fix every `high` finding and every `medium` one you agree with, using a new patch through `split_segments.py` (never by hand). For a finding you reject, add it to the [review file](#review-file) with why, and mention it in the summary. `low` findings are optional.
-   4. **Ask about real doubts.** For the reviewer's `QUESTIONS`, and anything else really unclear (an odd source text, a case the conventions don't cover, a disputed attribution), don't guess: show the user the verse and the options with AskUserQuestion, and apply their decision. If it creates a new rule, add it to the conventions in this skill.
+   4. **Decide real doubts yourself.** For the reviewer's `QUESTIONS`, and anything else unclear (an odd source text, a case the conventions don't cover, a disputed attribution), don't ask the user: pick the option you recommend, apply it, and add it to the review file with the alternative. Don't change the conventions in this skill on your own; if the decision looks like a new rule, say so in the review item.
    5. **Re-check.** After any fix, run the checker again. Run the reviewer again only if the fixes changed more than a few verses.
 5. **Register each new speaker** in `characters.json`: `{ "id": "paul", "name": "Paulo" }` (`name` in the chapter's language). Keep the array sorted by id.
 6. **Write each new speaker profile** (see [Speaker profile](#speaker-profile)), after researching it.
@@ -123,18 +125,23 @@ Each line says what was decided and, when there is one, the alternative. Keep th
 - **"O anjo do SENHOR"** is `angel`, following each lead-in literally, even when the passage later calls him the LORD (Gn 16:13).
 - **Groups of heavenly visitors** (the three men of Gn 18:9, the two angels of Gn 19, as a pair or one alone) are `angels`, separate from `angel`.
 - **Several people speaking together** ("Labão e Betuel responderam", "Abimeleque e Ficol... dizendo") get a group id (`rebekah_family`, `abimelech_party`), even when one of them is named first. The leader's own id is only for words he says alone.
+- **One unnamed member of a group** ("um dos oficiais", Jo 18:22) gets a singular id (`officer`), not the group's. A mixed group (Jo 18:25 "os servos, e os oficiais"; Jo 19:6 "os chefes dos sacerdotes e os trabalhadores") gets a combined id (`servants_officers`, `chief_priests_officers`).
+- **Translator notes** ("(que se traduz Pedro)", "(que quer dizer Mestre)") that come right after the speech are a separate `narrator` segment; a note in the middle of the speech (Jo 1:38 "Rabi, (que traduzido, quer dizer, Mestre) onde moras?") stays inside it.
+- Text-critical markers of the source (`«` `»` around Jo 7:53–8:11 and Jo 5:3-4) are kept as they are.
 - Inner speech ("disse em seu coração") is the speaker's segment, like spoken words.
 - **Prophetic oracles**: text introduced by "Assim diz o SENHOR" is `god`; the prophet's own words are the prophet.
 - **Allowed presentational edits** (with `"force": true`), per CLAUDE.md: remove quote marks that wrap a whole speech segment, and remove redundant attribution asides like `"(disse ela)"` when the speaker is already shown. Never change, add or remove words that carry meaning.
-- If an attribution is genuinely uncertain, keep it `narrator` and add it to the review file instead of guessing. Other judgement calls the conventions don't settle (a group id used for one unnamed member, speech without a lead-in) go there too.
+- If an attribution is uncertain, apply the most likely one (or keep it `narrator` when the text gives no basis for any speaker) and add it to the review file with the alternative. Other judgement calls the conventions don't settle (a new or reused id, speech without a lead-in) go there too.
 
 ## Speaker ids
 
 - English, lowercase, one word when possible (`_` if needed): `god`, `jesus`, `paul`, `moses`, `pharaoh`.
 - `narrator` is built in. Don't add it to `characters.json`.
-- Unnamed speakers get a descriptive id: `serpent`, `angel`, `servant`. Don't over-differentiate.
+- Unnamed speakers get a descriptive id: `serpent`, `angel`, `servant`.
 - A person speaking before being named in the text still gets their eventual name (`eve`, not `woman`).
-- Groups speaking together share one id: `people`, `disciples`, `pharisees`.
+- Groups speaking together share one id within that scene: `people`, `disciples`, `pharisees`.
+- **Prefer a new id over reusing one.** Each id has its own avatar, and more distinct avatars make the chat richer. Reuse an existing id (person or group) only when it is exactly the same speaker and its avatar represents it equally well: the same person (Abraham in Gn 12 and Gn 22), or the same group in the same role (the disciples of Jesus). Otherwise create a new, more specific id, even if a similar one exists: a different servant (`abraham_servant`, not `servant`), a different king with the same title (`pharaoh_joseph`, not `pharaoh`), a crowd in another place or time (`people_nazareth`, not `people`), a group with a different makeup (`chief_priests_elders`, not `chief_priests`).
+- **In doubt, create a new id**, and add the choice to the review file (e.g. "novo id `x` em vez de reutilizar `y`; alternativa: reutilizar `y`").
 
 ## Speaker profile
 

@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E pondo-a no meio, disseram-lhe: Mestre, esta mulher foi tomada no momento em que estava adulterando."
+                    "text": "E pondo-a no meio, disseram-lhe:"
+                },
+                {
+                    "speaker": "scribes_pharisees",
+                    "text": "Mestre, esta mulher foi tomada no momento em que estava adulterando."
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "scribes_pharisees",
                     "text": "E na Lei nos mandou Moisés, que as tais sejam apedrejadas; tu pois que dizes?"
                 }
             ]
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enquanto continuavam lhe perguntando, ele se endireitou, e disse-lhes: Aquele de vós que está sem pecado, [seja] o primeiro que atire pedra contra ela."
+                    "text": "E enquanto continuavam lhe perguntando, ele se endireitou, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Aquele de vós que está sem pecado, [seja] o primeiro que atire pedra contra ela."
                 }
             ]
         },
@@ -88,7 +96,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E endireitando-se Jesus, e não vendo a ninguém além da mulher, disse-lhe: Mulher, onde estão aqueles teus acusadores? Ninguém te condenou?"
+                    "text": "E endireitando-se Jesus, e não vendo a ninguém além da mulher, disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Mulher, onde estão aqueles teus acusadores? Ninguém te condenou?"
                 }
             ]
         },
@@ -97,7 +109,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse ela: Ninguém, Senhor. E disse-lhe Jesus: Nem eu também te condeno; vai, e não peques mais.»"
+                    "text": "E disse ela:"
+                },
+                {
+                    "speaker": "adulteress",
+                    "text": "Ninguém, Senhor."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nem eu também te condeno; vai, e não peques mais.»"
                 }
             ]
         },
@@ -106,7 +130,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Falou-lhes pois Jesus outra vez, dizendo: Eu sou a luz do mundo; quem me seguir não andará em trevas, mas terá luz de vida."
+                    "text": "Falou-lhes pois Jesus outra vez, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu sou a luz do mundo; quem me seguir não andará em trevas, mas terá luz de vida."
                 }
             ]
         },
@@ -115,7 +143,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois os Fariseus: Tu testemunhas de ti mesmo; teu testemunho não é verdadeiro."
+                    "text": "Disseram-lhe pois os Fariseus:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Tu testemunhas de ti mesmo; teu testemunho não é verdadeiro."
                 }
             ]
         },
@@ -124,7 +156,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus, e disse-lhes: Ainda que eu testemunho de mim mesmo, meu testemunho é verdadeiro; porque sei de onde vim, e para onde vou; porém vós não sabeis, de onde venho, nem para onde vou."
+                    "text": "Respondeu Jesus, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ainda que eu testemunho de mim mesmo, meu testemunho é verdadeiro; porque sei de onde vim, e para onde vou; porém vós não sabeis, de onde venho, nem para onde vou."
                 }
             ]
         },
@@ -132,7 +168,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vós julgais segundo a carne, eu não julgo a ninguém."
                 }
             ]
@@ -141,7 +177,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se eu também julgo, meu juízo é verdadeiro; porque não sou eu só, mas eu, e o Pai que me enviou."
                 }
             ]
@@ -150,7 +186,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E também em vossa Lei está escrito que o testemunho de duas pessoas é verdadeiro."
                 }
             ]
@@ -159,7 +195,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou o que testemunho de mim mesmo; e [também] de mim testemunha o Pai, que me enviou."
                 }
             ]
@@ -169,7 +205,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois: Onde está teu Pai? Respondeu Jesus: Nem a mim me conheceis, nem a meu Pai; se vós a mim conhecêsseis, também conheceríeis a meu Pai."
+                    "text": "Disseram-lhe pois:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Onde está teu Pai?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nem a mim me conheceis, nem a meu Pai; se vós a mim conhecêsseis, também conheceríeis a meu Pai."
                 }
             ]
         },
@@ -187,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes pois Jesus outra vez: Eu me vou, e me buscareis, e morrereis em vosso pecado; para onde eu vou vós não podeis vir."
+                    "text": "Disse-lhes pois Jesus outra vez:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu me vou, e me buscareis, e morrereis em vosso pecado; para onde eu vou vós não podeis vir."
                 }
             ]
         },
@@ -196,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Diziam, pois, os Judeus: Ele, por acaso, matará a si mesmo? Pois diz: Para onde eu vou vós não podeis vir."
+                    "text": "Diziam, pois, os Judeus:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Ele, por acaso, matará a si mesmo? Pois diz: Para onde eu vou vós não podeis vir."
                 }
             ]
         },
@@ -205,7 +261,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes dizia: Vós sois de baixo, eu sou de cima; vós sois deste mundo, eu não sou deste mundo."
+                    "text": "E ele lhes dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vós sois de baixo, eu sou de cima; vós sois deste mundo, eu não sou deste mundo."
                 }
             ]
         },
@@ -213,7 +273,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por isso eu vos disse, que morrereis em vossos pecados; porque se não credes que eu sou, morrereis em vossos pecados."
                 }
             ]
@@ -223,7 +283,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois: Quem és tu? Jesus lhes disse: [Sou] o mesmo que desde o princípio tenho vos dito."
+                    "text": "Disseram-lhe pois:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Quem és tu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "[Sou] o mesmo que desde o princípio tenho vos dito."
                 }
             ]
         },
@@ -231,7 +303,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Muitas coisas tenho que dizer e julgar de vós; mas verdadeiro é aquele que me enviou; e eu, o que dele tenho ouvido, isso falo ao mundo."
                 }
             ]
@@ -250,7 +322,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, então, lhes disse: Quando levantardes ao Filho do homem, então entendereis que eu sou, e que nada faço de mim mesmo; mas isto digo, como meu Pai me ensinou."
+                    "text": "Jesus, então, lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quando levantardes ao Filho do homem, então entendereis que eu sou, e que nada faço de mim mesmo; mas isto digo, como meu Pai me ensinou."
                 }
             ]
         },
@@ -258,7 +334,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E aquele que me enviou está comigo. O Pai não me tem deixado só, porque sempre faço o que lhe agrada."
                 }
             ]
@@ -277,7 +353,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizia, pois, Jesus aos judeus que criam nele: Se vós permanecerdes em minha palavra, verdadeiramente sereis meus discípulos."
+                    "text": "Dizia, pois, Jesus aos judeus que criam nele:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se vós permanecerdes em minha palavra, verdadeiramente sereis meus discípulos."
                 }
             ]
         },
@@ -285,7 +365,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E conhecereis a verdade, e a verdade vos libertará."
                 }
             ]
@@ -295,7 +375,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam-lhe: Somos descendência de Abraão, e nunca servimos a ninguém; como, [pois] , dizes: Sereis livres?"
+                    "text": "Responderam-lhe:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Somos descendência de Abraão, e nunca servimos a ninguém; como, [pois] , dizes: Sereis livres?"
                 }
             ]
         },
@@ -304,7 +388,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhes Jesus: Em verdade, em verdade vos digo, que todo aquele que comete pecado é servo do pecado."
+                    "text": "Respondeu-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que todo aquele que comete pecado é servo do pecado."
                 }
             ]
         },
@@ -312,7 +400,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o servo não fica em casa para sempre; o Filho fica para sempre."
                 }
             ]
@@ -321,7 +409,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, se o Filho vos libertar, verdadeiramente sereis livres."
                 }
             ]
@@ -330,7 +418,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Bem sei que sois descendência de Abraão; porém procurais matar-me, porque minha palavra não encontra lugar em vós."
                 }
             ]
@@ -339,7 +427,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu, o que vi junto a meu Pai, [isso] falo; e vós, o que também vistes junto a vosso pai [isso] fazeis."
                 }
             ]
@@ -349,7 +437,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam, e lhe disseram: Nosso pai é Abraão. Disse-lhes Jesus: Se fôsseis filhos de Abraão, faríeis as obras de Abraão."
+                    "text": "Responderam, e lhe disseram:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Nosso pai é Abraão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se fôsseis filhos de Abraão, faríeis as obras de Abraão."
                 }
             ]
         },
@@ -357,7 +457,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém agora procurais matar a mim, o homem que tenho vos falado a verdade que de Deus tenho ouvido; Abraão não fez isto."
                 }
             ]
@@ -366,8 +466,16 @@
             "verse": 41,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Vós fazeis as obras de vosso pai."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Vós fazeis as obras de vosso pai.Disseram-lhe pois: Nós não somos nascidos de pecado sexual; nós temos um Pai: Deus."
+                    "text": "Disseram-lhe pois:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Nós não somos nascidos de pecado sexual; nós temos um Pai: Deus."
                 }
             ]
         },
@@ -376,7 +484,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes pois Jesus: Se Deus fosse vosso Pai, verdadeiramente me amaríeis; porque eu saí e venho de Deus; pois não vim de mim mesmo, porém ele me enviou."
+                    "text": "Disse-lhes pois Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se Deus fosse vosso Pai, verdadeiramente me amaríeis; porque eu saí e venho de Deus; pois não vim de mim mesmo, porém ele me enviou."
                 }
             ]
         },
@@ -384,7 +496,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por que não entendeis meu discurso? Porque não podeis ouvir minha palavra."
                 }
             ]
@@ -393,7 +505,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vós sois [filhos] de [vosso] pai, o Diabo, e quereis fazer os desejos de vosso pai; ele foi homicida desde o princípio, e não permaneceu na verdade, porque nele não há verdade; quando fala mentira, fala do seu próprio; porque é mentiroso, e pai da [mentira] ."
                 }
             ]
@@ -402,7 +514,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém a mim, porque [vos] digo a verdade, não credes em mim."
                 }
             ]
@@ -411,7 +523,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem de vós me convence de pecado? E se digo a verdade, por que não credes em mim?"
                 }
             ]
@@ -420,7 +532,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem é de Deus, ouve as palavras de Deus; portanto vós não [as] ouvis porque não sois de Deus."
                 }
             ]
@@ -430,7 +542,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam, pois, os Judeus, e lhe disseram: Nós não dizemos com razão que és samaritano, e tens o demônio?"
+                    "text": "Responderam, pois, os Judeus, e lhe disseram:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Nós não dizemos com razão que és samaritano, e tens o demônio?"
                 }
             ]
         },
@@ -439,7 +555,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Eu não tenho demônio, antes honro a meu Pai; e vós me desonrais."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu não tenho demônio, antes honro a meu Pai; e vós me desonrais."
                 }
             ]
         },
@@ -447,7 +567,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas eu não busco minha glória; há quem a busque, e julgue."
                 }
             ]
@@ -456,7 +576,7 @@
             "verse": 51,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade, em verdade vos digo, que se alguém guardar minha palavra, jamais verá a morte."
                 }
             ]
@@ -466,7 +586,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois os Judeus: Agora conhecemos que tens o demônio. Abraão e os profetas morreram; e tu dizes: Se alguém guardar minha palavra, jamais experimentará a morte."
+                    "text": "Disseram-lhe pois os Judeus:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Agora conhecemos que tens o demônio. Abraão e os profetas morreram; e tu dizes: Se alguém guardar minha palavra, jamais experimentará a morte."
                 }
             ]
         },
@@ -474,7 +598,7 @@
             "verse": 53,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jews",
                     "text": "És tu maior que nosso pai Abraão, que morreu? Os profetas também morreram. Quem tu dizes ser?"
                 }
             ]
@@ -484,7 +608,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Se eu me glorifico a mim mesmo, minha glória é nada; meu Pai, o qual vós dizeis ser vosso Deus, ele é o que me glorifica."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se eu me glorifico a mim mesmo, minha glória é nada; meu Pai, o qual vós dizeis ser vosso Deus, ele é o que me glorifica."
                 }
             ]
         },
@@ -492,7 +620,7 @@
             "verse": 55,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E vós não o conheceis, mas eu o conheço; e se disser que não o conheço, serei mentiroso como vós; mas eu o conheço, e guardo sua palavra."
                 }
             ]
@@ -501,7 +629,7 @@
             "verse": 56,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Abraão, vosso pai, saltou de alegria por ver o meu dia; ele viu, e se alegrou."
                 }
             ]
@@ -511,7 +639,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe, pois. os Judeus: Ainda não tens cinquenta anos, e viste a Abraão?"
+                    "text": "Disseram-lhe, pois. os Judeus:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Ainda não tens cinquenta anos, e viste a Abraão?"
                 }
             ]
         },
@@ -520,7 +652,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhes disse: Em verdade, em verdade vos digo, que antes que Abraão fosse, eu sou."
+                    "text": "Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que antes que Abraão fosse, eu sou."
                 }
             ]
         },

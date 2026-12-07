@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tendo faltado vinho, a mãe de Jesus lhe disse: Não têm vinho."
+                    "text": "E tendo faltado vinho, a mãe de Jesus lhe disse:"
+                },
+                {
+                    "speaker": "mary",
+                    "text": "Não têm vinho."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhe disse: O que eu tenho contigo, mulher? A minha hora ainda não chegou."
+                    "text": "Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que eu tenho contigo, mulher? A minha hora ainda não chegou."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Sua mãe disse aos serventes: Fazei tudo quanto ele vos disser."
+                    "text": "Sua mãe disse aos serventes:"
+                },
+                {
+                    "speaker": "mary",
+                    "text": "Fazei tudo quanto ele vos disser."
                 }
             ]
         },
@@ -61,7 +73,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes Jesus: Enchei estes vasos com água. E encheram-nas até encima."
+                    "text": "Disse-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Enchei estes vasos com água."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E encheram-nas até encima."
                 }
             ]
         },
@@ -70,7 +90,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Agora tirai, e a levai ao mestre de cerimônia. Então levaram."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Agora tirai, e a levai ao mestre de cerimônia."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então levaram."
                 }
             ]
         },
@@ -88,7 +116,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Todos põem primeiro o vinho bom, e quando [os convidados] já [estão] bêbados, então [se dá] o pior; [porém] tu guardaste o bom vinho até agora."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "feast_master",
+                    "text": "Todos põem primeiro o vinho bom, e quando [os convidados] já [estão] bêbados, então [se dá] o pior; [porém] tu guardaste o bom vinho até agora."
                 }
             ]
         },
@@ -142,7 +174,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aos que vendiam pombas, disse: Tirai isto daqui; e não torneis a casa de meu Pai uma casa de comércio!"
+                    "text": "E aos que vendiam pombas, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tirai isto daqui; e não torneis a casa de meu Pai uma casa de comércio!"
                 }
             ]
         },
@@ -160,7 +196,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam pois os Judeus, e disseram-lhe: Que sinal nos mostras de que fazes estas coisas?"
+                    "text": "Responderam pois os Judeus, e disseram-lhe:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Que sinal nos mostras de que fazes estas coisas?"
                 }
             ]
         },
@@ -169,7 +209,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus, e disse-lhes: Derrubai este Templo, e em três dias o levantarei."
+                    "text": "Respondeu Jesus, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Derrubai este Templo, e em três dias o levantarei."
                 }
             ]
         },
@@ -178,7 +222,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os judeus, pois, disseram: [Durante] quarenta e seis anos este Templo foi edificado, e tu o levantarás tu em três dias?"
+                    "text": "Os judeus, pois, disseram:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "[Durante] quarenta e seis anos este Templo foi edificado, e tu o levantarás tu em três dias?"
                 }
             ]
         },

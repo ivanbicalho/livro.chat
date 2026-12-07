@@ -133,7 +133,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E João dele testemunhou, e clamou, dizendo: Este era aquele, de quem eu dizia: O que vem após mim é antes de mim; porque era primeiro que eu."
+                    "text": "E João dele testemunhou, e clamou, dizendo:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Este era aquele, de quem eu dizia: O que vem após mim é antes de mim; porque era primeiro que eu."
                 }
             ]
         },
@@ -169,7 +173,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E este é o testemunho de João, quando os judeus mandaram alguns sacerdotes e levitas de Jerusalém, que lhe perguntassem: Tu quem és?"
+                    "text": "E este é o testemunho de João, quando os judeus mandaram alguns sacerdotes e levitas de Jerusalém, que lhe perguntassem:"
+                },
+                {
+                    "speaker": "priests_levites",
+                    "text": "Tu quem és?"
                 }
             ]
         },
@@ -178,7 +186,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E confessou, e não negou; e confessou: Eu não sou o Cristo."
+                    "text": "E confessou, e não negou; e confessou:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Eu não sou o Cristo."
                 }
             ]
         },
@@ -187,7 +199,35 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe perguntaram: Que, então? És tu Elias? E ele disse: Não sou. [Eles disseram] : Tu és o Profeta? E ele respondeu: Não."
+                    "text": "E lhe perguntaram:"
+                },
+                {
+                    "speaker": "priests_levites",
+                    "text": "Que, então? És tu Elias?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Não sou."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "[Eles disseram] :"
+                },
+                {
+                    "speaker": "priests_levites",
+                    "text": "Tu és o Profeta?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Não."
                 }
             ]
         },
@@ -196,7 +236,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe pois: Quem és? Para darmos resposta aos que nos enviaram. Que dizes de ti mesmo?"
+                    "text": "Disseram-lhe pois:"
+                },
+                {
+                    "speaker": "priests_levites",
+                    "text": "Quem és? Para darmos resposta aos que nos enviaram. Que dizes de ti mesmo?"
                 }
             ]
         },
@@ -205,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse: Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor, como disse o profeta Isaías."
+                    "text": "Disse:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor, como disse o profeta Isaías."
                 }
             ]
         },
@@ -223,7 +271,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntaram-lhe, e disseram-lhe: Por que pois batizas, se tu não és o Cristo, nem Elias, nem o profeta?"
+                    "text": "E perguntaram-lhe, e disseram-lhe:"
+                },
+                {
+                    "speaker": "priests_levites",
+                    "text": "Por que pois batizas, se tu não és o Cristo, nem Elias, nem o profeta?"
                 }
             ]
         },
@@ -232,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "João lhes respondeu, dizendo: Eu batizo com água; mas em meio de vós, está a quem vós não conheceis,"
+                    "text": "João lhes respondeu, dizendo:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Eu batizo com água; mas em meio de vós, está a quem vós não conheceis,"
                 }
             ]
         },
@@ -240,7 +296,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Este é aquele que vem após mim, do qual eu não sou digno de desatar a tira de sua sandália."
                 }
             ]
@@ -259,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O dia seguinte viu João a Jesus vir a ele, e disse: Eis o Cordeiro de Deus, que tira o pecado do mundo."
+                    "text": "O dia seguinte viu João a Jesus vir a ele, e disse:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Eis o Cordeiro de Deus, que tira o pecado do mundo."
                 }
             ]
         },
@@ -267,7 +327,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Este é aquele do qual eu disse: Após mim vem um homem que já foi antes de mim; porque já era primeiro que eu."
                 }
             ]
@@ -276,7 +336,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "E eu não o conhecia; mas para que fosse manifesto a Israel, por isso vim eu batizando com água."
                 }
             ]
@@ -286,7 +346,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E João testemunhou, dizendo: Eu vi o Espírito como pomba descer do céu, e repousou sobre ele."
+                    "text": "E João testemunhou, dizendo:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Eu vi o Espírito como pomba descer do céu, e repousou sobre ele."
                 }
             ]
         },
@@ -294,7 +358,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "E eu não o conhecia, mas aquele que me mandou a batizar com água, esse me disse: Sobre aquele que vires descer ao Espírito, e repousar sobre ele, esse é o que batiza com Espírito Santo."
                 }
             ]
@@ -303,7 +367,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "E eu [o] vi, e testemunhado tenho, que este é o Filho de Deus."
                 }
             ]
@@ -322,7 +386,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo [por ali] andar a Jesus, disse: Eis o Cordeiro de Deus."
+                    "text": "E vendo [por ali] andar a Jesus, disse:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Eis o Cordeiro de Deus."
                 }
             ]
         },
@@ -340,7 +408,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus, virando-se, e vendo-os seguir, disse-lhes: Que buscais? E eles lhe disseram: Rabi, (que traduzido, quer dizer, Mestre) onde moras?"
+                    "text": "E Jesus, virando-se, e vendo-os seguir, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que buscais?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "two_disciples",
+                    "text": "Rabi, (que traduzido, quer dizer, Mestre) onde moras?"
                 }
             ]
         },
@@ -349,7 +429,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes ele: Vinde, e vede-o; Vieram, e viram onde morava, e na companhia dele naquele dia; e já era quase a hora décima."
+                    "text": "Disse-lhes ele:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vinde, e vede-o;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Vieram, e viram onde morava, e na companhia dele naquele dia; e já era quase a hora décima."
                 }
             ]
         },
@@ -367,7 +455,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Este achou primeiro a seu irmão Simão, e disse-lhe: Já achamos ao Messias(que traduzido, é o Cristo)."
+                    "text": "Este achou primeiro a seu irmão Simão, e disse-lhe:"
+                },
+                {
+                    "speaker": "andrew",
+                    "text": "Já achamos ao Messias(que traduzido, é o Cristo)."
                 }
             ]
         },
@@ -376,7 +468,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levou-o a Jesus. E Jesus, olhando para ele, disse: Tu és Simão, filho de Jonas; tu serás chamado Cefas. (que se traduz Pedro)."
+                    "text": "E levou-o a Jesus. E Jesus, olhando para ele, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu és Simão, filho de Jonas; tu serás chamado Cefas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(que se traduz Pedro)."
                 }
             ]
         },
@@ -385,7 +485,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O dia seguinte Jesus quis ir à Galileia, achou Filipe, e disse-lhe: Segue-me."
+                    "text": "O dia seguinte Jesus quis ir à Galileia, achou Filipe, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Segue-me."
                 }
             ]
         },
@@ -403,7 +507,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Filipe achou Natanael, e disse-lhe: Achamos [aquele] de quem Moisés escreveu na Lei, e os Profetas: a Jesus, o filho de José, de Nazaré."
+                    "text": "Filipe achou Natanael, e disse-lhe:"
+                },
+                {
+                    "speaker": "philip",
+                    "text": "Achamos [aquele] de quem Moisés escreveu na Lei, e os Profetas: a Jesus, o filho de José, de Nazaré."
                 }
             ]
         },
@@ -412,7 +520,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Natanael: Pode haver alguma coisa boa de Nazaré? Filipe lhe disse: Vem, e vê."
+                    "text": "E disse-lhe Natanael:"
+                },
+                {
+                    "speaker": "nathanael",
+                    "text": "Pode haver alguma coisa boa de Nazaré?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Filipe lhe disse:"
+                },
+                {
+                    "speaker": "philip",
+                    "text": "Vem, e vê."
                 }
             ]
         },
@@ -421,7 +541,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus viu Natanael vir, e disse dele: Eis verdadeiramente um israelita, em quem não há engano!"
+                    "text": "Jesus viu Natanael vir, e disse dele:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eis verdadeiramente um israelita, em quem não há engano!"
                 }
             ]
         },
@@ -430,7 +554,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Natanael lhe disse: De onde tu me conheces? Respondeu Jesus, e disse-lhe: Antes que Filipe te chamasse, estando tu debaixo da figueira, eu te vi."
+                    "text": "Natanael lhe disse:"
+                },
+                {
+                    "speaker": "nathanael",
+                    "text": "De onde tu me conheces?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Respondeu Jesus, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Antes que Filipe te chamasse, estando tu debaixo da figueira, eu te vi."
                 }
             ]
         },
@@ -439,7 +575,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Natanael respondeu, e disse-lhe: Rabi, tu és o Filho de Deus, tu és o Rei de Israel!"
+                    "text": "Natanael respondeu, e disse-lhe:"
+                },
+                {
+                    "speaker": "nathanael",
+                    "text": "Rabi, tu és o Filho de Deus, tu és o Rei de Israel!"
                 }
             ]
         },
@@ -448,7 +588,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus respondeu, e disse-lhe: Porque te disse: Debaixo da figueira te vi, crês? Tu verás coisas maiores que estas."
+                    "text": "Jesus respondeu, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Porque te disse: Debaixo da figueira te vi, crês? Tu verás coisas maiores que estas."
                 }
             ]
         },
@@ -457,7 +601,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Em verdade, em verdade vos digo, que daqui em diante vereis o céu aberto, e aos anjos de Deus subir e descer sobre o Filho do homem."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, em verdade vos digo, que daqui em diante vereis o céu aberto, e aos anjos de Deus subir e descer sobre o Filho do homem."
                 }
             ]
         }

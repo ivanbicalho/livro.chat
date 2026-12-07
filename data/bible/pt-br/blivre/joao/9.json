@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seus discípulos lhe perguntaram, dizendo: Rabi, quem pecou? Este, ou seus pais, para que nascesse cego?"
+                    "text": "E seus discípulos lhe perguntaram, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Rabi, quem pecou? Este, ou seus pais, para que nascesse cego?"
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Nem este pecou, nem seus pais; mas sim para que as obras de Deus nele se manifestem."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nem este pecou, nem seus pais; mas sim para que as obras de Deus nele se manifestem."
                 }
             ]
         },
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A mim me convém trabalhar as obras daquele que me enviou, enquanto é dia; a noite vem, quando ninguém pode trabalhar."
                 }
             ]
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Enquanto estiver no mundo, eu sou a luz do mundo."
                 }
             ]
@@ -61,7 +69,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Vai, lava-te no tanque de Siloé (que se traduz Enviado). Foi pois, e lavou-se; e voltou vendo."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai, lava-te no tanque de Siloé"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(que se traduz Enviado). Foi pois, e lavou-se; e voltou vendo."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os vizinhos, e os que de antes o viram que era cego, diziam: Não é este aquele que estava sentado, e mendigava?"
+                    "text": "Então os vizinhos, e os que de antes o viram que era cego, diziam:"
+                },
+                {
+                    "speaker": "neighbours",
+                    "text": "Não é este aquele que estava sentado, e mendigava?"
                 }
             ]
         },
@@ -79,7 +99,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Outros diziam: É este. E outros: Parece-se com ele. Ele dizia: Sou eu."
+                    "text": "Outros diziam:"
+                },
+                {
+                    "speaker": "neighbours",
+                    "text": "É este."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E outros:"
+                },
+                {
+                    "speaker": "neighbours",
+                    "text": "Parece-se com ele."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ele dizia:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Sou eu."
                 }
             ]
         },
@@ -88,7 +128,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhe diziam: Como teus olhos se abriram?"
+                    "text": "Então lhe diziam:"
+                },
+                {
+                    "speaker": "neighbours",
+                    "text": "Como teus olhos se abriram?"
                 }
             ]
         },
@@ -97,7 +141,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu ele, e disse: Aquele homem chamado Jesus fez lama, untou meus olhos, e me disse: Vai ao tanque de Siloé, e lava-te. E fui, e me lavei, e vi."
+                    "text": "Respondeu ele, e disse:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Aquele homem chamado Jesus fez lama, untou meus olhos, e me disse: Vai ao tanque de Siloé, e lava-te. E fui, e me lavei, e vi."
                 }
             ]
         },
@@ -106,7 +154,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe, pois: Onde ele está? Disse ele: Não sei."
+                    "text": "Disseram-lhe, pois:"
+                },
+                {
+                    "speaker": "neighbours",
+                    "text": "Onde ele está?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse ele:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Não sei."
                 }
             ]
         },
@@ -133,7 +193,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então voltaram também os Fariseus a perguntar-lhe como vira, e ele lhes disse: Pôs lama sobre os meus olhos, e me lavei, e vejo."
+                    "text": "Então voltaram também os Fariseus a perguntar-lhe como vira, e ele lhes disse:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Pôs lama sobre os meus olhos, e me lavei, e vejo."
                 }
             ]
         },
@@ -142,7 +206,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então que alguns dos Fariseus diziam: Este homem não é de Deus, pois não guarda o sábado. Outros diziam: Como pode um homem pecador fazer tais sinais? E havia divisão entre eles."
+                    "text": "Então que alguns dos Fariseus diziam:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Este homem não é de Deus, pois não guarda o sábado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Outros diziam:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Como pode um homem pecador fazer tais sinais?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E havia divisão entre eles."
                 }
             ]
         },
@@ -151,7 +231,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Voltaram a dizer ao cego: Tu que dizes dele, que abriu teus olhos? E ele disse: Que é profeta."
+                    "text": "Voltaram a dizer ao cego:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Tu que dizes dele, que abriu teus olhos?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Que é profeta."
                 }
             ]
         },
@@ -169,7 +261,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntaram-lhes, dizendo: É este vosso filho, aquele que dizeis que nasceu cego? Como pois agora vê?"
+                    "text": "E perguntaram-lhes, dizendo:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "É este vosso filho, aquele que dizeis que nasceu cego? Como pois agora vê?"
                 }
             ]
         },
@@ -178,7 +274,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam-lhes seus pais, e disseram: Sabemos que este é nosso filho, e que nasceu cego;"
+                    "text": "Responderam-lhes seus pais, e disseram:"
+                },
+                {
+                    "speaker": "blind_man_parents",
+                    "text": "Sabemos que este é nosso filho, e que nasceu cego;"
                 }
             ]
         },
@@ -186,7 +286,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "blind_man_parents",
                     "text": "Mas como agora ele vê, não sabemos; ou, quem lhe abriu os olhos, não sabemos; ele tem idade [suficiente] ,perguntai a ele, ele falará por si mesmo."
                 }
             ]
@@ -214,7 +314,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chamaram pois segunda vez ao homem que era cego, e disseram-lhe: Dá glória a Deus; nós sabemos que esse homem é pecador."
+                    "text": "Chamaram pois segunda vez ao homem que era cego, e disseram-lhe:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Dá glória a Deus; nós sabemos que esse homem é pecador."
                 }
             ]
         },
@@ -223,7 +327,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu pois ele, e disse: Se é pecador, não o sei; uma coisa sei, que havendo eu sido cego, agora vejo."
+                    "text": "Respondeu pois ele, e disse:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Se é pecador, não o sei; uma coisa sei, que havendo eu sido cego, agora vejo."
                 }
             ]
         },
@@ -232,7 +340,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltaram a lhe dizer: O que ele te fez? Como ele abriu os teus olhos?"
+                    "text": "E voltaram a lhe dizer:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "O que ele te fez? Como ele abriu os teus olhos?"
                 }
             ]
         },
@@ -241,7 +353,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele lhes respondeu: Eu já vos disse, e ainda não o ouvistes; para que quereis voltar a ouvir? Por acaso vós também quereis ser discípulos dele?"
+                    "text": "Ele lhes respondeu:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Eu já vos disse, e ainda não o ouvistes; para que quereis voltar a ouvir? Por acaso vós também quereis ser discípulos dele?"
                 }
             ]
         },
@@ -250,7 +366,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhe insultaram, e disseram: Tu sejas discípulo dele; mas nós somos discípulos de Moisés."
+                    "text": "Então lhe insultaram, e disseram:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Tu sejas discípulo dele; mas nós somos discípulos de Moisés."
                 }
             ]
         },
@@ -258,7 +378,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jews",
                     "text": "Bem sabemos nós que Deus falou a Moisés; mas este nem de onde é, não sabemos."
                 }
             ]
@@ -268,7 +388,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Aquele homem respondeu, e disse-lhes: Porque nisto está a maravilha: que vós não sabeis de onde ele é; e a mim abriu meus olhos!"
+                    "text": "Aquele homem respondeu, e disse-lhes:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Porque nisto está a maravilha: que vós não sabeis de onde ele é; e a mim abriu meus olhos!"
                 }
             ]
         },
@@ -276,7 +400,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "blind_man",
                     "text": "E bem sabemos que Deus não dá ouvidos aos pecadores; mas se alguém é temente a Deus, e faz sua vontade, a este dá ouvidos."
                 }
             ]
@@ -285,7 +409,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "blind_man",
                     "text": "Desde o princípio dos tempos nunca se ouviu de que alguém que tenha aberto os olhos de um que tenha nascido cego."
                 }
             ]
@@ -294,7 +418,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "blind_man",
                     "text": "Se este não fosse vindo de Deus, nada poderia fazer."
                 }
             ]
@@ -304,7 +428,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles responderam, e lhe disseram: Tu és todo nascido em pecados, e nos ensina? E o lançaram fora."
+                    "text": "Eles responderam, e lhe disseram:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Tu és todo nascido em pecados, e nos ensina?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o lançaram fora."
                 }
             ]
         },
@@ -313,7 +445,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ouviu Jesus que o haviam lançado fora, e achando-o, disse-lhe: Crês tu no Filho de Deus?"
+                    "text": "Ouviu Jesus que o haviam lançado fora, e achando-o, disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Crês tu no Filho de Deus?"
                 }
             ]
         },
@@ -322,7 +458,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu ele, e disse: Quem é, Senhor, para que nele creia?"
+                    "text": "Respondeu ele, e disse:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Quem é, Senhor, para que nele creia?"
                 }
             ]
         },
@@ -331,7 +471,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Jesus: Tu já o tens visto; e este é o que fala contigo."
+                    "text": "E disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu já o tens visto; e este é o que fala contigo."
                 }
             ]
         },
@@ -340,7 +484,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Creio, Senhor; E adorou-o."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "blind_man",
+                    "text": "Creio, Senhor;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E adorou-o."
                 }
             ]
         },
@@ -349,7 +501,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jesus: Eu vim a este mundo para juízo, para os que não veem, vejam; e os que veem, ceguem."
+                    "text": "E disse Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu vim a este mundo para juízo, para os que não veem, vejam; e os que veem, ceguem."
                 }
             ]
         },
@@ -358,7 +514,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouviram isto [alguns] dos fariseus, que estavam com ele; e lhe disseram: Também nós somos cegos?"
+                    "text": "E ouviram isto [alguns] dos fariseus, que estavam com ele; e lhe disseram:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Também nós somos cegos?"
                 }
             ]
         },
@@ -367,7 +527,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes Jesus: Se fôsseis cegos, não teríeis pecado; mas agora dizeis: Vemos; portanto vosso pecado permanece."
+                    "text": "Disse-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se fôsseis cegos, não teríeis pecado; mas agora dizeis: Vemos; portanto vosso pecado permanece."
                 }
             ]
         }

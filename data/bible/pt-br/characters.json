@@ -16,6 +16,14 @@
         "name": "Adão"
     },
     {
+        "id": "adulteress",
+        "name": "Mulher adúltera"
+    },
+    {
+        "id": "andrew",
+        "name": "André"
+    },
+    {
         "id": "angel",
         "name": "Anjo do SENHOR"
     },
@@ -24,8 +32,28 @@
         "name": "Anjos"
     },
     {
+        "id": "arresting_party",
+        "name": "Tropa e oficiais"
+    },
+    {
         "id": "baker",
         "name": "Chefe dos padeiros"
+    },
+    {
+        "id": "beloved_disciple",
+        "name": "Discípulo amado"
+    },
+    {
+        "id": "blind_man",
+        "name": "Cego de nascença"
+    },
+    {
+        "id": "blind_man_parents",
+        "name": "Pais do cego"
+    },
+    {
+        "id": "caiaphas",
+        "name": "Caifás"
     },
     {
         "id": "cain",
@@ -36,12 +64,36 @@
         "name": "Cananeus"
     },
     {
+        "id": "capernaum_jews",
+        "name": "Judeus de Cafarnaum"
+    },
+    {
+        "id": "chief_priests",
+        "name": "Chefes dos sacerdotes"
+    },
+    {
+        "id": "chief_priests_officers",
+        "name": "Chefes dos sacerdotes e oficiais"
+    },
+    {
+        "id": "council",
+        "name": "Sacerdotes e fariseus"
+    },
+    {
         "id": "cupbearer",
         "name": "Chefe dos copeiros"
     },
     {
         "id": "cupbearer_baker",
         "name": "Copeiro e padeiro"
+    },
+    {
+        "id": "disciples",
+        "name": "Discípulos"
+    },
+    {
+        "id": "doorkeeper",
+        "name": "Porteira"
     },
     {
         "id": "egyptians",
@@ -60,8 +112,20 @@
         "name": "Eva"
     },
     {
+        "id": "feast_crowd",
+        "name": "Multidão da festa"
+    },
+    {
+        "id": "feast_master",
+        "name": "Mestre de cerimônia"
+    },
+    {
         "id": "field_man",
         "name": "Homem no campo"
+    },
+    {
+        "id": "galilee_crowd",
+        "name": "Multidão da Galileia"
     },
     {
         "id": "gerar_herdsmen",
@@ -70,6 +134,10 @@
     {
         "id": "god",
         "name": "Deus"
+    },
+    {
+        "id": "greeks",
+        "name": "Gregos"
     },
     {
         "id": "hagar",
@@ -86,6 +154,10 @@
     {
         "id": "haran_shepherds",
         "name": "Pastores de Harã"
+    },
+    {
+        "id": "high_priest_servant",
+        "name": "Servo do sumo sacerdote"
     },
     {
         "id": "hirah",
@@ -116,12 +188,48 @@
         "name": "Filhos de Jacó"
     },
     {
+        "id": "jerusalem_people",
+        "name": "Moradores de Jerusalém"
+    },
+    {
+        "id": "jesus",
+        "name": "Jesus"
+    },
+    {
+        "id": "jesus_brothers",
+        "name": "Irmãos de Jesus"
+    },
+    {
+        "id": "jews",
+        "name": "Judeus"
+    },
+    {
+        "id": "john_baptist",
+        "name": "João Batista"
+    },
+    {
+        "id": "john_disciples",
+        "name": "Discípulos de João"
+    },
+    {
+        "id": "jordan_crowd",
+        "name": "Multidão no Jordão"
+    },
+    {
         "id": "joseph",
         "name": "José"
     },
     {
         "id": "judah",
         "name": "Judá"
+    },
+    {
+        "id": "judas",
+        "name": "Judas Iscariotes"
+    },
+    {
+        "id": "judas_james",
+        "name": "Judas (não o Iscariotes)"
     },
     {
         "id": "king_sodom",
@@ -156,6 +264,30 @@
         "name": "Filha mais velha de Ló"
     },
     {
+        "id": "many_disciples",
+        "name": "Muitos discípulos"
+    },
+    {
+        "id": "martha",
+        "name": "Marta"
+    },
+    {
+        "id": "martha_mary",
+        "name": "Marta e Maria"
+    },
+    {
+        "id": "mary",
+        "name": "Maria, mãe de Jesus"
+    },
+    {
+        "id": "mary_bethany",
+        "name": "Maria de Betânia"
+    },
+    {
+        "id": "mary_magdalene",
+        "name": "Maria Madalena"
+    },
+    {
         "id": "melchizedek",
         "name": "Melquisedeque"
     },
@@ -164,8 +296,44 @@
         "name": "Parteira"
     },
     {
+        "id": "mourners",
+        "name": "Judeus que consolavam"
+    },
+    {
+        "id": "nathanael",
+        "name": "Natanael"
+    },
+    {
+        "id": "neighbours",
+        "name": "Vizinhos"
+    },
+    {
+        "id": "nicodemus",
+        "name": "Nicodemos"
+    },
+    {
         "id": "noah",
         "name": "Noé"
+    },
+    {
+        "id": "nobleman",
+        "name": "Nobre"
+    },
+    {
+        "id": "nobleman_servants",
+        "name": "Servos do nobre"
+    },
+    {
+        "id": "officer",
+        "name": "Oficial"
+    },
+    {
+        "id": "officers",
+        "name": "Oficiais"
+    },
+    {
+        "id": "passover_crowd",
+        "name": "Multidão da Páscoa"
     },
     {
         "id": "paul",
@@ -176,12 +344,32 @@
         "name": "Povo"
     },
     {
+        "id": "peter",
+        "name": "Pedro"
+    },
+    {
         "id": "pharaoh",
         "name": "Faraó"
     },
     {
+        "id": "pharisees",
+        "name": "Fariseus"
+    },
+    {
+        "id": "philip",
+        "name": "Filipe"
+    },
+    {
+        "id": "pilate",
+        "name": "Pilatos"
+    },
+    {
         "id": "potiphar_wife",
         "name": "Mulher de Potifar"
+    },
+    {
+        "id": "priests_levites",
+        "name": "Sacerdotes e levitas"
     },
     {
         "id": "rachel",
@@ -204,8 +392,20 @@
         "name": "Rúben"
     },
     {
+        "id": "samaritan_woman",
+        "name": "Mulher samaritana"
+    },
+    {
+        "id": "samaritans",
+        "name": "Samaritanos"
+    },
+    {
         "id": "sarah",
         "name": "Sara"
+    },
+    {
+        "id": "scribes_pharisees",
+        "name": "Escribas e fariseus"
     },
     {
         "id": "serpent",
@@ -216,8 +416,16 @@
         "name": "Servo de Abraão"
     },
     {
+        "id": "servants_officers",
+        "name": "Servos e oficiais"
+    },
+    {
         "id": "shechem",
         "name": "Siquém"
+    },
+    {
+        "id": "sick_man",
+        "name": "Enfermo de Betesda"
     },
     {
         "id": "simeon_levi",
@@ -228,6 +436,10 @@
         "name": "Homens de Sodoma"
     },
     {
+        "id": "soldiers",
+        "name": "Soldados"
+    },
+    {
         "id": "steward",
         "name": "Mordomo de José"
     },
@@ -236,8 +448,20 @@
         "name": "Tamar"
     },
     {
+        "id": "thomas",
+        "name": "Tomé"
+    },
+    {
         "id": "timnah_men",
         "name": "Homens do lugar"
+    },
+    {
+        "id": "tomb_angels",
+        "name": "Anjos do sepulcro"
+    },
+    {
+        "id": "two_disciples",
+        "name": "Dois discípulos"
     },
     {
         "id": "wrestler",

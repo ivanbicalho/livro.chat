@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Sabendo pois Jesus todas as coisas que viriam sobre ele, adiantou-se, e disse-lhes: A quem buscais?"
+                    "text": "Sabendo pois Jesus todas as coisas que viriam sobre ele, adiantou-se, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A quem buscais?"
                 }
             ]
         },
@@ -43,7 +47,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam-lhe: A Jesus Nazareno. Disse-lhes Jesus: Eu sou. E Judas, o que o traía, também estava com eles."
+                    "text": "Responderam-lhe:"
+                },
+                {
+                    "speaker": "arresting_party",
+                    "text": "A Jesus Nazareno."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse-lhes Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu sou."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Judas, o que o traía, também estava com eles."
                 }
             ]
         },
@@ -61,7 +81,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Voltou pois a lhes perguntar: A quem buscais? E eles disseram: A Jesus Nazareno."
+                    "text": "Voltou pois a lhes perguntar:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A quem buscais?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "arresting_party",
+                    "text": "A Jesus Nazareno."
                 }
             ]
         },
@@ -70,7 +102,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Já vos disse que eu sou. Portanto se buscais a mim, deixai a estes irem."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Já vos disse que eu sou. Portanto se buscais a mim, deixai a estes irem."
                 }
             ]
         },
@@ -97,7 +133,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse pois Jesus a Pedro: Põe tua espada na bainha; não beberei eu o copo que o Pai tem me dado?"
+                    "text": "Disse pois Jesus a Pedro:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Põe tua espada na bainha; não beberei eu o copo que o Pai tem me dado?"
                 }
             ]
         },
@@ -151,7 +191,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse pois a serva porteira a Pedro: Não és tu também dos discípulos deste homem? Disse ele: Não sou."
+                    "text": "Disse pois a serva porteira a Pedro:"
+                },
+                {
+                    "speaker": "doorkeeper",
+                    "text": "Não és tu também dos discípulos deste homem?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse ele:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Não sou."
                 }
             ]
         },
@@ -178,7 +230,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhe respondeu: Eu abertamente falei ao mundo; eu sempre ensinei na sinagoga e no Templo, onde os Judeus de todos os lugares se juntam, e nada falei em oculto."
+                    "text": "Jesus lhe respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu abertamente falei ao mundo; eu sempre ensinei na sinagoga e no Templo, onde os Judeus de todos os lugares se juntam, e nada falei em oculto."
                 }
             ]
         },
@@ -186,7 +242,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por que perguntas a mim? Pergunta aos que o ouviram, que é o que lhes falei. Eis que estes sabem que é o que tenho dito."
                 }
             ]
@@ -196,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizendo ele isto, um dos oficiais, que ali estava, deu a Jesus uma bofetada, dizendo: Assim respondes ao sumo sacerdote?"
+                    "text": "E dizendo ele isto, um dos oficiais, que ali estava, deu a Jesus uma bofetada, dizendo:"
+                },
+                {
+                    "speaker": "officer",
+                    "text": "Assim respondes ao sumo sacerdote?"
                 }
             ]
         },
@@ -205,7 +265,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhe Jesus: Se falei mal, dá testemunho do mal; e se bem, por que me feres?"
+                    "text": "Respondeu-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se falei mal, dá testemunho do mal; e se bem, por que me feres?"
                 }
             ]
         },
@@ -223,7 +287,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Simão Pedro estava ali, e se esquentava; disseram-lhe pois: Não és tu também de seus discípulos? Ele negou, e disse: Não sou."
+                    "text": "E Simão Pedro estava ali, e se esquentava; disseram-lhe pois:"
+                },
+                {
+                    "speaker": "servants_officers",
+                    "text": "Não és tu também de seus discípulos?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ele negou, e disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Não sou."
                 }
             ]
         },
@@ -232,7 +308,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse um dos servos do sacerdote, parente daquele a quem Pedro cortara a orelha: Eu não te vi no jardim com ele?"
+                    "text": "Disse um dos servos do sacerdote, parente daquele a quem Pedro cortara a orelha:"
+                },
+                {
+                    "speaker": "high_priest_servant",
+                    "text": "Eu não te vi no jardim com ele?"
                 }
             ]
         },
@@ -259,7 +339,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Saiu pois Pilatos até eles fora, e disse: Que acusação trazeis contra este homem?"
+                    "text": "Saiu pois Pilatos até eles fora, e disse:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Que acusação trazeis contra este homem?"
                 }
             ]
         },
@@ -268,7 +352,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam, e disseram-lhe: Se este não fosse malfeitor, não o entregaríamos a ti."
+                    "text": "Responderam, e disseram-lhe:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Se este não fosse malfeitor, não o entregaríamos a ti."
                 }
             ]
         },
@@ -277,7 +365,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes pois Pilatos: Tomai-o vós, e julgai-o segundo vossa lei. Disseram-lhe pois os Judeus: Não nos é lícito matar a alguém."
+                    "text": "Disse-lhes pois Pilatos:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Tomai-o vós, e julgai-o segundo vossa lei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disseram-lhe pois os Judeus:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Não nos é lícito matar a alguém."
                 }
             ]
         },
@@ -295,7 +395,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Pilatos voltou a entrar no tribunal, e chamou a Jesus, e disse-lhe: És tu o Rei dos Judeus?"
+                    "text": "Então Pilatos voltou a entrar no tribunal, e chamou a Jesus, e disse-lhe:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "És tu o Rei dos Judeus?"
                 }
             ]
         },
@@ -304,7 +408,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu-lhe Jesus: Tu dizes isso de ti mesmo, ou outros te disseram de mim?"
+                    "text": "Respondeu-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu dizes isso de ti mesmo, ou outros te disseram de mim?"
                 }
             ]
         },
@@ -313,7 +421,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pilatos respondeu: Por acaso eu sou Judeu? Tua gente e os chefes dos sacerdotes te entregaram a mim; que fizeste?"
+                    "text": "Pilatos respondeu:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Por acaso eu sou Judeu? Tua gente e os chefes dos sacerdotes te entregaram a mim; que fizeste?"
                 }
             ]
         },
@@ -322,7 +434,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu Jesus: Meu Reino não é deste mundo; se meu Reino fosse deste mundo, meus trabalhadores lutariam, para que eu não fosse entregue aos Judeus; mas agora meu Reino não é daqui."
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Meu Reino não é deste mundo; se meu Reino fosse deste mundo, meus trabalhadores lutariam, para que eu não fosse entregue aos Judeus; mas agora meu Reino não é daqui."
                 }
             ]
         },
@@ -331,7 +447,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe pois Pilatos: Logo tu és Rei? Respondeu Jesus: Tu dizes que eu sou Rei. Para isto eu nasci, e para isto vim ao mundo: para dar testemunho à verdade. Todo aquele que é da verdade ouve minha voz."
+                    "text": "Disse-lhe pois Pilatos:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Logo tu és Rei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Respondeu Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu dizes que eu sou Rei. Para isto eu nasci, e para isto vim ao mundo: para dar testemunho à verdade. Todo aquele que é da verdade ouve minha voz."
                 }
             ]
         },
@@ -340,7 +468,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Pilatos: O que é a verdade? E havendo dito isto, voltou a sair aos Judeus, e disse-lhes: Nenhum crime acho nele."
+                    "text": "Disse-lhe Pilatos:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "O que é a verdade?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E havendo dito isto, voltou a sair aos Judeus, e disse-lhes:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Nenhum crime acho nele."
                 }
             ]
         },
@@ -348,7 +488,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pilate",
                     "text": "Mas vós tendes por costume que eu vos solte um pela páscoa. Quereis pois que vos solte ao Rei dos Judeus?"
                 }
             ]
@@ -358,7 +498,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Voltaram pois todos a clamar, dizendo: Não a este, mas a Barrabás!E Barrabás era um ladrão."
+                    "text": "Voltaram pois todos a clamar, dizendo:"
+                },
+                {
+                    "speaker": "jews",
+                    "text": "Não a este, mas a Barrabás!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Barrabás era um ladrão."
                 }
             ]
         }
