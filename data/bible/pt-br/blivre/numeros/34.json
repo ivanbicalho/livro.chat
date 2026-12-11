@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Manda aos filhos de Israel, e dize-lhes: Quando houverdes entrado na terra de Canaã, a saber, a terra que vos há de cair em herança, a terra de Canaã segundo seus termos;"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tereis o lado do sul desde o deserto de Zim até os termos de Edom; e vos será o termo do sul ao extremo do mar salgado até o oriente:"
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E este termo vos irá rodeando desde o sul até a subida de Acrabim, e passará até Zim; e suas saídas serão do sul a Cades-Barneia; e sairá a Hazar-Adar, e passará até Azmom;"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E rodeará este termo, desde Azmom até o ribeiro do Egito, e seus limites serão ao ocidente."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E o termo ocidental vos será o grande mar: este termo vos será o termo ocidental."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E o termo do norte será este: desde o grande mar vos assinalareis o monte de Hor;"
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Do monte de Hor assinalareis à entrada de Hamate, e serão as saídas daquele termo a Zedade;"
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E sairá este termo a Zifrom, e serão seus limites em Hazar-Enã: este vos será o termo do norte."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E por termo ao oriente vos assinalareis desde Hazar-Enã até Sefã;"
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E baixará este termo desde Sefã a Ribla, ao oriente de Aim: e descerá o termo, e chegará à costa do mar de Quinerete ao oriente;"
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Depois descerá este termo ao Jordão, e serão suas saídas ao mar Salgado: esta será vossa terra: por seus termos ao redor."
                 }
             ]
@@ -115,7 +115,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandou Moisés aos filhos de Israel, dizendo: Esta é a terra que herdareis por sorte, a qual mandou o SENHOR que desse às nove tribos, e à meia tribo:"
+                    "text": "E mandou Moisés aos filhos de Israel, dizendo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Esta é a terra que herdareis por sorte, a qual mandou o SENHOR que desse às nove tribos, e à meia tribo:"
                 }
             ]
         },
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Porque a tribo dos filhos de Rúben segundo as casas de seus pais, e a tribo dos filhos de Gade segundo as casas de seus pais, e a meia tribo de Manassés, tomaram sua herança:"
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Duas tribos e meia tomaram sua herança desta parte do Jordão de Jericó ao oriente, ao oriente."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Estes são os nomes dos homens que vos possuirão a terra: Eleazar o sacerdote, e Josué filho de Num."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tomareis também de cada tribo um príncipe, para dar a possessão da terra."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E estes são os nomes dos homens: Da tribo de Judá, Calebe filho de Jefoné."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da tribo dos filhos de Simeão, Samuel filho de Amiúde."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Da tribo de Benjamim; Elidade filho de Quislom."
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da tribo dos filhos de Dã, o príncipe Buqui filho de Jogli."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Dos filhos de José: da tribo dos filhos de Manassés, o príncipe Haniel filho de Éfode."
                 }
             ]
@@ -213,7 +217,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da tribo dos filhos de Efraim, o príncipe Quemuel filho de Siftã."
                 }
             ]
@@ -222,7 +226,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da tribo dos filhos de Zebulom, o príncipe Elizafã filho de Parnaque."
                 }
             ]
@@ -231,7 +235,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da tribo dos filhos de Issacar, o príncipe Paltiel filho de Azã."
                 }
             ]
@@ -240,7 +244,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da tribo dos filhos de Aser, o príncipe Aiúde filho de Selomi."
                 }
             ]
@@ -249,7 +253,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da tribo dos filhos de Naftali, o príncipe Pedael filho de Amiúde."
                 }
             ]

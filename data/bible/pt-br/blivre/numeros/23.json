@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaão disse a Balaque: Edifica para mim aqui sete altares, e prepara-me aqui sete bezerros e sete carneiros."
+                    "text": "E Balaão disse a Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Edifica para mim aqui sete altares, e prepara-me aqui sete bezerros e sete carneiros."
                 }
             ]
         },
@@ -25,7 +29,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaão disse a Balaque: Põe-te junto a teu holocausto, e eu irei: talvez o SENHOR me virá ao encontro, e qualquer um coisa que me mostrar, eu a contarei a ti. E assim se foi só."
+                    "text": "E Balaão disse a Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Põe-te junto a teu holocausto, e eu irei: talvez o SENHOR me virá ao encontro, e qualquer um coisa que me mostrar, eu a contarei a ti."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E assim se foi só."
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio Deus ao encontro de Balaão, e este lhe disse: Sete altares ordenei, e em cada altar ofereci um bezerro e um carneiro."
+                    "text": "E veio Deus ao encontro de Balaão, e este lhe disse:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Sete altares ordenei, e em cada altar ofereci um bezerro e um carneiro."
                 }
             ]
         },
@@ -43,7 +59,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR pôs palavra na boca de Balaão, e disse-lhe: Volta a Balaque, e hás de falar assim."
+                    "text": "E o SENHOR pôs palavra na boca de Balaão, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Volta a Balaque, e hás de falar assim."
                 }
             ]
         },
@@ -61,7 +81,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele tomou sua parábola, e disse: De Arã me trouxe Balaque, rei de Moabe, dos montes do oriente: Vem, amaldiçoa para mim a Jacó; E vem, condena a Israel."
+                    "text": "E ele tomou sua parábola, e disse:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "De Arã me trouxe Balaque, rei de Moabe, dos montes do oriente: Vem, amaldiçoa para mim a Jacó; E vem, condena a Israel."
                 }
             ]
         },
@@ -69,7 +93,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Por que amaldiçoarei eu ao que Deus não amaldiçoou? E por que condenarei ao que o SENHOR não condenou?"
                 }
             ]
@@ -78,7 +102,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Porque do cume das penhas o verei, E desde as colinas o olharei: Eis aqui um povo que habitará confiante, e não será contado entre as nações."
                 }
             ]
@@ -87,7 +111,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Quem contará o pó de Jacó, Ou o número da quarta parte de Israel? Morra minha pessoa da morte dos corretos, E meu fim seja como o seu."
                 }
             ]
@@ -97,7 +121,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Balaque disse a Balaão: Que me fizeste? Tomei-te para que amaldiçoes a meus inimigos, e eis que proferiste bênçãos."
+                    "text": "Então Balaque disse a Balaão:"
+                },
+                {
+                    "speaker": "balak",
+                    "text": "Que me fizeste? Tomei-te para que amaldiçoes a meus inimigos, e eis que proferiste bênçãos."
                 }
             ]
         },
@@ -106,7 +134,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu, e disse: Não observarei eu o que o SENHOR puser em minha boca para dizê-lo?"
+                    "text": "E ele respondeu, e disse:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Não observarei eu o que o SENHOR puser em minha boca para dizê-lo?"
                 }
             ]
         },
@@ -115,7 +147,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Balaque: Rogo-te que venhas comigo a outro lugar desde o qual o vejas; sua extremidade somente verás, que não o verás todo; e desde ali me o amaldiçoarás."
+                    "text": "E disse Balaque:"
+                },
+                {
+                    "speaker": "balak",
+                    "text": "Rogo-te que venhas comigo a outro lugar desde o qual o vejas; sua extremidade somente verás, que não o verás todo; e desde ali me o amaldiçoarás."
                 }
             ]
         },
@@ -133,7 +169,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele disse a Balaque: Põe-te aqui junto a teu holocausto, e eu irei a encontrar a Deus ali."
+                    "text": "Então ele disse a Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Põe-te aqui junto a teu holocausto, e eu irei a encontrar a Deus ali."
                 }
             ]
         },
@@ -142,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR saiu ao encontro de Balaão, e pôs palavra em sua boca, e disse-lhe: Volta a Balaque, e assim dirás."
+                    "text": "E o SENHOR saiu ao encontro de Balaão, e pôs palavra em sua boca, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Volta a Balaque, e assim dirás."
                 }
             ]
         },
@@ -151,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio a ele, e eis que ele estava junto a seu holocausto, e com ele os príncipes de Moabe: e disse-lhe Balaque: Que disse o SENHOR?"
+                    "text": "E veio a ele, e eis que ele estava junto a seu holocausto, e com ele os príncipes de Moabe: e disse-lhe Balaque:"
+                },
+                {
+                    "speaker": "balak",
+                    "text": "Que disse o SENHOR?"
                 }
             ]
         },
@@ -160,7 +208,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele tomou sua parábola, e disse: Balaque, levanta-te e ouve; Escuta minhas palavras, filho de Zipor:"
+                    "text": "Então ele tomou sua parábola, e disse:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Balaque, levanta-te e ouve; Escuta minhas palavras, filho de Zipor:"
                 }
             ]
         },
@@ -168,7 +220,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Deus não é homem, para que minta; nem filho de homem para que se arrependa: ele disse, e não fará?; Falou, e não o executará?"
                 }
             ]
@@ -177,7 +229,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Eis que, eu tomei bênção: E ele abençoou, e não poderei revogá-la."
                 }
             ]
@@ -186,7 +238,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Não notou iniquidade em Jacó, nem viu perversidade em Israel: o SENHOR seu Deus é com ele, E júbilo de rei nele."
                 }
             ]
@@ -195,7 +247,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Deus os tirou do Egito; Tem forças como de boi selvagem."
                 }
             ]
@@ -204,7 +256,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Porque em Jacó não há agouro, nem adivinhação em Israel: Como agora, será dito de Jacó e de Israel: O que fez Deus!"
                 }
             ]
@@ -213,7 +265,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Eis que o povo, que como leão se levantará, E como leão se erguerá: Não se deitará até que coma a presa, E beba o sangue dos mortos."
                 }
             ]
@@ -223,7 +275,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Balaque disse a Balaão: Já que não o amaldiçoas, nem tampouco o abençoes."
+                    "text": "Então Balaque disse a Balaão:"
+                },
+                {
+                    "speaker": "balak",
+                    "text": "Já que não o amaldiçoas, nem tampouco o abençoes."
                 }
             ]
         },
@@ -232,7 +288,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaão respondeu, e disse a Balaque: Não te disse que tudo o que o SENHOR me disser, aquilo tenho de fazer?"
+                    "text": "E Balaão respondeu, e disse a Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Não te disse que tudo o que o SENHOR me disser, aquilo tenho de fazer?"
                 }
             ]
         },
@@ -241,7 +301,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Balaque a Balaão: Rogo-te que venhas, te levarei a outro lugar; porventura comparecerá bem a Deus que desde ali me o amaldiçoes."
+                    "text": "E disse Balaque a Balaão:"
+                },
+                {
+                    "speaker": "balak",
+                    "text": "Rogo-te que venhas, te levarei a outro lugar; porventura comparecerá bem a Deus que desde ali me o amaldiçoes."
                 }
             ]
         },
@@ -259,7 +323,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Balaão disse a Balaque: Edifica para mim aqui sete altares, e prepara-me aqui sete bezerros e sete carneiros."
+                    "text": "Então Balaão disse a Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Edifica para mim aqui sete altares, e prepara-me aqui sete bezerros e sete carneiros."
                 }
             ]
         },

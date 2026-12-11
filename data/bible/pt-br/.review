@@ -44,6 +44,31 @@ Lv 11:46-47, Lv 13:59, Lv 14:32, Lv 14:54-57 e Lv 15:32-33: os resumos "Esta é 
 Lv 10:16: "irou-se contra Eleazar e Itamar... dizendo:" é narrador e a repreensão de Moisés segue como `moses` nos v. 17-18.
 Lv 8-10: as falas de Moisés que repetem ordens do SENHOR ("Isto é o que o SENHOR mandou") ficaram com `moses`, com a ordem citada dentro da bolha dele.
 Lv (imagens): os fundos de Levítico repetem elementos de Êxodo (altar, átrio, interior do tabernáculo); conferir se Lv 1, 3, 6 e 9 não ficaram parecidos demais entre si.
+Nm 9:7: novo id `unclean_men` para os homens impuros por causa de morto; alternativa: `israelites`.
+Nm 11:4-6, Nm 14:2-4, Nm 14:40, Nm 16:34, Nm 16:41, Nm 17:12-13, Nm 20:3-5, Nm 21:2, Nm 21:5-7: as queixas e falas do povo reutilizam `israelites` de Êxodo (o povo que murmura no deserto); alternativa: ids novos por episódio.
+Nm 12:2: novo id de grupo `miriam_aaron` para Miriã e Arão falando juntos; alternativa: `miriam` (ela é nomeada primeiro).
+Nm 13:27-29 e Nm 13:31-33: `spies` para o relato dos doze e novo id `ten_spies` para os que desanimam o povo (sem Calebe); alternativa: `spies` nos dois trechos.
+Nm 14:7-9: novo id de grupo `joshua_caleb`; alternativa: `joshua` ou `caleb`.
+Nm 16:3: novo id `korah_party` para Coré, Datã, Abirão e os 250; alternativa: `korah`.
+Nm 20:14-17 e Nm 21:22: o mesmo id `israel_envoys` para os embaixadores enviados a Edom e a Seom; alternativa: ids separados por missão.
+Nm 20:19: "os filhos de Israel disseram" ficou como `israelites`, seguindo o texto, embora a resposta provavelmente fosse levada pelos embaixadores; alternativa: `israel_envoys`.
+Nm 21:14: o trecho do "livro das batalhas do SENHOR" ficou como narrador (citação de livro, sem falante).
+Nm 21:16: a frase do SENHOR citada pelo narrador ("Junta ao povo, e lhes darei água.") ficou numa bolha própria de `god`; alternativa: versículo inteiro como narrador.
+Nm 21:17-18: o cântico do poço ficou com `israelites`, e "E do deserto [partiram] para Matana." como narrador.
+Nm 21:27-30: o canto dos proverbistas ganhou o id `proverbists` (falantes nomeados, em primeira pessoa), em vez de narrador como nos provérbios sem falante; talvez seja uma nova regra.
+Nm 22:4: novo id `moab` para "disse Moabe aos anciãos de Midiã"; alternativa: `balak`.
+Nm 22:5-6: a mensagem levada pelos mensageiros ficou com `balak`, que fala em primeira pessoa; alternativa: id dos mensageiros.
+Nm 22:14 e Nm 22:16-17: `balak_princes` para a primeira embaixada e novo id `balak_nobles` para a segunda ("mais príncipes, e mais nobres"); alternativa: o mesmo id nas duas.
+Nm 22:32-35: o anjo do SENHOR reutiliza `angel` (regra do anjo do SENHOR).
+Nm 26:4: o versículo inteiro ficou com `moses_eleazar`; alternativa: "e aos filhos de Israel, que haviam saído da terra do Egito" como narrador, cabeçalho da lista.
+Nm 27:11: "como o SENHOR mandou a Moisés" ficou dentro da fala de `god`, como parte do estatuto; alternativa: separar como narrador.
+Nm 27:14: "Essas são as águas do conflito de Cades no deserto de Zim." ficou como narrador (glosa).
+Nm 30:16 e Nm 36:13: os resumos finais ("Estas são as ordenanças/os mandamentos que o SENHOR mandou...") ficaram como narrador.
+Nm 31:49-50: novo id `army_commanders` para os chefes de milhares e de centenas.
+Nm 32:5: removido o aparte "disseram," no meio da fala de `gad_reuben` (atribuição redundante, edição de apresentação).
+Nm 32:2-32: novo id de grupo `gad_reuben` para os filhos de Gade e de Rúben.
+Nm 36:2-4: novo id `gilead_chiefs` para os chefes da família de Gileade.
+Nm (avatares): `miriam_aaron` e `moses_eleazar` mostram só uma figura nítida com um vulto atrás; `balaam_donkey` é desenhado à parte (sem rosto humano); conferir se os avatares dos grupos ficaram parecidos demais entre si.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

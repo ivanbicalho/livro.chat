@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Faze chegar à tribo de Levi, e faze-a estar diante do sacerdote Arão, para que lhe ministrem;"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E desempenhem seu cargo, e o cargo de toda a congregação diante do tabernáculo do testemunho, para servir no ministério do tabernáculo;"
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E guardem todos os móveis do tabernáculo do testemunho, e o encarregado a eles dos filhos de Israel, e ministrem no serviço do tabernáculo."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E darás os levitas a Arão e a seus filhos: são inteiramente dados a eles dentre os filhos de Israel."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E constituirás a Arão e a seus filhos, para que exerçam seu sacerdócio: e o estranho que se chegar, morrerá."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eis que eu tomei os levitas dentre os filhos de Israel em lugar de todos os primogênitos que abrem a madre entre os filhos de Israel; serão, pois, meus os levitas:"
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque meu é todo primogênito; desde o dia que eu matei todos os primogênitos na terra do Egito, eu santifiquei a mim todos os primogênitos em Israel, tanto de homens como de animais; meus serão; Eu sou o SENHOR."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Conta os filhos de Levi pelas casas de seus pais, por suas famílias: contarás todos os homens de um mês acima."
                 }
             ]
@@ -358,7 +358,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Conta todos os primogênitos homens dos filhos de Israel de um mês acima, e toma a conta dos nomes deles."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Conta todos os primogênitos homens dos filhos de Israel de um mês acima, e toma a conta dos nomes deles."
                 }
             ]
         },
@@ -366,7 +370,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tomarás os levitas para mim, eu o SENHOR, em lugar de todos os primogênitos dos filhos de Israel: e os animais dos levitas em lugar de todos os primogênitos dos animais dos filhos de Israel."
                 }
             ]
@@ -402,7 +406,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma os levitas em lugar de todos os primogênitos dos filhos de Israel, e os animais dos levitas em lugar de seus animais; e os levitas serão meus: Eu sou o SENHOR."
                 }
             ]
@@ -411,7 +415,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E pelos resgates dos duzentos e setenta e três, que excedem aos levitas os primogênitos dos filhos de Israel;"
                 }
             ]
@@ -420,7 +424,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tomarás cinco siclos por cabeça; conforme o siclo do santuário tomarás: o siclo tem vinte óbolos:"
                 }
             ]
@@ -429,7 +433,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E darás a Arão e a seus filhos o dinheiro pelos resgates dos que deles sobram."
                 }
             ]

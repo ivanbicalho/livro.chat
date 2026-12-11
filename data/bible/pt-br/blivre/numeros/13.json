@@ -15,8 +15,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "“Envia homens que reconheçam a terra de Canaã, a qual eu dou aos filhos de Israel; de cada tribo de seus pais enviareis um homem, cada um líder entre eles.”"
+                    "speaker": "god",
+                    "text": "Envia homens que reconheçam a terra de Canaã, a qual eu dou aos filhos de Israel; de cada tribo de seus pais enviareis um homem, cada um líder entre eles."
                 }
             ]
         },
@@ -151,7 +151,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés os enviou para reconhecer a terra de Canaã, dizendo-lhes: “Subi por aqui, pelo sul, e subi ao monte:"
+                    "text": "Então Moisés os enviou para reconhecer a terra de Canaã, dizendo-lhes:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Subi por aqui, pelo sul, e subi ao monte:"
                 }
             ]
         },
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "e observai a terra que tal é; e o povo que a habita, se é forte ou débil, se pouco ou numeroso;"
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "qual é a terra habitada, se é boa ou má; e quais são as cidades habitadas, se de tendas ou de fortalezas;"
                 }
             ]
@@ -177,8 +181,12 @@
             "verse": 20,
             "segments": [
                 {
+                    "speaker": "moses",
+                    "text": "e qual é o terreno, se é fértil ou fraco, se nele há ou não árvores; esforçai-vos, e colhei do fruto daquela terra."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "e qual é o terreno, se é fértil ou fraco, se nele há ou não árvores; esforçai-vos, e colhei do fruto daquela terra.” E o tempo era o tempo das primeiras uvas."
+                    "text": "E o tempo era o tempo das primeiras uvas."
                 }
             ]
         },
@@ -241,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe contaram, e disseram: Nós chegamos à terra à qual nos enviaste, a que certamente flui leite e mel; e este é o fruto dela."
+                    "text": "E lhe contaram, e disseram:"
+                },
+                {
+                    "speaker": "spies",
+                    "text": "Nós chegamos à terra à qual nos enviaste, a que certamente flui leite e mel; e este é o fruto dela."
                 }
             ]
         },
@@ -249,7 +261,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "spies",
                     "text": "Mas o povo que habita aquela terra é forte, e as cidades muito grandes e fortes; e também vimos ali os filhos de Anaque."
                 }
             ]
@@ -258,7 +270,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "spies",
                     "text": "Amaleque habita a terra do sul; e os heteus, e os jebuseus, e os amorreus, habitam no monte; e os cananeus habitam junto ao mar, e à beira do Jordão."
                 }
             ]
@@ -268,7 +280,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Calebe fez calar o povo diante de Moisés, e disse: Subamos logo, e passemos a ela; que mais poderemos que ela."
+                    "text": "Então Calebe fez calar o povo diante de Moisés, e disse:"
+                },
+                {
+                    "speaker": "caleb",
+                    "text": "Subamos logo, e passemos a ela; que mais poderemos que ela."
                 }
             ]
         },
@@ -277,7 +293,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas os homens que subiram com ele, disseram: Não poderemos subir contra aquele povo; porque é mais forte que nós."
+                    "text": "Mas os homens que subiram com ele, disseram:"
+                },
+                {
+                    "speaker": "ten_spies",
+                    "text": "Não poderemos subir contra aquele povo; porque é mais forte que nós."
                 }
             ]
         },
@@ -286,7 +306,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falaram mal entre os filhos de Israel da terra que haviam reconhecido, dizendo: A terra por de onde passamos para reconhecê-la, é terra que consome a seus moradores; e todo o povo que vimos em meio dela, são homens de grande estatura."
+                    "text": "E falaram mal entre os filhos de Israel da terra que haviam reconhecido, dizendo:"
+                },
+                {
+                    "speaker": "ten_spies",
+                    "text": "A terra por de onde passamos para reconhecê-la, é terra que consome a seus moradores; e todo o povo que vimos em meio dela, são homens de grande estatura."
                 }
             ]
         },
@@ -294,7 +318,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ten_spies",
                     "text": "Também vimos ali gigantes, filhos de Anaque, raça dos gigantes: e éramos nós, à nossa aparência, como gafanhotos; e assim lhes parecíamos a eles."
                 }
             ]

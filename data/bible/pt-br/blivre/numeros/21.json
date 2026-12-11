@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Israel fez voto ao SENHOR, e disse: Se com efeito entregares a este povo em minha mão, eu destruirei suas cidades."
+                    "text": "Então Israel fez voto ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Se com efeito entregares a este povo em minha mão, eu destruirei suas cidades."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou o povo contra Deus e Moisés: Por que nos fizeste subir do Egito para que morrêssemos neste deserto? que nem há pão, nem água, e nossa alma tem ódio deste pão tão miserável."
+                    "text": "E falou o povo contra Deus e Moisés:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Por que nos fizeste subir do Egito para que morrêssemos neste deserto? que nem há pão, nem água, e nossa alma tem ódio deste pão tão miserável."
                 }
             ]
         },
@@ -61,7 +69,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o povo veio a Moisés, e disseram: Pecado temos por haver falado contra o SENHOR, e contra ti: roga ao SENHOR que tire de nós estas serpentes. E Moisés orou pelo povo."
+                    "text": "Então o povo veio a Moisés, e disseram:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Pecado temos por haver falado contra o SENHOR, e contra ti: roga ao SENHOR que tire de nós estas serpentes."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Moisés orou pelo povo."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Faze-te uma serpente ardente, e põe-a sobre a haste: e será que qualquer um que for mordido e olhar a ela, viverá."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Faze-te uma serpente ardente, e põe-a sobre a haste: e será que qualquer um que for mordido e olhar a ela, viverá."
                 }
             ]
         },
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dali vieram a Beer: este é o poço do qual o SENHOR disse a Moisés: Junta ao povo, e lhes darei água."
+                    "text": "E dali vieram a Beer: este é o poço do qual o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Junta ao povo, e lhes darei água."
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então cantou Israel esta canção: Sobe, ó poço; a ele cantai:"
+                    "text": "Então cantou Israel esta canção:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Sobe, ó poço; a ele cantai:"
                 }
             ]
         },
@@ -159,8 +187,12 @@
             "verse": 18,
             "segments": [
                 {
+                    "speaker": "israelites",
+                    "text": "Poço, o qual cavaram os senhores; Cavaram-no os príncipes do povo, E o legislador, com seus bordões."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Poço, o qual cavaram os senhores; Cavaram-no os príncipes do povo, E o legislador, com seus bordões. E do deserto [partiram] para Matana."
+                    "text": "E do deserto [partiram] para Matana."
                 }
             ]
         },
@@ -195,7 +227,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israel_envoys",
                     "text": "Deixa-me passar por tua terra: não nos desviaremos pelos campos, nem pelas vinhas; não beberemos as águas dos poços; pelo caminho real iremos, até que passemos os teus termos."
                 }
             ]
@@ -241,7 +273,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Portanto, dizem os proverbistas: Vinde a Hesbom, Edifique-se e repare-se a cidade de Seom:"
+                    "text": "Portanto, dizem os proverbistas:"
+                },
+                {
+                    "speaker": "proverbists",
+                    "text": "Vinde a Hesbom, Edifique-se e repare-se a cidade de Seom:"
                 }
             ]
         },
@@ -249,7 +285,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "proverbists",
                     "text": "Que fogo saiu de Hesbom, E chama da cidade de Seom, E consumiu a Ar de Moabe, aos senhores dos altos de Arnom."
                 }
             ]
@@ -258,7 +294,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "proverbists",
                     "text": "Ai de ti, Moabe! Pereceste, povo de Camos: Pôs seus filhos em fuga, E suas filhas em cativeiro, por Seom rei dos amorreus."
                 }
             ]
@@ -267,7 +303,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "proverbists",
                     "text": "Mas devastamos o reino deles; pereceu Hesbom até Dibom, E destruímos até Nofá e Medeba."
                 }
             ]
@@ -304,7 +340,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Moisés: Não tenhas medo dele, que em tua mão o dei, a o e a todo seu povo, e a sua terra; e farás dele como fizeste de Seom, rei dos amorreus, que habitava em Hesbom."
+                    "text": "Então o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não tenhas medo dele, que em tua mão o dei, a o e a todo seu povo, e a sua terra; e farás dele como fizeste de Seom, rei dos amorreus, que habitava em Hesbom."
                 }
             ]
         },

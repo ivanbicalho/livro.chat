@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Faze para ti duas trombetas de prata; de obra de martelo as farás, as quais te servirão para convocar a congregação, e para fazer mover o acampamento."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando as tocarem, toda a congregação se juntará a ti à porta do tabernáculo do testemunho."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas quando tocarem somente uma, então se congregarão a ti os príncipes, os chefes dos milhares de Israel."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando tocardes alarme, então moverão o acampamento dos que estão alojados ao oriente."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando tocardes alarme a segunda vez, então moverão o acampamento dos que estão alojados ao sul: alarme tocarão à suas partidas."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém quando houverdes de juntar a congregação, tocareis, mas não com som de alarme."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os filhos de Arão, os sacerdotes, tocarão as trombetas; e as tereis por estatuto perpétuo por vossas gerações."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando vierdes à guerra em vossa terra contra o inimigo que vos oprimir, tocareis alarme com as trombetas: e sereis em memória diante do SENHOR vosso Deus, e sereis salvos de vossos inimigos."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E no dia de vossa alegria, e em vossas solenidades, e nos princípios de vossos meses, tocareis as trombetas sobre vossos holocaustos, e sobre os sacrifícios de vossas pazes, e vos serão por memória diante de vosso Deus: Eu sou o SENHOR vosso Deus."
                 }
             ]
@@ -259,7 +259,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Moisés a Hobabe, filho de Reuel midianita, seu sogro: Nós nos partimos para o lugar do qual o SENHOR disse: Eu a vós o darei. Vem conosco, e te faremos bem: porque o SENHOR falou bem a respeito de Israel."
+                    "text": "Então disse Moisés a Hobabe, filho de Reuel midianita, seu sogro:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Nós nos partimos para o lugar do qual o SENHOR disse: Eu a vós o darei. Vem conosco, e te faremos bem: porque o SENHOR falou bem a respeito de Israel."
                 }
             ]
         },
@@ -268,7 +272,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe respondeu: Eu não irei, mas sim que me marcharei à minha terra e à minha parentela."
+                    "text": "E ele lhe respondeu:"
+                },
+                {
+                    "speaker": "hobab",
+                    "text": "Eu não irei, mas sim que me marcharei à minha terra e à minha parentela."
                 }
             ]
         },
@@ -277,7 +285,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Rogo-te que não nos deixes; porque tu conheces nossos alojamentos no deserto, e nos serás em lugar de olhos."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Rogo-te que não nos deixes; porque tu conheces nossos alojamentos no deserto, e nos serás em lugar de olhos."
                 }
             ]
         },
@@ -285,7 +297,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E será, que se vieres conosco, quando tivermos o bem que o SENHOR nos há de fazer, nós te faremos bem."
                 }
             ]
@@ -313,7 +325,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi, que em movendo a arca, Moisés dizia: Levanta-te, o SENHOR, e sejam dissipados teus inimigos, e fujam de tua presença os que te aborrecem."
+                    "text": "E foi, que em movendo a arca, Moisés dizia:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Levanta-te, o SENHOR, e sejam dissipados teus inimigos, e fujam de tua presença os que te aborrecem."
                 }
             ]
         },
@@ -322,7 +338,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ela assentava, dizia: Volta, SENHOR, aos milhares de milhares de Israel."
+                    "text": "E quando ela assentava, dizia:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Volta, SENHOR, aos milhares de milhares de Israel."
                 }
             ]
         }

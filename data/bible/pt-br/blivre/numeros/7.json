@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma-o deles, e será para o serviço do tabernáculo do testemunho: e o darás aos levitas, a cada um conforme seu ministério."
                 }
             ]
@@ -97,7 +97,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Oferecerão sua oferta, um príncipe um dia, e outro príncipe outro dia, à dedicação do altar."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Oferecerão sua oferta, um príncipe um dia, e outro príncipe outro dia, à dedicação do altar."
                 }
             ]
         },

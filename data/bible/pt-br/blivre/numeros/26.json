@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tomai a soma de toda a congregação dos filhos de Israel, de vinte anos acima, pelas casas de seus pais, todos os que possam sair à guerra em Israel."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses_eleazar",
                     "text": "Contareis o povo de vinte anos acima, como mandou o SENHOR a Moisés e aos filhos de Israel, que haviam saído da terra do Egito."
                 }
             ]
@@ -474,7 +474,7 @@
             "verse": 53,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A estes se repartirá a terra em herança, pela conta dos nomes."
                 }
             ]
@@ -483,7 +483,7 @@
             "verse": 54,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Aos mais darás maior herança, e aos menos menor; e a cada um se lhe dará sua herança conforme seus contados."
                 }
             ]
@@ -492,7 +492,7 @@
             "verse": 55,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém a terra será repartida por sorteio; e pelos nomes das tribos de seus pais herdarão."
                 }
             ]
@@ -501,7 +501,7 @@
             "verse": 56,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Conforme a sorte será repartida sua herança entre o grande e o pequeno."
                 }
             ]
@@ -583,7 +583,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque o SENHOR lhes disse: Hão de morrer no deserto: e não restou homem deles, a não ser Calebe filho de Jefoné, e Josué filho de Num."
+                    "text": "Porque o SENHOR lhes disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Hão de morrer no deserto:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e não restou homem deles, a não ser Calebe filho de Jefoné, e Josué filho de Num."
                 }
             ]
         }
