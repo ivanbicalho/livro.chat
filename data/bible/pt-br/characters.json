@@ -8,6 +8,10 @@
         "name": "Abimeleque"
     },
     {
+        "id": "abimelech_gideon",
+        "name": "Abimeleque, filho de Gideão"
+    },
+    {
         "id": "abimelech_party",
         "name": "Abimeleque e seus homens"
     },
@@ -26,6 +30,10 @@
     {
         "id": "adam",
         "name": "Adão"
+    },
+    {
+        "id": "adoni_bezek",
+        "name": "Adoni-Bezeque"
     },
     {
         "id": "adoni_zedek",
@@ -88,8 +96,20 @@
         "name": "Príncipes de Balaque"
     },
     {
+        "id": "barak",
+        "name": "Baraque"
+    },
+    {
         "id": "beloved_disciple",
         "name": "Discípulo amado"
+    },
+    {
+        "id": "benjamites",
+        "name": "Filhos de Benjamim"
+    },
+    {
+        "id": "bethel_spies",
+        "name": "Espias enviados a Betel"
     },
     {
         "id": "blind_man",
@@ -132,6 +152,14 @@
         "name": "Chefes dos sacerdotes e oficiais"
     },
     {
+        "id": "concubine_father",
+        "name": "Pai da concubina"
+    },
+    {
+        "id": "congregation_elders",
+        "name": "Anciãos da congregação"
+    },
+    {
         "id": "council",
         "name": "Sacerdotes e fariseus"
     },
@@ -148,8 +176,28 @@
         "name": "Copeiro e padeiro"
     },
     {
+        "id": "danite_scouts",
+        "name": "Espias de Dã"
+    },
+    {
+        "id": "danites",
+        "name": "Filhos de Dã"
+    },
+    {
         "id": "dathan_abiram",
         "name": "Datã e Abirão"
+    },
+    {
+        "id": "deborah",
+        "name": "Débora"
+    },
+    {
+        "id": "deborah_barak",
+        "name": "Débora e Baraque"
+    },
+    {
+        "id": "delilah",
+        "name": "Dalila"
     },
     {
         "id": "disciples",
@@ -164,6 +212,14 @@
         "name": "Rúben, Gade e a meia tribo de Manassés"
     },
     {
+        "id": "eglon",
+        "name": "Eglom"
+    },
+    {
+        "id": "eglon_servants",
+        "name": "Servos de Eglom"
+    },
+    {
         "id": "egyptian_army",
         "name": "Exército egípcio"
     },
@@ -176,8 +232,28 @@
         "name": "Egípcios"
     },
     {
+        "id": "ehud",
+        "name": "Eúde"
+    },
+    {
         "id": "eleazar",
         "name": "Eleazar"
+    },
+    {
+        "id": "ephraim_fugitive",
+        "name": "Efraimita fugitivo"
+    },
+    {
+        "id": "ephraim_levite",
+        "name": "Levita de Efraim"
+    },
+    {
+        "id": "ephraim_men",
+        "name": "Homens de Efraim"
+    },
+    {
+        "id": "ephraimites",
+        "name": "Efraimitas"
     },
     {
         "id": "ephron",
@@ -204,6 +280,10 @@
         "name": "Homem no campo"
     },
     {
+        "id": "gaal",
+        "name": "Gaal"
+    },
+    {
         "id": "gad_reuben",
         "name": "Filhos de Gade e de Rúben"
     },
@@ -212,16 +292,44 @@
         "name": "Multidão da Galileia"
     },
     {
+        "id": "gaza_men",
+        "name": "Homens de Gaza"
+    },
+    {
         "id": "gerar_herdsmen",
         "name": "Pastores de Gerar"
+    },
+    {
+        "id": "gibeah_men",
+        "name": "Homens de Gibeá"
     },
     {
         "id": "gibeonites",
         "name": "Gibeonitas"
     },
     {
+        "id": "gideon",
+        "name": "Gideão"
+    },
+    {
+        "id": "gideon_men",
+        "name": "Homens de Gideão"
+    },
+    {
         "id": "gilead_chiefs",
         "name": "Chefes de Gileade"
+    },
+    {
+        "id": "gilead_elders",
+        "name": "Anciãos de Gileade"
+    },
+    {
+        "id": "gilead_guards",
+        "name": "Gileaditas dos vaus"
+    },
+    {
+        "id": "gilead_people",
+        "name": "Povo de Gileade"
     },
     {
         "id": "god",
@@ -292,6 +400,10 @@
         "name": "Príncipes da congregação"
     },
     {
+        "id": "israel_prophet",
+        "name": "Profeta"
+    },
+    {
         "id": "israelite_foremen",
         "name": "Supervisores israelitas"
     },
@@ -310,6 +422,22 @@
     {
         "id": "jacob_sons",
         "name": "Filhos de Jacó"
+    },
+    {
+        "id": "jael",
+        "name": "Jael"
+    },
+    {
+        "id": "jephthah",
+        "name": "Jefté"
+    },
+    {
+        "id": "jephthah_brothers",
+        "name": "Irmãos de Jefté"
+    },
+    {
+        "id": "jephthah_daughter",
+        "name": "Filha de Jefté"
     },
     {
         "id": "jericho_spies",
@@ -340,6 +468,10 @@
         "name": "Judeus"
     },
     {
+        "id": "joash",
+        "name": "Joás"
+    },
+    {
         "id": "john_baptist",
         "name": "João Batista"
     },
@@ -368,7 +500,19 @@
         "name": "Josué e Calebe"
     },
     {
+        "id": "jotham",
+        "name": "Jotão"
+    },
+    {
         "id": "judah",
+        "name": "Judá"
+    },
+    {
+        "id": "judah_men",
+        "name": "Homens de Judá"
+    },
+    {
+        "id": "judah_tribe",
         "name": "Judá"
     },
     {
@@ -378,6 +522,10 @@
     {
         "id": "judas_james",
         "name": "Judas (não o Iscariotes)"
+    },
+    {
+        "id": "king_ammon",
+        "name": "Rei dos amonitas"
     },
     {
         "id": "king_edom",
@@ -420,6 +568,10 @@
         "name": "Chefes dos levitas"
     },
     {
+        "id": "levite_servant",
+        "name": "Criado do levita"
+    },
+    {
         "id": "lot",
         "name": "Ló"
     },
@@ -430,6 +582,14 @@
     {
         "id": "magicians",
         "name": "Magos do Egito"
+    },
+    {
+        "id": "manoah",
+        "name": "Manoá"
+    },
+    {
+        "id": "manoah_wife",
+        "name": "Mulher de Manoá"
     },
     {
         "id": "many_disciples",
@@ -458,6 +618,26 @@
     {
         "id": "melchizedek",
         "name": "Melquisedeque"
+    },
+    {
+        "id": "micah",
+        "name": "Mica"
+    },
+    {
+        "id": "micah_levite",
+        "name": "Levita de Mica"
+    },
+    {
+        "id": "micah_mother",
+        "name": "Mãe de Mica"
+    },
+    {
+        "id": "midianite_dreamer",
+        "name": "Midianita que sonhou"
+    },
+    {
+        "id": "midianite_friend",
+        "name": "Companheiro do midianita"
     },
     {
         "id": "midwife",
@@ -540,6 +720,18 @@
         "name": "Oficiais"
     },
     {
+        "id": "old_man_gibeah",
+        "name": "Velho de Gibeá"
+    },
+    {
+        "id": "onlookers",
+        "name": "Os que viam"
+    },
+    {
+        "id": "ophrah_men",
+        "name": "Homens de Ofra"
+    },
+    {
         "id": "passover_crowd",
         "name": "Multidão da Páscoa"
     },
@@ -590,6 +782,18 @@
     {
         "id": "philip",
         "name": "Filipe"
+    },
+    {
+        "id": "philistine_lords",
+        "name": "Príncipes dos filisteus"
+    },
+    {
+        "id": "philistine_people",
+        "name": "Povo filisteu"
+    },
+    {
+        "id": "philistines",
+        "name": "Filisteus"
     },
     {
         "id": "phinehas",
@@ -648,6 +852,22 @@
         "name": "Samaritanos"
     },
     {
+        "id": "samson",
+        "name": "Sansão"
+    },
+    {
+        "id": "samson_father_in_law",
+        "name": "Sogro de Sansão"
+    },
+    {
+        "id": "samson_parents",
+        "name": "Pais de Sansão"
+    },
+    {
+        "id": "samson_wife",
+        "name": "Mulher de Sansão"
+    },
+    {
         "id": "sarah",
         "name": "Sara"
     },
@@ -672,12 +892,20 @@
         "name": "Siquém"
     },
     {
+        "id": "shechem_men",
+        "name": "Homens de Siquém"
+    },
+    {
         "id": "sick_man",
         "name": "Enfermo de Betesda"
     },
     {
         "id": "simeon_levi",
         "name": "Simeão e Levi"
+    },
+    {
+        "id": "sisera",
+        "name": "Sísera"
     },
     {
         "id": "sodomites",
@@ -696,6 +924,10 @@
         "name": "Mordomo de José"
     },
     {
+        "id": "succoth_chiefs",
+        "name": "Principais de Sucote"
+    },
+    {
         "id": "tamar",
         "name": "Tamar"
     },
@@ -710,6 +942,10 @@
     {
         "id": "thomas",
         "name": "Tomé"
+    },
+    {
+        "id": "timnah_companions",
+        "name": "Companheiros de Timna"
     },
     {
         "id": "timnah_men",
@@ -734,6 +970,14 @@
     {
         "id": "young_messenger",
         "name": "Jovem mensageiro"
+    },
+    {
+        "id": "zebah_zalmunna",
+        "name": "Zeba e Zalmuna"
+    },
+    {
+        "id": "zebul",
+        "name": "Zebul"
     },
     {
         "id": "zelophehad_daughters",

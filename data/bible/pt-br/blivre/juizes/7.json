@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Gideão: O povo que está contigo é muito para que eu dê aos midianitas em sua mão: para que não se glorie Israel contra mim, dizendo: Minha mão me salvou."
+                    "text": "E o SENHOR disse a Gideão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O povo que está contigo é muito para que eu dê aos midianitas em sua mão: para que não se glorie Israel contra mim, dizendo: Minha mão me salvou."
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Agora, pois, proclama aos ouvidos do povo, dizendo: Aquele que teme e se estremece, volte e retire-se do monte de Gileade."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Agora, pois, proclama aos ouvidos do povo, dizendo: Aquele que teme e se estremece, volte e retire-se do monte de Gileade. E do povo voltaram vinte e dois mil; e restaram dez mil."
+                    "text": "E do povo voltaram vinte e dois mil; e restaram dez mil."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Gideão: Ainda é muito o povo; leva-os às águas, e ali eu te os provarei; e do que eu te disser: Vá este contigo, vá contigo: mas de qualquer um que eu te disser: Este não vá contigo, o tal não vá."
+                    "text": "E o SENHOR disse a Gideão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ainda é muito o povo; leva-os às águas, e ali eu te os provarei; e do que eu te disser: Vá este contigo, vá contigo: mas de qualquer um que eu te disser: Este não vá contigo, o tal não vá."
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então levou o povo às águas: e o SENHOR disse a Gideão: Qualquer um que lamber as águas com sua língua como lambe o cão, aquele porás à parte; também qualquer um que se dobrar sobre seus joelhos para beber."
+                    "text": "Então levou o povo às águas: e o SENHOR disse a Gideão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Qualquer um que lamber as águas com sua língua como lambe o cão, aquele porás à parte; também qualquer um que se dobrar sobre seus joelhos para beber."
                 }
             ]
         },
@@ -61,7 +77,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Gideão: Com estes trezentos homens que lamberam o água vos salvarei, e entregarei aos midianitas em tuas mãos; e vá-se todo o resto do povo cada um a seu lugar."
+                    "text": "Então o SENHOR disse a Gideão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Com estes trezentos homens que lamberam o água vos salvarei, e entregarei aos midianitas em tuas mãos; e vá-se todo o resto do povo cada um a seu lugar."
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que aquela noite o SENHOR lhe disse: Levanta-te, e desce ao acampamento; porque eu o entreguei em tuas mãos."
+                    "text": "E aconteceu que aquela noite o SENHOR lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te, e desce ao acampamento; porque eu o entreguei em tuas mãos."
                 }
             ]
         },
@@ -87,7 +111,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E se temes descer para atacar, desce apenas tu e o teu servo Pura ao acampamento,"
                 }
             ]
@@ -96,8 +120,12 @@
             "verse": 11,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "e ouvirás o que falam; e então tuas mãos se fortalecerão, e descerás para atacar o acampamento."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "e ouvirás o que falam; e então tuas mãos se fortalecerão, e descerás para atacar o acampamento. E ele desceu com o seu servo Pura à extremidade dos homens armados que estavam no acampamento."
+                    "text": "E ele desceu com o seu servo Pura à extremidade dos homens armados que estavam no acampamento."
                 }
             ]
         },
@@ -115,7 +143,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo que chegou Gideão, eis que um homem estava contando a seu companheiro um sonho, dizendo: Eis que eu sonhei um sonho: que via um pão de cevada que rodava até o acampamento de Midiã, e chegava às tendas, e as feria de tal maneira que caíam, e as virava de cima abaixo, e as tendas caíam."
+                    "text": "E logo que chegou Gideão, eis que um homem estava contando a seu companheiro um sonho, dizendo:"
+                },
+                {
+                    "speaker": "midianite_dreamer",
+                    "text": "Eis que eu sonhei um sonho: que via um pão de cevada que rodava até o acampamento de Midiã, e chegava às tendas, e as feria de tal maneira que caíam, e as virava de cima abaixo, e as tendas caíam."
                 }
             ]
         },
@@ -124,7 +156,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seu companheiro respondeu, e disse: Isto não é outra coisa a não ser a espada de Gideão filho de Joás, homem de Israel: Deus entregou em suas mãos aos midianitas com todo o acampamento."
+                    "text": "E seu companheiro respondeu, e disse:"
+                },
+                {
+                    "speaker": "midianite_friend",
+                    "text": "Isto não é outra coisa a não ser a espada de Gideão filho de Joás, homem de Israel: Deus entregou em suas mãos aos midianitas com todo o acampamento."
                 }
             ]
         },
@@ -133,7 +169,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Gideão ouviu a história do sonho e sua interpretação, adorou; e voltado ao acampamento de Israel, disse: Levantai-vos, que o SENHOR entregou o acampamento de Midiã em vossas mãos."
+                    "text": "E quando Gideão ouviu a história do sonho e sua interpretação, adorou; e voltado ao acampamento de Israel, disse:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Levantai-vos, que o SENHOR entregou o acampamento de Midiã em vossas mãos."
                 }
             ]
         },
@@ -151,7 +191,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Olhai a mim, e fazei como eu fizer; eis que quando eu chegar ao princípio do acampamento, como eu fizer, assim fareis vós."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Olhai a mim, e fazei como eu fizer; eis que quando eu chegar ao princípio do acampamento, como eu fizer, assim fareis vós."
                 }
             ]
         },
@@ -159,7 +203,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gideon",
                     "text": "Eu tocarei a trombeta e todos os que estiverem comigo; e vós tocareis então as trombetas ao redor de todo aquele campo, e direis: Pelo SENHOR e Gideão!"
                 }
             ]
@@ -178,7 +222,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os três esquadrões tocaram as trombetas, e quebrando os cântaros tomaram nas mãos esquerdas as tochas, e nas direitas as trombetas com que tocavam, e deram grito: A espada do SENHOR e de Gideão!"
+                    "text": "E os três esquadrões tocaram as trombetas, e quebrando os cântaros tomaram nas mãos esquerdas as tochas, e nas direitas as trombetas com que tocavam, e deram grito:"
+                },
+                {
+                    "speaker": "gideon_men",
+                    "text": "A espada do SENHOR e de Gideão!"
                 }
             ]
         },
@@ -214,7 +262,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Gideão também enviou mensageiros a todo aquele monte de Efraim, dizendo: Descei ao encontro dos midianitas, e tomai-lhes as águas até Bete-Bara e o Jordão. E juntos todos os homens de Efraim, tomaram as águas de Bete-Bara e o Jordão."
+                    "text": "Gideão também enviou mensageiros a todo aquele monte de Efraim, dizendo:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Descei ao encontro dos midianitas, e tomai-lhes as águas até Bete-Bara e o Jordão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E juntos todos os homens de Efraim, tomaram as águas de Bete-Bara e o Jordão."
                 }
             ]
         },

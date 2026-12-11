@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela mandou chamar a Baraque filho de Abinoão, de Quedes de Naftali, e disse-lhe: Não te mandou o SENHOR Deus de Israel, dizendo: Vai, e ajunta gente no monte de Tabor, e toma contigo dez mil homens dos filhos de Naftali, e dos filhos de Zebulom:"
+                    "text": "E ela mandou chamar a Baraque filho de Abinoão, de Quedes de Naftali, e disse-lhe:"
+                },
+                {
+                    "speaker": "deborah",
+                    "text": "Não te mandou o SENHOR Deus de Israel, dizendo: Vai, e ajunta gente no monte de Tabor, e toma contigo dez mil homens dos filhos de Naftali, e dos filhos de Zebulom:"
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "deborah",
                     "text": "E eu atrairei a ti ao ribeiro de Quisom a Sísera, capitão do exército de Jabim, com seus carros e seu exército, e o entregarei em tuas mãos?"
                 }
             ]
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Baraque lhe respondeu: Se tu fores comigo, eu irei: mas se não fores comigo, não irei."
+                    "text": "E Baraque lhe respondeu:"
+                },
+                {
+                    "speaker": "barak",
+                    "text": "Se tu fores comigo, eu irei: mas se não fores comigo, não irei."
                 }
             ]
         },
@@ -79,7 +87,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse: Irei contigo; mas não será tua honra no caminho que vais; porque por mão de mulher venderá o SENHOR a Sísera. E levantando-se Débora foi com Baraque a Quedes."
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "deborah",
+                    "text": "Irei contigo; mas não será tua honra no caminho que vais; porque por mão de mulher venderá o SENHOR a Sísera."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E levantando-se Débora foi com Baraque a Quedes."
                 }
             ]
         },
@@ -124,7 +140,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Débora disse a Baraque: Levanta-te; porque este é o dia em que o SENHOR entregou a Sísera em tuas mãos: Não saiu o SENHOR diante de ti? E Baraque desceu do monte de Tabor, e dez mil homens atrás dele."
+                    "text": "Então Débora disse a Baraque:"
+                },
+                {
+                    "speaker": "deborah",
+                    "text": "Levanta-te; porque este é o dia em que o SENHOR entregou a Sísera em tuas mãos: Não saiu o SENHOR diante de ti?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Baraque desceu do monte de Tabor, e dez mil homens atrás dele."
                 }
             ]
         },
@@ -160,7 +184,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saindo Jael a receber a Sísera, disse-lhe: Vem, senhor meu, vem a mim, não tenhas medo. E ele veio a ela à tenda, e ela lhe cobriu com uma manta."
+                    "text": "E saindo Jael a receber a Sísera, disse-lhe:"
+                },
+                {
+                    "speaker": "jael",
+                    "text": "Vem, senhor meu, vem a mim, não tenhas medo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele veio a ela à tenda, e ela lhe cobriu com uma manta."
                 }
             ]
         },
@@ -169,7 +201,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Rogo-te me dês a beber um pouco de água, que tenho sede. E ela abriu um odre de leite e deu-lhe de beber, e voltou-lhe a cobrir."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "sisera",
+                    "text": "Rogo-te me dês a beber um pouco de água, que tenho sede."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela abriu um odre de leite e deu-lhe de beber, e voltou-lhe a cobrir."
                 }
             ]
         },
@@ -178,7 +218,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Fica-te à porta da tenda, e se alguém vier, e te perguntar, dizendo: Há aqui alguém? Tu responderás que não."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "sisera",
+                    "text": "Fica-te à porta da tenda, e se alguém vier, e te perguntar, dizendo: Há aqui alguém? Tu responderás que não."
                 }
             ]
         },
@@ -196,7 +240,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seguindo Baraque a Sísera, Jael saiu a recebê-lo, e disse-lhe: Vem, e te mostrarei ao homem que tu buscas. E ele entrou de onde ela estava, e eis que Sísera jazia morto com a estaca pela têmpora."
+                    "text": "E seguindo Baraque a Sísera, Jael saiu a recebê-lo, e disse-lhe:"
+                },
+                {
+                    "speaker": "jael",
+                    "text": "Vem, e te mostrarei ao homem que tu buscas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele entrou de onde ela estava, e eis que Sísera jazia morto com a estaca pela têmpora."
                 }
             ]
         },

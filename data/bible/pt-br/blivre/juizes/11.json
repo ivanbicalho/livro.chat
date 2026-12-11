@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a mulher de Gileade também lhe havia dado à luz filhos; os quais quando foram grandes, lançaram fora a Jefté, dizendo-lhe: Não herdarás na casa de nosso pai, porque és bastardo."
+                    "text": "E a mulher de Gileade também lhe havia dado à luz filhos; os quais quando foram grandes, lançaram fora a Jefté, dizendo-lhe:"
+                },
+                {
+                    "speaker": "jephthah_brothers",
+                    "text": "Não herdarás na casa de nosso pai, porque és bastardo."
                 }
             ]
         },
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram a Jefté: Vem, e serás nosso capitão, para que lutemos com os filhos de Amom."
+                    "text": "E disseram a Jefté:"
+                },
+                {
+                    "speaker": "gilead_elders",
+                    "text": "Vem, e serás nosso capitão, para que lutemos com os filhos de Amom."
                 }
             ]
         },
@@ -61,7 +69,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jefté respondeu aos anciãos de Gileade: Não me odiastes, e me lançastes da casa de meu pai? por que pois vindes agora a mim quando estais em aflição?"
+                    "text": "E Jefté respondeu aos anciãos de Gileade:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Não me odiastes, e me lançastes da casa de meu pai? por que pois vindes agora a mim quando estais em aflição?"
                 }
             ]
         },
@@ -70,7 +82,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os anciãos de Gileade responderam a Jefté: Por esta mesma causa voltamos agora a ti, para que venhas conosco, e lutes contra os filhos de Amom, e nos sejas cabeça a todos os que moramos em Gileade."
+                    "text": "E os anciãos de Gileade responderam a Jefté:"
+                },
+                {
+                    "speaker": "gilead_elders",
+                    "text": "Por esta mesma causa voltamos agora a ti, para que venhas conosco, e lutes contra os filhos de Amom, e nos sejas cabeça a todos os que moramos em Gileade."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jefté então disse aos anciãos de Gileade: Se me fazeis voltar para que lute contra os filhos de Amom, e o SENHOR os entregar diante de mim, serei eu vossa cabeça?"
+                    "text": "Jefté então disse aos anciãos de Gileade:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Se me fazeis voltar para que lute contra os filhos de Amom, e o SENHOR os entregar diante de mim, serei eu vossa cabeça?"
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os anciãos de Gileade responderam a Jefté: O SENHOR ouça entre nós, se não fizermos como tu dizes."
+                    "text": "E os anciãos de Gileade responderam a Jefté:"
+                },
+                {
+                    "speaker": "gilead_elders",
+                    "text": "O SENHOR ouça entre nós, se não fizermos como tu dizes."
                 }
             ]
         },
@@ -106,7 +130,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou Jefté embaixadores ao rei dos amonitas, dizendo: Que tens tu comigo que vieste a mim para fazer guerra em minha terra?"
+                    "text": "E enviou Jefté embaixadores ao rei dos amonitas, dizendo:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Que tens tu comigo que vieste a mim para fazer guerra em minha terra?"
                 }
             ]
         },
@@ -115,7 +143,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei dos amonitas respondeu aos embaixadores de Jefté: Porquanto Israel tomou minha terra, quando subiu do Egito, desde Arnom até Jaboque e o Jordão; portanto, devolve-as agora em paz."
+                    "text": "E o rei dos amonitas respondeu aos embaixadores de Jefté:"
+                },
+                {
+                    "speaker": "king_ammon",
+                    "text": "Porquanto Israel tomou minha terra, quando subiu do Egito, desde Arnom até Jaboque e o Jordão; portanto, devolve-as agora em paz."
                 }
             ]
         },
@@ -133,7 +165,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Para dizer-lhe: Jefté disse assim: Israel não tomou terra de Moabe, nem terra dos filhos de Amom:"
+                    "text": "Para dizer-lhe: Jefté disse assim:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Israel não tomou terra de Moabe, nem terra dos filhos de Amom:"
                 }
             ]
         },
@@ -141,7 +177,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Mas subindo Israel do Egito, andou pelo deserto até o mar Vermelho, e chegou a Cades."
                 }
             ]
@@ -150,7 +186,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Então Israel enviou embaixadores ao rei de Edom, dizendo: Eu te rogo que me deixes passar por tua terra. Mas o rei de Edom não os escutou. Enviou também ao rei de Moabe; o qual tampouco quis: ficou, portanto, Israel em Cades."
                 }
             ]
@@ -159,7 +195,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Depois, indo pelo deserto, rodeou a terra de Edom e a terra de Moabe, e vindo pelo lado oriental da terra de Moabe, assentou seu acampamento de outra parte de Arnom, e não entraram pelo termo de Moabe: porque Arnom é termo de Moabe."
                 }
             ]
@@ -168,7 +204,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "E enviou Israel embaixadores a Seom rei pelos amorreus, rei de Hesbom, dizendo-lhe: Rogo-te que me deixes passar por tua terra até meu lugar."
                 }
             ]
@@ -177,7 +213,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Mas Seom não confiou em Israel para dar-lhe passagem por seu termo; antes juntando Seom toda sua gente, pôs acampamento em Jaza, e lutou contra Israel."
                 }
             ]
@@ -186,7 +222,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Porém o SENHOR, o Deus de Israel, entregou Seom e todo o seu povo na mão de Israel, e os derrotou; e Israel tomou posse de toda a terra dos amorreus que habitavam naquela terra."
                 }
             ]
@@ -195,7 +231,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Possuíram também todo aquele termo dos amorreus desde Arnom até Jaboque, e desde o deserto até o Jordão."
                 }
             ]
@@ -204,7 +240,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Assim que o SENHOR o Deus de Israel expulsou os amorreus diante de seu povo Israel: e o hás de possuir tu?"
                 }
             ]
@@ -213,7 +249,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Se Camos teu Deus te expulsasse algum, não o possuirias tu? Assim nós possuiremos a tudo aquilo que o SENHOR expulsou nosso Deus de diante de nós."
                 }
             ]
@@ -222,7 +258,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "És tu agora em algo melhor que Balaque filho de Zipor, rei de Moabe? Teve ele questão contra Israel, ou fez guerra contra eles?"
                 }
             ]
@@ -231,7 +267,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Quando Israel esteve habitando por trezentos anos a Hesbom e suas aldeias, a Aroer e suas aldeias, e todas as cidades que estão aos termos de Arnom, por que não as reclamaste nesse tempo?"
                 }
             ]
@@ -240,7 +276,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Assim que, eu nada pequei contra ti, mas tu fazes mal comigo fazendo-me guerra: o SENHOR, que é o juiz, julgue hoje entre os filhos de Israel e os filhos de Amom."
                 }
             ]
@@ -268,7 +304,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jefté fez voto ao SENHOR, dizendo: Se entregares aos amonitas em minhas mãos,"
+                    "text": "E Jefté fez voto ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Se entregares aos amonitas em minhas mãos,"
                 }
             ]
         },
@@ -276,7 +316,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Qualquer um que me sair a receber das portas de minha casa, quando voltar dos amonitas em paz, será do SENHOR, e lhe oferecerei em holocausto."
                 }
             ]
@@ -313,7 +353,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ele a viu, rompeu suas roupas dizendo: Ai, filha minha! De verdade me abateste, e tu és dos que me afligem: porque eu abri minha boca ao SENHOR, e não poderei retratar-me."
+                    "text": "E quando ele a viu, rompeu suas roupas dizendo:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Ai, filha minha! De verdade me abateste, e tu és dos que me afligem: porque eu abri minha boca ao SENHOR, e não poderei retratar-me."
                 }
             ]
         },
@@ -322,7 +366,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ela então lhe respondeu: Pai meu, se abriste tua boca ao SENHOR, faze de mim como saiu de tua boca, pois que o SENHOR fez vingança em teus inimigos os filhos de Amom."
+                    "text": "Ela então lhe respondeu:"
+                },
+                {
+                    "speaker": "jephthah_daughter",
+                    "text": "Pai meu, se abriste tua boca ao SENHOR, faze de mim como saiu de tua boca, pois que o SENHOR fez vingança em teus inimigos os filhos de Amom."
                 }
             ]
         },
@@ -331,7 +379,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltou a dizer a seu pai: Faze-me isto: deixa-me por dois meses que vá e desça pelos montes, e chore minha virgindade, eu e minhas companheiras."
+                    "text": "E voltou a dizer a seu pai:"
+                },
+                {
+                    "speaker": "jephthah_daughter",
+                    "text": "Faze-me isto: deixa-me por dois meses que vá e desça pelos montes, e chore minha virgindade, eu e minhas companheiras."
                 }
             ]
         },
@@ -340,7 +392,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele então disse: Vai. E deixou-a por dois meses. E ela foi com suas companheiras, e chorou sua virgindade pelos montes."
+                    "text": "Ele então disse:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Vai."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E deixou-a por dois meses. E ela foi com suas companheiras, e chorou sua virgindade pelos montes."
                 }
             ]
         },

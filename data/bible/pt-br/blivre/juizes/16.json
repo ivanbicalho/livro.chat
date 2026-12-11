@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi dito aos de Gaza: Sansão veio aqui. E cercaram-no, e puseram-lhe espias toda aquela noite à porta da cidade: e estiveram calados toda aquela noite, dizendo: Até a luz da manhã; então o mataremos."
+                    "text": "E foi dito aos de Gaza: Sansão veio aqui. E cercaram-no, e puseram-lhe espias toda aquela noite à porta da cidade: e estiveram calados toda aquela noite, dizendo:"
+                },
+                {
+                    "speaker": "gaza_men",
+                    "text": "Até a luz da manhã; então o mataremos."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vieram a ela os príncipes dos filisteus, e disseram-lhe: Engana-o e sabe em que consiste sua grande força, e como o poderíamos vencer, para que o amarremos e o atormentemos; e cada um de nós te dará mil e cem siclos de prata."
+                    "text": "E vieram a ela os príncipes dos filisteus, e disseram-lhe:"
+                },
+                {
+                    "speaker": "philistine_lords",
+                    "text": "Engana-o e sabe em que consiste sua grande força, e como o poderíamos vencer, para que o amarremos e o atormentemos; e cada um de nós te dará mil e cem siclos de prata."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Dalila disse a Sansão: Eu te rogo que me declares em que consiste tua grande força, e como poderás ser acorrentado para ser atormentado."
+                    "text": "E Dalila disse a Sansão:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Eu te rogo que me declares em que consiste tua grande força, e como poderás ser acorrentado para ser atormentado."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhe Sansão: Se me atarem com sete vimes verdes que ainda não estejam secos, então me debilitarei, e serei como qualquer um dos homens."
+                    "text": "E respondeu-lhe Sansão:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Se me atarem com sete vimes verdes que ainda não estejam secos, então me debilitarei, e serei como qualquer um dos homens."
                 }
             ]
         },
@@ -79,7 +95,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E estavam espias em casa dela em uma câmara. Então ela lhe disse: Sansão, os filisteus sobre ti! E ele rompeu os vimes, como se rompe uma corda de estopa quando sente o fogo: e não se soube sua força."
+                    "text": "E estavam espias em casa dela em uma câmara. Então ela lhe disse:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Sansão, os filisteus sobre ti!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele rompeu os vimes, como se rompe uma corda de estopa quando sente o fogo: e não se soube sua força."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Dalila disse a Sansão: Eis que tu me enganaste, e me disseste mentiras: revela-me pois agora, eu te rogo, como poderás ser acorrentado."
+                    "text": "Então Dalila disse a Sansão:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Eis que tu me enganaste, e me disseste mentiras: revela-me pois agora, eu te rogo, como poderás ser acorrentado."
                 }
             ]
         },
@@ -97,7 +125,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Se me atarem fortemente com cordas novas, com as quais nenhuma coisa se tenha feito, eu me debilitarei, e serei como qualquer um dos homens."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Se me atarem fortemente com cordas novas, com as quais nenhuma coisa se tenha feito, eu me debilitarei, e serei como qualquer um dos homens."
                 }
             ]
         },
@@ -106,7 +138,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Dalila tomou cordas novas, e atou-lhe com elas, e disse-lhe: Sansão, os filisteus sobre ti! E os espias estavam em uma câmara. Mas ele as rompeu de seus braços como um fio."
+                    "text": "E Dalila tomou cordas novas, e atou-lhe com elas, e disse-lhe:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Sansão, os filisteus sobre ti!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os espias estavam em uma câmara. Mas ele as rompeu de seus braços como um fio."
                 }
             ]
         },
@@ -115,7 +155,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Dalila disse a Sansão: Até agora me enganas, e tratas comigo com mentiras. Revela-me pois agora como poderás ser acorrentado. Ele então lhe disse: Se teceres sete tranças de minha cabeça com a teia."
+                    "text": "E Dalila disse a Sansão:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Até agora me enganas, e tratas comigo com mentiras. Revela-me pois agora como poderás ser acorrentado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ele então lhe disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Se teceres sete tranças de minha cabeça com a teia."
                 }
             ]
         },
@@ -124,7 +176,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela fincou a estaca, e disse-lhe: Sansão, os filisteus sobre ti! Mas despertando ele de seu sonho, arrancou a estaca do tear com a teia."
+                    "text": "E ela fincou a estaca, e disse-lhe:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Sansão, os filisteus sobre ti!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas despertando ele de seu sonho, arrancou a estaca do tear com a teia."
                 }
             ]
         },
@@ -133,7 +193,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela lhe disse: Como dizes, Eu te amo, pois que teu coração não está comigo? Já me enganaste três vezes, e não me hás ainda descoberto em que está tua grande força."
+                    "text": "E ela lhe disse:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Como dizes, Eu te amo, pois que teu coração não está comigo? Já me enganaste três vezes, e não me hás ainda descoberto em que está tua grande força."
                 }
             ]
         },
@@ -151,7 +215,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Revelou-lhe, pois, todo seu coração, e disse-lhe: Nunca a minha cabeça chegou navalha; porque sou nazireu de Deus desde o ventre de minha mãe. Se for rapado, minha força se apartará de mim, e serei debilitado, e como todos os homens."
+                    "text": "Revelou-lhe, pois, todo seu coração, e disse-lhe:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Nunca a minha cabeça chegou navalha; porque sou nazireu de Deus desde o ventre de minha mãe. Se for rapado, minha força se apartará de mim, e serei debilitado, e como todos os homens."
                 }
             ]
         },
@@ -160,7 +228,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo Dalila que ele lhe havia revelado todo seu coração, mandou chamar aos príncipes dos filisteus, dizendo: Vinde esta vez, porque ele me revelou todo seu coração. E os príncipes dos filisteus vieram a ela, trazendo em sua mão o dinheiro."
+                    "text": "E vendo Dalila que ele lhe havia revelado todo seu coração, mandou chamar aos príncipes dos filisteus, dizendo:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Vinde esta vez, porque ele me revelou todo seu coração."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os príncipes dos filisteus vieram a ela, trazendo em sua mão o dinheiro."
                 }
             ]
         },
@@ -178,7 +254,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Sansão, os filisteus sobre ti! E logo que despertou ele de seu sonho, se disse: Esta vez sairei como as outras, e me escaparei: não sabendo que o SENHOR já se havia dele apartado."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "delilah",
+                    "text": "Sansão, os filisteus sobre ti!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E logo que despertou ele de seu sonho, se disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Esta vez sairei como as outras, e me escaparei:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "não sabendo que o SENHOR já se havia dele apartado."
                 }
             ]
         },
@@ -205,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os príncipes dos filisteus se juntaram para oferecer sacrifício a Dagom seu deus, e para alegrar-se; e disseram: Nosso deus entregou em nossas mãos a Sansão nosso inimigo."
+                    "text": "Então os príncipes dos filisteus se juntaram para oferecer sacrifício a Dagom seu deus, e para alegrar-se; e disseram:"
+                },
+                {
+                    "speaker": "philistine_lords",
+                    "text": "Nosso deus entregou em nossas mãos a Sansão nosso inimigo."
                 }
             ]
         },
@@ -214,7 +310,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo-o o povo, louvaram a seu deus, dizendo: Nosso deus entregou em nossas mãos a nosso inimigo, e ao destruidor de nossa terra, o qual havia matado a muitos de nós."
+                    "text": "E vendo-o o povo, louvaram a seu deus, dizendo:"
+                },
+                {
+                    "speaker": "philistine_people",
+                    "text": "Nosso deus entregou em nossas mãos a nosso inimigo, e ao destruidor de nossa terra, o qual havia matado a muitos de nós."
                 }
             ]
         },
@@ -223,7 +323,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, indo-se alegrando o coração deles, disseram: Chamai a Sansão, para que divirta diante de nós. E chamaram a Sansão do cárcere, e fazia de joguete diante deles; e puseram-no entre as colunas."
+                    "text": "E aconteceu que, indo-se alegrando o coração deles, disseram:"
+                },
+                {
+                    "speaker": "philistine_people",
+                    "text": "Chamai a Sansão, para que divirta diante de nós."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E chamaram a Sansão do cárcere, e fazia de joguete diante deles; e puseram-no entre as colunas."
                 }
             ]
         },
@@ -232,7 +340,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Sansão disse ao jovem que o guiava pela mão: Aproxima-me, e faze-me segurar as colunas sobre que se sustenta a casa, para que me apoie sobre elas."
+                    "text": "E Sansão disse ao jovem que o guiava pela mão:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Aproxima-me, e faze-me segurar as colunas sobre que se sustenta a casa, para que me apoie sobre elas."
                 }
             ]
         },
@@ -250,7 +362,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então clamou Sansão ao SENHOR, e disse: Senhor DEUS, lembra-te agora de mim, e esforça-me, te rogo, somente esta vez, ó Deus, para que de uma vez tome vingança dos filisteus, por meus dois olhos."
+                    "text": "Então clamou Sansão ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Senhor DEUS, lembra-te agora de mim, e esforça-me, te rogo, somente esta vez, ó Deus, para que de uma vez tome vingança dos filisteus, por meus dois olhos."
                 }
             ]
         },
@@ -268,7 +384,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Sansão: Morra eu com os filisteus. E apoiando com força, caiu a casa sobre os príncipes, e sobre todo aquele povo que estava nela. E foram muitos mais os que deles matou morrendo, que os que havia matado em sua vida."
+                    "text": "E disse Sansão:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Morra eu com os filisteus."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E apoiando com força, caiu a casa sobre os príncipes, e sobre todo aquele povo que estava nela. E foram muitos mais os que deles matou morrendo, que os que havia matado em sua vida."
                 }
             ]
         },

@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao quarto dia, quando se levantaram de manhã, levantou-se também o levita para ir-se, e o pai da moça disse a seu genro: Conforta teu coração com um bocado de pão, e depois vos ireis."
+                    "text": "E ao quarto dia, quando se levantaram de manhã, levantou-se também o levita para ir-se, e o pai da moça disse a seu genro:"
+                },
+                {
+                    "speaker": "concubine_father",
+                    "text": "Conforta teu coração com um bocado de pão, e depois vos ireis."
                 }
             ]
         },
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sentaram-se eles dois juntos, e comeram e beberam. E o pai da moça disse ao homem: Eu te rogo que te queiras ficar aqui esta noite, e teu coração se alegrará."
+                    "text": "E sentaram-se eles dois juntos, e comeram e beberam. E o pai da moça disse ao homem:"
+                },
+                {
+                    "speaker": "concubine_father",
+                    "text": "Eu te rogo que te queiras ficar aqui esta noite, e teu coração se alegrará."
                 }
             ]
         },
@@ -70,7 +78,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao quinto dia levantando-se de manhã para ir-se, disse-lhe o pai da moça: Conforta agora teu coração. E havendo comido ambos a dois, detiveram-se até que já declinava o dia."
+                    "text": "E ao quinto dia levantando-se de manhã para ir-se, disse-lhe o pai da moça:"
+                },
+                {
+                    "speaker": "concubine_father",
+                    "text": "Conforta agora teu coração."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E havendo comido ambos a dois, detiveram-se até que já declinava o dia."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Levantou-se logo o homem para ir-se, ele, e sua concubina, e seu criado. Então seu sogro, o pai da moça, lhe disse: Eis que o dia declina para se pôr o sol, rogo-te que vos estejais aqui a noite; eis que o dia se acaba, passa aqui a noite, para que se alegre teu coração; e amanhã vos levantareis cedo a vosso caminho, e chegarás a tuas tendas."
+                    "text": "Levantou-se logo o homem para ir-se, ele, e sua concubina, e seu criado. Então seu sogro, o pai da moça, lhe disse:"
+                },
+                {
+                    "speaker": "concubine_father",
+                    "text": "Eis que o dia declina para se pôr o sol, rogo-te que vos estejais aqui a noite; eis que o dia se acaba, passa aqui a noite, para que se alegre teu coração; e amanhã vos levantareis cedo a vosso caminho, e chegarás a tuas tendas."
                 }
             ]
         },
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E estando já junto a Jebus, o dia havia declinado muito: e disse o criado a seu senhor: Vem agora, e vamo-nos a esta cidade dos jebuseus, para que tenhamos nela a noite."
+                    "text": "E estando já junto a Jebus, o dia havia declinado muito: e disse o criado a seu senhor:"
+                },
+                {
+                    "speaker": "levite_servant",
+                    "text": "Vem agora, e vamo-nos a esta cidade dos jebuseus, para que tenhamos nela a noite."
                 }
             ]
         },
@@ -106,7 +130,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seu senhor lhe respondeu: Não iremos a nenhuma cidade de estrangeiros, que não seja dos filhos de Israel: antes passaremos até Gibeá. E disse a seu criado:"
+                    "text": "E seu senhor lhe respondeu:"
+                },
+                {
+                    "speaker": "ephraim_levite",
+                    "text": "Não iremos a nenhuma cidade de estrangeiros, que não seja dos filhos de Israel: antes passaremos até Gibeá."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse a seu criado:"
                 }
             ]
         },
@@ -114,7 +146,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephraim_levite",
                     "text": "Vem, cheguemos a um desses lugares, para ter a noite em Gibeá, ou em Ramá."
                 }
             ]
@@ -151,7 +183,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantando o velho os olhos, viu aquele viajante na praça da cidade, e disse-lhe: Para onde vais, e de onde vens?"
+                    "text": "E levantando o velho os olhos, viu aquele viajante na praça da cidade, e disse-lhe:"
+                },
+                {
+                    "speaker": "old_man_gibeah",
+                    "text": "Para onde vais, e de onde vens?"
                 }
             ]
         },
@@ -160,7 +196,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Passamos de Belém de Judá aos lados do monte de Efraim, de onde eu sou; e parti até Belém de Judá; e vou à casa do SENHOR, e não há quem me receba em casa,"
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "ephraim_levite",
+                    "text": "Passamos de Belém de Judá aos lados do monte de Efraim, de onde eu sou; e parti até Belém de Judá; e vou à casa do SENHOR, e não há quem me receba em casa,"
                 }
             ]
         },
@@ -168,7 +208,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephraim_levite",
                     "text": "Ainda que nós tenhamos palha e de comer para nossos asnos, e também temos pão e vinho para mim e para tua serva, e para o criado que está com teu servo; de nada temos falta."
                 }
             ]
@@ -178,7 +218,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o homem velho disse: Paz seja contigo; tua necessidade toda seja somente a meu cargo, contanto que não passes a noite na praça."
+                    "text": "E o homem velho disse:"
+                },
+                {
+                    "speaker": "old_man_gibeah",
+                    "text": "Paz seja contigo; tua necessidade toda seja somente a meu cargo, contanto que não passes a noite na praça."
                 }
             ]
         },
@@ -196,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando estavam jubilosos, eis que os homens daquela cidade, homens malignos, cercam a casa, e batiam as portas, dizendo ao homem velho dono da casa: Tira fora o homem que entrou em tua casa, para que o conheçamos."
+                    "text": "E quando estavam jubilosos, eis que os homens daquela cidade, homens malignos, cercam a casa, e batiam as portas, dizendo ao homem velho dono da casa:"
+                },
+                {
+                    "speaker": "gibeah_men",
+                    "text": "Tira fora o homem que entrou em tua casa, para que o conheçamos."
                 }
             ]
         },
@@ -205,7 +253,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saindo a eles aquele homem, amo da casa, disse-lhes: Não, irmãos meus, rogo-vos que não cometais este mal, pois que este homem entrou em minha casa, não façais esta maldade."
+                    "text": "E saindo a eles aquele homem, amo da casa, disse-lhes:"
+                },
+                {
+                    "speaker": "old_man_gibeah",
+                    "text": "Não, irmãos meus, rogo-vos que não cometais este mal, pois que este homem entrou em minha casa, não façais esta maldade."
                 }
             ]
         },
@@ -213,7 +265,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "old_man_gibeah",
                     "text": "Eis aqui minha filha virgem, e a concubina dele: eu as tirarei agora para vós; humilhai-as, e fazei com elas como vos parecer, e não façais a este homem coisa tão infame."
                 }
             ]
@@ -250,7 +302,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Levanta-te, e vamo-nos. Mas ela não respondeu. Então a levantou o homem, e lançando-a sobre seu asno, levantou-se e foi-se a seu lugar."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "ephraim_levite",
+                    "text": "Levanta-te, e vamo-nos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas ela não respondeu. Então a levantou o homem, e lançando-a sobre seu asno, levantou-se e foi-se a seu lugar."
                 }
             ]
         },
@@ -268,7 +328,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todo aquele que o via, dizia: Jamais se fez nem visto tal coisa, desde o tempo que os filhos de Israel subiram da terra do Egito até hoje. Considerai isto, dai conselho, e falai."
+                    "text": "E todo aquele que o via, dizia:"
+                },
+                {
+                    "speaker": "onlookers",
+                    "text": "Jamais se fez nem visto tal coisa, desde o tempo que os filhos de Israel subiram da terra do Egito até hoje. Considerai isto, dai conselho, e falai."
                 }
             ]
         }

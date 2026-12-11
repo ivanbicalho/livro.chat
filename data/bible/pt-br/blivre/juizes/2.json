@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo do SENHOR subiu de Gilgal a Boquim, e disse: “Eu vos tirei do Egito, e vos introduzi na terra da qual havia jurado a vossos pais; e disse: ‘Não invalidarei jamais meu pacto convosco;"
+                    "text": "E o anjo do SENHOR subiu de Gilgal a Boquim, e disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Eu vos tirei do Egito, e vos introduzi na terra da qual havia jurado a vossos pais; e disse: ‘Não invalidarei jamais meu pacto convosco;"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "contanto que vós não façais aliança com os moradores desta terra, cujos altares deveis derrubar’; mas vós não atendestes à minha voz: por que fizestes isto?"
                 }
             ]
@@ -24,8 +28,8 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso eu também disse: ‘Não os expulsarei de diante de vós, mas serão vossos inimigos, e seus deuses vos serão uma armadilha’”."
+                    "speaker": "angel",
+                    "text": "Por isso eu também disse: ‘Não os expulsarei de diante de vós, mas serão vossos inimigos, e seus deuses vos serão uma armadilha’."
                 }
             ]
         },
@@ -178,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então a ira do SENHOR se acendeu contra Israel, e disse: “Visto que este povo transgride o meu pacto que ordenei aos seus pais, e não dá ouvidos à minha voz,"
+                    "text": "Então a ira do SENHOR se acendeu contra Israel, e disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Visto que este povo transgride o meu pacto que ordenei aos seus pais, e não dá ouvidos à minha voz,"
                 }
             ]
         },
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "eu também não expulsarei mais de diante deles a nenhuma das nações que Josué deixou quando morreu;"
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "para que por elas eu provasse os israelitas, se guardariam o caminho do SENHOR andando por ele, como seus pais o guardaram, ou não."
                 }
             ]
