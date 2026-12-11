@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <filter id="mist" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.003 0.015" numOctaves="4" seed="6"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.97  0 0 0 0 0.95  0 0 0 0 0.9  1.8 0 0 0 -0.45"/>
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <filter id="clouds" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.0015 0.006" numOctaves="4" seed="7"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.98  0 0 0 0 0.95  1.6 0 0 0 -0.7"/>
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+  <filter id="ground" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="4" seed="8" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0 0.18  1.8 0 0 0 -0.75" result="c"/>
+    <feComposite in="c" in2="SourceGraphic" operator="in"/>
+  </filter>
+  <filter id="leaf" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="9" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="smokef" x="-200%" y="-20%" width="500%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03 0.012" numOctaves="2" seed="10" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="24" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+  <linearGradient id="smoke" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#e8e2d8" stop-opacity="0.7"/><stop offset="1" stop-color="#e8e2d8" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="far" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="b3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="b20" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="near" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.4"/></filter>
+
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a90b0"/><stop offset="0.4" stop-color="#d4b8c0"/><stop offset="0.66" stop-color="#f0d8c0"/></linearGradient><radialGradient id="glo" cx="540" cy="1100" r="800" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff0d8" stop-opacity="0.8"/><stop offset="0.5" stop-color="#fff0d8" stop-opacity="0.2"/><stop offset="1" stop-color="#fff0d8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8a880"/><stop offset="1" stop-color="#8a7050"/></linearGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#sky)"/>
+<rect width="1080" height="1920" fill="url(#glo)"/>
+
+<g filter="url(#far)"><polygon points="-40,1960 -40,1387 0,1382 40,1380 80,1380 120,1378 160,1370 200,1359 240,1351 280,1349 320,1350 360,1348 400,1344 440,1345 480,1352 520,1361 560,1367 600,1368 640,1368 680,1371 720,1376 760,1377 800,1372 840,1365 880,1364 920,1367 960,1372 1000,1373 1040,1373 1080,1378 1120,1389 1120,1960" fill="#9a9aa0" opacity="1" /></g>
+<rect x="-40" y="1420" width="1160" height="540" fill="url(#land)"/>
+<rect x="-40" y="1420" width="1160" height="540" fill="#000" filter="url(#ground)" opacity="0.25"/>
+<rect x="260.0" y="1460" width="560" height="420" fill="#b8a07a"/><rect x="256.0" y="1452" width="568" height="10" fill="#938061"/><rect x="472.8" y="1628.0" width="134.4" height="252.0" fill="#4a3424"/><rect x="430" y="1560" width="18" height="320" fill="#7a5a3a"/><rect x="632" y="1560" width="18" height="320" fill="#7a5a3a"/><rect x="616" y="1640" width="10" height="60" rx="4" fill="#c8a04a"/>
+</svg>

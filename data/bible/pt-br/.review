@@ -69,6 +69,14 @@ Nm 32:5: removido o aparte "disseram," no meio da fala de `gad_reuben` (atribui�
 Nm 32:2-32: novo id de grupo `gad_reuben` para os filhos de Gade e de Rúben.
 Nm 36:2-4: novo id `gilead_chiefs` para os chefes da família de Gileade.
 Nm (avatares): `miriam_aaron` e `moses_eleazar` mostram só uma figura nítida com um vulto atrás; `balaam_donkey` é desenhado à parte (sem rosto humano); conferir se os avatares dos grupos ficaram parecidos demais entre si.
+Dt 1-30, 32: falas de Deus, do povo e dos espias que Moisés cita no discurso ficaram em `moses` (citações aninhadas), inclusive o Decálogo (Dt 5:6-21) e as falas de Deus no cântico (Dt 32:20-42); alternativa: separá-las como `god`/`israelites`, o que seria uma regra nova para todo o livro.
+Dt 2:10-12, 2:20-23, 3:9 e 10:6-9: notas entre parênteses sobre povos antigos, nomes e a viagem ficaram `narrator`, como comentário editorial; alternativa: `moses` (10:8-9 podem ser fala de Moisés).
+Dt 3:11b e 3:14: a cama de Ogue e o nome Havote-Jair "até hoje" ficaram em `moses`, por não estarem entre parênteses, embora pareçam notas editoriais; alternativa: `narrator`.
+Dt 27:1-8 e 27:9-10: novos ids `moses_elders` e `moses_priests` (Moisés fala junto com os anciãos e com os sacerdotes levitas), embora a fala use "eu"; alternativa: `moses`.
+Dt 29:6: "para que soubestes que eu sou o SENHOR vosso Deus" ficou em `moses`, sem separar a voz de Deus; alternativa: separar como `god`.
+Dt 31:23: a ordem a Josué ficou `god` (sujeito implícito; "a terra que lhes jurei, e eu serei contigo"); alternativa: `moses`.
+Dt 32:1-43: o cântico ficou `moses`, conforme 31:30, embora 32:44 diga "ele, e Josué"; alternativa: id de grupo `moses_joshua`.
+Dt (avatares): `moses_elders` e `moses_priests` são quase iguais (Moisés com vultos atrás; mudam o fundo, o cajado e a cor dos vultos).
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
