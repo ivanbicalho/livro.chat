@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Guardarás o mês de Abibe, e farás páscoa ao SENHOR teu Deus: porque no mês de Abibe te tirou o SENHOR teu Deus do Egito de noite."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E sacrificarás a páscoa ao SENHOR teu Deus, das ovelhas e das vacas, no lugar que o SENHOR escolher para fazer habitar ali seu nome."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Não comerás com ela levedado; sete dias comerás com ela pão sem levedar, pão de aflição, porque apressadamente saíste da terra do Egito: para que te lembres do dia em que saíste da terra do Egito todos os dias de tua vida."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E não se deixará ver levedura contigo em todo teu termo por sete dias; e da carne que matares à tarde do primeiro dia, não ficará até a manhã."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Não poderás sacrificar a páscoa em nenhuma de tuas cidades, que o SENHOR teu Deus te dá;"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Mas sim no lugar que o SENHOR teu Deus escolher para fazer habitar ali seu nome, sacrificarás a páscoa pela tarde ao pôr do sol, ao tempo que saíste do Egito:"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E a assarás e comerás no lugar que o SENHOR teu Deus houver escolhido; e pela manhã te voltarás e irás à tua morada."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Seis dias comerás pães ázimos, e no sétimo dia será solenidade ao SENHOR teu Deus: não farás obra nele."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Sete semanas te contarás: desde que começar a foice nas plantações de grãos começarás a contar as sete semanas."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E farás a solenidade das semanas ao SENHOR teu Deus: da suficiência voluntária de tua mão será o que deres, segundo o SENHOR teu Deus te houver abençoado."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E te alegrarás diante do SENHOR teu Deus, tu, e teu filho, e tua filha, e teu servo, e tua serva, e o levita que estiver em tuas cidades, e o estrangeiro, e o órfão, e a viúva, que estiverem em meio de ti, no lugar que o SENHOR teu Deus houver escolhido para fazer habitar ali o seu nome."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E lembra-te que foste servo no Egito; portanto guardarás e cumprirás estes estatutos."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "A solenidade das cabanas farás por sete dias, quando houveres feito a colheita de tua eira e de tua prensa de uvas."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E te alegrarás em tuas solenidades, tu, e teu filho, e tua filha, e teu servo, e tua serva, e o levita, e o estrangeiro, e o órfão, e a viúva, que estão em tuas povoações."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Sete dias celebrarás solenidade ao SENHOR teu Deus no lugar que o SENHOR escolher; porque te haverá abençoado o SENHOR teu Deus em todos os teus frutos, e em toda obra de tuas mãos, e estarás certamente alegre."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Três vezes cada ano comparecerá todo homem teu diante do SENHOR teu Deus no lugar que ele escolher: na solenidade dos pães ázimos, e na solenidade das semanas, e na solenidade das cabanas. E não comparecerá vazio diante do SENHOR:"
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Cada um com a doação de sua mão, conforme a bênção do SENHOR teu Deus, que te houver dado."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Juízes e oficiais te porás em todas tuas cidades que o SENHOR teu Deus te dará em tuas tribos, os quais julgarão ao povo com justo juízo."
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Não distorças o direito; não faças acepção de pessoas, nem tomes suborno; porque o suborno cega os olhos dos sábios, e perverte as palavras dos justos."
                 }
             ]
@@ -177,7 +177,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "A justiça, a justiça seguirás, para que vivas e herdes a terra que o SENHOR teu Deus te dá."
                 }
             ]
@@ -186,7 +186,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Não plantarás árvore que sirva de mastro de idolatria junto ao altar do SENHOR, teu Deus, que fizeres para ti."
                 }
             ]
@@ -195,7 +195,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Nem levantarás para ti coluna sagrada de pedra, a qual o SENHOR, teu Deus, odeia."
                 }
             ]
