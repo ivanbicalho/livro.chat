@@ -36,12 +36,36 @@
         "name": "Anjos"
     },
     {
+        "id": "army_commanders",
+        "name": "Chefes do exército"
+    },
+    {
         "id": "arresting_party",
         "name": "Tropa e oficiais"
     },
     {
         "id": "baker",
         "name": "Chefe dos padeiros"
+    },
+    {
+        "id": "balaam",
+        "name": "Balaão"
+    },
+    {
+        "id": "balaam_donkey",
+        "name": "Jumenta de Balaão"
+    },
+    {
+        "id": "balak",
+        "name": "Balaque"
+    },
+    {
+        "id": "balak_nobles",
+        "name": "Nobres de Balaque"
+    },
+    {
+        "id": "balak_princes",
+        "name": "Príncipes de Balaque"
     },
     {
         "id": "beloved_disciple",
@@ -62,6 +86,10 @@
     {
         "id": "cain",
         "name": "Caim"
+    },
+    {
+        "id": "caleb",
+        "name": "Calebe"
     },
     {
         "id": "calf_worshippers",
@@ -100,6 +128,10 @@
         "name": "Copeiro e padeiro"
     },
     {
+        "id": "dathan_abiram",
+        "name": "Datã e Abirão"
+    },
+    {
         "id": "disciples",
         "name": "Discípulos"
     },
@@ -118,6 +150,10 @@
     {
         "id": "egyptians_exodus",
         "name": "Egípcios"
+    },
+    {
+        "id": "eleazar",
+        "name": "Eleazar"
     },
     {
         "id": "ephron",
@@ -144,12 +180,20 @@
         "name": "Homem no campo"
     },
     {
+        "id": "gad_reuben",
+        "name": "Filhos de Gade e de Rúben"
+    },
+    {
         "id": "galilee_crowd",
         "name": "Multidão da Galileia"
     },
     {
         "id": "gerar_herdsmen",
         "name": "Pastores de Gerar"
+    },
+    {
+        "id": "gilead_chiefs",
+        "name": "Chefes de Gileade"
     },
     {
         "id": "god",
@@ -192,12 +236,20 @@
         "name": "Filhos de Hete"
     },
     {
+        "id": "hobab",
+        "name": "Hobabe"
+    },
+    {
         "id": "isaac",
         "name": "Isaque"
     },
     {
         "id": "isaac_servants",
         "name": "Servos de Isaque"
+    },
+    {
+        "id": "israel_envoys",
+        "name": "Embaixadores de Israel"
     },
     {
         "id": "israelite_foremen",
@@ -264,6 +316,10 @@
         "name": "Josué"
     },
     {
+        "id": "joshua_caleb",
+        "name": "Josué e Calebe"
+    },
+    {
         "id": "judah",
         "name": "Judá"
     },
@@ -276,8 +332,16 @@
         "name": "Judas (não o Iscariotes)"
     },
     {
+        "id": "king_edom",
+        "name": "Rei de Edom"
+    },
+    {
         "id": "king_sodom",
         "name": "Rei de Sodoma"
+    },
+    {
+        "id": "korah_party",
+        "name": "Coré e seu grupo"
     },
     {
         "id": "laban",
@@ -352,12 +416,24 @@
         "name": "Miriã"
     },
     {
+        "id": "miriam_aaron",
+        "name": "Miriã e Arão"
+    },
+    {
+        "id": "moab",
+        "name": "Moabe"
+    },
+    {
         "id": "moses",
         "name": "Moisés"
     },
     {
         "id": "moses_aaron",
         "name": "Moisés e Arão"
+    },
+    {
+        "id": "moses_eleazar",
+        "name": "Moisés e Eleazar"
     },
     {
         "id": "moses_israelites",
@@ -460,6 +536,10 @@
         "name": "Sacerdotes e levitas"
     },
     {
+        "id": "proverbists",
+        "name": "Proverbistas"
+    },
+    {
         "id": "rachel",
         "name": "Raquel"
     },
@@ -528,6 +608,10 @@
         "name": "Soldados"
     },
     {
+        "id": "spies",
+        "name": "Espias"
+    },
+    {
         "id": "steward",
         "name": "Mordomo de José"
     },
@@ -538,6 +622,10 @@
     {
         "id": "taskmasters",
         "name": "Capatazes egípcios"
+    },
+    {
+        "id": "ten_spies",
+        "name": "Dez espias"
     },
     {
         "id": "thomas",
@@ -556,8 +644,20 @@
         "name": "Dois discípulos"
     },
     {
+        "id": "unclean_men",
+        "name": "Homens impuros"
+    },
+    {
         "id": "wrestler",
         "name": "O homem que lutou com Jacó"
+    },
+    {
+        "id": "young_messenger",
+        "name": "Jovem mensageiro"
+    },
+    {
+        "id": "zelophehad_daughters",
+        "name": "Filhas de Zelofeade"
     },
     {
         "id": "zipporah",

@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E queixaram-se contra Moisés e contra Arão todos os filhos de Israel; e disse-lhes toda a multidão: Melhor seria se tivéssemos morrido na terra do Egito; ou melhor seria se tivéssemos morrido neste deserto!"
+                    "text": "E queixaram-se contra Moisés e contra Arão todos os filhos de Israel; e disse-lhes toda a multidão:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Melhor seria se tivéssemos morrido na terra do Egito; ou melhor seria se tivéssemos morrido neste deserto!"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israelites",
                     "text": "E por que nos traze o SENHOR a esta terra para cair à espada e que nossas mulheres e nossos meninos sejam por presa? não nos seria melhor voltarmos ao Egito?"
                 }
             ]
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E diziam um ao outro: Façamos um capitão, e voltemos ao Egito."
+                    "text": "E diziam um ao outro:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Façamos um capitão, e voltemos ao Egito."
                 }
             ]
         },
@@ -61,7 +69,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falaram a toda a congregação dos filhos de Israel, dizendo: A terra por de onde passamos para reconhecê-la, é terra em grande maneira boa."
+                    "text": "E falaram a toda a congregação dos filhos de Israel, dizendo:"
+                },
+                {
+                    "speaker": "joshua_caleb",
+                    "text": "A terra por de onde passamos para reconhecê-la, é terra em grande maneira boa."
                 }
             ]
         },
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua_caleb",
                     "text": "Se o SENHOR se agradar de nós, ele nos porá nesta terra, e a entregará a nós; terra que flui leite e mel."
                 }
             ]
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua_caleb",
                     "text": "Portanto, não sejais rebeldes contra o SENHOR, nem temais ao povo desta terra, porque nosso pão são: seu amparo se afastou deles, e conosco está o SENHOR: não os temais."
                 }
             ]
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Até quando me há de irritar este povo? até quando não me há de crer com todos os sinais que fiz em meio deles?."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Até quando me há de irritar este povo? até quando não me há de crer com todos os sinais que fiz em meio deles?."
                 }
             ]
         },
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu lhe ferirei de mortandade, e o destruirei, e a ti te porei sobre gente grande e mais forte que eles."
                 }
             ]
@@ -115,7 +131,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés respondeu ao SENHOR: Logo os egípcios o ouvirão, porque do meio deles tiraste a este povo com tua força:"
+                    "text": "E Moisés respondeu ao SENHOR:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Logo os egípcios o ouvirão, porque do meio deles tiraste a este povo com tua força:"
                 }
             ]
         },
@@ -123,7 +143,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E o dirão aos habitantes desta terra; os quais ouviram que tu, ó SENHOR, estavas em meio deste povo, que olho a olho aparecias tu, ó SENHOR, e que tua nuvem estava sobre eles, e que de dia ias diante deles em coluna de nuvem, e de noite em coluna de fogo."
                 }
             ]
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E que fizeste morrer a este povo como a um homem: e as nações que houverem ouvido tua fama falarão, dizendo:"
                 }
             ]
@@ -141,7 +161,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Porque não pôde o SENHOR meter este povo na terra da qual lhes havia jurado, os matou no deserto."
                 }
             ]
@@ -150,7 +170,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Agora, pois, eu te rogo que seja engrandecida a força do Senhor, como o falaste, dizendo:"
                 }
             ]
@@ -159,7 +179,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "O SENHOR, tardio de ira e grande em misericórdia, que perdoa a iniquidade e a rebelião, e deixa impune o culpado; que visita a maldade dos pais sobre os filhos até a terceira geração e até a quarta."
                 }
             ]
@@ -168,7 +188,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Perdoa agora a iniquidade deste povo segundo a grandeza de tua misericórdia, e como perdoaste a este povo desde Egito até aqui."
                 }
             ]
@@ -178,7 +198,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse: Eu o perdoei conforme tu dito:"
+                    "text": "Então o SENHOR disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu o perdoei conforme tu dito:"
                 }
             ]
         },
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas, certamente vivo eu e minha glória inche toda a terra,"
                 }
             ]
@@ -195,7 +219,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Que todos os que viram minha glória e meus sinais que fiz no Egito e no deserto, e me tentaram já dez vezes, e não ouviram minha voz,"
                 }
             ]
@@ -204,7 +228,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não verão a terra da qual jurei a seus pais: não, nenhum dos que me irritaram a verá."
                 }
             ]
@@ -213,7 +237,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém meu servo Calebe, porquanto houve nele outro espírito, e cumpriu de ir após mim, eu o porei na terra onde entrou e sua descendência a receberá em herança."
                 }
             ]
@@ -222,7 +246,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora bem, os amalequitas e os cananeus habitam no vale; voltai-vos amanhã, e parti-vos ao deserto, caminho do mar Vermelho."
                 }
             ]
@@ -240,7 +264,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Até quando ouvirei esta depravada multidão que murmura contra mim, as queixas dos filhos de Israel, que de mim se queixam?"
                 }
             ]
@@ -249,7 +273,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Dize-lhes: Vivo eu, diz o SENHOR, que segundo falastes a meus ouvidos, assim farei eu convosco:"
                 }
             ]
@@ -258,7 +282,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Neste deserto cairão vossos corpos; todos vossos contados segundo toda vossa contagem, de vinte anos acima, os quais murmurastes contra mim;"
                 }
             ]
@@ -267,7 +291,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vós à verdade não entrareis na terra, pela qual levantei minha mão de fazer-vos habitar nela; exceto a Calebe filho de Jefoné, e a Josué filho de Num."
                 }
             ]
@@ -276,7 +300,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas vossos meninos, dos quais dissestes que seriam por presa, eu os introduzirei, e eles conhecerão a terra que vós desprezastes."
                 }
             ]
@@ -285,7 +309,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quanto a vós, vossos corpos cairão neste deserto."
                 }
             ]
@@ -294,7 +318,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E vossos filhos andarão pastoreando no deserto quarenta anos, e eles levarão vossas prostituições, até que vossos corpos sejam consumidos no deserto."
                 }
             ]
@@ -303,7 +327,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Conforme o número dos dias, dos quarenta dias em que reconhecestes a terra, levareis vossas iniquidades quarenta anos, ano por cada dia; e conhecereis meu castigo."
                 }
             ]
@@ -312,7 +336,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu sou o SENHOR falei; assim farei a toda esta multidão perversa que se juntou contra mim; neste deserto serão consumidos, e ali morrerão."
                 }
             ]
@@ -358,7 +382,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantaram-se pela manhã, e subiram ao cume do monte, dizendo: Eis-nos aqui para subir ao lugar do qual falou o SENHOR; porque pecamos."
+                    "text": "E levantaram-se pela manhã, e subiram ao cume do monte, dizendo:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Eis-nos aqui para subir ao lugar do qual falou o SENHOR; porque pecamos."
                 }
             ]
         },
@@ -367,7 +395,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés: Por que quebrantais o dito do SENHOR? Isto tampouco vos sucederá bem."
+                    "text": "E disse Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Por que quebrantais o dito do SENHOR? Isto tampouco vos sucederá bem."
                 }
             ]
         },
@@ -375,7 +407,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Não subais, porque o SENHOR não está em meio de vós, não sejais feridos diante de vossos inimigos."
                 }
             ]
@@ -384,7 +416,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Porque os amalequitas e os cananeus estão ali diante de vós, e caireis à espada: pois porquanto vos desviastes de seguir ao SENHOR, por isso não será o SENHOR convosco."
                 }
             ]

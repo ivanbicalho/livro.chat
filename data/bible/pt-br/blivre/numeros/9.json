@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Os filhos de Israel farão a páscoa a seu tempo."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "No décimo quarto dia deste mês, entre as duas tardes, a fareis a seu tempo: conforme todos os seus ritos, e conforme todas suas leis a fareis."
                 }
             ]
@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhe aqueles homens: Nós somos impuros por causa de morto; por que seremos impedidos de oferecer oferta ao SENHOR a seu tempo entre os filhos de Israel?"
+                    "text": "E disseram-lhe aqueles homens:"
+                },
+                {
+                    "speaker": "unclean_men",
+                    "text": "Nós somos impuros por causa de morto; por que seremos impedidos de oferecer oferta ao SENHOR a seu tempo entre os filhos de Israel?"
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés lhes respondeu: Esperai, e ouvirei que mandará o SENHOR acerca de vós."
+                    "text": "E Moisés lhes respondeu:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Esperai, e ouvirei que mandará o SENHOR acerca de vós."
                 }
             ]
         },
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala aos filhos de Israel, dizendo: Qualquer um de vós ou de vossas gerações, que for impuro por causa de morto ou estiver de viajem longe, fará páscoa ao SENHOR:"
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "No mês segundo, aos catorze dias do mês, entre as duas tardes, a farão: com pães ázimos e ervas amargas a comerão;"
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não deixarão dele para a manhã, nem quebrarão osso nele: conforme todos os ritos da páscoa a farão."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas o que estiver limpo, e não estiver de viajem, se deixar de fazer a páscoa, a tal pessoa será eliminada de seus povos: porquanto não ofereceu a seu tempo a oferta do SENHOR, o tal homem levará seu pecado."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E se morar convosco peregrino, e fizer a páscoa ao SENHOR, conforme o rito da páscoa e conforme suas leis assim a fará: um mesmo rito tereis, tanto o peregrino como o natural da terra."
                 }
             ]

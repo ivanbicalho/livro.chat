@@ -34,7 +34,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moabe aos anciãos de Midiã: Agora lamberá esta gente todos nossos entornos, como lambe o boi a grama do campo. E Balaque, filho de Zipor, era então rei de Moabe."
+                    "text": "E disse Moabe aos anciãos de Midiã:"
+                },
+                {
+                    "speaker": "moab",
+                    "text": "Agora lamberá esta gente todos nossos entornos, como lambe o boi a grama do campo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Balaque, filho de Zipor, era então rei de Moabe."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Portanto enviou mensageiros a Balaão filho de Beor, a Petor, que está junto ao rio na terra dos filhos de seu povo, para que o chamassem, dizendo: Um povo saiu do Egito, e eis que cobre a face da terra, e habita diante de mim:"
+                    "text": "Portanto enviou mensageiros a Balaão filho de Beor, a Petor, que está junto ao rio na terra dos filhos de seu povo, para que o chamassem, dizendo:"
+                },
+                {
+                    "speaker": "balak",
+                    "text": "Um povo saiu do Egito, e eis que cobre a face da terra, e habita diante de mim:"
                 }
             ]
         },
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balak",
                     "text": "Vem pois agora, te rogo, amaldiçoa para mim este povo, porque é mais forte que eu: talvez poderei eu feri-lo, e lançá-lo da terra: que eu sei que o que tu abençoares, será bendito, e o que tu amaldiçoares, será maldito."
                 }
             ]
@@ -70,7 +82,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Repousai aqui esta noite, e eu vos referirei as palavras, como o SENHOR me falar. Assim os príncipes de Moabe se restaram com Balaão."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Repousai aqui esta noite, e eu vos referirei as palavras, como o SENHOR me falar."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Assim os príncipes de Moabe se restaram com Balaão."
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio Deus a Balaão, e disse-lhe: Que homens são estes que estão contigo?"
+                    "text": "E veio Deus a Balaão, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Que homens são estes que estão contigo?"
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaão respondeu a Deus: Balaque filho de Zipor, rei de Moabe, enviou a mim dizendo:"
+                    "text": "E Balaão respondeu a Deus:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Balaque filho de Zipor, rei de Moabe, enviou a mim dizendo:"
                 }
             ]
         },
@@ -96,7 +124,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Eis que este povo que saiu do Egito, cobre a face da terra: vem pois agora, e amaldiçoa-o para mim; talvez poderei lutar com ele, e expulsá-lo."
                 }
             ]
@@ -106,7 +134,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Deus a Balaão: Não vás com eles, nem amaldiçoes ao povo; porque é bendito."
+                    "text": "Então disse Deus a Balaão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não vás com eles, nem amaldiçoes ao povo; porque é bendito."
                 }
             ]
         },
@@ -115,7 +147,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Assim Balaão se levantou pela manhã, e disse aos príncipes de Balaque: Voltai-vos à vossa terra, porque o SENHOR não me quer deixar ir convosco."
+                    "text": "Assim Balaão se levantou pela manhã, e disse aos príncipes de Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Voltai-vos à vossa terra, porque o SENHOR não me quer deixar ir convosco."
                 }
             ]
         },
@@ -124,7 +160,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os príncipes de Moabe se levantaram, e vieram a Balaque, e disseram: Balaão não quis vir conosco."
+                    "text": "E os príncipes de Moabe se levantaram, e vieram a Balaque, e disseram:"
+                },
+                {
+                    "speaker": "balak_princes",
+                    "text": "Balaão não quis vir conosco."
                 }
             ]
         },
@@ -142,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os quais vieram a Balaão, e disseram-lhe: Assim diz Balaque, filho de Zipor: Rogo-te que não deixes de vir a mim:"
+                    "text": "Os quais vieram a Balaão, e disseram-lhe:"
+                },
+                {
+                    "speaker": "balak_nobles",
+                    "text": "Assim diz Balaque, filho de Zipor: Rogo-te que não deixes de vir a mim:"
                 }
             ]
         },
@@ -150,7 +194,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balak_nobles",
                     "text": "Porque sem dúvida te honrarei muito, e farei tudo o que me disseres: vem pois agora, almaldiçoa para mim a este povo."
                 }
             ]
@@ -160,7 +204,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaão respondeu, e disse aos servos de Balaque: Ainda que Balaque me desse sua casa cheia de prata e ouro, não posso transgredir a palavra do SENHOR meu Deus, para fazer coisa pequena nem grande."
+                    "text": "E Balaão respondeu, e disse aos servos de Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Ainda que Balaque me desse sua casa cheia de prata e ouro, não posso transgredir a palavra do SENHOR meu Deus, para fazer coisa pequena nem grande."
                 }
             ]
         },
@@ -168,7 +216,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "balaam",
                     "text": "Rogo-vos, portanto, agora, que repouseis aqui esta noite, para que eu saiba que me volta a dizer o SENHOR."
                 }
             ]
@@ -178,7 +226,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio Deus a Balaão de noite, e disse-lhe: Se homens vierem a te chamar, levanta-te e vai com eles: porém farás o que eu te disser."
+                    "text": "E veio Deus a Balaão de noite, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Se homens vierem a te chamar, levanta-te e vai com eles: porém farás o que eu te disser."
                 }
             ]
         },
@@ -250,7 +302,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR abriu a boca da jumenta, a qual disse a Balaão: Que te fiz, que me feriste estas três vezes?"
+                    "text": "Então o SENHOR abriu a boca da jumenta, a qual disse a Balaão:"
+                },
+                {
+                    "speaker": "balaam_donkey",
+                    "text": "Que te fiz, que me feriste estas três vezes?"
                 }
             ]
         },
@@ -259,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaão respondeu à jumenta: Porque te zombaste de mim: bom seria se eu tivesse espada em minha mão, que agora te mataria!"
+                    "text": "E Balaão respondeu à jumenta:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Porque te zombaste de mim: bom seria se eu tivesse espada em minha mão, que agora te mataria!"
                 }
             ]
         },
@@ -268,7 +328,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a jumenta disse a Balaão: Não sou eu tua jumenta? Sobre mim montaste desde que tu me tens até hoje; costumei a fazê-lo assim contigo? E ele respondeu: Não."
+                    "text": "E a jumenta disse a Balaão:"
+                },
+                {
+                    "speaker": "balaam_donkey",
+                    "text": "Não sou eu tua jumenta? Sobre mim montaste desde que tu me tens até hoje; costumei a fazê-lo assim contigo?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Não."
                 }
             ]
         },
@@ -286,7 +358,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo do SENHOR lhe disse: Por que feriste tua jumenta estas três vezes? eis que eu saí para me opor a ti, porque teu caminho é perverso diante de mim:"
+                    "text": "E o anjo do SENHOR lhe disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Por que feriste tua jumenta estas três vezes? eis que eu saí para me opor a ti, porque teu caminho é perverso diante de mim:"
                 }
             ]
         },
@@ -294,7 +370,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "A jumenta me viu, e afastou-se logo de diante de mim estas três vezes: e se de mim não se houvesse afastado, eu também agora mataria a ti, e a ela deixaria viva."
                 }
             ]
@@ -304,7 +380,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Balaão disse ao anjo do SENHOR: Pequei, que não sabia que tu te punhas diante de mim no caminho: mas agora, se te parece mal, eu me voltarei."
+                    "text": "Então Balaão disse ao anjo do SENHOR:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Pequei, que não sabia que tu te punhas diante de mim no caminho: mas agora, se te parece mal, eu me voltarei."
                 }
             ]
         },
@@ -313,7 +393,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo do SENHOR disse a Balaão: Vai com esses homens: porém a palavra que eu te disser, essa falarás. Assim Balaão foi com os príncipes de Balaque."
+                    "text": "E o anjo do SENHOR disse a Balaão:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Vai com esses homens: porém a palavra que eu te disser, essa falarás."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Assim Balaão foi com os príncipes de Balaque."
                 }
             ]
         },
@@ -331,7 +419,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaque disse a Balaão: Não enviei eu a ti a chamar-te? por que não vieste a mim? não posso eu te honrar?"
+                    "text": "E Balaque disse a Balaão:"
+                },
+                {
+                    "speaker": "balak",
+                    "text": "Não enviei eu a ti a chamar-te? por que não vieste a mim? não posso eu te honrar?"
                 }
             ]
         },
@@ -340,7 +432,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Balaão respondeu a Balaque: Eis que eu vim a ti: mas poderei agora falar alguma coisa? A palavra que Deus puser em minha boca, essa falarei."
+                    "text": "E Balaão respondeu a Balaque:"
+                },
+                {
+                    "speaker": "balaam",
+                    "text": "Eis que eu vim a ti: mas poderei agora falar alguma coisa? A palavra que Deus puser em minha boca, essa falarei."
                 }
             ]
         },

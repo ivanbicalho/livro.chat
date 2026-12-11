@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E se juntaram contra Moisés e Arão, e lhes disseram: Basta-vos, porque toda a congregação, todos eles são santos, e em meio deles está o SENHOR: por que, pois, vos levantais vós sobre a congregação do SENHOR?"
+                    "text": "E se juntaram contra Moisés e Arão, e lhes disseram:"
+                },
+                {
+                    "speaker": "korah_party",
+                    "text": "Basta-vos, porque toda a congregação, todos eles são santos, e em meio deles está o SENHOR: por que, pois, vos levantais vós sobre a congregação do SENHOR?"
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou a Coré e a todo o seu grupo, dizendo: Amanhã mostrará o SENHOR quem é seu, e ao santo o fará chegar a si; e ao que ele escolher, ele o achegará a si."
+                    "text": "E falou a Coré e a todo o seu grupo, dizendo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Amanhã mostrará o SENHOR quem é seu, e ao santo o fará chegar a si; e ao que ele escolher, ele o achegará a si."
                 }
             ]
         },
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Fazei isto: tomai incensários, Coré e todo o seu grupo:"
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E ponde fogo neles, e ponde neles incenso diante do SENHOR amanhã; e será que o homem a quem o SENHOR escolher, aquele será o santo: basta-vos isto, filhos de Levi."
                 }
             ]
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais Moisés a Coré: Ouvi agora, filhos de Levi:"
+                    "text": "Disse mais Moisés a Coré:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Ouvi agora, filhos de Levi:"
                 }
             ]
         },
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Vos é pouco que o Deus de Israel vos haja apartado da congregação de Israel, fazendo-vos achegar a si para que ministrasses no serviço do tabernáculo do SENHOR, e estivésseis diante da congregação para ministrar-lhes?"
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E que te fez aproximar a ti, e a todos os teus irmãos os filhos de Levi contigo; para que procureis também o sacerdócio?"
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Portanto, tu e todo o teu grupo sois os que vos juntais contra o SENHOR: pois Arão, que é para que contra ele murmureis?"
                 }
             ]
@@ -106,7 +118,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou Moisés a chamar a Datã e Abirão, filhos de Eliabe; mas eles responderam: Não iremos lá:"
+                    "text": "E enviou Moisés a chamar a Datã e Abirão, filhos de Eliabe; mas eles responderam:"
+                },
+                {
+                    "speaker": "dathan_abiram",
+                    "text": "Não iremos lá:"
                 }
             ]
         },
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "dathan_abiram",
                     "text": "É pouco que nos tenhas feito vir de uma terra que destila leite e mel, para fazer-nos morrer no deserto, mas que também te faças senhor de nós autoritariamente?"
                 }
             ]
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "dathan_abiram",
                     "text": "Nem tampouco nos puseste tu em terra que flua leite e mel, nem nos deste propriedades de terras e vinhas: hás de arrancar os olhos destes homens? Não subiremos."
                 }
             ]
@@ -133,7 +149,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés se irou em grande maneira, e disse ao SENHOR: Não olhes a sua oferta: nem ainda um asno tomei deles, nem a nenhum deles fiz mal."
+                    "text": "Então Moisés se irou em grande maneira, e disse ao SENHOR:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Não olhes a sua oferta: nem ainda um asno tomei deles, nem a nenhum deles fiz mal."
                 }
             ]
         },
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disse Moisés a Coré: Tu e todo o teu grupo, ponde-vos amanhã diante do SENHOR; tu, e eles, e Arão:"
+                    "text": "Depois disse Moisés a Coré:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Tu e todo o teu grupo, ponde-vos amanhã diante do SENHOR; tu, e eles, e Arão:"
                 }
             ]
         },
@@ -150,7 +174,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E tomai cada um seu incensário, e ponde incenso neles, e achegai diante do SENHOR cada um seu incensário: duzentos e cinquenta incensários: tu também, e Arão, cada um com seu incensário."
                 }
             ]
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Apartai-vos dentre esta congregação, e os consumirei em um momento."
                 }
             ]
@@ -196,7 +220,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles se lançaram sobre seus rostos, e disseram: Deus, Deus dos espíritos de toda carne, não é um homem o que pecou? E te irarás tu contra toda a congregação?"
+                    "text": "E eles se lançaram sobre seus rostos, e disseram:"
+                },
+                {
+                    "speaker": "moses_aaron",
+                    "text": "Deus, Deus dos espíritos de toda carne, não é um homem o que pecou? E te irarás tu contra toda a congregação?"
                 }
             ]
         },
@@ -213,7 +241,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala à congregação, dizendo: Apartai-vos de em derredor da tenda de Coré, Datã, e Abirão."
                 }
             ]
@@ -232,7 +260,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele falou à congregação, dizendo: Apartai-vos agora das tendas destes ímpios homens, e não toqueis nenhuma coisa sua, porque não pereçais em todos os seus pecados."
+                    "text": "E ele falou à congregação, dizendo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Apartai-vos agora das tendas destes ímpios homens, e não toqueis nenhuma coisa sua, porque não pereçais em todos os seus pecados."
                 }
             ]
         },
@@ -250,7 +282,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés: Em isto conhecereis que o SENHOR me enviou para que fizesse todas estas coisas: que não de meu coração as fiz."
+                    "text": "E disse Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Em isto conhecereis que o SENHOR me enviou para que fizesse todas estas coisas: que não de meu coração as fiz."
                 }
             ]
         },
@@ -258,7 +294,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Se como morrem todos os homens morrerem estes, ou se forem eles visitados à maneira de todos os homens, o SENHOR não me enviou."
                 }
             ]
@@ -267,7 +303,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Mas se o SENHOR fizer uma nova coisa, e a terra abrir sua boca, e os tragar com todas suas coisas, e descerem vivos ao Xeol, então conhecereis que estes homens irritaram ao SENHOR."
                 }
             ]
@@ -304,7 +340,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todo Israel, os que estavam em derredor deles, fugiram ao grito deles; porque diziam: Não nos trague também a terra."
+                    "text": "E todo Israel, os que estavam em derredor deles, fugiram ao grito deles; porque diziam:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Não nos trague também a terra."
                 }
             ]
         },
@@ -330,7 +370,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Dize a Eleazar, filho de Arão sacerdote, que tome os incensários do meio do incêndio, e derrame mais ali o fogo; porque são santificados:"
                 }
             ]
@@ -339,7 +379,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Os incensários destes pecadores contra suas almas: e farão deles placas estendidas para cobrir o altar: porquanto ofereceram com eles diante do SENHOR, são santificados; e serão por sinal aos filhos de Israel."
                 }
             ]
@@ -367,7 +407,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "No dia seguinte toda a congregação dos filhos de Israel murmurou contra Moisés e Arão, dizendo: Vós haveis matado ao povo do SENHOR."
+                    "text": "No dia seguinte toda a congregação dos filhos de Israel murmurou contra Moisés e Arão, dizendo:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Vós haveis matado ao povo do SENHOR."
                 }
             ]
         },
@@ -402,8 +446,12 @@
             "verse": 45,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Apartai-vos do meio desta congregação, e os consumirei em um momento."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Apartai-vos do meio desta congregação, e os consumirei em um momento. E eles se lançaram sobre seus rostos."
+                    "text": "E eles se lançaram sobre seus rostos."
                 }
             ]
         },
@@ -412,7 +460,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés A Arão: Toma o incensário, e põe nele fogo do altar, e sobre ele põe incenso, e vai logo à congregação, e faze expiação por eles; porque o furor saiu de diante da face do SENHOR: a mortandade começou."
+                    "text": "E disse Moisés A Arão:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Toma o incensário, e põe nele fogo do altar, e sobre ele põe incenso, e vai logo à congregação, e faze expiação por eles; porque o furor saiu de diante da face do SENHOR: a mortandade começou."
                 }
             ]
         },

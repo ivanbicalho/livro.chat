@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Faze a vingança dos filhos de Israel sobre os midianitas; depois serás recolhido a teus povos."
                 }
             ]
@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés falou ao povo, dizendo: Armai-vos alguns de vós para a guerra, e irão contra Midiã, e farão a vingança do SENHOR em Midiã."
+                    "text": "Então Moisés falou ao povo, dizendo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Armai-vos alguns de vós para a guerra, e irão contra Midiã, e farão a vingança do SENHOR em Midiã."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Mil de cada tribo de todas as tribos dos filhos de Israel, enviareis à guerra."
                 }
             ]
@@ -133,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Moisés: Todas as mulheres preservastes?"
+                    "text": "E disse-lhes Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Todas as mulheres preservastes?"
                 }
             ]
         },
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Eis que elas foram aos filhos de Israel, por conselho de Balaão, para causar transgressão contra o SENHOR no negócio de Peor; pelo que houve mortandade na congregação do SENHOR."
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Matai, pois, agora todos os machos entre as crianças: matai também toda mulher que tenha conhecido homem carnalmente."
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E todas as meninas entre as mulheres, que não tenham conhecido ajuntamento de homem, vos preservareis vivas."
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E vós ficai fora do acampamento sete dias: e todos os que houverem matado pessoa, e qualquer um que houver tocado morto, vos purificareis ao terceiro e ao sétimo dia, vós e vossos cativos."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Também purificareis toda roupa, e todo artigo de peles, e toda obra de pelos de cabra, e todo vaso de madeira."
                 }
             ]
@@ -187,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Eleazar o sacerdote disse aos homens de guerra que vinham da guerra: Esta é a ordenança da lei que o SENHOR mandou a Moisés:"
+                    "text": "E Eleazar o sacerdote disse aos homens de guerra que vinham da guerra:"
+                },
+                {
+                    "speaker": "eleazar",
+                    "text": "Esta é a ordenança da lei que o SENHOR mandou a Moisés:"
                 }
             ]
         },
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eleazar",
                     "text": "Certamente o ouro, e a prata, bronze, ferro, estanho, e chumbo,"
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eleazar",
                     "text": "Tudo o que resiste ao fogo, por fogo o fareis passar, e será limpo, ainda que nas águas de purificação haverá de purificar-se: mas fareis passar por água tudo o que não aguenta o fogo."
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eleazar",
                     "text": "Além disso lavareis vossas roupas no sétimo dia, e assim sereis limpos; e depois entrareis no acampamento."
                 }
             ]
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma a contagem da presa que se fez, tanto das pessoas como dos animais, tu e o sacerdote Eleazar, e os chefes dos pais da congregação:"
                 }
             ]
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E partirás pela metade a presa entre os que lutaram, os que saíram à guerra, e toda a congregação."
                 }
             ]
@@ -249,7 +261,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E separarás para o SENHOR o tributo dos homens de guerra, que saíram à guerra: de quinhentos um, tanto das pessoas como dos bois, dos asnos, e das ovelhas:"
                 }
             ]
@@ -258,7 +270,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Da metade deles o tomarás; e darás a Eleazar o sacerdote a oferta do SENHOR."
                 }
             ]
@@ -267,7 +279,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E da metade pertencente aos filhos de Israel tomarás um de cinquenta, das pessoas, dos bois, dos asnos, e das ovelhas, de todo animal; e os darás aos levitas, que têm a guarda do tabernáculo do SENHOR."
                 }
             ]
@@ -439,7 +451,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram a Moisés: Teus servos tomaram a soma dos homens de guerra que estão em nosso poder, e nenhum faltou de nós."
+                    "text": "E disseram a Moisés:"
+                },
+                {
+                    "speaker": "army_commanders",
+                    "text": "Teus servos tomaram a soma dos homens de guerra que estão em nosso poder, e nenhum faltou de nós."
                 }
             ]
         },
@@ -447,7 +463,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "army_commanders",
                     "text": "Pelo qual temos oferecido ao SENHOR oferta, cada um do que achou, objetos de ouro, braceletes, pulseiras, anéis, pendentes, e correntes, para fazer expiação por nossas almas diante do SENHOR."
                 }
             ]
