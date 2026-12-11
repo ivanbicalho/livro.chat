@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma a Arão e a seus filhos com ele, e as vestimentas, e o azeite da unção, e o bezerro da expiação, e os dois carneiros, e o cesto dos pães ázimos;"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E reúne toda a congregação à porta do tabernáculo do testemunho."
                 }
             ]
@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés à congregação: Isto é o que o SENHOR mandou fazer."
+                    "text": "E disse Moisés à congregação:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Isto é o que o SENHOR mandou fazer."
                 }
             ]
         },
@@ -277,7 +281,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés a Arão e a seus filhos: Comei a carne à porta do tabernáculo do testemunho; e comei-a ali com o pão que está no cesto das consagrações, segundo eu mandei, dizendo: Arão e seus filhos a comerão."
+                    "text": "E disse Moisés a Arão e a seus filhos:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Comei a carne à porta do tabernáculo do testemunho; e comei-a ali com o pão que está no cesto das consagrações, segundo eu mandei, dizendo: Arão e seus filhos a comerão."
                 }
             ]
         },
@@ -285,7 +293,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E o que sobrar da carne e do pão, queimareis ao fogo."
                 }
             ]
@@ -294,7 +302,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Da porta do tabernáculo do testemunho não saireis em sete dias, até o dia que se cumprirem os dias de vossas consagrações: porque por sete dias sereis consagrados."
                 }
             ]
@@ -303,7 +311,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Da maneira que hoje se fez, mandou fazer o SENHOR para expiar-vos."
                 }
             ]
@@ -312,7 +320,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "À porta, pois, do tabernáculo do testemunho estareis dia e noite por sete dias, e guardareis a ordenança diante do SENHOR, para que não morrais; porque assim me foi mandado."
                 }
             ]
