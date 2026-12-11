@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala aos filhos de Israel que deem a volta, e assentem seu acampamento diante de Pi-Hairote, entre Migdol e o mar até Baal-Zefom: diante dele assentareis o campo, junto ao mar."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque Faraó dirá dos filhos de Israel: Estão andando confusos na terra, o deserto os encurralou."
                 }
             ]
@@ -33,8 +33,12 @@
             "verse": 4,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "E eu endurecerei o coração de Faraó para que os siga; e serei glorificado em Faraó e em todo o seu exército; e saberão os egípcios que eu sou o SENHOR."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E eu endurecerei o coração de Faraó para que os siga; e serei glorificado em Faraó e em todo o seu exército; e saberão os egípcios que eu sou o SENHOR. E eles o fizeram assim."
+                    "text": "E eles o fizeram assim."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi dado aviso ao rei do Egito como o povo se fugia: e o coração de Faraó e de seus servos se voltou contra o povo, e disseram: Como fizemos isto de haver deixado ir a Israel, para que não nos sirva?"
+                    "text": "E foi dado aviso ao rei do Egito como o povo se fugia: e o coração de Faraó e de seus servos se voltou contra o povo, e disseram:"
+                },
+                {
+                    "speaker": "pharaoh_court",
+                    "text": "Como fizemos isto de haver deixado ir a Israel, para que não nos sirva?"
                 }
             ]
         },
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram a Moisés: Não havia sepulcros no Egito, que nos tiraste para morrermos no deserto? Por que o fizeste assim conosco, que nos tiraste do Egito?"
+                    "text": "E disseram a Moisés:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Não havia sepulcros no Egito, que nos tiraste para morrermos no deserto? Por que o fizeste assim conosco, que nos tiraste do Egito?"
                 }
             ]
         },
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israelites",
                     "text": "Não é isto o que te falamos no Egito, dizendo: Deixa-nos servir aos egípcios? Pois melhor nos teria sido servir aos egípcios, que morrermos no deserto."
                 }
             ]
@@ -115,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés disse ao povo: Não temais; ficai quietos, e vede a salvação do SENHOR, que ele fará hoje convosco; porque os egípcios que hoje vistes, nunca mais para sempre os vereis."
+                    "text": "E Moisés disse ao povo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Não temais; ficai quietos, e vede a salvação do SENHOR, que ele fará hoje convosco; porque os egípcios que hoje vistes, nunca mais para sempre os vereis."
                 }
             ]
         },
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "O SENHOR lutará por vós, e vós ficai quietos."
                 }
             ]
@@ -133,7 +149,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Moisés: “Por que clamas a mim? Diz aos filhos de Israel que marchem."
+                    "text": "Então o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por que clamas a mim? Diz aos filhos de Israel que marchem."
                 }
             ]
         },
@@ -141,7 +161,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Quanto a ti, ergue a tua vara, estende a tua mão sobre o mar, e divide-o. Que os filhos de Israel entre por meio do mar em seco."
                 }
             ]
@@ -150,7 +170,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu, eis que endurecerei o coração dos egípcios, para que os sigam. E eu me glorificarei em Faraó, e em todo o seu exército, e em suas carruagens, e em sua cavalaria;"
                 }
             ]
@@ -159,8 +179,8 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E os egípcios saberão que eu sou o SENHOR, quando eu me glorificar em Faraó, em seus carros, e em seus cavaleiros.”"
+                    "speaker": "god",
+                    "text": "E os egípcios saberão que eu sou o SENHOR, quando eu me glorificar em Faraó, em seus carros, e em seus cavaleiros."
                 }
             ]
         },
@@ -223,7 +243,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tirou-lhes as rodas de seus carros, e transtornou-os gravemente. Então os egípcios disseram: Fujamos de diante de Israel, porque o SENHOR luta por eles contra os egípcios."
+                    "text": "E tirou-lhes as rodas de seus carros, e transtornou-os gravemente. Então os egípcios disseram:"
+                },
+                {
+                    "speaker": "egyptian_army",
+                    "text": "Fujamos de diante de Israel, porque o SENHOR luta por eles contra os egípcios."
                 }
             ]
         },
@@ -232,7 +256,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Estende tua mão sobre o mar, para que as águas voltem sobre os egípcios, sobre seus carros, e sobre sua cavalaria."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Estende tua mão sobre o mar, para que as águas voltem sobre os egípcios, sobre seus carros, e sobre sua cavalaria."
                 }
             ]
         },

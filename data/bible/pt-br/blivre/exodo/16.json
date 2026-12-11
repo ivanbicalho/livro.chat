@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E diziam-lhes os filhos de Israel: Bom seria se tivéssemos morrido por meio do SENHOR na terra do Egito, quando nos sentávamos junto às panelas das carnes, quando comíamos pão em fartura; pois nos tirastes a este deserto, para matar de fome a toda esta multidão."
+                    "text": "E diziam-lhes os filhos de Israel:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Bom seria se tivéssemos morrido por meio do SENHOR na terra do Egito, quando nos sentávamos junto às panelas das carnes, quando comíamos pão em fartura; pois nos tirastes a este deserto, para matar de fome a toda esta multidão."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Eis que eu vos farei chover pão do céu; e o povo sairá, e colherá para cada um dia, para que eu lhe prove se anda em minha lei, ou não."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu vos farei chover pão do céu; e o povo sairá, e colherá para cada um dia, para que eu lhe prove se anda em minha lei, ou não."
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas ao sexto dia prepararão o que coletarem, que será o dobro do que costumam colher cada dia."
                 }
             ]
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Moisés e Arão a todos os filhos de Israel: À tarde sabereis que o SENHOR vos tirou da terra do Egito:"
+                    "text": "Então disse Moisés e Arão a todos os filhos de Israel:"
+                },
+                {
+                    "speaker": "moses_aaron",
+                    "text": "À tarde sabereis que o SENHOR vos tirou da terra do Egito:"
                 }
             ]
         },
@@ -60,7 +72,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses_aaron",
                     "text": "E à próxima manhã vereis a glória do SENHOR; porque ele ouviu as vossas murmurações contra o SENHOR; pois quem somos nós, para que vós murmureis contra nós?"
                 }
             ]
@@ -70,7 +82,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés: o SENHOR vos dará à tarde carne para comer, e à manhã pão em fartura; pois o SENHOR ouviu as vossas murmurações com que murmurais contra ele; pois quem somos nós? As vossas murmurações não são contra nós, mas sim contra o SENHOR."
+                    "text": "E disse Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "o SENHOR vos dará à tarde carne para comer, e à manhã pão em fartura; pois o SENHOR ouviu as vossas murmurações com que murmurais contra ele; pois quem somos nós? As vossas murmurações não são contra nós, mas sim contra o SENHOR."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés a Arão: Dize a toda a congregação dos filhos de Israel: Aproximai-vos à presença do SENHOR; que ele ouviu vossas murmurações."
+                    "text": "E disse Moisés a Arão:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Dize a toda a congregação dos filhos de Israel: Aproximai-vos à presença do SENHOR; que ele ouviu vossas murmurações."
                 }
             ]
         },
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu ouvi as murmurações dos filhos de Israel; fala-lhes, dizendo: Ao entardecer comereis carne, e pela manhã vos fartareis de pão, e sabereis que eu sou o SENHOR vosso Deus."
                 }
             ]
@@ -133,7 +153,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo-o os filhos de Israel, se disseram uns aos outros: Que é isto? porque não sabiam que era. Então Moisés lhes disse: É o pão que o SENHOR vos dá para comer."
+                    "text": "E vendo-o os filhos de Israel, se disseram uns aos outros:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Que é isto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque não sabiam que era. Então Moisés lhes disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "É o pão que o SENHOR vos dá para comer."
                 }
             ]
         },
@@ -141,7 +173,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Isto é o que o SENHOR mandou: Colhereis dele cada um segundo puder comer; um gômer por cabeça, conforme o número de vossas pessoas, tomareis cada um para os que estão em sua tenda."
                 }
             ]
@@ -169,7 +201,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Moisés: Nenhum deixe nada disso para amanhã."
+                    "text": "E disse-lhes Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Nenhum deixe nada disso para amanhã."
                 }
             ]
         },
@@ -205,7 +241,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Isto é o que o SENHOR disse: Amanhã é o repouso, o santo sábado do SENHOR; o que houverdes de assar, assai-o hoje, e o que houverdes de cozinhar, cozinhai-o; e tudo o que vos sobrar, guardai-o para amanhã."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Isto é o que o SENHOR disse: Amanhã é o repouso, o santo sábado do SENHOR; o que houverdes de assar, assai-o hoje, e o que houverdes de cozinhar, cozinhai-o; e tudo o que vos sobrar, guardai-o para amanhã."
                 }
             ]
         },
@@ -223,7 +263,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés: Comei-o hoje, porque hoje é sábado do SENHOR: hoje não achareis no campo."
+                    "text": "E disse Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Comei-o hoje, porque hoje é sábado do SENHOR: hoje não achareis no campo."
                 }
             ]
         },
@@ -231,7 +275,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Nos seis dias o recolhereis; mas o sétimo dia é sábado, no qual não se achará."
                 }
             ]
@@ -250,7 +294,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Até quando não querereis guardar meus mandamentos e minhas leis?"
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Até quando não querereis guardar meus mandamentos e minhas leis?"
                 }
             ]
         },
@@ -258,7 +306,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Olhai que o SENHOR vos deu o sábado, e por isso vos dá no sexto dia pão para dois dias. Fique, pois, cada um em sua morada, e ninguém saia de seu lugar no sétimo dia."
                 }
             ]
@@ -286,7 +334,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés: Isto é o que o SENHOR mandou: Encherás um gômer dele para que se guarde para vossos descendentes, a fim de que vejam o pão que eu vos dei a comer no deserto, quando eu vos tirei da terra do Egito."
+                    "text": "E disse Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Isto é o que o SENHOR mandou: Encherás um gômer dele para que se guarde para vossos descendentes, a fim de que vejam o pão que eu vos dei a comer no deserto, quando eu vos tirei da terra do Egito."
                 }
             ]
         },
@@ -295,7 +347,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés a Arão: Toma um vaso e põe nele um gômer cheio de maná, e põe-o diante do SENHOR, para que seja guardado para vossos descendentes."
+                    "text": "E disse Moisés a Arão:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Toma um vaso e põe nele um gômer cheio de maná, e põe-o diante do SENHOR, para que seja guardado para vossos descendentes."
                 }
             ]
         },

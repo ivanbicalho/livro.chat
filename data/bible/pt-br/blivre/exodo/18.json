@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a seus dois filhos; um se chamava Gérson, porque disse: Peregrino fui em terra alheia;"
+                    "text": "E a seus dois filhos; um se chamava Gérson, porque disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Peregrino fui em terra alheia;"
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o outro se chamava Eliézer, porque disse, O Deus de meu pai me ajudou, e me livrou da espada de Faraó."
+                    "text": "E o outro se chamava Eliézer, porque disse,"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "O Deus de meu pai me ajudou, e me livrou da espada de Faraó."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a Moisés: Eu teu sogro Jetro venho a ti, com tua mulher, e seus dois filhos com ela."
+                    "text": "E disse a Moisés:"
+                },
+                {
+                    "speaker": "jethro",
+                    "text": "Eu teu sogro Jetro venho a ti, com tua mulher, e seus dois filhos com ela."
                 }
             ]
         },
@@ -88,7 +100,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jetro disse: Bendito seja o SENHOR, que vos livrou da mão dos egípcios, e da mão de Faraó, e que livrou ao povo da mão dos egípcios."
+                    "text": "E Jetro disse:"
+                },
+                {
+                    "speaker": "jethro",
+                    "text": "Bendito seja o SENHOR, que vos livrou da mão dos egípcios, e da mão de Faraó, e que livrou ao povo da mão dos egípcios."
                 }
             ]
         },
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jethro",
                     "text": "Agora conheço que o SENHOR é maior que todos os deuses, até naquilo em que se vangloriavam contra o povo."
                 }
             ]
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo o sogro de Moisés tudo o que ele fazia com o povo, disse: Que é isto que fazes tu com o povo? por que te sentas tu sozinho, e todo o povo está diante de ti desde a manhã até à tarde?"
+                    "text": "E vendo o sogro de Moisés tudo o que ele fazia com o povo, disse:"
+                },
+                {
+                    "speaker": "jethro",
+                    "text": "Que é isto que fazes tu com o povo? por que te sentas tu sozinho, e todo o povo está diante de ti desde a manhã até à tarde?"
                 }
             ]
         },
@@ -133,7 +153,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés respondeu a seu sogro: Porque o povo vem a mim para consultar a Deus:"
+                    "text": "E Moisés respondeu a seu sogro:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Porque o povo vem a mim para consultar a Deus:"
                 }
             ]
         },
@@ -141,7 +165,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Quando têm negócios, vem a mim; e eu julgo entre o um e o outro, e declaro as ordenanças de Deus e suas leis."
                 }
             ]
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o sogro de Moisés lhe disse: Não fazes bem:"
+                    "text": "Então o sogro de Moisés lhe disse:"
+                },
+                {
+                    "speaker": "jethro",
+                    "text": "Não fazes bem:"
                 }
             ]
         },
@@ -159,7 +187,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jethro",
                     "text": "Desfalecerás de todo, tu, e também este povo que está contigo; porque o negócio é demasiado pesado para ti; não poderás fazê-lo tu sozinho."
                 }
             ]
@@ -168,7 +196,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jethro",
                     "text": "Ouve agora minha voz; eu te aconselharei, e Deus será contigo. Está tu pelo povo diante de Deus, e traze tu os negócios a Deus."
                 }
             ]
@@ -177,7 +205,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jethro",
                     "text": "E ensina a eles as ordenanças e as leis, e mostra-lhes o caminho por onde andem, e o que hão de fazer."
                 }
             ]
@@ -186,7 +214,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jethro",
                     "text": "Ademais busca dentre todo o povo homens de virtude, temerosos de Deus, homens de verdade, que odeiem a ganância; e constituirás a estes sobre eles líderes sobre mil, sobre cem, sobre cinquenta e sobre dez."
                 }
             ]
@@ -195,7 +223,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jethro",
                     "text": "Os quais julgarão ao povo ao todo tempo; e será que todo negócio grave o trarão a ti, e eles julgarão todo negócio pequeno: alivia assim a carga de sobre ti, e eles a levarão contigo."
                 }
             ]
@@ -204,7 +232,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jethro",
                     "text": "Se isto fizeres, e Deus te o mandar, tu poderás persistir, e todo este povo se irá também em paz a seu lugar."
                 }
             ]

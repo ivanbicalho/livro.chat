@@ -14,6 +14,31 @@ Gn 39:19: as palavras da mulher de Potifar ("Assim me tratou teu servo;") ficara
 Gn 41: o id `pharaoh` também é usado para o faraó de José, mas o perfil e o avatar só citam o faraó de Gn 12.
 Gn 42:28: fala um dos irmãos, sem nome; foi atribuído ao grupo `jacob_sons`.
 Gn 49:32: atribuído a `jacob`, como fim do discurso; alternativa: nota do narrador.
+Êx 1 e Êx 2: novo id `pharaoh_oppression` ("Faraó") para o rei que não conhecia José, separado de `pharaoh` (Gênesis); alternativa: reutilizar `pharaoh`.
+Êx 1:19: as parteiras Sifrá e Puá ganharam o novo id `midwives`, separado de `midwife` (Gn 35:17).
+Êx 2:7: a irmã de Moisés, sem nome aqui, ficou com o id `miriam` (Miriã, nomeada em Êx 15:20 e Nm 26:59).
+Êx 2:18-20: o sacerdote de Midiã, chamado Reuel aqui e Jetro em Êx 3:1, ficou com o id `jethro` ("Jetro"); o nome mostrado na bolha não é o "Reuel" do texto.
+Êx 3:17: "E disse: Eu vos tirarei..." ficou inteiro na fala de `god`, como continuação da mensagem citada no v. 16; alternativa: separar "E disse:" como narrador.
+Êx 5: o faraó do êxodo (depois da morte do rei em Êx 2:23) ganhou o novo id `pharaoh_exodus`, separado de `pharaoh_oppression`.
+Êx 5:10-14: os capatazes e governadores egípcios falam juntos como `taskmasters` ("Capatazes egípcios"); os supervisores israelitas ganharam `israelite_foremen`.
+Êx 5:19: "tendo lhes dito: Não se diminuirá nada..." ficou como narrador (fala impessoal); alternativa: `taskmasters`.
+Êx 5:1: a mensagem "O SENHOR, o Deus de Israel, disse assim: Deixa ir meu povo..." ficou inteira com `moses_aaron`, que a falam a Faraó (citação aninhada); alternativa: separar "Deixa ir meu povo..." como `god`. O mesmo vale para as mensagens de Moisés a Faraó nos capítulos seguintes.
+Êx 10:7: os servos de Faraó ganharam o novo id `pharaoh_servants`.
+Êx 12:33: "Todos seremos mortos." ficou com o novo id `egyptians_exodus`, separado de `egyptians` (Gn 47); alternativa: reutilizar `egyptians`.
+Êx 13:19: as palavras de José citadas no juramento ("Deus certamente vos visitará...") reutilizam o id `joseph` de Gênesis.
+Êx 14:5: Faraó e seus servos falam juntos como o novo id `pharaoh_court`.
+Êx 14:11-12 e Êx 15:24: o povo que reclama com Moisés ganhou o novo id `israelites` ("Israelitas"), reutilizado nas murmurações do deserto.
+Êx 14:25: os egípcios no mar ganharam o novo id `egyptian_army`, separado de `egyptians_exodus` (Êx 12:33).
+Êx 15:1-18: o cântico ficou inteiro com o novo id `moses_israelites` ("Moisés e os filhos de Israel"); alternativa: `moses`.
+Êx 2:22 e Êx 18:3-4: as frases que explicam os nomes Gérson e Eliézer ("porque disse: Peregrino sou...") viraram falas de `moses`; alternativa: deixar como narrador.
+Êx 17:7: "Está, pois, o SENHOR entre nós, ou não?", dentro da explicação do nome Massá e Meribá, ficou como fala de `israelites`; alternativa: versículo inteiro como narrador.
+Êx 32:1-4: o povo que pede o bezerro de ouro ganhou o novo id `calf_worshippers` ("Povo diante do bezerro") em vez de `israelites`; alternativa: `israelites`.
+Êx 34:6-7: a proclamação "SENHOR, SENHOR, forte, misericordioso..." foi atribuída a `god`, que passa diante de Moisés; alternativa: `moses` (há leituras em que é Moisés quem proclama).
+Êx 36:5: os mestres que avisam Moisés ganharam o novo id `craftsmen` ("Artesãos do santuário").
+Êx 36:6: o pregão que Moisés manda fazer ("Nenhum homem nem mulher faça mais obra...") ficou como fala de `moses`; alternativa: narrador, como pregão impessoal.
+Êx 26-29 e Êx 37-39: sem revisão independente, porque não há diálogo (só `god` ou só narrador).
+Êx (imagens): os avatares `moses`, `moses_aaron` e `moses_israelites` são quase iguais (mudam só o fundo e os vultos); `pharaoh_exodus` e `pharaoh_court` também (o segundo tem cortesãos em vultos atrás).
+Êx (imagens): os avatares de grupo (`taskmasters`, `israelite_foremen`, `magicians`, `israelites`, `craftsmen` etc.) mostram uma figura com vultos atrás; conferir se leem bem a 40px.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

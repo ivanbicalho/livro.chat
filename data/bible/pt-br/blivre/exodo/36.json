@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falaram a Moisés, dizendo: O povo traz muito mais do que é necessário para o trabalho de fazer a obra que o SENHOR mandou que se faça."
+                    "text": "E falaram a Moisés, dizendo:"
+                },
+                {
+                    "speaker": "craftsmen",
+                    "text": "O povo traz muito mais do que é necessário para o trabalho de fazer a obra que o SENHOR mandou que se faça."
                 }
             ]
         },
@@ -52,7 +56,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés mandou apregoar pelo acampamento, dizendo: Nenhum homem nem mulher faça mais obra para oferecer para o santuário. E assim foi o povo impedido de oferecer;"
+                    "text": "Então Moisés mandou apregoar pelo acampamento, dizendo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Nenhum homem nem mulher faça mais obra para oferecer para o santuário."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E assim foi o povo impedido de oferecer;"
                 }
             ]
         },
