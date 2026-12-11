@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Moisés: Entra à presença de Faraó, e dize-lhe: O SENHOR disse assim: Deixa meu povo ir, para que me sirvam."
+                    "text": "Então o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Entra à presença de Faraó, e dize-lhe: O SENHOR disse assim: Deixa meu povo ir, para que me sirvam."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E se não o quiseres deixar ir, eis que ferirei com rãs todo os teu território;"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E o rio criará rãs, que subirão, e entrarão em tua casa, e no teu quarto, e sobre tua cama, e nas casas de teus servos, e em teu povo, e em teus fornos, e em tuas amassadeiras;"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E as rãs subirão sobre ti, e sobre teu povo, e sobre todos os teus servos."
                 }
             ]
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Dize a Arão: Estende tua mão com tua vara sobre os rios, ribeiros, e tanques, para que faça vir rãs sobre a terra do Egito."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Dize a Arão: Estende tua mão com tua vara sobre os rios, ribeiros, e tanques, para que faça vir rãs sobre a terra do Egito."
                 }
             ]
         },
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó chamou Moisés e Arão, e disse-lhes: Orai ao SENHOR que tire as rãs de mim e de meu povo; e deixarei ir ao povo, para que sacrifique ao SENHOR."
+                    "text": "Então Faraó chamou Moisés e Arão, e disse-lhes:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Orai ao SENHOR que tire as rãs de mim e de meu povo; e deixarei ir ao povo, para que sacrifique ao SENHOR."
                 }
             ]
         },
@@ -79,7 +91,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés a Faraó: Tem a honra em meu lugar [de dizer] quando orarei por ti, e por teus servos, e por teu povo, para que as rãs sejam tiradas de ti, e de tuas casas, e que somente se restem no rio."
+                    "text": "E disse Moisés a Faraó:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Tem a honra em meu lugar [de dizer] quando orarei por ti, e por teus servos, e por teu povo, para que as rãs sejam tiradas de ti, e de tuas casas, e que somente se restem no rio."
                 }
             ]
         },
@@ -88,7 +104,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Amanhã. E Moisés respondeu: Será feito conforme tua palavra, para que conheças que não há ninguém como o SENHOR nosso Deus;"
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Amanhã."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Moisés respondeu:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Será feito conforme tua palavra, para que conheças que não há ninguém como o SENHOR nosso Deus;"
                 }
             ]
         },
@@ -96,7 +124,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "E as rãs se irão de ti, e de tuas casas, e de teus servos, e de teu povo, e somente se ficarão no rio."
                 }
             ]
@@ -142,7 +170,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Moisés: Dize a Arão: Estende a tua vara, e fere o pó da terra, para que se voltem piolhos por toda a terra do Egito."
+                    "text": "Então o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Dize a Arão: Estende a tua vara, e fere o pó da terra, para que se voltem piolhos por toda a terra do Egito."
                 }
             ]
         },
@@ -169,7 +201,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os magos disseram a Faraó: Dedo de Deus é este. Mas o coração de Faraó se endureceu, e não os escutou; como o SENHOR o havia dito."
+                    "text": "Então os magos disseram a Faraó:"
+                },
+                {
+                    "speaker": "magicians",
+                    "text": "Dedo de Deus é este."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas o coração de Faraó se endureceu, e não os escutou; como o SENHOR o havia dito."
                 }
             ]
         },
@@ -178,7 +218,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Levanta-te de manhã e põe-te diante de Faraó, eis que ele estará saindo às águas; e dize-lhe: o SENHOR disse assim: Deixa meu povo ir, para que me sirva."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te de manhã e põe-te diante de Faraó, eis que ele estará saindo às águas; e dize-lhe: o SENHOR disse assim: Deixa meu povo ir, para que me sirva."
                 }
             ]
         },
@@ -186,7 +230,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque se não deixares meu povo ir, eis que enviarei sobre ti, e sobre teus servos, e sobre teu povo, e sobre tuas casas toda variedade de moscas; e as casas dos egípcios se encherão de toda variedade de moscas, e também a terra onde eles estiverem."
                 }
             ]
@@ -195,7 +239,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E naquele dia separarei a terra de Gósen, na qual meu povo habita, para que nenhuma variedade de moscas haja nela; a fim de que saibas que eu sou o SENHOR no meio da terra."
                 }
             ]
@@ -204,7 +248,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu porei remissão entre meu povo e o teu. Amanhã será este sinal."
                 }
             ]
@@ -223,7 +267,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó chamou a Moisés e a Arão, e disse-lhes: Andai, sacrificai a vosso Deus nesta terra."
+                    "text": "Então Faraó chamou a Moisés e a Arão, e disse-lhes:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Andai, sacrificai a vosso Deus nesta terra."
                 }
             ]
         },
@@ -232,7 +280,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés respondeu: Não convém que façamos assim, porque sacrificaríamos ao SENHOR nosso Deus a abominação dos egípcios. Eis que, se sacrificássemos a abominação dos egípcios diante deles, não nos apedrejariam?"
+                    "text": "E Moisés respondeu:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Não convém que façamos assim, porque sacrificaríamos ao SENHOR nosso Deus a abominação dos egípcios. Eis que, se sacrificássemos a abominação dos egípcios diante deles, não nos apedrejariam?"
                 }
             ]
         },
@@ -240,7 +292,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Caminho de três dias iremos pelo deserto, e sacrificaremos ao SENHOR nosso Deus, como ele nos dirá."
                 }
             ]
@@ -250,7 +302,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Faraó: Eu vos deixarei ir para que sacrifiqueis ao SENHOR vosso Deus no deserto, contanto que não vades mais longe; orai por mim."
+                    "text": "E disse Faraó:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Eu vos deixarei ir para que sacrifiqueis ao SENHOR vosso Deus no deserto, contanto que não vades mais longe; orai por mim."
                 }
             ]
         },
@@ -259,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Moisés: Eis que, quando eu sair de tua presença, rogarei ao SENHOR que as diversas variedades de moscas se afastem de Faraó, e de seus servos, e de seu povo amanhã; contanto que Faraó não falte mais, não deixando o povo ir sacrificar ao SENHOR."
+                    "text": "E respondeu Moisés:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Eis que, quando eu sair de tua presença, rogarei ao SENHOR que as diversas variedades de moscas se afastem de Faraó, e de seus servos, e de seu povo amanhã; contanto que Faraó não falte mais, não deixando o povo ir sacrificar ao SENHOR."
                 }
             ]
         },

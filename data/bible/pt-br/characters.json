@@ -1,5 +1,9 @@
 [
     {
+        "id": "aaron",
+        "name": "Arão"
+    },
+    {
         "id": "abimelech",
         "name": "Abimeleque"
     },
@@ -60,6 +64,10 @@
         "name": "Caim"
     },
     {
+        "id": "calf_worshippers",
+        "name": "Povo diante do bezerro"
+    },
+    {
         "id": "canaanites",
         "name": "Cananeus"
     },
@@ -80,6 +88,10 @@
         "name": "Sacerdotes e fariseus"
     },
     {
+        "id": "craftsmen",
+        "name": "Artesãos do santuário"
+    },
+    {
         "id": "cupbearer",
         "name": "Chefe dos copeiros"
     },
@@ -96,7 +108,15 @@
         "name": "Porteira"
     },
     {
+        "id": "egyptian_army",
+        "name": "Exército egípcio"
+    },
+    {
         "id": "egyptians",
+        "name": "Egípcios"
+    },
+    {
+        "id": "egyptians_exodus",
         "name": "Egípcios"
     },
     {
@@ -156,6 +176,10 @@
         "name": "Pastores de Harã"
     },
     {
+        "id": "hebrew_man",
+        "name": "Hebreu"
+    },
+    {
         "id": "high_priest_servant",
         "name": "Servo do sumo sacerdote"
     },
@@ -174,6 +198,14 @@
     {
         "id": "isaac_servants",
         "name": "Servos de Isaque"
+    },
+    {
+        "id": "israelite_foremen",
+        "name": "Supervisores israelitas"
+    },
+    {
+        "id": "israelites",
+        "name": "Israelitas"
     },
     {
         "id": "jacob",
@@ -200,6 +232,14 @@
         "name": "Irmãos de Jesus"
     },
     {
+        "id": "jethro",
+        "name": "Jetro"
+    },
+    {
+        "id": "jethro_daughters",
+        "name": "Filhas de Jetro"
+    },
+    {
         "id": "jews",
         "name": "Judeus"
     },
@@ -218,6 +258,10 @@
     {
         "id": "joseph",
         "name": "José"
+    },
+    {
+        "id": "joshua",
+        "name": "Josué"
     },
     {
         "id": "judah",
@@ -264,6 +308,10 @@
         "name": "Filha mais velha de Ló"
     },
     {
+        "id": "magicians",
+        "name": "Magos do Egito"
+    },
+    {
         "id": "many_disciples",
         "name": "Muitos discípulos"
     },
@@ -294,6 +342,26 @@
     {
         "id": "midwife",
         "name": "Parteira"
+    },
+    {
+        "id": "midwives",
+        "name": "Parteiras"
+    },
+    {
+        "id": "miriam",
+        "name": "Miriã"
+    },
+    {
+        "id": "moses",
+        "name": "Moisés"
+    },
+    {
+        "id": "moses_aaron",
+        "name": "Moisés e Arão"
+    },
+    {
+        "id": "moses_israelites",
+        "name": "Moisés e os filhos de Israel"
     },
     {
         "id": "mourners",
@@ -350,6 +418,26 @@
     {
         "id": "pharaoh",
         "name": "Faraó"
+    },
+    {
+        "id": "pharaoh_court",
+        "name": "Faraó e seus servos"
+    },
+    {
+        "id": "pharaoh_daughter",
+        "name": "Filha de Faraó"
+    },
+    {
+        "id": "pharaoh_exodus",
+        "name": "Faraó"
+    },
+    {
+        "id": "pharaoh_oppression",
+        "name": "Faraó"
+    },
+    {
+        "id": "pharaoh_servants",
+        "name": "Servos de Faraó"
     },
     {
         "id": "pharisees",
@@ -448,6 +536,10 @@
         "name": "Tamar"
     },
     {
+        "id": "taskmasters",
+        "name": "Capatazes egípcios"
+    },
+    {
         "id": "thomas",
         "name": "Tomé"
     },
@@ -466,5 +558,9 @@
     {
         "id": "wrestler",
         "name": "O homem que lutou com Jacó"
+    },
+    {
+        "id": "zipporah",
+        "name": "Zípora"
     }
 ]

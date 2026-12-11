@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Vai à presença de Faraó; porque agravei o coração dele, e o coração de seus servos, para fazer entre eles estes meus sinais;"
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vai à presença de Faraó; porque agravei o coração dele, e o coração de seus servos, para fazer entre eles estes meus sinais;"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "e para que contes a teus filhos e a teus netos as coisas que eu fiz em Egito, e meus sinais que realizei entre eles; e para que saibais que eu sou o SENHOR."
                 }
             ]
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então vieram Moisés e Arão a Faraó, e lhe disseram: O SENHOR, o Deus dos hebreus disse assim: Até quando não quererás te humilhar diante de mim? Deixa ir a meu povo para que me sirvam."
+                    "text": "Então vieram Moisés e Arão a Faraó, e lhe disseram:"
+                },
+                {
+                    "speaker": "moses_aaron",
+                    "text": "O SENHOR, o Deus dos hebreus disse assim: Até quando não quererás te humilhar diante de mim? Deixa ir a meu povo para que me sirvam."
                 }
             ]
         },
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses_aaron",
                     "text": "E se ainda recusas deixá-lo ir, eis que trarei amanhã gafanhotos em teu território,"
                 }
             ]
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses_aaron",
                     "text": "os quais cobrirão a face da terra, de modo que não se possa ver a terra; e ela comerá o que restou salvo, o que vos restou do granizo; comerão também toda árvore que vos produz fruto no campo;"
                 }
             ]
@@ -51,8 +59,12 @@
             "verse": 6,
             "segments": [
                 {
+                    "speaker": "moses_aaron",
+                    "text": "e encherão tuas casas, e as casas de todos os teus servos, e as casas de todos os egípcios, que nunca viram teus pais nem teus avós, desde que eles existiram sobre a terra até hoje."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "e encherão tuas casas, e as casas de todos os teus servos, e as casas de todos os egípcios, que nunca viram teus pais nem teus avós, desde que eles existiram sobre a terra até hoje. E voltou-se, e saiu da presença de Faraó."
+                    "text": "E voltou-se, e saiu da presença de Faraó."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os servos de Faraó lhe disseram: Até quando este nos será por laço? Deixa ir a estes homens, para que sirvam ao SENHOR seu Deus; ainda não sabes que Egito está destruído?"
+                    "text": "Então os servos de Faraó lhe disseram:"
+                },
+                {
+                    "speaker": "pharaoh_servants",
+                    "text": "Até quando este nos será por laço? Deixa ir a estes homens, para que sirvam ao SENHOR seu Deus; ainda não sabes que Egito está destruído?"
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés e Arão voltaram a ser chamados a Faraó, o qual lhes disse: Andai, servi ao SENHOR vosso Deus. Quem e quem são os que irão?"
+                    "text": "E Moisés e Arão voltaram a ser chamados a Faraó, o qual lhes disse:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Andai, servi ao SENHOR vosso Deus. Quem e quem são os que irão?"
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés respondeu: Iremos com nossos meninos e com nossos idosos, com nossos filhos e com nossas filhas; iremos com nossas ovelhas e com nossas vacas, porque temos solenidade do SENHOR."
+                    "text": "E Moisés respondeu:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Iremos com nossos meninos e com nossos idosos, com nossos filhos e com nossas filhas; iremos com nossas ovelhas e com nossas vacas, porque temos solenidade do SENHOR."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Assim esteja o SENHOR convosco se eu vos deixar ir a vós e a vossos meninos; olhai como o mal está diante de vosso rosto."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Assim esteja o SENHOR convosco se eu vos deixar ir a vós e a vossos meninos; olhai como o mal está diante de vosso rosto."
                 }
             ]
         },
@@ -96,8 +124,12 @@
             "verse": 11,
             "segments": [
                 {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Não será assim: ide agora vós, os homens, e servi ao SENHOR; pois isto é o que vós pedistes."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Não será assim: ide agora vós, os homens, e servi ao SENHOR; pois isto é o que vós pedistes. E eles foram expulsos de diante de Faraó."
+                    "text": "E eles foram expulsos de diante de Faraó."
                 }
             ]
         },
@@ -106,7 +138,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Moisés: Estende tua mão sobre a terra do Egito para gafanhotos, a fim de que subam sobre a terra do Egito, e consumam tudo o que o granizo deixou."
+                    "text": "Então o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Estende tua mão sobre a terra do Egito para gafanhotos, a fim de que subam sobre a terra do Egito, e consumam tudo o que o granizo deixou."
                 }
             ]
         },
@@ -142,7 +178,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó fez chamar depressa a Moisés e a Arão, e disse: Pequei contra o SENHOR vosso Deus, e contra vós."
+                    "text": "Então Faraó fez chamar depressa a Moisés e a Arão, e disse:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Pequei contra o SENHOR vosso Deus, e contra vós."
                 }
             ]
         },
@@ -150,7 +190,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh_exodus",
                     "text": "Mas rogo agora que perdoes meu pecado somente esta vez, e que oreis ao SENHOR vosso Deus que tire de mim somente esta morte."
                 }
             ]
@@ -187,7 +227,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Estende tua mão até o céu, para que haja trevas sobre a terra do Egito, tão intensas que qualquer um as apalpe."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Estende tua mão até o céu, para que haja trevas sobre a terra do Egito, tão intensas que qualquer um as apalpe."
                 }
             ]
         },
@@ -214,7 +258,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó fez chamar a Moisés, e disse: Ide, servi ao SENHOR; somente restem vossas ovelhas e vossas vacas; vão também vossas crianças convosco."
+                    "text": "Então Faraó fez chamar a Moisés, e disse:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Ide, servi ao SENHOR; somente restem vossas ovelhas e vossas vacas; vão também vossas crianças convosco."
                 }
             ]
         },
@@ -223,7 +271,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés respondeu: Tu também nos entregarás sacrifícios e holocaustos para que sacrifiquemos ao SENHOR nosso Deus."
+                    "text": "E Moisés respondeu:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Tu também nos entregarás sacrifícios e holocaustos para que sacrifiquemos ao SENHOR nosso Deus."
                 }
             ]
         },
@@ -231,7 +283,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Nossos gados irão também conosco; não ficará nem uma casco; porque deles tomaremos para servir ao SENHOR nosso Deus; e não sabemos com que serviremos ao SENHOR, até que cheguemos ali."
                 }
             ]
@@ -250,7 +302,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Faraó: Retira-te de mim; guarda-te que não vejas mais meu rosto, porque em qualquer dia que vires meu rosto, morrerás."
+                    "text": "E disse-lhe Faraó:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Retira-te de mim; guarda-te que não vejas mais meu rosto, porque em qualquer dia que vires meu rosto, morrerás."
                 }
             ]
         },
@@ -259,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés respondeu: Bem disseste; não verei mais teu rosto."
+                    "text": "E Moisés respondeu:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Bem disseste; não verei mais teu rosto."
                 }
             ]
         }

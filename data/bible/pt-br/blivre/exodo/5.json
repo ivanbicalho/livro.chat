@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois entraram Moisés e Arão a Faraó, e lhe disseram: O SENHOR, o Deus de Israel, disse assim: Deixa ir meu povo a celebrar-me festa no deserto."
+                    "text": "Depois entraram Moisés e Arão a Faraó, e lhe disseram:"
+                },
+                {
+                    "speaker": "moses_aaron",
+                    "text": "O SENHOR, o Deus de Israel, disse assim: Deixa ir meu povo a celebrar-me festa no deserto."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Faraó respondeu: Quem é o SENHOR, para que eu ouça sua voz e deixe ir a Israel? Não conheço o SENHOR, nem tampouco deixarei Israel ir."
+                    "text": "E Faraó respondeu:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Quem é o SENHOR, para que eu ouça sua voz e deixe ir a Israel? Não conheço o SENHOR, nem tampouco deixarei Israel ir."
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: O Deus dos hebreus nos encontrou: iremos, pois, agora caminho de três dias pelo deserto, e sacrificaremos ao SENHOR nosso Deus; para que não venha sobre nós com pestilência ou com espada."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "moses_aaron",
+                    "text": "O Deus dos hebreus nos encontrou: iremos, pois, agora caminho de três dias pelo deserto, e sacrificaremos ao SENHOR nosso Deus; para que não venha sobre nós com pestilência ou com espada."
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei do Egito lhes disse: Moisés e Arão, por que fazeis cessar ao povo de sua obra? Ide a vossas cargas."
+                    "text": "Então o rei do Egito lhes disse:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Moisés e Arão, por que fazeis cessar ao povo de sua obra? Ide a vossas cargas."
                 }
             ]
         },
@@ -43,7 +59,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse também Faraó: Eis que o povo da terra é agora muito, e vós lhes fazeis cessar de suas cargas."
+                    "text": "Disse também Faraó:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Eis que o povo da terra é agora muito, e vós lhes fazeis cessar de suas cargas."
                 }
             ]
         },
@@ -60,7 +80,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh_exodus",
                     "text": "De aqui adiante não dareis palha ao povo para fazer tijolos, como ontem e antes de ontem; vão eles e recolham por si mesmos a palha;"
                 }
             ]
@@ -69,7 +89,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh_exodus",
                     "text": "E haveis de pôr-lhes a tarefa dos tijolos que faziam antes, e não lhes diminuireis nada; porque estão ociosos, e por isso levantam a voz dizendo: Vamos e sacrificaremos a nosso Deus."
                 }
             ]
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh_exodus",
                     "text": "Agrave-se a servidão sobre eles, para que se ocupem nela, e não atendam a palavras de mentira."
                 }
             ]
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saindo os capatazes do povo e seus governadores, falaram ao povo, dizendo: Assim disse Faraó: Eu não vos dou palha."
+                    "text": "E saindo os capatazes do povo e seus governadores, falaram ao povo, dizendo:"
+                },
+                {
+                    "speaker": "taskmasters",
+                    "text": "Assim disse Faraó: Eu não vos dou palha."
                 }
             ]
         },
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "taskmasters",
                     "text": "Ide vós, e recolhei palha de onde a achardes; que nada se diminuirá de vossa tarefa."
                 }
             ]
@@ -115,7 +139,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os capatazes os apressavam, dizendo: Acabai vossa obra, a tarefa do dia em seu dia, como quando se vos dava palha."
+                    "text": "E os capatazes os apressavam, dizendo:"
+                },
+                {
+                    "speaker": "taskmasters",
+                    "text": "Acabai vossa obra, a tarefa do dia em seu dia, como quando se vos dava palha."
                 }
             ]
         },
@@ -124,7 +152,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E açoitavam aos supervisores dos filhos de Israel, que os capatazes de Faraó haviam posto sobre eles, dizendo: Por que não cumpristes vossa tarefa de tijolos nem ontem nem hoje, como antes?"
+                    "text": "E açoitavam aos supervisores dos filhos de Israel, que os capatazes de Faraó haviam posto sobre eles, dizendo:"
+                },
+                {
+                    "speaker": "taskmasters",
+                    "text": "Por que não cumpristes vossa tarefa de tijolos nem ontem nem hoje, como antes?"
                 }
             ]
         },
@@ -133,7 +165,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os supervisores dos filhos de Israel vieram a Faraó, e se queixaram a ele, dizendo: Por que o fazes assim com teus servos?"
+                    "text": "E os supervisores dos filhos de Israel vieram a Faraó, e se queixaram a ele, dizendo:"
+                },
+                {
+                    "speaker": "israelite_foremen",
+                    "text": "Por que o fazes assim com teus servos?"
                 }
             ]
         },
@@ -141,7 +177,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israelite_foremen",
                     "text": "Não se dá palha a teus servos, e, contudo, nos dizem: Fazei os tijolos. E eis que teus servos são açoitados, e teu povo cai em falta."
                 }
             ]
@@ -151,7 +187,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Estais ociosos, sim, ociosos, e por isso dizeis: Vamos e sacrifiquemos ao SENHOR."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "pharaoh_exodus",
+                    "text": "Estais ociosos, sim, ociosos, e por isso dizeis: Vamos e sacrifiquemos ao SENHOR."
                 }
             ]
         },
@@ -159,7 +199,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh_exodus",
                     "text": "Ide, pois, agora, e trabalhai. Não se vos dará palha, e haveis de dar a tarefa dos tijolos."
                 }
             ]
@@ -187,7 +227,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhes: Olhe o SENHOR sobre vós, e julgue; pois nos fizestes repulsivos diante de Faraó e de seus servos, dando-lhes a espada nas mãos para que nos matem."
+                    "text": "Disseram-lhes:"
+                },
+                {
+                    "speaker": "israelite_foremen",
+                    "text": "Olhe o SENHOR sobre vós, e julgue; pois nos fizestes repulsivos diante de Faraó e de seus servos, dando-lhes a espada nas mãos para que nos matem."
                 }
             ]
         },
@@ -196,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés se voltou ao SENHOR, e disse: Senhor, por que afliges a este povo? para que me enviaste?"
+                    "text": "Então Moisés se voltou ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Senhor, por que afliges a este povo? para que me enviaste?"
                 }
             ]
         },
@@ -204,7 +252,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Porque desde que vim a Faraó para falar-lhe em teu nome, afligiu a este povo; e tu tampouco livraste a teu povo."
                 }
             ]

@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés subiu a Deus; e o SENHOR o chamou desde o monte, dizendo: Assim dirás à casa de Jacó, e anunciarás aos filhos de Israel:"
+                    "text": "E Moisés subiu a Deus; e o SENHOR o chamou desde o monte, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Assim dirás à casa de Jacó, e anunciarás aos filhos de Israel:"
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vós vistes o que fiz aos egípcios, e como vos tomei sobre asas de águas, e vos trouxe a mim."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora pois, se deres ouvido à minha voz, e guardardes meu pacto, vós sereis meu especial tesouro sobre todos os povos; porque minha é toda a terra."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E vós sereis meu reino de sacerdotes, e gente santa. Estas são as palavras que dirás aos filhos de Israel."
                 }
             ]
@@ -70,7 +74,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todo o povo respondeu em unidade, e disseram: Tudo o que o SENHOR disse faremos. E Moisés referiu as palavras do povo ao SENHOR."
+                    "text": "E todo o povo respondeu em unidade, e disseram:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Tudo o que o SENHOR disse faremos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Moisés referiu as palavras do povo ao SENHOR."
                 }
             ]
         },
@@ -79,7 +91,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Eis que, eu venho a ti em uma nuvem espessa, para que o povo ouça enquanto eu falo contigo, e também para que te creiam para sempre. E Moisés anunciou as palavras do povo ao SENHOR."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que, eu venho a ti em uma nuvem espessa, para que o povo ouça enquanto eu falo contigo, e também para que te creiam para sempre."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Moisés anunciou as palavras do povo ao SENHOR."
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Vai ao povo, e santifica-os hoje e amanhã, e lavem suas roupas;"
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vai ao povo, e santifica-os hoje e amanhã, e lavem suas roupas;"
                 }
             ]
         },
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E estejam prontos para o dia terceiro, porque ao terceiro dia o SENHOR descerá, à vista de todo o povo, sobre o monte de Sinai."
                 }
             ]
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E assinalarás termo ao povo em derredor, dizendo: Guardai-vos, não subais ao monte, nem toqueis a seu termo: qualquer um que tocar o monte, certamente morrerá:"
                 }
             ]
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não lhe tocará mão, mas será apedrejado ou flechado; seja animal ou seja homem, não viverá. Em havendo soado longamente a trombeta, subirão ao monte."
                 }
             ]
@@ -133,7 +157,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse ao povo: Estai prontos para o terceiro dia; não chegueis a mulher."
+                    "text": "E disse ao povo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Estai prontos para o terceiro dia; não chegueis a mulher."
                 }
             ]
         },
@@ -187,7 +215,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Moisés: Desce, exige ao povo que não ultrapassem o termo para ver ao SENHOR, para que não caia multidão deles."
+                    "text": "E o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Desce, exige ao povo que não ultrapassem o termo para ver ao SENHOR, para que não caia multidão deles."
                 }
             ]
         },
@@ -195,7 +227,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E também os sacerdotes que se achegam ao SENHOR, se santifiquem, para que o SENHOR não faça neles dano."
                 }
             ]
@@ -205,7 +237,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés disse ao SENHOR: O povo não poderá subir ao monte de Sinai, porque tu nos hás exigiste dizendo: Assinala termos ao monte, e santifica-o."
+                    "text": "E Moisés disse ao SENHOR:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "O povo não poderá subir ao monte de Sinai, porque tu nos hás exigiste dizendo: Assinala termos ao monte, e santifica-o."
                 }
             ]
         },
@@ -214,7 +250,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR lhe disse: Vai, desce, e subirás tu, e Arão contigo: mas os sacerdotes e o povo não ultrapassem o termo para subir ao SENHOR, para que não faça neles dano."
+                    "text": "E o SENHOR lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vai, desce, e subirás tu, e Arão contigo: mas os sacerdotes e o povo não ultrapassem o termo para subir ao SENHOR, para que não faça neles dano."
                 }
             ]
         },

@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas vendo o povo que Moisés tardava em descer do monte, achegou-se então a Arão, e disseram-lhe: Levanta-te, faze-nos deuses que vão adiante de nós; porque a este Moisés, aquele homem que tirou da terra do Egito, não sabemos o que lhe aconteceu."
+                    "text": "Mas vendo o povo que Moisés tardava em descer do monte, achegou-se então a Arão, e disseram-lhe:"
+                },
+                {
+                    "speaker": "calf_worshippers",
+                    "text": "Levanta-te, faze-nos deuses que vão adiante de nós; porque a este Moisés, aquele homem que tirou da terra do Egito, não sabemos o que lhe aconteceu."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Arão lhes disse: Separai os pendentes de ouro que estão nas orelhas de vossas mulheres, e de vossos filhos, e de vossas filhas, e trazei-os a mim."
+                    "text": "E Arão lhes disse:"
+                },
+                {
+                    "speaker": "aaron",
+                    "text": "Separai os pendentes de ouro que estão nas orelhas de vossas mulheres, e de vossos filhos, e de vossas filhas, e trazei-os a mim."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O qual os tomou das mãos deles, e formou-o com buril, e fez disso um bezerro de fundição. Então disseram: Israel, estes são teus deuses, que te tiraram da terra do Egito."
+                    "text": "O qual os tomou das mãos deles, e formou-o com buril, e fez disso um bezerro de fundição. Então disseram:"
+                },
+                {
+                    "speaker": "calf_worshippers",
+                    "text": "Israel, estes são teus deuses, que te tiraram da terra do Egito."
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo isto Arão, edificou um altar diante do bezerro; e apregoou Arão, e disse: Amanhã será festa ao SENHOR."
+                    "text": "E vendo isto Arão, edificou um altar diante do bezerro; e apregoou Arão, e disse:"
+                },
+                {
+                    "speaker": "aaron",
+                    "text": "Amanhã será festa ao SENHOR."
                 }
             ]
         },
@@ -61,7 +77,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Moisés: Anda, desce, porque teu povo que tiraste da terra do Egito se corrompeu:"
+                    "text": "Então o SENHOR disse a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Anda, desce, porque teu povo que tiraste da terra do Egito se corrompeu:"
                 }
             ]
         },
@@ -69,7 +89,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Logo se apartaram do caminho que eu lhes mandei, e se fizeram um bezerro de fundição, e o adoraram, e sacrificaram a ele, e disseram: Israel, estes são teus deuses, que te tiraram da terra do Egito."
                 }
             ]
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais o SENHOR a Moisés: Eu vi a este povo, que por certo é povo de dura cerviz:"
+                    "text": "Disse mais o SENHOR a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu vi a este povo, que por certo é povo de dura cerviz:"
                 }
             ]
         },
@@ -87,7 +111,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora, pois, deixa-me que se acenda meu furor neles, e os consuma: e a ti eu porei sobre grande gente."
                 }
             ]
@@ -97,7 +121,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés orou à face do SENHOR seu Deus, e disse: Ó SENHOR, por que se acenderá teu furor em teu povo, que tu tiraste da terra do Egito com grande força, e com mão forte?"
+                    "text": "Então Moisés orou à face do SENHOR seu Deus, e disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Ó SENHOR, por que se acenderá teu furor em teu povo, que tu tiraste da terra do Egito com grande força, e com mão forte?"
                 }
             ]
         },
@@ -105,7 +133,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Por que hão de falar os egípcios, dizendo: Para o mal os tirou, para matá-los nos montes, e para exterminá-los de sobre a face da terra? Volta-te do furor de tua ira, e arrepende-te do mal de teu povo."
                 }
             ]
@@ -114,7 +142,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Lembra-te de Abraão, de Isaque, e de Israel teus servos, aos quais juraste por ti mesmo, e disse-lhes: Eu multiplicarei vossa semente como as estrelas do céu; e darei a vossa semente toda esta terra que disse, e a tomarão por herança para sempre."
                 }
             ]
@@ -151,7 +179,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouvindo Josué o clamor do povo que gritava, disse a Moisés: Barulho de batalha há no campo."
+                    "text": "E ouvindo Josué o clamor do povo que gritava, disse a Moisés:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Barulho de batalha há no campo."
                 }
             ]
         },
@@ -160,7 +192,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Não é eco de gritos de vitória de fortes, nem eco de gritos de fracos: eu ouço barulho de cantorias."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Não é eco de gritos de vitória de fortes, nem eco de gritos de fracos: eu ouço barulho de cantorias."
                 }
             ]
         },
@@ -187,7 +223,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Moisés a Arão: Que te fez este povo, que trouxeste sobre ele tão grande pecado?"
+                    "text": "E disse Moisés a Arão:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Que te fez este povo, que trouxeste sobre ele tão grande pecado?"
                 }
             ]
         },
@@ -196,7 +236,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Arão: Não se ire meu senhor; tu conheces o povo, que é inclinado ao mal."
+                    "text": "E respondeu Arão:"
+                },
+                {
+                    "speaker": "aaron",
+                    "text": "Não se ire meu senhor; tu conheces o povo, que é inclinado ao mal."
                 }
             ]
         },
@@ -204,7 +248,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "aaron",
                     "text": "Porque me disseram: Faze-nos deuses que vão adiante de nós, que a este Moisés, o homem que tirou da terra do Egito, não sabemos o que lhe aconteceu."
                 }
             ]
@@ -213,7 +257,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "aaron",
                     "text": "E eu lhes respondi: Quem tem ouro? Separai-o. E o deram a mim, e lancei-o no fogo, e saiu este bezerro."
                 }
             ]
@@ -232,7 +276,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pôs-se Moisés à porta do acampamento, e disse: Quem é do SENHOR? junte-se comigo. E juntaram-se com ele todos os filhos de Levi."
+                    "text": "Pôs-se Moisés à porta do acampamento, e disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Quem é do SENHOR? junte-se comigo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E juntaram-se com ele todos os filhos de Levi."
                 }
             ]
         },
@@ -241,7 +293,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Assim disse o SENHOR, o Deus de Israel: Ponde cada um sua espada sobre sua coxa: passai e voltai de porta em porta pelo acampamento, e matai cada um a seu irmão, e a seu amigo, e a seu parente."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Assim disse o SENHOR, o Deus de Israel: Ponde cada um sua espada sobre sua coxa: passai e voltai de porta em porta pelo acampamento, e matai cada um a seu irmão, e a seu amigo, e a seu parente."
                 }
             ]
         },
@@ -259,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés disse: Hoje vos consagrastes ao SENHOR, porque cada um se consagrou em seu filho, e em seu irmão, para que dê ele hoje bênção sobre vós."
+                    "text": "Então Moisés disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Hoje vos consagrastes ao SENHOR, porque cada um se consagrou em seu filho, e em seu irmão, para que dê ele hoje bênção sobre vós."
                 }
             ]
         },
@@ -268,7 +328,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que no dia seguinte disse Moisés ao povo: Vós cometestes um grande pecado: mas eu subirei agora ao SENHOR; talvez lhe consiga apaziguar o furor acerca de vosso pecado."
+                    "text": "E aconteceu que no dia seguinte disse Moisés ao povo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Vós cometestes um grande pecado: mas eu subirei agora ao SENHOR; talvez lhe consiga apaziguar o furor acerca de vosso pecado."
                 }
             ]
         },
@@ -277,7 +341,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então voltou Moisés ao SENHOR, e disse: Rogo-te, pois este povo cometeu um grande pecado, porque fizeram para si deuses de ouro,"
+                    "text": "Então voltou Moisés ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Rogo-te, pois este povo cometeu um grande pecado, porque fizeram para si deuses de ouro,"
                 }
             ]
         },
@@ -285,7 +353,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Que perdoes agora seu pecado, e se não, apaga-me agora de teu livro que escreveste."
                 }
             ]
@@ -295,7 +363,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR respondeu a Moisés: Ao que pecar contra mim, a este apagarei eu de meu livro."
+                    "text": "E o SENHOR respondeu a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ao que pecar contra mim, a este apagarei eu de meu livro."
                 }
             ]
         },
@@ -303,7 +375,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vai, pois, agora, leva a este povo aonde te disse: eis que meu anjo irá diante de ti; que no dia de minha visitação eu visitarei neles seu pecado."
                 }
             ]

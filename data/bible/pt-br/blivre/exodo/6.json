@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O SENHOR respondeu a Moisés: Agora verás o que eu farei a Faraó; porque com mão forte os deixará ir; e com mão forte os expulsará de sua terra."
+                    "text": "O SENHOR respondeu a Moisés:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Agora verás o que eu farei a Faraó; porque com mão forte os deixará ir; e com mão forte os expulsará de sua terra."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Falou, todavia, Deus a Moisés, e disse-lhe: Eu sou o SENHOR;"
+                    "text": "Falou, todavia, Deus a Moisés, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou o SENHOR;"
                 }
             ]
         },
@@ -24,7 +32,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E apareci a Abraão, a Isaque e a Jacó sob o nome de Deus Todo-Poderoso, mas em meu nome, EU-SOU, não me notifiquei a eles."
                 }
             ]
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E também estabeleci meu pacto com eles, de dar-lhes a terra de Canaã, a terra em que foram estrangeiros, e na qual peregrinaram."
                 }
             ]
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E também eu ouvi o gemido dos filhos de Israel, aos quais fazem servir os egípcios, e lembrei-me de meu pacto."
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto dirás aos filhos de Israel: EU SOU O SENHOR; e eu vos tirarei de debaixo das cargas do Egito, e vos livrarei de sua servidão, e vos resgatarei com braço estendido, e com grandes juízos;"
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E vos tomarei por meu povo e serei vosso Deus: e vós sabereis que eu sou o SENHOR vosso Deus, que vos tiro de debaixo das cargas do Egito:"
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E vos meterei na terra, pela qual levantei minha mão que a daria a Abraão, a Isaque e a Jacó: e eu vos a darei por herança. EU SOU O SENHOR."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Entra, e fala a Faraó rei do Egito, que deixe ir de sua terra aos filhos de Israel."
                 }
             ]
@@ -106,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Moisés diante do SENHOR, dizendo: Eis que os filhos de Israel não me escutam: como, pois, me escutará Faraó, ainda mais sendo eu incircunciso de lábios?"
+                    "text": "E respondeu Moisés diante do SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Eis que os filhos de Israel não me escutam: como, pois, me escutará Faraó, ainda mais sendo eu incircunciso de lábios?"
                 }
             ]
         },
@@ -232,7 +244,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Este é aquele Arão e aquele Moisés, aos quais o SENHOR disse: Tirai aos filhos de Israel da terra do Egito por seus esquadrões."
+                    "text": "Este é aquele Arão e aquele Moisés, aos quais o SENHOR disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tirai aos filhos de Israel da terra do Egito por seus esquadrões."
                 }
             ]
         },
@@ -259,7 +275,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR falou a Moisés, dizendo: Eu sou o SENHOR; dize a Faraó rei do Egito todas as coisas que eu te digo."
+                    "text": "Então o SENHOR falou a Moisés, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou o SENHOR; dize a Faraó rei do Egito todas as coisas que eu te digo."
                 }
             ]
         },
@@ -268,7 +288,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés respondeu diante do SENHOR: Eis que sou incircunciso de lábios; como, pois, Faraó me ouvirá?"
+                    "text": "E Moisés respondeu diante do SENHOR:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Eis que sou incircunciso de lábios; como, pois, Faraó me ouvirá?"
                 }
             ]
         }

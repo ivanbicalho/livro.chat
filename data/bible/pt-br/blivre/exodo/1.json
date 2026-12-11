@@ -79,7 +79,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele disse ao seu povo: Eis que o povo dos filhos de Israel é maior e mais forte que nós;"
+                    "text": "Ele disse ao seu povo:"
+                },
+                {
+                    "speaker": "pharaoh_oppression",
+                    "text": "Eis que o povo dos filhos de Israel é maior e mais forte que nós;"
                 }
             ]
         },
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh_oppression",
                     "text": "Agora, pois, sejamos astutos para com ele, a fim de que não se multiplique, e aconteça que caso venha guerra, ele se alie aos nossos inimigos, lute contra nós, e saia desta terra."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharaoh_oppression",
                     "text": "Quando fizerdes o parto das hebreias, e olhardes os assentos, se for filho, matai-o; e se for filha, então viva."
                 }
             ]
@@ -160,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei do Egito mandou chamar às parteiras e lhes perguntou: Por que fizestes isto, que preservastes a vida dos meninos?"
+                    "text": "E o rei do Egito mandou chamar às parteiras e lhes perguntou:"
+                },
+                {
+                    "speaker": "pharaoh_oppression",
+                    "text": "Por que fizestes isto, que preservastes a vida dos meninos?"
                 }
             ]
         },
@@ -169,7 +177,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "As parteiras responderam a Faraó: As mulheres hebreias não são como as egípcias; pois são fortes, de maneira que dão à luz antes que a parteira chegue a elas."
+                    "text": "As parteiras responderam a Faraó:"
+                },
+                {
+                    "speaker": "midwives",
+                    "text": "As mulheres hebreias não são como as egípcias; pois são fortes, de maneira que dão à luz antes que a parteira chegue a elas."
                 }
             ]
         },
@@ -196,7 +208,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Faraó deu a todo o seu povo a seguinte ordem: Lançai no rio todo filho que nascer, e a toda filha preservai a vida."
+                    "text": "Então Faraó deu a todo o seu povo a seguinte ordem:"
+                },
+                {
+                    "speaker": "pharaoh_oppression",
+                    "text": "Lançai no rio todo filho que nascer, e a toda filha preservai a vida."
                 }
             ]
         }

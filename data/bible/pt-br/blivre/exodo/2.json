@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando a abriu, viu ao menino; e eis que o menino chorava. E tendo compaixão dele, disse: Dos meninos dos hebreus é este."
+                    "text": "E quando a abriu, viu ao menino; e eis que o menino chorava. E tendo compaixão dele, disse:"
+                },
+                {
+                    "speaker": "pharaoh_daughter",
+                    "text": "Dos meninos dos hebreus é este."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então sua irmã disse à filha de Faraó: Irei a chamar-te uma ama das hebreias, para que te crie este menino?"
+                    "text": "Então sua irmã disse à filha de Faraó:"
+                },
+                {
+                    "speaker": "miriam",
+                    "text": "Irei a chamar-te uma ama das hebreias, para que te crie este menino?"
                 }
             ]
         },
@@ -70,7 +78,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a filha de Faraó respondeu: Vai. Então foi a virgem, e chamou à mãe do menino;"
+                    "text": "E a filha de Faraó respondeu:"
+                },
+                {
+                    "speaker": "pharaoh_daughter",
+                    "text": "Vai."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então foi a virgem, e chamou à mãe do menino;"
                 }
             ]
         },
@@ -79,7 +95,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "À qual disse a filha de Faraó: Leva este menino, e cria-o para mim, e eu te o pagarei. E a mulher tomou ao menino, e o criou."
+                    "text": "À qual disse a filha de Faraó:"
+                },
+                {
+                    "speaker": "pharaoh_daughter",
+                    "text": "Leva este menino, e cria-o para mim, e eu te o pagarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a mulher tomou ao menino, e o criou."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando cresceu o menino, ela o trouxe à filha de Faraó, a qual o adotou, e pôs-lhe por nome Moisés, dizendo: Porque das águas o tirei."
+                    "text": "E quando cresceu o menino, ela o trouxe à filha de Faraó, a qual o adotou, e pôs-lhe por nome Moisés, dizendo:"
+                },
+                {
+                    "speaker": "pharaoh_daughter",
+                    "text": "Porque das águas o tirei."
                 }
             ]
         },
@@ -115,7 +143,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saiu ao dia seguinte, e vendo a dois hebreus que brigavam, disse ao que fazia a injúria: Por que feres a teu próximo?"
+                    "text": "E saiu ao dia seguinte, e vendo a dois hebreus que brigavam, disse ao que fazia a injúria:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Por que feres a teu próximo?"
                 }
             ]
         },
@@ -124,7 +156,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Quem te pôs a ti por príncipe e juiz sobre nós? Pensas matar-me como mataste ao egípcio? Então Moisés teve medo, e disse: Certamente esta coisa é descoberta."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "hebrew_man",
+                    "text": "Quem te pôs a ti por príncipe e juiz sobre nós? Pensas matar-me como mataste ao egípcio?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Moisés teve medo, e disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Certamente esta coisa é descoberta."
                 }
             ]
         },
@@ -160,7 +204,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltando elas a Reuel seu pai, disse-lhes ele: Por que viestes hoje tão cedo?"
+                    "text": "E voltando elas a Reuel seu pai, disse-lhes ele:"
+                },
+                {
+                    "speaker": "jethro",
+                    "text": "Por que viestes hoje tão cedo?"
                 }
             ]
         },
@@ -169,7 +217,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E elas responderam: Um homem egípcio nos defendeu da mão dos pastores, e também tirou a água, e deu de beber as as ovelhas."
+                    "text": "E elas responderam:"
+                },
+                {
+                    "speaker": "jethro_daughters",
+                    "text": "Um homem egípcio nos defendeu da mão dos pastores, e também tirou a água, e deu de beber as as ovelhas."
                 }
             ]
         },
@@ -178,7 +230,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a suas filhas: E onde está? Por que deixastes esse homem? Chamai-lhe para que coma pão."
+                    "text": "E disse a suas filhas:"
+                },
+                {
+                    "speaker": "jethro",
+                    "text": "E onde está? Por que deixastes esse homem? Chamai-lhe para que coma pão."
                 }
             ]
         },
@@ -196,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A qual lhe deu à luz um filho, e ele lhe pôs por nome Gérson: porque disse: Peregrino sou em terra alheia."
+                    "text": "A qual lhe deu à luz um filho, e ele lhe pôs por nome Gérson: porque disse:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Peregrino sou em terra alheia."
                 }
             ]
         },
