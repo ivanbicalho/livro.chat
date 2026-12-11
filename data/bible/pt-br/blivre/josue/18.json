@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Josué disse aos filhos de Israel: Até quando sereis negligentes para vir a possuir a terra que vos deu o SENHOR o Deus de vossos pais?"
+                    "text": "E Josué disse aos filhos de Israel:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Até quando sereis negligentes para vir a possuir a terra que vos deu o SENHOR o Deus de vossos pais?"
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Assinalai três homens de cada tribo, para que eu os envie, e que eles se levantem, e percorram a terra, e a descrevam conforme suas propriedades, e se voltem a mim."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "E a dividirão em sete partes: e Judá estará em seu termo ao sul, e os da casa de José estarão no seu ao norte."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Vós, pois, demarcareis a terra em sete partes, e me trareis a descrição aqui, e eu vos lançarei as sortes aqui diante do SENHOR nosso Deus."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Porém os levitas nenhuma parte têm entre vós; porque o sacerdócio do SENHOR é a herança deles: Gade também e Rúben, e a meia tribo de Manassés, já receberam sua herança da outra parte do Jordão ao oriente, a qual lhes deu Moisés servo do SENHOR."
                 }
             ]
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então aqueles homens se levantaram e se foram; e Josué deu ordem aos que iam demarcar a terra, dizendo-lhes: Ide, percorrei a terra, e demarcai-a, e voltai a mim, para que eu vos lance as sortes aqui diante do SENHOR em Siló."
+                    "text": "Então aqueles homens se levantaram e se foram; e Josué deu ordem aos que iam demarcar a terra, dizendo-lhes:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Ide, percorrei a terra, e demarcai-a, e voltai a mim, para que eu vos lance as sortes aqui diante do SENHOR em Siló."
                 }
             ]
         },

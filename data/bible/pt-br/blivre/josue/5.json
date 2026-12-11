@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naquele tempo o SENHOR disse a Josué: Faze-te facas afiadas, e volta a circuncidar a segunda vez aos filhos de Israel."
+                    "text": "Naquele tempo o SENHOR disse a Josué:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Faze-te facas afiadas, e volta a circuncidar a segunda vez aos filhos de Israel."
                 }
             ]
         },
@@ -79,7 +83,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Josué: Hoje tirei de vós a humilhação do Egito: pelo qual o nome daquele lugar foi chamado Gilgal, até hoje."
+                    "text": "E o SENHOR disse a Josué:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Hoje tirei de vós a humilhação do Egito:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "pelo qual o nome daquele lugar foi chamado Gilgal, até hoje."
                 }
             ]
         },
@@ -115,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E estando Josué próximo de Jericó, levantou seus olhos, e viu um homem que estava diante dele, o qual tinha uma espada nua em sua mão. E Josué indo até ele, lhe disse: És dos nossos, ou de nossos inimigos?"
+                    "text": "E estando Josué próximo de Jericó, levantou seus olhos, e viu um homem que estava diante dele, o qual tinha uma espada nua em sua mão. E Josué indo até ele, lhe disse:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "És dos nossos, ou de nossos inimigos?"
                 }
             ]
         },
@@ -124,7 +140,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Não; mas sim Príncipe do exército do SENHOR, agora vim. Então Josué prostrando-se sobre seu rosto em terra o adorou; e disse-lhe: Que diz meu Senhor a seu servo?"
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "army_prince",
+                    "text": "Não; mas sim Príncipe do exército do SENHOR, agora vim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Josué prostrando-se sobre seu rosto em terra o adorou; e disse-lhe:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Que diz meu Senhor a seu servo?"
                 }
             ]
         },
@@ -133,7 +161,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o Príncipe do exército do SENHOR respondeu a Josué: Tira teus sapatos de teus pés; porque o lugar onde estás é santo. E Josué o fez assim."
+                    "text": "E o Príncipe do exército do SENHOR respondeu a Josué:"
+                },
+                {
+                    "speaker": "army_prince",
+                    "text": "Tira teus sapatos de teus pés; porque o lugar onde estás é santo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Josué o fez assim."
                 }
             ]
         }

@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Vós guardastes tudo o que Moisés servo do SENHOR vos mandou, e obedecestes à minha voz ao todo o que vos mandei."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Vós guardastes tudo o que Moisés servo do SENHOR vos mandou, e obedecestes à minha voz ao todo o que vos mandei."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Não deixastes a vossos irmãos nestes muitos dias até hoje, antes guardastes a observância dos mandamentos do SENHOR vosso Deus."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Agora, pois, que o SENHOR vosso Deus deu repouso a vossos irmãos, como se o havia prometido, voltai, e voltai a vossas tendas, à terra de vossas possessões, que Moisés servo do SENHOR vos deu da outra parte do Jordão."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Somente que com diligência cuideis de pôr por obra o mandamento e a lei, que Moisés servo do SENHOR vos intimou: que ameis ao SENHOR vosso Deus, e andeis em todos os seus caminhos; que guardeis seus mandamentos, e vos achegueis a ele, e lhe sirvais de todo o vosso coração e de toda a vossa alma."
                 }
             ]
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou-lhes, dizendo: Voltai-vos a vossas tendas com grandes riquezas, e com grande quantidade de gado, com prata, e com ouro, e bronze, e muitas vestes: reparti com vossos irmãos o despojo de vossos inimigos."
+                    "text": "E falou-lhes, dizendo:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Voltai-vos a vossas tendas com grandes riquezas, e com grande quantidade de gado, com prata, e com ouro, e bronze, e muitas vestes: reparti com vossos irmãos o despojo de vossos inimigos."
                 }
             ]
         },
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "phinehas_princes",
                     "text": "Toda a congregação do SENHOR diz assim: Que transgressão é esta com que cometestes contra o Deus de Israel, deixando hoje de perseguir ao SENHOR, edificando para vós altar para ser hoje rebeldes contra o SENHOR?"
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "phinehas_princes",
                     "text": "Foi-nos pouca a maldade de Peor, da qual não estamos ainda limpos até hoje, pela qual foi a mortandade na congregação do SENHOR?"
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "phinehas_princes",
                     "text": "E vós vos desviais hoje de perseguir ao SENHOR; mas será que vós vos rebelareis hoje contra o SENHOR, e amanhã se irará ele contra toda a congregação de Israel."
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "phinehas_princes",
                     "text": "Que se vos parece que a terra de vossa possessão é imunda, passai-vos à terra da possessão do SENHOR, na qual está o tabernáculo do SENHOR, e tomai possessão entre nós; mas não vos rebeleis contra o SENHOR, nem vos rebeleis contra nós, edificando para vós um altar diferente do altar do SENHOR nosso Deus."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "phinehas_princes",
                     "text": "Não cometeu Acã, filho de zerá, transgressão no anátema, e veio ira sobre toda a congregação de Israel? E aquele homem não pereceu sozinho em sua iniquidade."
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "O Deus dos deuses, o SENHOR, o Deus dos deuses, o SENHOR, ele sabe, e Israel saberá; se é por rebelião ou por transgressão contra o SENHOR, não nos salves hoje,"
                 }
             ]
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "se edificamos para nós um altar para deixarmos de seguir o SENHOR, ou para sacrificar holocausto ou oferta de alimentos, ou para oferecer sobre ele sacrifícios pacíficos, que o próprio SENHOR nos castigue por isso."
                 }
             ]
@@ -213,7 +221,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "Porém o fizemos por temor disto, dizendo: Amanhã os vossos filhos dirão aos nossos filhos: Que tendes vós com o SENHOR, o Deus de Israel?"
                 }
             ]
@@ -222,7 +230,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "O SENHOR pôs por termo o Jordão entre nós e vós, ó filhos de Rúben e filhos de Gade; vós não tendes parte no SENHOR; e assim os vossos filhos farão que nossos filhos não temam ao SENHOR."
                 }
             ]
@@ -231,7 +239,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "Por isso dissemos: Façamos agora para edificar-nos um altar, não para holocausto nem para sacrifício,"
                 }
             ]
@@ -240,7 +248,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "Mas, sim, para que seja um testemunho entre nós e vós, e entre os que virão depois de nós, de que podemos exercer o serviço do SENHOR diante dele com nossos holocaustos, com nossos sacrifícios, e com as nossas ofertas pacíficas; e não digam amanhã vossos filhos aos nossos: Vós não tendes parte com o SENHOR."
                 }
             ]
@@ -249,7 +257,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "Nós, pois, dissemos: Se acontecer que tal digam a nós, ou a nossas gerações no porvir, então responderemos: Olhai a réplica do altar do SENHOR, o qual os nossos pais fizeram, não para holocaustos ou sacrifícios, mas, sim, para que fosse testemunho entre nós e vós."
                 }
             ]
@@ -258,7 +266,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eastern_tribes",
                     "text": "Nunca tal aconteça que nos rebelemos contra o SENHOR, ou que nos deixemos hoje de seguir ao SENHOR, edificando um altar para holocaustos, para ofertas de alimentos, ou para sacrifício, além do altar do SENHOR, nosso Deus, que está diante do seu tabernáculo."
                 }
             ]
@@ -277,7 +285,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Fineias, filho do sacerdote Eleazar, aos filhos de Rúben, aos filhos de Gade, e aos filhos de Manassés: Hoje temos entendido que o SENHOR está entre nós, pois não intentastes esta traição contra o SENHOR. Agora livrastes os filhos de Israel da mão do SENHOR."
+                    "text": "E disse Fineias, filho do sacerdote Eleazar, aos filhos de Rúben, aos filhos de Gade, e aos filhos de Manassés:"
+                },
+                {
+                    "speaker": "phinehas",
+                    "text": "Hoje temos entendido que o SENHOR está entre nós, pois não intentastes esta traição contra o SENHOR. Agora livrastes os filhos de Israel da mão do SENHOR."
                 }
             ]
         },

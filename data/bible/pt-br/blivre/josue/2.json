@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Josué, filho de Num, enviou desde Sitim dois espias secretamente, dizendo-lhes: Andai, reconhecei a terra, e a Jericó. Os quais foram, e entraram em casa de uma mulher prostituta que se chamava Raabe, e passaram a noite ali."
+                    "text": "E Josué, filho de Num, enviou desde Sitim dois espias secretamente, dizendo-lhes:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Andai, reconhecei a terra, e a Jericó."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Os quais foram, e entraram em casa de uma mulher prostituta que se chamava Raabe, e passaram a noite ali."
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei de Jericó, enviou a dizer a Raabe: Tira fora os homens que vieram a ti, e entraram em tua casa; porque vieram a espiar toda a terra."
+                    "text": "Então o rei de Jericó, enviou a dizer a Raabe:"
+                },
+                {
+                    "speaker": "king_jericho",
+                    "text": "Tira fora os homens que vieram a ti, e entraram em tua casa; porque vieram a espiar toda a terra."
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas a mulher havia tomado os dois homens, e os havia escondido; e disse: Verdade que homens vieram a mim, mas não soube de onde eram:"
+                    "text": "Mas a mulher havia tomado os dois homens, e os havia escondido; e disse:"
+                },
+                {
+                    "speaker": "rahab",
+                    "text": "Verdade que homens vieram a mim, mas não soube de onde eram:"
                 }
             ]
         },
@@ -42,7 +58,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rahab",
                     "text": "E ao fechar-se a porta, sendo já escuro, esses homens saíram, e não sei para onde se foram: segui-os depressa, que os alcançareis."
                 }
             ]
@@ -78,7 +94,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rahab",
                     "text": "Eu sei que o SENHOR vos deu esta terra; porque o temor de vós caiu sobre nós, e todos os moradores desta terra estão apavorados por causa de vós;"
                 }
             ]
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rahab",
                     "text": "Porque ouvimos que o SENHOR fez secar as águas do mar Vermelho diante de vós, quando saístes do Egito, e o que fizestes aos dois reis pelos amorreus que estavam da parte dali do Jordão, a Seom e a Ogue, aos quais destruístes."
                 }
             ]
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rahab",
                     "text": "Ouvindo isto, desmaiou nosso coração; nem restou mais espírito em alguém por causa de vós: porque o SENHOR vosso Deus é Deus acima nos céus e abaixo na terra."
                 }
             ]
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rahab",
                     "text": "Rogo-vos, pois, agora, me jureis pelo SENHOR, que como fiz misericórdia convosco, assim a fareis vós com a casa de meu pai, do qual me dareis um sinal certo;"
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rahab",
                     "text": "E que salvareis a vida a meu pai e a minha mãe, e a meus irmãos e irmãs, e a todo o que for seu; e que livrareis nossas vidas da morte."
                 }
             ]
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe responderam: Nossa vida esteja pela vossa até a morte, se não denunciardes este nosso negócio; e quando o SENHOR houver nos dado a terra, nós a trataremos com misericórdia e fidelidade."
+                    "text": "E eles lhe responderam:"
+                },
+                {
+                    "speaker": "jericho_spies",
+                    "text": "Nossa vida esteja pela vossa até a morte, se não denunciardes este nosso negócio; e quando o SENHOR houver nos dado a terra, nós a trataremos com misericórdia e fidelidade."
                 }
             ]
         },
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Marchai-vos ao monte, porque os que foram atrás vós não vos encontrem; e estai escondidos ali três dias, até que os que vos seguem tenham voltado; e depois vos ireis vosso caminho."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "rahab",
+                    "text": "Marchai-vos ao monte, porque os que foram atrás vós não vos encontrem; e estai escondidos ali três dias, até que os que vos seguem tenham voltado; e depois vos ireis vosso caminho."
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Nós seremos desobrigados deste juramento com que nos hás conjurado."
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "jericho_spies",
+                    "text": "Nós seremos desobrigados deste juramento com que nos hás conjurado."
                 }
             ]
         },
@@ -159,7 +187,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jericho_spies",
                     "text": "Eis que, quando nós entrarmos na terra, tu atarás este cordão de escarlate à janela pela qual nos fizeste descer: e tu juntarás em tua casa teu pai e tua mãe, teus irmãos e toda a família de teu pai."
                 }
             ]
@@ -168,7 +196,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jericho_spies",
                     "text": "Qualquer um que sair fora das portas de tua casa, seu sangue será sobre sua cabeça, e nós sem culpa. Mas qualquer um que estiver em casa contigo, seu sangue será sobre nossa cabeça, se mão o tocar."
                 }
             ]
@@ -177,7 +205,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jericho_spies",
                     "text": "E se tu denunciares este nosso negócio, nós seremos desobrigados deste teu juramento com que nos fizeste jurar."
                 }
             ]
@@ -187,7 +215,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela respondeu: Seja assim como dissestes. Logo os despediu, e se foram: e ela atou o cordão de escarlate à janela."
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "rahab",
+                    "text": "Seja assim como dissestes."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Logo os despediu, e se foram: e ela atou o cordão de escarlate à janela."
                 }
             ]
         },
@@ -214,7 +250,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram a Josué: O SENHOR entregou toda esta terra em nossas mãos; e também todos os moradores desta terra estão apavorados por nossa causa."
+                    "text": "E disseram a Josué:"
+                },
+                {
+                    "speaker": "jericho_spies",
+                    "text": "O SENHOR entregou toda esta terra em nossas mãos; e também todos os moradores desta terra estão apavorados por nossa causa."
                 }
             ]
         }

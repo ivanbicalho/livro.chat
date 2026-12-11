@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de Judá vieram a Josué em Gilgal; e Calebe, filho de Jefoné quenezeu, lhe disse: Tu sabes o que o SENHOR disse a Moisés, homem de Deus, em Cades-Barneia, tocante a mim e a ti."
+                    "text": "E os filhos de Judá vieram a Josué em Gilgal; e Calebe, filho de Jefoné quenezeu, lhe disse:"
+                },
+                {
+                    "speaker": "caleb",
+                    "text": "Tu sabes o que o SENHOR disse a Moisés, homem de Deus, em Cades-Barneia, tocante a mim e a ti."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "caleb",
                     "text": "Eu era de idade de quarenta anos, quando Moisés servo do SENHOR me enviou de Cades-Barneia a reconhecer a terra; e eu lhe mencionei o negócio como o tinha em meu coração:"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "caleb",
                     "text": "Mas meus irmãos, os que haviam subido comigo, minguaram o coração do povo; porém eu cumpri seguindo ao SENHOR meu Deus."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "caleb",
                     "text": "Então Moisés jurou, dizendo: Se a terra que pisou teu pé não for para ti, e para teus filhos em herança perpétua: porquanto cumpriste seguindo ao SENHOR meu Deus."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "caleb",
                     "text": "Agora bem, o SENHOR me fez viver, como ele disse, estes quarenta e cinco anos, desde o tempo que o SENHOR falou estas palavras a Moisés, quando Israel andava pelo deserto: e agora, eis que sou hoje dia de oitenta e cinco anos:"
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "caleb",
                     "text": "Porém ainda hoje estou tão forte como o dia que Moisés me enviou: qual era então minha força, tal é agora, para a guerra, e para sair e para entrar."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "caleb",
                     "text": "Dá-me, pois, agora este monte, do qual falou o SENHOR aquele dia; porque tu ouviste naquele dia que os anaquins estão ali, e grandes e fortes cidades. Talvez o SENHOR seja comigo, e os expulsarei como o SENHOR disse."
                 }
             ]

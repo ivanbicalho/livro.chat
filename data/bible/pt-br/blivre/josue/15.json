@@ -142,7 +142,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Calebe: Ao que ferir a Quiriate-Sefer, e a tomar, eu lhe darei a minha filha Acsa por mulher."
+                    "text": "E disse Calebe:"
+                },
+                {
+                    "speaker": "caleb",
+                    "text": "Ao que ferir a Quiriate-Sefer, e a tomar, eu lhe darei a minha filha Acsa por mulher."
                 }
             ]
         },
@@ -160,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que quando a levava, ele a persuadiu que pedisse a seu pai terras para lavrar. Ela então desceu do asno. E Calebe lhe disse: Que tens?"
+                    "text": "E aconteceu que quando a levava, ele a persuadiu que pedisse a seu pai terras para lavrar. Ela então desceu do asno. E Calebe lhe disse:"
+                },
+                {
+                    "speaker": "caleb",
+                    "text": "Que tens?"
                 }
             ]
         },
@@ -169,7 +177,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela respondeu: Dá-me bênção; pois me deste terra de secura, dá-me também fontes de águas. Ele então lhe deu as fontes de acima, e as de abaixo."
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "achsah",
+                    "text": "Dá-me bênção; pois me deste terra de secura, dá-me também fontes de águas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ele então lhe deu as fontes de acima, e as de abaixo."
                 }
             ]
         },
