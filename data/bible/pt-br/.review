@@ -39,6 +39,11 @@ Gn 49:32: atribuído a `jacob`, como fim do discurso; alternativa: nota do narra
 Êx 26-29 e Êx 37-39: sem revisão independente, porque não há diálogo (só `god` ou só narrador).
 Êx (imagens): os avatares `moses`, `moses_aaron` e `moses_israelites` são quase iguais (mudam só o fundo e os vultos); `pharaoh_exodus` e `pharaoh_court` também (o segundo tem cortesãos em vultos atrás).
 Êx (imagens): os avatares de grupo (`taskmasters`, `israelite_foremen`, `magicians`, `israelites`, `craftsmen` etc.) mostram uma figura com vultos atrás; conferir se leem bem a 40px.
+Lv 7:35-38: o resumo final ("Esta é pela unção de Arão...", "Esta é a lei do holocausto... A qual intimou o SENHOR a Moisés") ficou como narrador; alternativa: v. 35-36 como fim da fala de `god`.
+Lv 11:46-47, Lv 13:59, Lv 14:32, Lv 14:54-57 e Lv 15:32-33: os resumos "Esta é a lei..." ficaram com `god`, como fim da fala; alternativa: narrador, como em Lv 7:37.
+Lv 10:16: "irou-se contra Eleazar e Itamar... dizendo:" é narrador e a repreensão de Moisés segue como `moses` nos v. 17-18.
+Lv 8-10: as falas de Moisés que repetem ordens do SENHOR ("Isto é o que o SENHOR mandou") ficaram com `moses`, com a ordem citada dentro da bolha dele.
+Lv (imagens): os fundos de Levítico repetem elementos de Êxodo (altar, átrio, interior do tabernáculo); conferir se Lv 1, 3, 6 e 9 não ficaram parecidos demais entre si.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

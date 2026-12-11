@@ -25,7 +25,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Moisés a Arão: Isto é o que falou o SENHOR, dizendo: Em meus achegados me santificarei, e em presença de todo o povo serei glorificado. E Arão calou."
+                    "text": "Então disse Moisés a Arão:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Isto é o que falou o SENHOR, dizendo: Em meus achegados me santificarei, e em presença de todo o povo serei glorificado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Arão calou."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamou Moisés a Misael, e a Elzafã, filhos de Uziel, tio de Arão, e disse-lhes: Achegai-vos e tirai a vossos irmãos de diante do santuário fora do acampamento."
+                    "text": "E chamou Moisés a Misael, e a Elzafã, filhos de Uziel, tio de Arão, e disse-lhes:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Achegai-vos e tirai a vossos irmãos de diante do santuário fora do acampamento."
                 }
             ]
         },
@@ -52,7 +64,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Moisés disse a Arão, e a Eleazar e a Itamar, seus filhos: Não descubrais vossas cabeças, nem rasgueis vossas roupas, para que não morrais, nem se levante a ira sobre toda a congregação: porém vossos irmãos, toda a casa de Israel, lamentarão o incêndio que o SENHOR fez."
+                    "text": "Então Moisés disse a Arão, e a Eleazar e a Itamar, seus filhos:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Não descubrais vossas cabeças, nem rasgueis vossas roupas, para que não morrais, nem se levante a ira sobre toda a congregação: porém vossos irmãos, toda a casa de Israel, lamentarão o incêndio que o SENHOR fez."
                 }
             ]
         },
@@ -60,8 +76,12 @@
             "verse": 7,
             "segments": [
                 {
+                    "speaker": "moses",
+                    "text": "Nem saireis da porta do tabernáculo do testemunho, porque morrereis; porquanto o azeite da unção do SENHOR está sobre vós."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Nem saireis da porta do tabernáculo do testemunho, porque morrereis; porquanto o azeite da unção do SENHOR está sobre vós. E eles fizeram conforme o dito de Moisés."
+                    "text": "E eles fizeram conforme o dito de Moisés."
                 }
             ]
         },
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu, e teus filhos contigo, não bebereis vinho nem bebida forte, quando houverdes de entrar no tabernáculo do testemunho, para que não morrais: estatuto perpétuo por vossas gerações;"
                 }
             ]
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E para poder discernir entre o santo e o profano, e entre o impuro e o limpo;"
                 }
             ]
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E para ensinar aos filhos de Israel todos os estatutos que o SENHOR lhes disse por meio de Moisés."
                 }
             ]
@@ -106,7 +126,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Moisés disse a Arão, e a Eleazar e a Itamar, seus filhos que haviam restado: Tomai a oferta de cereais que resta das ofertas acendidas ao SENHOR, e comei-a sem levedura junto ao altar, porque é coisa muito santa."
+                    "text": "E Moisés disse a Arão, e a Eleazar e a Itamar, seus filhos que haviam restado:"
+                },
+                {
+                    "speaker": "moses",
+                    "text": "Tomai a oferta de cereais que resta das ofertas acendidas ao SENHOR, e comei-a sem levedura junto ao altar, porque é coisa muito santa."
                 }
             ]
         },
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Haveis, pois, de comê-la no lugar santo: porque isto é estatuto para ti, e estatuto para teus filhos, das ofertas acendidas ao SENHOR, pois que assim me foi mandado."
                 }
             ]
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Comereis também em lugar limpo, tu e teus filhos e tuas filhas contigo, o peito da oferta movida, e a coxa elevada, porque por estatuto para ti, e estatuto para teus filhos, são dados dos sacrifícios das ofertas pacíficas dos filhos de Israel."
                 }
             ]
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Com as ofertas das gorduras que se hão de acender, trarão a coxa que se há de elevar, e o peito que será movido, para que o movas por oferta movida diante do SENHOR: e será por estatuto perpétuo teu, e de teus filhos contigo, como o SENHOR o mandou."
                 }
             ]
@@ -150,7 +174,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Por que não comestes a expiação no lugar santo? Porque é muito santa, e deu-a ele a vós para levar a iniquidade da congregação, para que sejam reconciliados diante do SENHOR."
                 }
             ]
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "moses",
                     "text": "Vedes que seu sangue não foi metido dentro do santuário: havíeis de comê-la no lugar santo, como eu mandei."
                 }
             ]
@@ -169,7 +193,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Arão a Moisés: Eis que hoje ofereceram sua expiação e seu holocausto diante do SENHOR: mas me aconteceram estas coisas: pois se comesse eu hoje da expiação, Teria sido aceito ao SENHOR?"
+                    "text": "E respondeu Arão a Moisés:"
+                },
+                {
+                    "speaker": "aaron",
+                    "text": "Eis que hoje ofereceram sua expiação e seu holocausto diante do SENHOR: mas me aconteceram estas coisas: pois se comesse eu hoje da expiação, Teria sido aceito ao SENHOR?"
                 }
             ]
         },
