@@ -34,7 +34,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Estas vieram diante de Eleazar sacerdote, e de Josué filho de Num, e dos príncipes, e disseram: O SENHOR mandou a Moisés que nos desse herança entre nossos irmãos. E ele lhes deu herança entre os irmãos do pai delas, conforme o dito do SENHOR."
+                    "text": "Estas vieram diante de Eleazar sacerdote, e de Josué filho de Num, e dos príncipes, e disseram:"
+                },
+                {
+                    "speaker": "zelophehad_daughters",
+                    "text": "O SENHOR mandou a Moisés que nos desse herança entre nossos irmãos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes deu herança entre os irmãos do pai delas, conforme o dito do SENHOR."
                 }
             ]
         },
@@ -124,7 +132,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de José falaram a Josué, dizendo: Por que me deste por herança uma só porção e uma só parte, sendo eu um povo tão grande e que o SENHOR me abençoou assim até agora?"
+                    "text": "E os filhos de José falaram a Josué, dizendo:"
+                },
+                {
+                    "speaker": "joseph_tribes",
+                    "text": "Por que me deste por herança uma só porção e uma só parte, sendo eu um povo tão grande e que o SENHOR me abençoou assim até agora?"
                 }
             ]
         },
@@ -133,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Josué lhes respondeu: Se és povo tão grande, sobe tu ao monte, e corta para ti ali na terra do ferezeus e dos gigantes, pois que o monte de Efraim é estreito para ti."
+                    "text": "E Josué lhes respondeu:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Se és povo tão grande, sobe tu ao monte, e corta para ti ali na terra do ferezeus e dos gigantes, pois que o monte de Efraim é estreito para ti."
                 }
             ]
         },
@@ -142,7 +158,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de José disseram: Não nos bastará a nós este monte: e todos os cananeus que habitam a terra da campina, têm carros de ferro; os que estão em Bete-Seã e em suas aldeias, e os que estão no vale de Jezreel."
+                    "text": "E os filhos de José disseram:"
+                },
+                {
+                    "speaker": "joseph_tribes",
+                    "text": "Não nos bastará a nós este monte: e todos os cananeus que habitam a terra da campina, têm carros de ferro; os que estão em Bete-Seã e em suas aldeias, e os que estão no vale de Jezreel."
                 }
             ]
         },
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Josué respondeu à casa de José, a Efraim e Manassés, dizendo: Tu és grande povo, e tens grande força; não terás uma só porção;"
+                    "text": "Então Josué respondeu à casa de José, a Efraim e Manassés, dizendo:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Tu és grande povo, e tens grande força; não terás uma só porção;"
                 }
             ]
         },
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Mas aquele monte será teu; porque é bosque, e tu o cortarás, e serão teus seus termos: porque tu expulsarás aos cananeus, ainda que tenham carros de ferro, e ainda que sejam fortes."
                 }
             ]

@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "adoni_zedek",
                     "text": "Subi a mim, e ajudai-me, e combatamos a Gibeão: porque fez paz com Josué e com os filhos de Israel."
                 }
             ]
@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os moradores de Gibeão enviaram a dizer a Josué ao acampamento em Gilgal: Não encolhas tuas mãos de teus servos; sobe prontamente a nós para guardar-nos e ajudar-nos: porque todos os reis dos amorreus que habitam nas montanhas, se juntaram contra nós."
+                    "text": "E os moradores de Gibeão enviaram a dizer a Josué ao acampamento em Gilgal:"
+                },
+                {
+                    "speaker": "gibeonites",
+                    "text": "Não encolhas tuas mãos de teus servos; sobe prontamente a nós para guardar-nos e ajudar-nos: porque todos os reis dos amorreus que habitam nas montanhas, se juntaram contra nós."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Josué: Não tenhas medo deles: porque eu os entreguei em tua mão, e nenhum deles resistirá diante de ti."
+                    "text": "E o SENHOR disse a Josué:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não tenhas medo deles: porque eu os entreguei em tua mão, e nenhum deles resistirá diante de ti."
                 }
             ]
         },
@@ -106,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Josué falou ao SENHOR o dia que o SENHOR entregou aos amorreus diante dos filhos de Israel, e disse em presença dos israelitas: Sol, detém-te em Gibeão; E tu, Lua, no vale de Aijalom."
+                    "text": "Então Josué falou ao SENHOR o dia que o SENHOR entregou aos amorreus diante dos filhos de Israel, e disse em presença dos israelitas:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Sol, detém-te em Gibeão; E tu, Lua, no vale de Aijalom."
                 }
             ]
         },
@@ -160,7 +172,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Josué disse: Rolai grandes pedras à boca da cova, e ponde homens junto a ela que os guardem;"
+                    "text": "Então Josué disse:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Rolai grandes pedras à boca da cova, e ponde homens junto a ela que os guardem;"
                 }
             ]
         },
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "E vós não vos pareis, mas sim segui a vossos inimigos, e feri-lhes a retaguarda, sem deixar-lhes entrar em suas cidades; porque o SENHOR vosso Deus os entregou em vossa mão."
                 }
             ]
@@ -196,7 +212,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Josué: Abri a boca da cova, e tirai-me dela a estes cinco reis."
+                    "text": "Então disse Josué:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Abri a boca da cova, e tirai-me dela a estes cinco reis."
                 }
             ]
         },
@@ -214,7 +234,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando tiraram estes reis a Josué, chamou Josué a todos os homens de Israel, e disse aos principais da gente de guerra que haviam vindo com ele: Chegai e ponde vossos pés sobre os pescoços destes reis. E eles se aproximaram, e puseram seus pés sobre os pescoços deles."
+                    "text": "E quando tiraram estes reis a Josué, chamou Josué a todos os homens de Israel, e disse aos principais da gente de guerra que haviam vindo com ele:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Chegai e ponde vossos pés sobre os pescoços destes reis."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles se aproximaram, e puseram seus pés sobre os pescoços deles."
                 }
             ]
         },
@@ -223,7 +251,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Josué lhes disse: Não temais, nem vos atemorizeis; sede fortes e valentes: porque assim fará o SENHOR a todos vossos inimigos contra os quais lutai."
+                    "text": "E Josué lhes disse:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Não temais, nem vos atemorizeis; sede fortes e valentes: porque assim fará o SENHOR a todos vossos inimigos contra os quais lutai."
                 }
             ]
         },

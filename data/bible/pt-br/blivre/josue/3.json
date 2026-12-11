@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandaram ao povo, dizendo: Quando virdes a arca do pacto do SENHOR vosso Deus, e os sacerdotes e levitas que a levam, vós partireis de vosso lugar, e marchareis atrás dela."
+                    "text": "E mandaram ao povo, dizendo:"
+                },
+                {
+                    "speaker": "israel_officers",
+                    "text": "Quando virdes a arca do pacto do SENHOR vosso Deus, e os sacerdotes e levitas que a levam, vós partireis de vosso lugar, e marchareis atrás dela."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israel_officers",
                     "text": "Porém entre vós e ela haja distância como da medida de dois mil côvados: e não vos aproximareis dela, a fim de que saibais o caminho por onde haveis de ir: porquanto vós não passastes antes de agora por este caminho."
                 }
             ]
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Josué disse ao povo: Santificai-vos, porque o SENHOR fará amanhã entre vós maravilhas."
+                    "text": "E Josué disse ao povo:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Santificai-vos, porque o SENHOR fará amanhã entre vós maravilhas."
                 }
             ]
         },
@@ -52,7 +60,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou Josué aos sacerdotes, dizendo: Tomai a arca do pacto, e passai diante do povo. E eles tomaram a arca do pacto, e foram diante do povo."
+                    "text": "E falou Josué aos sacerdotes, dizendo:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Tomai a arca do pacto, e passai diante do povo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles tomaram a arca do pacto, e foram diante do povo."
                 }
             ]
         },
@@ -61,7 +77,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Josué: Desde este dia começarei a fazer-te grande diante dos olhos de todo Israel, para que entendam que como fui com Moisés, assim serei contigo."
+                    "text": "Então o SENHOR disse a Josué:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Desde este dia começarei a fazer-te grande diante dos olhos de todo Israel, para que entendam que como fui com Moisés, assim serei contigo."
                 }
             ]
         },
@@ -69,7 +89,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu, pois, mandarás aos sacerdotes que levam a arca do pacto, dizendo: Quando houverdes entrado até a borda da água do Jordão, parareis no Jordão."
                 }
             ]
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Josué disse aos filhos de Israel: Achegai-vos aqui, e escutai as palavras do SENHOR vosso Deus."
+                    "text": "E Josué disse aos filhos de Israel:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Achegai-vos aqui, e escutai as palavras do SENHOR vosso Deus."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acrescentou Josué: Em isto conhecereis que o Deus vivente está em meio de vós, e que ele lançará de diante de vós aos cananeus, e aos heteus, e aos heveus, e aos perizeus, e aos gergeseus, e aos amorreus, e aos jebuseus."
+                    "text": "E acrescentou Josué:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Em isto conhecereis que o Deus vivente está em meio de vós, e que ele lançará de diante de vós aos cananeus, e aos heteus, e aos heveus, e aos perizeus, e aos gergeseus, e aos amorreus, e aos jebuseus."
                 }
             ]
         },
@@ -96,7 +124,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Eis que, a arca do pacto do Dominador de toda a terra passa o Jordão diante de vós."
                 }
             ]
@@ -105,7 +133,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Tomai, pois, agora doze homens das tribos de Israel, de cada tribo um."
                 }
             ]
@@ -114,7 +142,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "E quando as plantas dos pés dos sacerdotes que levam a arca do SENHOR Dominador de toda a terra, forem assentadas sobre as águas do Jordão, as águas do Jordão se partirão: porque as águas que vem de acima se deterão em um amontoado."
                 }
             ]

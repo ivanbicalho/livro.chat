@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tomai do povo doze homens, de cada tribo um,"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E mandai-lhes, dizendo: Tomai-vos daqui do meio do Jordão, do lugar de onde estão firmes os pés dos sacerdotes, doze pedras, as quais passareis convosco, e as assentareis no alojamento de onde haveis de passar a noite."
                 }
             ]
@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Josué: Passai diante da arca do SENHOR vosso Deus ao meio do Jordão; e cada um de vós tome uma pedra sobre seu ombro, conforme ao número das tribos dos filhos de Israel;"
+                    "text": "E disse-lhes Josué:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Passai diante da arca do SENHOR vosso Deus ao meio do Jordão; e cada um de vós tome uma pedra sobre seu ombro, conforme ao número das tribos dos filhos de Israel;"
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Para que isto seja sinal entre vós; e quando vossos filhos perguntarem a seus pais amanhã, dizendo: “Que vos significam estas pedras?”"
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Então vós lhes respondereis: “As águas do Jordão foram interrompidas diante da arca do pacto do SENHOR; quando ela passou pelo Jordão, as águas do Jordão se separaram; e estas pedras serão por memorial aos filhos de Israel para sempre."
                 }
             ]
@@ -141,8 +145,8 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "“Manda os sacerdotes que levam a arca do testemunho, que subam do Jordão”."
+                    "speaker": "god",
+                    "text": "Manda os sacerdotes que levam a arca do testemunho, que subam do Jordão."
                 }
             ]
         },
@@ -151,7 +155,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Josué mandou os sacerdotes, dizendo: “Subi do Jordão”."
+                    "text": "E Josué mandou os sacerdotes, dizendo:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Subi do Jordão."
                 }
             ]
         },
@@ -187,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou aos filhos de Israel, dizendo: Quando amanhã perguntarem vossos filhos a seus pais, e disserem: Que vos significam estas pedras?"
+                    "text": "E falou aos filhos de Israel, dizendo:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Quando amanhã perguntarem vossos filhos a seus pais, e disserem: Que vos significam estas pedras?"
                 }
             ]
         },
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Declarareis a vossos filhos, dizendo: Israel passou em seco por este Jordão."
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Porque o SENHOR vosso Deus secou as águas do Jordão diante de vós, até que havíeis passado, à maneira que o SENHOR vosso Deus o havia feito no mar Vermelho, ao qual secou diante de nós até que passamos:"
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Para que todos os povos da terra conheçam a mão do SENHOR, que é forte; para que temais ao SENHOR vosso Deus todos os dias."
                 }
             ]

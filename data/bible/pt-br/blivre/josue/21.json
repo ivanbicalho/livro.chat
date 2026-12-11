@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falaram-lhes em Siló na terra de Canaã, dizendo: O SENHOR mandou por Moisés que nos fossem dadas vilas para habitar, com seus campos para nossos animais."
+                    "text": "E falaram-lhes em Siló na terra de Canaã, dizendo:"
+                },
+                {
+                    "speaker": "levite_heads",
+                    "text": "O SENHOR mandou por Moisés que nos fossem dadas vilas para habitar, com seus campos para nossos animais."
                 }
             ]
         },

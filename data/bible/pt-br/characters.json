@@ -16,12 +16,28 @@
         "name": "Abraão"
     },
     {
+        "id": "achan",
+        "name": "Acã"
+    },
+    {
+        "id": "achsah",
+        "name": "Acsa"
+    },
+    {
         "id": "adam",
         "name": "Adão"
     },
     {
+        "id": "adoni_zedek",
+        "name": "Adoni-Zedeque"
+    },
+    {
         "id": "adulteress",
         "name": "Mulher adúltera"
+    },
+    {
+        "id": "ai_scouts",
+        "name": "Espias enviados a Ai"
     },
     {
         "id": "andrew",
@@ -38,6 +54,10 @@
     {
         "id": "army_commanders",
         "name": "Chefes do exército"
+    },
+    {
+        "id": "army_prince",
+        "name": "Príncipe do exército do SENHOR"
     },
     {
         "id": "arresting_party",
@@ -140,6 +160,10 @@
         "name": "Porteira"
     },
     {
+        "id": "eastern_tribes",
+        "name": "Rúben, Gade e a meia tribo de Manassés"
+    },
+    {
         "id": "egyptian_army",
         "name": "Exército egípcio"
     },
@@ -190,6 +214,10 @@
     {
         "id": "gerar_herdsmen",
         "name": "Pastores de Gerar"
+    },
+    {
+        "id": "gibeonites",
+        "name": "Gibeonitas"
     },
     {
         "id": "gilead_chiefs",
@@ -252,6 +280,18 @@
         "name": "Embaixadores de Israel"
     },
     {
+        "id": "israel_men",
+        "name": "Homens de Israel"
+    },
+    {
+        "id": "israel_officers",
+        "name": "Oficiais de Israel"
+    },
+    {
+        "id": "israel_princes",
+        "name": "Príncipes da congregação"
+    },
+    {
         "id": "israelite_foremen",
         "name": "Supervisores israelitas"
     },
@@ -270,6 +310,10 @@
     {
         "id": "jacob_sons",
         "name": "Filhos de Jacó"
+    },
+    {
+        "id": "jericho_spies",
+        "name": "Espias enviados a Jericó"
     },
     {
         "id": "jerusalem_people",
@@ -312,6 +356,10 @@
         "name": "José"
     },
     {
+        "id": "joseph_tribes",
+        "name": "Filhos de José"
+    },
+    {
         "id": "joshua",
         "name": "Josué"
     },
@@ -334,6 +382,10 @@
     {
         "id": "king_edom",
         "name": "Rei de Edom"
+    },
+    {
+        "id": "king_jericho",
+        "name": "Rei de Jericó"
     },
     {
         "id": "king_sodom",
@@ -362,6 +414,10 @@
     {
         "id": "leah",
         "name": "Lia"
+    },
+    {
+        "id": "levite_heads",
+        "name": "Chefes dos levitas"
     },
     {
         "id": "lot",
@@ -496,6 +552,10 @@
         "name": "Povo"
     },
     {
+        "id": "people_shechem",
+        "name": "Povo em Siquém"
+    },
+    {
         "id": "peter",
         "name": "Pedro"
     },
@@ -532,6 +592,14 @@
         "name": "Filipe"
     },
     {
+        "id": "phinehas",
+        "name": "Fineias"
+    },
+    {
+        "id": "phinehas_princes",
+        "name": "Fineias e os príncipes"
+    },
+    {
         "id": "pilate",
         "name": "Pilatos"
     },
@@ -554,6 +622,10 @@
     {
         "id": "rachel_leah",
         "name": "Raquel e Lia"
+    },
+    {
+        "id": "rahab",
+        "name": "Raabe"
     },
     {
         "id": "rebekah",

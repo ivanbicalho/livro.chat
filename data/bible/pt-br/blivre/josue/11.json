@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o SENHOR disse a Josué: Não tenhas medo deles, que amanhã a esta hora eu entregarei a todos estes, mortos diante de Israel: a seus cavalos aleijarás, e seus carros queimarás ao fogo."
+                    "text": "Mas o SENHOR disse a Josué:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não tenhas medo deles, que amanhã a esta hora eu entregarei a todos estes, mortos diante de Israel: a seus cavalos aleijarás, e seus carros queimarás ao fogo."
                 }
             ]
         },

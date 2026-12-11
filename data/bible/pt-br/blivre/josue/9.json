@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Assim vieram a Josué ao acampamento em Gilgal, e disseram-lhe a ele e aos de Israel: Nós viemos da terra muito distante: fazei, pois, agora conosco aliança."
+                    "text": "Assim vieram a Josué ao acampamento em Gilgal, e disseram-lhe a ele e aos de Israel:"
+                },
+                {
+                    "speaker": "gibeonites",
+                    "text": "Nós viemos da terra muito distante: fazei, pois, agora conosco aliança."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os de Israel responderam aos heveus: Talvez vós habiteis em meio de nós: como pois poderemos nós fazer aliança convosco?"
+                    "text": "E os de Israel responderam aos heveus:"
+                },
+                {
+                    "speaker": "israel_men",
+                    "text": "Talvez vós habiteis em meio de nós: como pois poderemos nós fazer aliança convosco?"
                 }
             ]
         },
@@ -70,7 +78,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam a Josué: Nós somos teus servos. E Josué lhes disse: Quem sois vós e de onde vindes?"
+                    "text": "E eles responderam a Josué:"
+                },
+                {
+                    "speaker": "gibeonites",
+                    "text": "Nós somos teus servos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Josué lhes disse:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Quem sois vós e de onde vindes?"
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Teus servos vieram de muito distantes terras, pela fama do SENHOR teu Deus; porque ouvimos sua fama, e todas as coisas que fez em Egito,"
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "gibeonites",
+                    "text": "Teus servos vieram de muito distantes terras, pela fama do SENHOR teu Deus; porque ouvimos sua fama, e todas as coisas que fez em Egito,"
                 }
             ]
         },
@@ -87,7 +111,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gibeonites",
                     "text": "E tudo o que fez aos dois reis dos amorreus que estavam da outra parte do Jordão; a Seom rei de Hesbom, e a Ogue rei de Basã, que estava em Astarote."
                 }
             ]
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gibeonites",
                     "text": "Pelo qual nossos anciãos e todos os moradores de nossa terra nos disseram: Tomai em vossas mãos provisão para o caminho, e ide ao encontro deles, e dizei-lhes: Nós somos vossos servos, e fazei agora conosco aliança."
                 }
             ]
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gibeonites",
                     "text": "Este nosso pão tomamos quente de nossas casas para o caminho o dia que saímos para vir a vós; e ei-lo aqui agora que está seco e mofado:"
                 }
             ]
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gibeonites",
                     "text": "Estes odres de vinho também os enchemos novos; ei-los aqui já rasgados: também estes nossas roupas e nossos sapatos estão já velhos por causa do muito longo caminho."
                 }
             ]
@@ -169,7 +193,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas todos os príncipes responderam a toda a congregação: Nós lhes juramos pelo SENHOR Deus de Israel; portanto, agora não lhes podemos tocar."
+                    "text": "Mas todos os príncipes responderam a toda a congregação:"
+                },
+                {
+                    "speaker": "israel_princes",
+                    "text": "Nós lhes juramos pelo SENHOR Deus de Israel; portanto, agora não lhes podemos tocar."
                 }
             ]
         },
@@ -177,7 +205,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israel_princes",
                     "text": "Isto faremos com eles: lhes deixaremos viver, para que não venha ira sobre nós por causa do juramento que lhes fizemos."
                 }
             ]
@@ -187,7 +215,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os príncipes lhes disseram: Vivam; mas sejam lenhadores e carregadores de água para toda a congregação, como os príncipes lhes disseram."
+                    "text": "E os príncipes lhes disseram:"
+                },
+                {
+                    "speaker": "israel_princes",
+                    "text": "Vivam; mas sejam lenhadores e carregadores de água para toda a congregação,"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "como os príncipes lhes disseram."
                 }
             ]
         },
@@ -196,7 +232,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamando-os Josué, lhes falou dizendo: Por que nos enganastes, dizendo, Habitamos muito longe de vós; uma vez que morais em meio de nós?"
+                    "text": "E chamando-os Josué, lhes falou dizendo:"
+                },
+                {
+                    "speaker": "joshua",
+                    "text": "Por que nos enganastes, dizendo, Habitamos muito longe de vós; uma vez que morais em meio de nós?"
                 }
             ]
         },
@@ -204,7 +244,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joshua",
                     "text": "Vós pois agora sois malditos, e não faltará de vós servo, e quem corte a lenha e tire a água para a casa de meu Deus."
                 }
             ]
@@ -214,7 +254,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam a Josué, e disseram: Quando foi dado a entender a teus servos, que o SENHOR teu Deus havia mandado a Moisés seu servo que vos havia de dar toda a terra, e que havia de destruir todos os moradores da terra diante de vós, por isto temos muito medo de vós por nossas vidas, e fizemos isto."
+                    "text": "E eles responderam a Josué, e disseram:"
+                },
+                {
+                    "speaker": "gibeonites",
+                    "text": "Quando foi dado a entender a teus servos, que o SENHOR teu Deus havia mandado a Moisés seu servo que vos havia de dar toda a terra, e que havia de destruir todos os moradores da terra diante de vós, por isto temos muito medo de vós por nossas vidas, e fizemos isto."
                 }
             ]
         },
@@ -222,7 +266,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gibeonites",
                     "text": "Agora pois, eis-nos aqui em tua mão; o que te parecer bom e correto fazer de nós, faze-o."
                 }
             ]

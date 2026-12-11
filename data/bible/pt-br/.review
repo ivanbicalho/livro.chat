@@ -77,6 +77,18 @@ Dt 29:6: "para que soubestes que eu sou o SENHOR vosso Deus" ficou em `moses`, s
 Dt 31:23: a ordem a Josué ficou `god` (sujeito implícito; "a terra que lhes jurei, e eu serei contigo"); alternativa: `moses`.
 Dt 32:1-43: o cântico ficou `moses`, conforme 31:30, embora 32:44 diga "ele, e Josué"; alternativa: id de grupo `moses_joshua`.
 Dt (avatares): `moses_elders` e `moses_priests` são quase iguais (Moisés com vultos atrás; mudam o fundo, o cajado e a cor dos vultos).
+Js 1:16-18 e Js 22:21-29: novo id `eastern_tribes` (Rúben, Gade e a meia tribo de Manassés), em vez de reutilizar `gad_reuben` de Nm 32, que não inclui Manassés; alternativa: reutilizar `gad_reuben`.
+Js 2: novo id `jericho_spies` para os dois espias, em vez de reutilizar `spies` (os doze de Nm 13); Js 2:2 (aviso impessoal ao rei) ficou `narrator`.
+Js 3:2-4: novo id `israel_officers` para os oficiais do acampamento, em vez de reutilizar `officers`; alternativa: `officers`.
+Js 4:7: a aspa de abertura sem fechamento da fonte foi mantida dentro da fala de Josué; alternativa: removê-la como edição de apresentação. Js 4:16-17: as aspas que envolviam as falas inteiras foram removidas (edição de apresentação).
+Js 5:13-15: novo id `army_prince` para o Príncipe do exército do SENHOR, seguindo o texto literal; alternativa: `angel` ou `god` (muitos leem como teofania).
+Js 9:7, 9:19-21: novos ids `israel_men` ("os de Israel") e `israel_princes` (príncipes da congregação); em 9:21 "como os príncipes lhes disseram" ficou `narrator` no fim do versículo.
+Js 10:12-13: só a ordem ao sol e à lua (v12) é `joshua`; v13, com a citação do livro de Jasar, ficou `narrator`.
+Js 17:4: reutiliza `zelophehad_daughters` de Nm 27 (mesmas cinco irmãs).
+Js 22:16-20: novo id de grupo `phinehas_princes` (Fineias e os dez príncipes); Js 22:31 só Fineias (`phinehas`). Js 22:34 ("porque é testemunho entre nós...") ficou `narrator`; alternativa: `eastern_tribes` a partir de "é testemunho".
+Js 24:2-13: depois de "Assim diz o SENHOR", a fala é `god` (regra dos oráculos) até o v13; Josué volta no v14; alternativa: `god` até o v14.
+Js 24:16-24: novo id `people_shechem` para o povo reunido em Siquém, em vez de `israelites`; alternativa: `israelites`.
+Js (avatares): `israel_officers`, `ai_scouts` e `israel_men` são parecidos (homens de pano de cabeça claro, mudam o fundo); `phinehas` e `phinehas_princes` diferem só pelos vultos e pelo fundo.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
