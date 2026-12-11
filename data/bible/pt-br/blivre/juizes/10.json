@@ -88,7 +88,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de Israel clamaram ao SENHOR, dizendo: Nós pecamos contra ti; porque deixamos a nosso Deus, e servido aos baalins."
+                    "text": "E os filhos de Israel clamaram ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Nós pecamos contra ti; porque deixamos a nosso Deus, e servido aos baalins."
                 }
             ]
         },
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR respondeu aos filhos de Israel: Não fostes oprimidos pelo Egito, pelos amorreus, pelos amonitas, dos filisteus,"
+                    "text": "E o SENHOR respondeu aos filhos de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não fostes oprimidos pelo Egito, pelos amorreus, pelos amonitas, dos filisteus,"
                 }
             ]
         },
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Dos de Sidom, de Amaleque, e de Maom, e clamando a mim vos livrei de suas mãos?"
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas vós me deixastes, e servistes a deuses alheios: portanto, eu não vos livrarei mais."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Andai, e clamai aos deuses que escolhestes para vós, que vos livrem no tempo de vossa aflição."
                 }
             ]
@@ -133,7 +141,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de Israel responderam ao SENHOR: Pecamos; faze tu conosco como bem te parecer: somente que agora nos livres neste dia."
+                    "text": "E os filhos de Israel responderam ao SENHOR:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Pecamos; faze tu conosco como bem te parecer: somente que agora nos livres neste dia."
                 }
             ]
         },
@@ -160,7 +172,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os príncipes e o povo de Gileade disseram um ao outro: Quem será o que começará a batalha contra os filhos de Amom? Ele será cabeça sobre todos os que habitam em Gileade."
+                    "text": "E os príncipes e o povo de Gileade disseram um ao outro:"
+                },
+                {
+                    "speaker": "gilead_people",
+                    "text": "Quem será o que começará a batalha contra os filhos de Amom? Ele será cabeça sobre todos os que habitam em Gileade."
                 }
             ]
         }

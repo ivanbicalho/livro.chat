@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu depois da morte de Josué, que os filhos de Israel consultaram ao SENHOR, dizendo: Quem subirá por nós primeiro para lutar contra os cananeus?"
+                    "text": "E aconteceu depois da morte de Josué, que os filhos de Israel consultaram ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Quem subirá por nós primeiro para lutar contra os cananeus?"
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR respondeu: Judá subirá; eis que eu entreguei a terra em suas mãos."
+                    "text": "E o SENHOR respondeu:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Judá subirá; eis que eu entreguei a terra em suas mãos."
                 }
             ]
         },
@@ -25,7 +33,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Judá disse a Simeão seu irmão: Sobe comigo à minha porção, e lutemos contra os cananeus, e eu também irei contigo à tua porção. E Simeão foi com ele."
+                    "text": "E Judá disse a Simeão seu irmão:"
+                },
+                {
+                    "speaker": "judah_tribe",
+                    "text": "Sobe comigo à minha porção, e lutemos contra os cananeus, e eu também irei contigo à tua porção."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Simeão foi com ele."
                 }
             ]
         },
@@ -61,7 +77,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Adoni-Bezeque: Setenta reis, cortados os polegares de suas mãos e de seus pés, colhiam as migalhas debaixo de minha mesa: como eu fiz, assim Deus me pagou. E meteram-no em Jerusalém, de onde morreu."
+                    "text": "Então disse Adoni-Bezeque:"
+                },
+                {
+                    "speaker": "adoni_bezek",
+                    "text": "Setenta reis, cortados os polegares de suas mãos e de seus pés, colhiam as migalhas debaixo de minha mesa: como eu fiz, assim Deus me pagou."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E meteram-no em Jerusalém, de onde morreu."
                 }
             ]
         },
@@ -106,7 +130,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Calebe: O que ferir a Quiriate-Sefer, e a tomar, eu lhe darei a Acsa minha filha por mulher."
+                    "text": "E disse Calebe:"
+                },
+                {
+                    "speaker": "caleb",
+                    "text": "O que ferir a Quiriate-Sefer, e a tomar, eu lhe darei a Acsa minha filha por mulher."
                 }
             ]
         },
@@ -124,7 +152,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando a levavam, persuadiu-lhe que pedisse a seu pai um campo. E ela desceu do asno, e Calebe lhe disse: Que tens?"
+                    "text": "E quando a levavam, persuadiu-lhe que pedisse a seu pai um campo. E ela desceu do asno, e Calebe lhe disse:"
+                },
+                {
+                    "speaker": "caleb",
+                    "text": "Que tens?"
                 }
             ]
         },
@@ -133,7 +165,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ela então lhe respondeu: Dá-me uma bênção: pois me deste terra de secura, que me dês também fontes de águas. Então Calebe lhe deu as fontes de acima e as fontes de abaixo."
+                    "text": "Ela então lhe respondeu:"
+                },
+                {
+                    "speaker": "achsah",
+                    "text": "Dá-me uma bênção: pois me deste terra de secura, que me dês também fontes de águas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Calebe lhe deu as fontes de acima e as fontes de abaixo."
                 }
             ]
         },
@@ -214,7 +254,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os que espiavam viram um homem que saía da cidade, e disseram-lhe: Mostra-nos agora a entrada da cidade, e faremos contigo misericórdia."
+                    "text": "E os que espiavam viram um homem que saía da cidade, e disseram-lhe:"
+                },
+                {
+                    "speaker": "bethel_spies",
+                    "text": "Mostra-nos agora a entrada da cidade, e faremos contigo misericórdia."
                 }
             ]
         },

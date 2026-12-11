@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abimelech_gideon",
                     "text": "Eu vos rogo que faleis a ouvidos de todos os de Siquém: Que tendes por melhor, que vos dominem setenta homens, todos os filhos de Jerubaal; ou que vos senhoreie um homem? Lembrai-vos que eu sou osso vosso, e carne vossa."
                 }
             ]
@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falaram por ele os irmãos de sua mãe a ouvidos de todos os de Siquém todas estas palavras: e o coração deles se inclinou em favor de Abimeleque, porque diziam: Nosso irmão é."
+                    "text": "E falaram por ele os irmãos de sua mãe a ouvidos de todos os de Siquém todas estas palavras: e o coração deles se inclinou em favor de Abimeleque, porque diziam:"
+                },
+                {
+                    "speaker": "shechem_men",
+                    "text": "Nosso irmão é."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando se o disseram a Jotão, foi e pôs-se no cume do monte de Gerizim, e levantando sua voz clamou, e disse-lhes: Ouvi-me, homens de Siquém; que Deus vos ouça."
+                    "text": "E quando se o disseram a Jotão, foi e pôs-se no cume do monte de Gerizim, e levantando sua voz clamou, e disse-lhes:"
+                },
+                {
+                    "speaker": "jotham",
+                    "text": "Ouvi-me, homens de Siquém; que Deus vos ouça."
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "Foram as árvores a eleger rei sobre si, e disseram à oliva: Reina sobre nós."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "Mas a oliveira respondeu: Tenho de deixar meu azeite, com o que por minha causa Deus e os homens são honrados, para ir a ser grande sobre as árvores?"
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "E disseram as árvores à figueira: Anda tu, reina sobre nós."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "E respondeu a figueira: Tenho de deixar minha doçura e meu bom fruto, para ir a ser grande sobre as árvores?"
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "Disseram logo as árvores à vide: Pois vem tu, reina sobre nós."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "E a vide lhes respondeu: Tenho de deixar meu mosto, que alegra a Deus e aos homens, para ir a ser grande sobre as árvores?"
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "Disseram então todas as árvores ao espinheiro: Vem tu, reina sobre nós."
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "E o espinheiro respondeu às árvores: Se em verdade me elegeis por rei sobre vós, vinde, e assegurai-vos debaixo de minha sombra: e se não, fogo saia do espinheiro que devore os cedros do Líbano."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "Agora, pois, se com verdade e com integridade tendes procedido em fazer rei a Abimeleque, e se o fizestes bem com Jerubaal e com sua casa, e se lhe haveis pagado conforme a obra de suas mãos;"
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "(Pois que meu pai lutou por vós, e expulsou longe sua vida para livrar-vos da mão de Midiã;"
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "E vós vos levantastes hoje contra a casa de meu pai, e matastes seus filhos, setenta homens, sobre uma pedra; e pusestes por rei sobre os de Siquém a Abimeleque, filho de sua criada, porquanto é vosso irmão);"
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "Se com verdade e com integridade agistes hoje com Jerubaal e com sua casa, alegrai-vos de Abimeleque, e ele se alegre de vós."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jotham",
                     "text": "E se não, fogo saia de Abimeleque, que consuma aos de Siquém e à casa de Milo; e fogo saia dos de Siquém e da casa de Milo, que consuma a Abimeleque."
                 }
             ]
@@ -250,7 +258,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Gaal filho de Ebede disse: Quem é Abimeleque e que é Siquém, para que nós a ele sirvamos? não é filho de Jerubaal? e não é Zebul seu assistente? Servi aos homens de Hamor pai de Siquém: mas por que serviríamos a ele?"
+                    "text": "E Gaal filho de Ebede disse:"
+                },
+                {
+                    "speaker": "gaal",
+                    "text": "Quem é Abimeleque e que é Siquém, para que nós a ele sirvamos? não é filho de Jerubaal? e não é Zebul seu assistente? Servi aos homens de Hamor pai de Siquém: mas por que serviríamos a ele?"
                 }
             ]
         },
@@ -258,8 +270,16 @@
             "verse": 29,
             "segments": [
                 {
+                    "speaker": "gaal",
+                    "text": "Fosse-me dado este povo abaixo de minha mão, eu expulsaria logo a Abimeleque."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Fosse-me dado este povo abaixo de minha mão, eu expulsaria logo a Abimeleque. E dizia a Abimeleque: Aumenta teus esquadrões, e sai."
+                    "text": "E dizia a Abimeleque:"
+                },
+                {
+                    "speaker": "gaal",
+                    "text": "Aumenta teus esquadrões, e sai."
                 }
             ]
         },
@@ -277,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou sagazmente mensageiros a Abimeleque, dizendo: Eis que Gaal filho de Ebede e seus irmãos vieram a Siquém, e eis que cercaram a cidade contra ti."
+                    "text": "E enviou sagazmente mensageiros a Abimeleque, dizendo:"
+                },
+                {
+                    "speaker": "zebul",
+                    "text": "Eis que Gaal filho de Ebede e seus irmãos vieram a Siquém, e eis que cercaram a cidade contra ti."
                 }
             ]
         },
@@ -285,7 +309,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zebul",
                     "text": "Levanta-te, pois, agora de noite, tu e o povo que está contigo, e põe emboscada no campo:"
                 }
             ]
@@ -294,7 +318,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zebul",
                     "text": "E pela manhã ao sair do sol te levantarás e atacarás a cidade: e ele e o povo que está com ele sairão contra ti, e tu farás com ele segundo que se te oferecerá."
                 }
             ]
@@ -322,7 +346,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo Gaal o povo, disse a Zebul: Eis ali povo que desce dos cumes dos montes. E Zebul lhe respondeu: A sombra dos montes te parece homens."
+                    "text": "E vendo Gaal o povo, disse a Zebul:"
+                },
+                {
+                    "speaker": "gaal",
+                    "text": "Eis ali povo que desce dos cumes dos montes."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Zebul lhe respondeu:"
+                },
+                {
+                    "speaker": "zebul",
+                    "text": "A sombra dos montes te parece homens."
                 }
             ]
         },
@@ -331,7 +367,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Gaal voltou a falar, e disse: Eis ali um povo que desce por meio da terra, e um esquadrão vem pelo caminho da campina de Meonenim."
+                    "text": "Mas Gaal voltou a falar, e disse:"
+                },
+                {
+                    "speaker": "gaal",
+                    "text": "Eis ali um povo que desce por meio da terra, e um esquadrão vem pelo caminho da campina de Meonenim."
                 }
             ]
         },
@@ -340,7 +380,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Zebul lhe respondeu: Onde está agora aquele teu falar, dizendo; Quem é Abimeleque para que lhe sirvamos? Não é este o povo que menosprezavas? Sai, pois, agora, e luta com ele."
+                    "text": "E Zebul lhe respondeu:"
+                },
+                {
+                    "speaker": "zebul",
+                    "text": "Onde está agora aquele teu falar, dizendo; Quem é Abimeleque para que lhe sirvamos? Não é este o povo que menosprezavas? Sai, pois, agora, e luta com ele."
                 }
             ]
         },
@@ -430,7 +474,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então subiu Abimeleque ao monte de Salmom, ele e toda a gente que com ele estava; e tomou Abimeleque um machado em sua mão, e cortou um ramo das árvores, levantou-o, e o pôs sobre seus ombros, dizendo ao povo que estava com ele: O que vós vedes que estou fazendo, fazei imediatamente como eu."
+                    "text": "Então subiu Abimeleque ao monte de Salmom, ele e toda a gente que com ele estava; e tomou Abimeleque um machado em sua mão, e cortou um ramo das árvores, levantou-o, e o pôs sobre seus ombros, dizendo ao povo que estava com ele:"
+                },
+                {
+                    "speaker": "abimelech_gideon",
+                    "text": "O que vós vedes que estou fazendo, fazei imediatamente como eu."
                 }
             ]
         },
@@ -484,7 +532,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo ele chamou a seu escudeiro, e disse-lhe: Tira tua espada e mata-me, porque não se diga de mim: Uma mulher o matou. E seu escudeiro o atravessou, e morreu."
+                    "text": "E logo ele chamou a seu escudeiro, e disse-lhe:"
+                },
+                {
+                    "speaker": "abimelech_gideon",
+                    "text": "Tira tua espada e mata-me, porque não se diga de mim: Uma mulher o matou."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E seu escudeiro o atravessou, e morreu."
                 }
             ]
         },

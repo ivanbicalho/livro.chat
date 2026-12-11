@@ -16,7 +16,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de Dã enviaram de sua tribo cinco homens de seus termos, homens valentes, de Zorá e Estaol, para que reconhecessem e explorassem bem a terra; e disseram-lhes: Ide e reconhecei a terra. Estes vieram ao monte de Efraim, até a casa de Mica, e ali passaram a noite."
+                    "text": "E os filhos de Dã enviaram de sua tribo cinco homens de seus termos, homens valentes, de Zorá e Estaol, para que reconhecessem e explorassem bem a terra; e disseram-lhes:"
+                },
+                {
+                    "speaker": "danites",
+                    "text": "Ide e reconhecei a terra."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Estes vieram ao monte de Efraim, até a casa de Mica, e ali passaram a noite."
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando estavam próximos da casa de Mica, reconheceram a voz do jovem levita; e achegando-se ali, disseram-lhe: Quem te trouxe por aqui? e que fazes aqui? e que tens tu por aqui?"
+                    "text": "E quando estavam próximos da casa de Mica, reconheceram a voz do jovem levita; e achegando-se ali, disseram-lhe:"
+                },
+                {
+                    "speaker": "danite_scouts",
+                    "text": "Quem te trouxe por aqui? e que fazes aqui? e que tens tu por aqui?"
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes respondeu: Desta e desta maneira fez comigo Mica, e me há tomado para que seja seu sacerdote."
+                    "text": "E ele lhes respondeu:"
+                },
+                {
+                    "speaker": "micah_levite",
+                    "text": "Desta e desta maneira fez comigo Mica, e me há tomado para que seja seu sacerdote."
                 }
             ]
         },
@@ -43,7 +59,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Pergunta, pois, agora a Deus, para que saibamos se há de prosperar nossa viajem que fazemos."
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "danite_scouts",
+                    "text": "Pergunta, pois, agora a Deus, para que saibamos se há de prosperar nossa viajem que fazemos."
                 }
             ]
         },
@@ -52,7 +72,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o sacerdote lhes respondeu: Ide em paz, que vosso viajem que fazeis é diante do SENHOR."
+                    "text": "E o sacerdote lhes respondeu:"
+                },
+                {
+                    "speaker": "micah_levite",
+                    "text": "Ide em paz, que vosso viajem que fazeis é diante do SENHOR."
                 }
             ]
         },
@@ -70,7 +94,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Voltando, pois, eles a seus irmãos em Zorá e Estaol, seus irmãos lhes disseram: Que há? e eles responderam:"
+                    "text": "Voltando, pois, eles a seus irmãos em Zorá e Estaol, seus irmãos lhes disseram:"
+                },
+                {
+                    "speaker": "danites",
+                    "text": "Que há?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e eles responderam:"
                 }
             ]
         },
@@ -78,7 +110,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "danite_scouts",
                     "text": "Levantai-vos, subamos contra eles; porque nós exploramos a região, e vimos que é muito boa: e vós vos estais quietos? Não sejais preguiçosos em vos dispor em marcha para ir a possuir a terra."
                 }
             ]
@@ -87,7 +119,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "danite_scouts",
                     "text": "Quando ali chegardes, vereis a uma gente segura, e a uma terra ampla; pois que Deus a entregou em vossas mãos; lugar de onde não há falta de coisa que seja na terra."
                 }
             ]
@@ -124,7 +156,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então aqueles cinco homens que haviam ido a reconhecer a terra de Laís, disseram a seus irmãos: Não sabeis como em estas casas há éfode e ídolos, e imagem de escultura e de fundição? Olhai pois o que haveis de fazer."
+                    "text": "Então aqueles cinco homens que haviam ido a reconhecer a terra de Laís, disseram a seus irmãos:"
+                },
+                {
+                    "speaker": "danite_scouts",
+                    "text": "Não sabeis como em estas casas há éfode e ídolos, e imagem de escultura e de fundição? Olhai pois o que haveis de fazer."
                 }
             ]
         },
@@ -160,7 +196,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Entrando, pois, aqueles na casa de Mica, tomaram a imagem de escultura, o éfode, e os ídolos, e a imagem de fundição. E o sacerdote lhes disse: Que fazeis vós?"
+                    "text": "Entrando, pois, aqueles na casa de Mica, tomaram a imagem de escultura, o éfode, e os ídolos, e a imagem de fundição. E o sacerdote lhes disse:"
+                },
+                {
+                    "speaker": "micah_levite",
+                    "text": "Que fazeis vós?"
                 }
             ]
         },
@@ -169,7 +209,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe responderam: Cala, põe a mão sobre tua boca, e vem conosco, para que sejas nosso pai e sacerdote. É melhor que tu sejas sacerdote em casa de um homem só, que de uma tribo e família de Israel?"
+                    "text": "E eles lhe responderam:"
+                },
+                {
+                    "speaker": "danite_scouts",
+                    "text": "Cala, põe a mão sobre tua boca, e vem conosco, para que sejas nosso pai e sacerdote. É melhor que tu sejas sacerdote em casa de um homem só, que de uma tribo e família de Israel?"
                 }
             ]
         },
@@ -205,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E gritando aos de Dã, estes viraram seus rostos, e disseram a Mica: Que tens que juntaste gente?"
+                    "text": "E gritando aos de Dã, estes viraram seus rostos, e disseram a Mica:"
+                },
+                {
+                    "speaker": "danites",
+                    "text": "Que tens que juntaste gente?"
                 }
             ]
         },
@@ -214,7 +262,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Meus deuses que eu fiz, que levais juntamente com o sacerdote, e vos vades: que mais me resta? E a que propósito me dizeis: Que tens?"
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "micah",
+                    "text": "Meus deuses que eu fiz, que levais juntamente com o sacerdote, e vos vades: que mais me resta? E a que propósito me dizeis: Que tens?"
                 }
             ]
         },
@@ -223,7 +275,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de Dã lhe disseram: Não grites atrás de nós, não seja que os de ânimo impetuoso vos acometam, e percas também tua vida, e a vida dos teus."
+                    "text": "E os filhos de Dã lhe disseram:"
+                },
+                {
+                    "speaker": "danites",
+                    "text": "Não grites atrás de nós, não seja que os de ânimo impetuoso vos acometam, e percas também tua vida, e a vida dos teus."
                 }
             ]
         },

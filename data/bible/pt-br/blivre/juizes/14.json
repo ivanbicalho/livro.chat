@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E subiu, e declarou-o a seu pai e a sua mãe, dizendo: Eu vi em Timna uma mulher das filhas dos filisteus: rogo-vos que a deis a mim por mulher."
+                    "text": "E subiu, e declarou-o a seu pai e a sua mãe, dizendo:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Eu vi em Timna uma mulher das filhas dos filisteus: rogo-vos que a deis a mim por mulher."
                 }
             ]
         },
@@ -25,7 +29,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seu pai e sua mãe lhe disseram: Não há mulher entre as filhas de teus irmãos, nem em todo meu povo, para que vás tu a tomar mulher dos filisteus incircuncisos? E Sansão respondeu a seu pai: Toma-a a mim por mulher, porque esta agradou a meus olhos."
+                    "text": "E seu pai e sua mãe lhe disseram:"
+                },
+                {
+                    "speaker": "samson_parents",
+                    "text": "Não há mulher entre as filhas de teus irmãos, nem em todo meu povo, para que vás tu a tomar mulher dos filisteus incircuncisos?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Sansão respondeu a seu pai:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Toma-a a mim por mulher, porque esta agradou a meus olhos."
                 }
             ]
         },
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Aos quais Sansão disse: Eu vos proporei agora um enigma, o qual se nos sete dias do banquete vós me declarardes e descobrirdes, eu vos darei trinta sábanas e trinta mudas de vestidos."
+                    "text": "Aos quais Sansão disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Eu vos proporei agora um enigma, o qual se nos sete dias do banquete vós me declarardes e descobrirdes, eu vos darei trinta sábanas e trinta mudas de vestidos."
                 }
             ]
         },
@@ -114,8 +134,16 @@
             "verse": 13,
             "segments": [
                 {
+                    "speaker": "samson",
+                    "text": "Mas se não o souberes declarar a mim, vós me dareis as trinta mantas e as trinta mudas de vestidos."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Mas se não o souberes declarar a mim, vós me dareis as trinta mantas e as trinta mudas de vestidos. E eles responderam: Propõe-nos teu enigma, e o ouviremos."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "timnah_companions",
+                    "text": "Propõe-nos teu enigma, e o ouviremos."
                 }
             ]
         },
@@ -124,7 +152,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhes disse: Do comedor saiu comida, E do forte saiu doçura. E eles não puderam declarar-lhe o enigma em três dias."
+                    "text": "Então lhes disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Do comedor saiu comida, E do forte saiu doçura."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles não puderam declarar-lhe o enigma em três dias."
                 }
             ]
         },
@@ -133,7 +169,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao sétimo dia disseram à mulher de Sansão: Induz a teu marido a que nos declare este enigma, para que não te queimemos a ti e à casa de teu pai. Chamaste-nos aqui para possuir-nos?"
+                    "text": "E ao sétimo dia disseram à mulher de Sansão:"
+                },
+                {
+                    "speaker": "timnah_companions",
+                    "text": "Induz a teu marido a que nos declare este enigma, para que não te queimemos a ti e à casa de teu pai. Chamaste-nos aqui para possuir-nos?"
                 }
             ]
         },
@@ -142,7 +182,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chorou a mulher de Sansão diante dele, e disse: Somente me aborreces e não me amas, pois que não me declaras o enigma que propuseste aos filhos de meu povo. E ele respondeu: Eis que nem a meu pai nem a minha mãe o declarei; e havia eu de declará-lo a ti?"
+                    "text": "E chorou a mulher de Sansão diante dele, e disse:"
+                },
+                {
+                    "speaker": "samson_wife",
+                    "text": "Somente me aborreces e não me amas, pois que não me declaras o enigma que propuseste aos filhos de meu povo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Eis que nem a meu pai nem a minha mãe o declarei; e havia eu de declará-lo a ti?"
                 }
             ]
         },
@@ -160,7 +212,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao sétimo dia, antes que o sol se pusesse, os da cidade lhe disseram: Que coisa mais doce que o mel? E que coisa mais forte que o leão? Se não arásseis com minha novilha, Nunca teríeis descoberto meu enigma."
+                    "text": "E ao sétimo dia, antes que o sol se pusesse, os da cidade lhe disseram:"
+                },
+                {
+                    "speaker": "timnah_companions",
+                    "text": "Que coisa mais doce que o mel? E que coisa mais forte que o leão?"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Se não arásseis com minha novilha, Nunca teríeis descoberto meu enigma."
                 }
             ]
         },

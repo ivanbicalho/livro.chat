@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de Benjamim ouviram que os filhos de Israel haviam subido a Mispá. E disseram os filhos de Israel: Dizei como foi esta maldade."
+                    "text": "E os filhos de Benjamim ouviram que os filhos de Israel haviam subido a Mispá. E disseram os filhos de Israel:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Dizei como foi esta maldade."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o homem levita, marido da mulher morta, respondeu e disse: Eu cheguei a Gibeá de Benjamim com minha concubina, para ter ali a noite."
+                    "text": "Então o homem levita, marido da mulher morta, respondeu e disse:"
+                },
+                {
+                    "speaker": "ephraim_levite",
+                    "text": "Eu cheguei a Gibeá de Benjamim com minha concubina, para ter ali a noite."
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephraim_levite",
                     "text": "E levantando-se contra mim os de Gibeá, cercaram sobre mim a casa de noite, com ideia de matar-me, e oprimiram minha concubina de tal maneira, que ela foi morta."
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephraim_levite",
                     "text": "Então tomando eu minha concubina, cortei-a em peças, e enviei-as por todo aquele termo da possessão de Israel: porquanto fizeram maldade e crime em Israel."
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephraim_levite",
                     "text": "Eis que todos vós os filhos de Israel estais presentes; dai-vos aqui parecer e conselho."
                 }
             ]
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então todo aquele povo, como um só homem, se levantou, e disseram: Nenhum de nós irá à sua tenda, nem nos apartaremos cada um à sua casa,"
+                    "text": "Então todo aquele povo, como um só homem, se levantou, e disseram:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Nenhum de nós irá à sua tenda, nem nos apartaremos cada um à sua casa,"
                 }
             ]
         },
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israelites",
                     "text": "Até que façamos isto sobre Gibeá: que lancemos sortes contra ela;"
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israelites",
                     "text": "E tomaremos dez homens de cada cem por todas as tribos de Israel, e de cada mil cem, e mil de cada dez mil, que levem mantimento para o povo que deve agir, indo contra Gibeá de Benjamim, conforme toda a abominação que havia cometido em Israel."
                 }
             ]
@@ -106,7 +118,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E as tribos de Israel enviaram homens por toda a tribo de Benjamim, dizendo: Que maldade é esta que foi feita entre vós?"
+                    "text": "E as tribos de Israel enviaram homens por toda a tribo de Benjamim, dizendo:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Que maldade é esta que foi feita entre vós?"
                 }
             ]
         },
@@ -114,8 +130,12 @@
             "verse": 13,
             "segments": [
                 {
+                    "speaker": "israelites",
+                    "text": "Entregai, pois, agora aqueles homens, malignos, que estão em Gibeá, para que os matemos, e varramos o mal de Israel."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Entregai, pois, agora aqueles homens, malignos, que estão em Gibeá, para que os matemos, e varramos o mal de Israel. Mas os de Benjamim não quiseram ouvir a voz de seus irmãos os filhos de Israel;"
+                    "text": "Mas os de Benjamim não quiseram ouvir a voz de seus irmãos os filhos de Israel;"
                 }
             ]
         },
@@ -160,7 +180,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Levantaram-se logo os filhos de Israel, e subiram à casa de Deus, e consultaram a Deus, dizendo: Quem subirá de nós o primeiro na guerra contra os filhos de Benjamim? E o SENHOR respondeu: Judá o primeiro."
+                    "text": "Levantaram-se logo os filhos de Israel, e subiram à casa de Deus, e consultaram a Deus, dizendo:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Quem subirá de nós o primeiro na guerra contra os filhos de Benjamim?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR respondeu:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Judá o primeiro."
                 }
             ]
         },
@@ -205,7 +237,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque os filhos de Israel subiram, e choraram diante do SENHOR até à tarde, e consultaram com o SENHOR, dizendo: Voltarei a lutar com os filhos de Benjamim meu irmão? E o SENHOR lhes respondeu: Subi contra ele."
+                    "text": "Porque os filhos de Israel subiram, e choraram diante do SENHOR até à tarde, e consultaram com o SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Voltarei a lutar com os filhos de Benjamim meu irmão?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR lhes respondeu:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Subi contra ele."
                 }
             ]
         },
@@ -250,7 +294,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Fineias, filho de Eleazar, filho de Arão, se apresentava diante dela naqueles dias,) e disseram: Voltarei a sair em batalha contra os filhos de Benjamim meu irmão, ou ficarei quieto? E o SENHOR disse: Subi, que amanhã eu o entregarei em tua mão."
+                    "text": "E Fineias, filho de Eleazar, filho de Arão, se apresentava diante dela naqueles dias,) e disseram:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Voltarei a sair em batalha contra os filhos de Benjamim meu irmão, ou ficarei quieto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Subi, que amanhã eu o entregarei em tua mão."
                 }
             ]
         },
@@ -286,7 +342,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filhos de Benjamim diziam: Derrotados são diante de nós, como antes. Mas os filhos de Israel diziam: Fugiremos, e os afastaremos da cidade até os caminhos."
+                    "text": "E os filhos de Benjamim diziam:"
+                },
+                {
+                    "speaker": "benjamites",
+                    "text": "Derrotados são diante de nós, como antes."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas os filhos de Israel diziam:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Fugiremos, e os afastaremos da cidade até os caminhos."
                 }
             ]
         },
@@ -349,7 +417,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Logo, pois, que os de Israel se viraram na batalha, os de Benjamim começaram a derrubar feridos de Israel uns trinta homens, e já diziam: Certamente eles caíram diante de nós, como na primeira batalha."
+                    "text": "Logo, pois, que os de Israel se viraram na batalha, os de Benjamim começaram a derrubar feridos de Israel uns trinta homens, e já diziam:"
+                },
+                {
+                    "speaker": "benjamites",
+                    "text": "Certamente eles caíram diante de nós, como na primeira batalha."
                 }
             ]
         },

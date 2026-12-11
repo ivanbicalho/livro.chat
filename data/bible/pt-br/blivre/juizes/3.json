@@ -169,7 +169,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele se virou desde os ídolos que estão em Gilgal, e disse: Rei, uma palavra secreta tenho que dizer-te. Ele então disse: Cala. E sairam-se de com ele todos os que diante dele estavam."
+                    "text": "Mas ele se virou desde os ídolos que estão em Gilgal, e disse:"
+                },
+                {
+                    "speaker": "ehud",
+                    "text": "Rei, uma palavra secreta tenho que dizer-te."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ele então disse:"
+                },
+                {
+                    "speaker": "eglon",
+                    "text": "Cala."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E sairam-se de com ele todos os que diante dele estavam."
                 }
             ]
         },
@@ -178,7 +194,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chegou-se Eúde a ele, o qual estava sentado sozinho em uma sala de verão. E Eúde disse: Tenho palavra de Deus para ti. Ele então se levantou da cadeira."
+                    "text": "E chegou-se Eúde a ele, o qual estava sentado sozinho em uma sala de verão. E Eúde disse:"
+                },
+                {
+                    "speaker": "ehud",
+                    "text": "Tenho palavra de Deus para ti."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ele então se levantou da cadeira."
                 }
             ]
         },
@@ -214,7 +238,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saído ele, vieram seus servos, os quais vendo as portas da sala fechadas, disseram: Sem dúvida ele está fazendo suas necessidades na sala de verão."
+                    "text": "E saído ele, vieram seus servos, os quais vendo as portas da sala fechadas, disseram:"
+                },
+                {
+                    "speaker": "eglon_servants",
+                    "text": "Sem dúvida ele está fazendo suas necessidades na sala de verão."
                 }
             ]
         },
@@ -250,7 +278,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele lhes disse: Segui-me, porque o SENHOR entregou vossos inimigos os moabitas em vossas mãos. E desceram atrás dele, e tomaram os vaus do Jordão a Moabe, e não deixaram passar a ninguém."
+                    "text": "Então ele lhes disse:"
+                },
+                {
+                    "speaker": "ehud",
+                    "text": "Segui-me, porque o SENHOR entregou vossos inimigos os moabitas em vossas mãos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E desceram atrás dele, e tomaram os vaus do Jordão a Moabe, e não deixaram passar a ninguém."
                 }
             ]
         },

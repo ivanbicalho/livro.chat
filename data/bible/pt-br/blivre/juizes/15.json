@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu depois de dias, que no tempo da colheita do trigo, Sansão visitou à sua mulher com um cabrito, dizendo: Entrarei à minha mulher à câmara. Mas o pai dela não o deixou entrar."
+                    "text": "E aconteceu depois de dias, que no tempo da colheita do trigo, Sansão visitou à sua mulher com um cabrito, dizendo:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Entrarei à minha mulher à câmara."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas o pai dela não o deixou entrar."
                 }
             ]
         },
@@ -16,7 +24,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o pai dela: Persuadi-me que a aborrecias, e dei-a a teu companheiro. Mas sua irmã menor, não é mais bela que ela? Toma-a, pois, em seu lugar."
+                    "text": "E disse o pai dela:"
+                },
+                {
+                    "speaker": "samson_father_in_law",
+                    "text": "Persuadi-me que a aborrecias, e dei-a a teu companheiro. Mas sua irmã menor, não é mais bela que ela? Toma-a, pois, em seu lugar."
                 }
             ]
         },
@@ -25,7 +37,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Sansão lhes respondeu: Eu serei sem culpa esta vez para com os filisteus, se mal lhes fizer."
+                    "text": "E Sansão lhes respondeu:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Eu serei sem culpa esta vez para com os filisteus, se mal lhes fizer."
                 }
             ]
         },
@@ -52,7 +68,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram os filisteus: Quem fez isto? E foi-lhes dito: Sansão, o genro do timnateu, porque lhe tirou sua mulher e a deu a seu companheiro. E vieram os filisteus, e queimaram a fogo a ela e a seu pai."
+                    "text": "E disseram os filisteus:"
+                },
+                {
+                    "speaker": "philistines",
+                    "text": "Quem fez isto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foi-lhes dito: Sansão, o genro do timnateu, porque lhe tirou sua mulher e a deu a seu companheiro. E vieram os filisteus, e queimaram a fogo a ela e a seu pai."
                 }
             ]
         },
@@ -61,7 +85,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Sansão lhes disse: Assim o havíeis de fazer? Mas eu me vingarei de vós, e depois cessarei."
+                    "text": "Então Sansão lhes disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Assim o havíeis de fazer? Mas eu me vingarei de vós, e depois cessarei."
                 }
             ]
         },
@@ -88,7 +116,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os homens de Judá lhes disseram: Por que subistes contra nós? E eles responderam: A prender a Sansão subimos, para fazer-lhe como ele nos fez."
+                    "text": "E os homens de Judá lhes disseram:"
+                },
+                {
+                    "speaker": "judah_men",
+                    "text": "Por que subistes contra nós?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "philistines",
+                    "text": "A prender a Sansão subimos, para fazer-lhe como ele nos fez."
                 }
             ]
         },
@@ -97,7 +137,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vieram três mil homens de Judá à caverna da penha de Etã, e disseram a Sansão: Não sabes tu que os filisteus dominam sobre nós? Por que nos fizeste isto? E ele lhes respondeu: Eu lhes fiz como eles me fizeram."
+                    "text": "E vieram três mil homens de Judá à caverna da penha de Etã, e disseram a Sansão:"
+                },
+                {
+                    "speaker": "judah_men",
+                    "text": "Não sabes tu que os filisteus dominam sobre nós? Por que nos fizeste isto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes respondeu:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Eu lhes fiz como eles me fizeram."
                 }
             ]
         },
@@ -106,7 +158,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles então lhe disseram: Nós viemos para prender-te, e entregar-te em mão dos filisteus. E Sansão lhes respondeu: Jurai-me que vós não me matareis."
+                    "text": "Eles então lhe disseram:"
+                },
+                {
+                    "speaker": "judah_men",
+                    "text": "Nós viemos para prender-te, e entregar-te em mão dos filisteus."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Sansão lhes respondeu:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Jurai-me que vós não me matareis."
                 }
             ]
         },
@@ -115,7 +179,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe responderam, dizendo: Não, somente te prenderemos, e te entregaremos em suas mãos; mas não te mataremos. Então lhe ataram com duas cordas novas, e fizeram-lhe vir da penha."
+                    "text": "E eles lhe responderam, dizendo:"
+                },
+                {
+                    "speaker": "judah_men",
+                    "text": "Não, somente te prenderemos, e te entregaremos em suas mãos; mas não te mataremos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então lhe ataram com duas cordas novas, e fizeram-lhe vir da penha."
                 }
             ]
         },
@@ -142,7 +214,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Sansão disse: Com a queixada de um asno, um amontoado, dois amontoados; Com a queixada de um asno feri mil homens."
+                    "text": "Então Sansão disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Com a queixada de um asno, um amontoado, dois amontoados; Com a queixada de um asno feri mil homens."
                 }
             ]
         },
@@ -160,7 +236,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tendo grande sede, clamou logo ao SENHOR, e disse: Tu deste esta grande salvação por meio de teu servo: e morrerei eu agora de sede, e cairei em mão dos incircuncisos?"
+                    "text": "E tendo grande sede, clamou logo ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "samson",
+                    "text": "Tu deste esta grande salvação por meio de teu servo: e morrerei eu agora de sede, e cairei em mão dos incircuncisos?"
                 }
             ]
         },

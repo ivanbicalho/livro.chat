@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O qual disse à sua mãe: Os mil e cem siclos de prata que te foram furtados, pelo que tu amaldiçoavas ouvindo-o eu, eis que eu tenho este dinheiro: eu o havia tomado. Então a mãe disse: Bendito sejas do SENHOR, filho meu."
+                    "text": "O qual disse à sua mãe:"
+                },
+                {
+                    "speaker": "micah",
+                    "text": "Os mil e cem siclos de prata que te foram furtados, pelo que tu amaldiçoavas ouvindo-o eu, eis que eu tenho este dinheiro: eu o havia tomado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então a mãe disse:"
+                },
+                {
+                    "speaker": "micah_mother",
+                    "text": "Bendito sejas do SENHOR, filho meu."
                 }
             ]
         },
@@ -25,7 +37,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo que ele devolveu à sua mãe os mil e cem siclos de prata, sua mãe disse: Eu dediquei este dinheiro ao SENHOR de minha mão para ti, filho meu, para que faças uma imagem de escultura e de fundição: agora, pois, eu o devolvo a ti."
+                    "text": "E logo que ele devolveu à sua mãe os mil e cem siclos de prata, sua mãe disse:"
+                },
+                {
+                    "speaker": "micah_mother",
+                    "text": "Eu dediquei este dinheiro ao SENHOR de minha mão para ti, filho meu, para que faças uma imagem de escultura e de fundição: agora, pois, eu o devolvo a ti."
                 }
             ]
         },
@@ -79,7 +95,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Mica lhe disse: De onde vens? E o levita lhe respondeu: Sou de Belém de Judá, e vou a viver de onde achar."
+                    "text": "E Mica lhe disse:"
+                },
+                {
+                    "speaker": "micah",
+                    "text": "De onde vens?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o levita lhe respondeu:"
+                },
+                {
+                    "speaker": "micah_levite",
+                    "text": "Sou de Belém de Judá, e vou a viver de onde achar."
                 }
             ]
         },
@@ -88,7 +116,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Mica lhe disse: Fica-te em minha casa, e me serás em lugar de pai e sacerdote; e eu te darei dez siclos de prata por ano, e o ordinário de vestimentas, e tua comida. E o levita ficou."
+                    "text": "Então Mica lhe disse:"
+                },
+                {
+                    "speaker": "micah",
+                    "text": "Fica-te em minha casa, e me serás em lugar de pai e sacerdote; e eu te darei dez siclos de prata por ano, e o ordinário de vestimentas, e tua comida."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o levita ficou."
                 }
             ]
         },
@@ -115,7 +151,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Mica disse: Agora sei que o SENHOR me fará bem, pois que o levita é feito meu sacerdote."
+                    "text": "E Mica disse:"
+                },
+                {
+                    "speaker": "micah",
+                    "text": "Agora sei que o SENHOR me fará bem, pois que o levita é feito meu sacerdote."
                 }
             ]
         }

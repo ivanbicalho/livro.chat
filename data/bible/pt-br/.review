@@ -89,6 +89,30 @@ Js 22:16-20: novo id de grupo `phinehas_princes` (Fineias e os dez príncipes); 
 Js 24:2-13: depois de "Assim diz o SENHOR", a fala é `god` (regra dos oráculos) até o v13; Josué volta no v14; alternativa: `god` até o v14.
 Js 24:16-24: novo id `people_shechem` para o povo reunido em Siquém, em vez de `israelites`; alternativa: `israelites`.
 Js (avatares): `israel_officers`, `ai_scouts` e `israel_men` são parecidos (homens de pano de cabeça claro, mudam o fundo); `phinehas` e `phinehas_princes` diferem só pelos vultos e pelo fundo.
+Jz 2:1-3 e Jz 2:20-22: aspas “ ” que envolviam a fala removidas (edição de apresentação com force).
+Jz 5:1-31: o cântico ficou com o id de grupo `deborah_barak` ("cantou Débora, com Baraque"), embora o verbo seja singular e o v7 diga "eu Débora"; alternativa: `deborah`. As palavras do anjo (v23) e da mãe de Sísera (v28-30) ficaram aninhadas no cântico; v31b é narrador.
+Jz 6:18: a resposta depois de "E ele respondeu:" ficou com `angel` (o anjo do SENHOR, v11-22), seguindo o lead-in literal.
+Jz 6:29: "disseram-lhes: Gideão filho de Joás o fez" ficou narrador (relato impessoal de informantes sem nome); alternativa: id próprio para os informantes ou `ophrah_men`.
+Jz 6:32: a explicação do nome Jerubaal ("porque disse: Pleiteie Baal contra ele") atribuída a `joash`, como em Gn 30:6; alternativa: narrador.
+Jz 8:1 e Jz 12:1-4: dois ids para os homens de Efraim (`ephraimites` "Efraimitas" com Gideão; `ephraim_men` "Homens de Efraim" com Jefté), por serem cenas e gerações diferentes; alternativa: um só id.
+Jz 8:22: os homens que oferecem o reino a Gideão usam `israelites`; alternativa: id da cena (ex. `israelites_gideon`).
+Jz 9: novo id `abimelech_gideon` para o filho de Gideão, distinto de `abimelech` (rei de Gerar em Gênesis).
+Jz 9:3: "Nosso irmão é" atribuído a `shechem_men` (os de Siquém cujo coração se inclinou); alternativa: os irmãos da mãe de Abimeleque.
+Jz 9:8-15: a fábula das árvores (falas da oliveira, figueira, videira e espinheiro) ficou toda dentro de `jotham`, como citação aninhada.
+Jz 10:18: "os príncipes e o povo de Gileade" com `gilead_people`; alternativa: id combinado (ex. `gilead_princes_people`).
+Jz 11:15-27: "Para dizer-lhe: Jefté disse assim:" ficou narrador; a mensagem segue como `jephthah` até o v27, embora levada pelos mensageiros.
+Jz 12:4: "Vós sois fugitivos de Efraim..." atribuído a `ephraim_men` (zombaria dos efraimitas); alternativa: os gileaditas.
+Jz 12:5-6: novo id `ephraim_fugitive` para as falas do efraimita ("passarei?", "Não;", "Sibolete;"), introduzidas por vírgula e não dois-pontos; "passarei?" começa em minúscula e fica numa bolha curta; alternativa: todo o diálogo habitual como narrador (incluindo `gilead_guards`).
+Jz 14:18: "os da cidade" ficou com `timnah_companions` (os trinta do enigma); alternativa: novo id `timnah_men`. A resposta de Sansão ("Se não arásseis com minha novilha...") não tem lead-in no original e foi atribuída a `samson` pelo contexto.
+Jz 16:2: "estiveram calados toda aquela noite, dizendo: Até a luz da manhã..." ficou com `gaza_men` (plano/fala interior); alternativa: narrador.
+Jz 16:20: "Esta vez sairei como as outras..." ficou com `samson` (fala interior: "se disse" ao despertar).
+Jz 16:25: "Chamai a Sansão" atribuído a `philistine_people` (os mais próximos, v24); alternativa: `philistine_lords`.
+Jz 18:19: "eles" que respondem ao sacerdote ficaram `danite_scouts` (os cinco do v17); alternativa: `danites`.
+Jz 19:30: o dizer repetido de "todo aquele que o via" ficou com o id de grupo `onlookers`; alternativa: narrador (relato impessoal).
+Jz 20:12: a mensagem dos homens enviados pelas tribos ficou `israelites`; alternativa: id para os mensageiros.
+Jz 21:1 e Jz 21:5: o juramento do v1 ("os homens de Israel") ficou `israelites`, como em Jz 20, e não `israel_men` (Js 9); o juramento citado no v5 ficou narrador; alternativa: `israel_men` no v1.
+Jz 21:19: removido o aparte redundante "disseram," no meio da fala de `congregation_elders` (edição de apresentação com force).
+Jz (avatares): `succoth_chiefs`, `gilead_elders` e `congregation_elders` são parecidos (anciãos de turbante, mudam a cor e o fundo); `philistines`, `timnah_companions` e `philistine_lords` dividem o cocar de penas.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

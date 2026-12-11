@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A esta mulher apareceu o anjo do SENHOR, e disse-lhe: Eis que tu és estéril, e não pariste: mas conceberás e darás à luz um filho."
+                    "text": "A esta mulher apareceu o anjo do SENHOR, e disse-lhe:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Eis que tu és estéril, e não pariste: mas conceberás e darás à luz um filho."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "Agora, pois, olha que agora não bebas vinho, nem bebida forte, nem comas coisa imunda."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "Porque tu te farás grávida, e darás à luz um filho: e não subirá navalha sobre sua cabeça, porque aquele menino será nazireu a Deus desde o ventre, e ele começará a salvar a Israel da mão dos filisteus."
                 }
             ]
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a mulher veio e contou-o a seu marido, dizendo: Um homem de Deus veio a mim, cujo aspecto era como o aspecto de um anjo de Deus, terrível em grande maneira; e não lhe perguntei de onde nem quem era, nem tampouco ele me disse seu nome."
+                    "text": "E a mulher veio e contou-o a seu marido, dizendo:"
+                },
+                {
+                    "speaker": "manoah_wife",
+                    "text": "Um homem de Deus veio a mim, cujo aspecto era como o aspecto de um anjo de Deus, terrível em grande maneira; e não lhe perguntei de onde nem quem era, nem tampouco ele me disse seu nome."
                 }
             ]
         },
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "manoah_wife",
                     "text": "E disse-me: Eis que tu conceberás, e darás à luz um filho: portanto, agora não bebas vinho, nem bebida forte, nem comas coisa imunda; porque este menino desde o ventre será nazireu a Deus até o dia de sua morte."
                 }
             ]
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então orou Manoá ao SENHOR, e disse: Ah, Senhor meu, eu te rogo que aquele homem de Deus que enviaste, torne agora a vir a nós, e nos ensine o que havemos de fazer com o menino que há de nascer."
+                    "text": "Então orou Manoá ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "manoah",
+                    "text": "Ah, Senhor meu, eu te rogo que aquele homem de Deus que enviaste, torne agora a vir a nós, e nos ensine o que havemos de fazer com o menino que há de nascer."
                 }
             ]
         },
@@ -88,7 +100,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a mulher correu prontamente, e noticiou-o a seu marido, dizendo-lhe: Olha que se me apareceu aquele homem que veio a mim o outro dia."
+                    "text": "E a mulher correu prontamente, e noticiou-o a seu marido, dizendo-lhe:"
+                },
+                {
+                    "speaker": "manoah_wife",
+                    "text": "Olha que se me apareceu aquele homem que veio a mim o outro dia."
                 }
             ]
         },
@@ -97,7 +113,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantou-se Manoá, e seguiu a sua mulher; e assim que chegou ao homem, disse-lhe: És tu aquele homem que falaste à mulher? E ele disse: Eu sou."
+                    "text": "E levantou-se Manoá, e seguiu a sua mulher; e assim que chegou ao homem, disse-lhe:"
+                },
+                {
+                    "speaker": "manoah",
+                    "text": "És tu aquele homem que falaste à mulher?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Eu sou."
                 }
             ]
         },
@@ -106,7 +134,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Manoá disse: Cumpra-se pois tua palavra. Que ordem se terá com o menino, e que deve?"
+                    "text": "Então Manoá disse:"
+                },
+                {
+                    "speaker": "manoah",
+                    "text": "Cumpra-se pois tua palavra. Que ordem se terá com o menino, e que deve?"
                 }
             ]
         },
@@ -115,7 +147,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo do SENHOR respondeu a Manoá: A mulher se guardará de todas as coisas que eu lhe disse:"
+                    "text": "E o anjo do SENHOR respondeu a Manoá:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "A mulher se guardará de todas as coisas que eu lhe disse:"
                 }
             ]
         },
@@ -123,7 +159,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "Ela não comerá coisa que proceda da vide que dá vinho; não beberá vinho nem bebida forte, e não comerá coisa imunda: há de guardar tudo o que lhe mandei."
                 }
             ]
@@ -133,7 +169,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Manoá disse ao anjo do SENHOR: Rogo-te permitas que te detenhamos, e preparemos um cabrito que pôr diante de ti."
+                    "text": "Então Manoá disse ao anjo do SENHOR:"
+                },
+                {
+                    "speaker": "manoah",
+                    "text": "Rogo-te permitas que te detenhamos, e preparemos um cabrito que pôr diante de ti."
                 }
             ]
         },
@@ -142,7 +182,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo do SENHOR respondeu a Manoá: Ainda que me detenhas não comerei de teu pão: mas se quiseres fazer holocausto, sacrifica-o ao SENHOR. E não sabia Manoá que aquele fosse anjo do SENHOR."
+                    "text": "E o anjo do SENHOR respondeu a Manoá:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Ainda que me detenhas não comerei de teu pão: mas se quiseres fazer holocausto, sacrifica-o ao SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E não sabia Manoá que aquele fosse anjo do SENHOR."
                 }
             ]
         },
@@ -151,7 +199,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Manoá ao anjo do SENHOR: Como é teu nome, para que quando se cumprir tua palavra te honremos?"
+                    "text": "Então disse Manoá ao anjo do SENHOR:"
+                },
+                {
+                    "speaker": "manoah",
+                    "text": "Como é teu nome, para que quando se cumprir tua palavra te honremos?"
                 }
             ]
         },
@@ -160,7 +212,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo do SENHOR respondeu: Por que perguntas por meu nome, que é oculto?"
+                    "text": "E o anjo do SENHOR respondeu:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Por que perguntas por meu nome, que é oculto?"
                 }
             ]
         },
@@ -196,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Manoá à sua mulher: Certamente morreremos, porque vimos a Deus."
+                    "text": "E disse Manoá à sua mulher:"
+                },
+                {
+                    "speaker": "manoah",
+                    "text": "Certamente morreremos, porque vimos a Deus."
                 }
             ]
         },
@@ -205,7 +265,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sua mulher lhe respondeu: Se o SENHOR nos quisesse matar, não tomaria de nossas mãos o holocausto e a oferta de alimentos, nem nos teria mostrado todas estas coisas, nem em tal tempo nos haveria anunciado isto."
+                    "text": "E sua mulher lhe respondeu:"
+                },
+                {
+                    "speaker": "manoah_wife",
+                    "text": "Se o SENHOR nos quisesse matar, não tomaria de nossas mãos o holocausto e a oferta de alimentos, nem nos teria mostrado todas estas coisas, nem em tal tempo nos haveria anunciado isto."
                 }
             ]
         },

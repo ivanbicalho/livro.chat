@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E juntando-se os homens de Efraim, passaram até o norte, e disseram a Jefté: Por que foste a fazer guerra contra os filhos de Amom, e não nos chamaste para que fôssemos contigo? Nós queimaremos a fogo tua casa contigo."
+                    "text": "E juntando-se os homens de Efraim, passaram até o norte, e disseram a Jefté:"
+                },
+                {
+                    "speaker": "ephraim_men",
+                    "text": "Por que foste a fazer guerra contra os filhos de Amom, e não nos chamaste para que fôssemos contigo? Nós queimaremos a fogo tua casa contigo."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jefté lhes respondeu: Eu tive, e meu povo, uma grande contenda com os filhos de Amom, e vos chamei, e não me defendestes de suas mãos."
+                    "text": "E Jefté lhes respondeu:"
+                },
+                {
+                    "speaker": "jephthah",
+                    "text": "Eu tive, e meu povo, uma grande contenda com os filhos de Amom, e vos chamei, e não me defendestes de suas mãos."
                 }
             ]
         },
@@ -24,7 +32,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jephthah",
                     "text": "Vendo pois que não me defendíeis, pus minha alma em minha palma, e passei contra os filhos de Amom, e o SENHOR os entregou em minha mão: por que pois subistes hoje contra mim para lutar comigo?"
                 }
             ]
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E juntando Jefté a todos os homens de Gileade, lutou contra Efraim; e os de Gileade feriram a Efraim, porque haviam dito: Vós sois fugitivos de Efraim, vós sois gileaditas entre Efraim e Manassés."
+                    "text": "E juntando Jefté a todos os homens de Gileade, lutou contra Efraim; e os de Gileade feriram a Efraim, porque haviam dito:"
+                },
+                {
+                    "speaker": "ephraim_men",
+                    "text": "Vós sois fugitivos de Efraim, vós sois gileaditas entre Efraim e Manassés."
                 }
             ]
         },
@@ -43,7 +55,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os gileaditas tomaram os vaus do Jordão a Efraim; e era que, quando algum dos de Efraim que havia fugido, dizia, passarei? Os de Gileade lhe perguntavam: És tu efraimita? Se ele respondia, Não;"
+                    "text": "E os gileaditas tomaram os vaus do Jordão a Efraim; e era que, quando algum dos de Efraim que havia fugido, dizia,"
+                },
+                {
+                    "speaker": "ephraim_fugitive",
+                    "text": "passarei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Os de Gileade lhe perguntavam:"
+                },
+                {
+                    "speaker": "gilead_guards",
+                    "text": "És tu efraimita?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Se ele respondia,"
+                },
+                {
+                    "speaker": "ephraim_fugitive",
+                    "text": "Não;"
                 }
             ]
         },
@@ -52,7 +84,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhe diziam: Agora, pois, dize, Chibolete. E ele dizia, Sibolete; porque não podia pronunciar daquela sorte. Então lhe lançavam mão, e lhe degolavam junto aos vaus do Jordão. E morreram então dos de Efraim quarenta e dois mil."
+                    "text": "Então lhe diziam:"
+                },
+                {
+                    "speaker": "gilead_guards",
+                    "text": "Agora, pois, dize, Chibolete."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele dizia,"
+                },
+                {
+                    "speaker": "ephraim_fugitive",
+                    "text": "Sibolete;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque não podia pronunciar daquela sorte. Então lhe lançavam mão, e lhe degolavam junto aos vaus do Jordão. E morreram então dos de Efraim quarenta e dois mil."
                 }
             ]
         },

@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os de Efraim lhe disseram: Que é isto que fizeste conosco, não chamando-nos quando ias à guerra contra Midiã? E reclamaram dele fortemente."
+                    "text": "E os de Efraim lhe disseram:"
+                },
+                {
+                    "speaker": "ephraimites",
+                    "text": "Que é isto que fizeste conosco, não chamando-nos quando ias à guerra contra Midiã?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E reclamaram dele fortemente."
                 }
             ]
         },
@@ -16,7 +24,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Aos quais ele respondeu: Que fiz eu agora como vós? Não são as sobras das uvas de Efraim melhor que a vindima de Abiezer?"
+                    "text": "Aos quais ele respondeu:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Que fiz eu agora como vós? Não são as sobras das uvas de Efraim melhor que a vindima de Abiezer?"
                 }
             ]
         },
@@ -24,8 +36,12 @@
             "verse": 3,
             "segments": [
                 {
+                    "speaker": "gideon",
+                    "text": "Deus entregou em vossas mãos a Orebe e a Zeebe, príncipes de Midiã: e que pude eu fazer como vós?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Deus entregou em vossas mãos a Orebe e a Zeebe, príncipes de Midiã: e que pude eu fazer como vós? Então a ira deles contra ele se aplacou, logo que ele falou esta palavra."
+                    "text": "Então a ira deles contra ele se aplacou, logo que ele falou esta palavra."
                 }
             ]
         },
@@ -43,7 +59,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse aos de Sucote: Eu vos rogo que deis à gente que me segue alguns bocados de pão; porque estão cansados, e eu persigo a Zeba e a Zalmuna, reis de Midiã."
+                    "text": "E disse aos de Sucote:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Eu vos rogo que deis à gente que me segue alguns bocados de pão; porque estão cansados, e eu persigo a Zeba e a Zalmuna, reis de Midiã."
                 }
             ]
         },
@@ -52,7 +72,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os principais de Sucote responderam: Está já a mão de Zeba e Zalmuna em tua mão, para que havemos nós de dar pão a teu exército?"
+                    "text": "E os principais de Sucote responderam:"
+                },
+                {
+                    "speaker": "succoth_chiefs",
+                    "text": "Está já a mão de Zeba e Zalmuna em tua mão, para que havemos nós de dar pão a teu exército?"
                 }
             ]
         },
@@ -61,7 +85,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Gideão disse: Pois quando o SENHOR entregar em minha mão a Zeba e a Zalmuna, eu trilharei vossa carne com espinhos e cardos do deserto."
+                    "text": "E Gideão disse:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Pois quando o SENHOR entregar em minha mão a Zeba e a Zalmuna, eu trilharei vossa carne com espinhos e cardos do deserto."
                 }
             ]
         },
@@ -79,7 +107,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele falou também aos de Peniel, dizendo: Quando eu voltar em paz, derrubarei esta torre."
+                    "text": "E ele falou também aos de Peniel, dizendo:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Quando eu voltar em paz, derrubarei esta torre."
                 }
             ]
         },
@@ -133,7 +165,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E entrando aos de Sucote, disse: Eis aqui a Zeba e a Zalmuna, sobre os quais me escarnecestes, dizendo: Está já a mão de Zeba e de Zalmuna em tua mão, para que demos nós pão a teus homens cansados?"
+                    "text": "E entrando aos de Sucote, disse:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Eis aqui a Zeba e a Zalmuna, sobre os quais me escarnecestes, dizendo: Está já a mão de Zeba e de Zalmuna em tua mão, para que demos nós pão a teus homens cansados?"
                 }
             ]
         },
@@ -160,7 +196,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Logo disse a Zeba e a Zalmuna: Que maneira de homens tinham aqueles que matastes em Tabor? E eles responderam: Como tu, tais eram aqueles nem mais nem menos, que apareciam filhos de rei."
+                    "text": "Logo disse a Zeba e a Zalmuna:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Que maneira de homens tinham aqueles que matastes em Tabor?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "zebah_zalmunna",
+                    "text": "Como tu, tais eram aqueles nem mais nem menos, que apareciam filhos de rei."
                 }
             ]
         },
@@ -169,7 +217,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Meus irmãos eram, filhos de minha mãe: Vive o SENHOR, que se os tivésseis guardado em vida, eu não vos mataria!"
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Meus irmãos eram, filhos de minha mãe: Vive o SENHOR, que se os tivésseis guardado em vida, eu não vos mataria!"
                 }
             ]
         },
@@ -178,7 +230,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a Jéter seu primogênito: Levanta-te, e mata-os. Mas o jovem não desembainhou sua espada, porque tinha medo; que ainda era jovem."
+                    "text": "E disse a Jéter seu primogênito:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Levanta-te, e mata-os."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas o jovem não desembainhou sua espada, porque tinha medo; que ainda era jovem."
                 }
             ]
         },
@@ -187,7 +247,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Zeba e Zalmuna: Levanta-te tu, e mata-nos; porque como é o homem, tal é sua valentia. E Gideão se levantou, e matou a Zeba e a Zalmuna; e tomou os adornos de crescentes que seus camelos traziam ao pescoço."
+                    "text": "Então disse Zeba e Zalmuna:"
+                },
+                {
+                    "speaker": "zebah_zalmunna",
+                    "text": "Levanta-te tu, e mata-nos; porque como é o homem, tal é sua valentia."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Gideão se levantou, e matou a Zeba e a Zalmuna; e tomou os adornos de crescentes que seus camelos traziam ao pescoço."
                 }
             ]
         },
@@ -196,7 +264,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os israelitas disseram a Gideão: Sê nosso senhor, tu, e teu filho, e teu neto; pois que nos livraste da mão de Midiã."
+                    "text": "E os israelitas disseram a Gideão:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "Sê nosso senhor, tu, e teu filho, e teu neto; pois que nos livraste da mão de Midiã."
                 }
             ]
         },
@@ -205,7 +277,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Gideão respondeu: Não serei senhor sobre vós, nem meu filho vos dominará: o SENHOR será vosso Senhor."
+                    "text": "Mas Gideão respondeu:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Não serei senhor sobre vós, nem meu filho vos dominará: o SENHOR será vosso Senhor."
                 }
             ]
         },
@@ -214,7 +290,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Gideão: Desejo fazer-vos uma petição, que cada um me dê os pendentes de seu despojo. (Porque traziam pendentes de ouro, que eram ismaelitas.)"
+                    "text": "E disse-lhes Gideão:"
+                },
+                {
+                    "speaker": "gideon",
+                    "text": "Desejo fazer-vos uma petição, que cada um me dê os pendentes de seu despojo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(Porque traziam pendentes de ouro, que eram ismaelitas.)"
                 }
             ]
         },
@@ -223,7 +307,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: De boa vontade os daremos. E segurando uma roupa de vestir, lançou ali cada um os pendentes de seu despojo."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "israelites",
+                    "text": "De boa vontade os daremos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E segurando uma roupa de vestir, lançou ali cada um os pendentes de seu despojo."
                 }
             ]
         },
