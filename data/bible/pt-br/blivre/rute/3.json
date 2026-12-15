@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe sua sogra Noemi: Filha minha, não tenho de buscar descanso a ti, para que fiques bem?"
+                    "text": "E disse-lhe sua sogra Noemi:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Filha minha, não tenho de buscar descanso a ti, para que fiques bem?"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "naomi",
                     "text": "Não é Boaz nosso parente, com cujas moças tu tens estado? Eis que ele aventa esta noite a os grãos de cevada."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "naomi",
                     "text": "Tu te lavarás, pois, e te ungirás, e vestindo-te tuas vestes, passarás à eira; mas não te darás a conhecer ao homem até que ele tenha acabado de comer e de beber."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "naomi",
                     "text": "E quando ele se deitar, repara tu o lugar de onde ele se deitará, e irás, e descobrirás os pés, e te deitarás ali; e ele te dirá o que tenhas de fazer."
                 }
             ]
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe respondeu: Farei tudo o que tu me mandares."
+                    "text": "E lhe respondeu:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "Farei tudo o que tu me mandares."
                 }
             ]
         },
@@ -79,7 +87,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele disse: Quem és? E ela respondeu: Eu sou Rute tua serva: estende a borda de tua capa sobre tua serva, porquanto és parente próximo."
+                    "text": "Então ele disse:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Quem és?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "Eu sou Rute tua serva: estende a borda de tua capa sobre tua serva, porquanto és parente próximo."
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Bendita sejas tu do SENHOR, filha minha; que fizeste melhor tua última bondade que a primeira, não indo atrás dos rapazes, sejam pobres ou ricos."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Bendita sejas tu do SENHOR, filha minha; que fizeste melhor tua última bondade que a primeira, não indo atrás dos rapazes, sejam pobres ou ricos."
                 }
             ]
         },
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz",
                     "text": "Agora, pois, não temas, filha minha: eu farei contigo o que tu disseres, pois que toda a porta de meu povo sabe que és mulher virtuosa."
                 }
             ]
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz",
                     "text": "E agora, ainda que seja certo que eu sou parente próximo, contudo isso há parente mais próximo que eu."
                 }
             ]
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz",
                     "text": "Repousa esta noite, e quando for de dia, se ele te redimir, bem, redima-te; mas se ele não te quiser redimir, eu te redimirei, vive o SENHOR. Descansa, pois, até a manhã."
                 }
             ]
@@ -124,7 +148,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois que repousou a seus pés até a manhã, levantou-se, antes que ninguém pudesse conhecer a outro. E ele disse: Não se saiba que tenha vindo mulher à eira."
+                    "text": "E depois que repousou a seus pés até a manhã, levantou-se, antes que ninguém pudesse conhecer a outro. E ele disse:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Não se saiba que tenha vindo mulher à eira."
                 }
             ]
         },
@@ -133,7 +161,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois lhe disse: Aproxima o lenço que trazes sobre ti, e segura-o. E enquanto ela o segurava, ele mediu seis medidas de cevada, e as pôs às costas: e veio ela à cidade."
+                    "text": "Depois lhe disse:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Aproxima o lenço que trazes sobre ti, e segura-o."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E enquanto ela o segurava, ele mediu seis medidas de cevada, e as pôs às costas: e veio ela à cidade."
                 }
             ]
         },
@@ -142,7 +178,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Assim que veio à sua sogra, esta lhe disse: Que houve, minha filha? E ela lhe declarou ela tudo o que com aquele homem lhe havia acontecido."
+                    "text": "Assim que veio à sua sogra, esta lhe disse:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Que houve, minha filha?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela lhe declarou ela tudo o que com aquele homem lhe havia acontecido."
                 }
             ]
         },
@@ -151,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Estas seis medidas de cevada me deu, dizendo-me: Porque não vás vazia à tua sogra."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "Estas seis medidas de cevada me deu, dizendo-me: Porque não vás vazia à tua sogra."
                 }
             ]
         },
@@ -160,7 +208,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Noemi disse: Repousa, filha minha, até que saibas como a coisa se sucede; porque aquele homem não parará até que hoje conclua o negócio."
+                    "text": "Então Noemi disse:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Repousa, filha minha, até que saibas como a coisa se sucede; porque aquele homem não parará até que hoje conclua o negócio."
                 }
             ]
         }

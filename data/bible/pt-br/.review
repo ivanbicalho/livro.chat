@@ -113,6 +113,17 @@ Jz 20:12: a mensagem dos homens enviados pelas tribos ficou `israelites`; altern
 Jz 21:1 e Jz 21:5: o juramento do v1 ("os homens de Israel") ficou `israelites`, como em Jz 20, e não `israel_men` (Js 9); o juramento citado no v5 ficou narrador; alternativa: `israel_men` no v1.
 Jz 21:19: removido o aparte redundante "disseram," no meio da fala de `congregation_elders` (edição de apresentação com force).
 Jz (avatares): `succoth_chiefs`, `gilead_elders` e `congregation_elders` são parecidos (anciãos de turbante, mudam a cor e o fundo); `philistines`, `timnah_companions` e `philistine_lords` dividem o cocar de penas.
+Rt 1:9: a bênção "Dê-vos o SENHOR..." continua a fala de Noemi do v. 8 (sem nova introdução); "beijou-as logo..." ficou como narrador.
+Rt 1:10: Orfa e Rute falando juntas ganharam o id de grupo `naomi_daughters_in_law` ("Noras de Noemi").
+Rt 1:19: "toda a cidade... diziam" ficou com o novo id `bethlehem_women` (no hebraico o verbo é feminino; reaproveitável em Rt 4:14-17); alternativa: `bethlehem_people`, mais fiel ao texto em português.
+Rt 2:7: "E disse: Rogo-te..." fica inteiro no segmento de `boaz_foreman` (ele relata as palavras de Rute, citação aninhada).
+Rt 2:21: a fala de Rute começa com minúscula ("a mais disto me disse: ...") e inclui a citação de Boaz; texto mantido como no original.
+Rt 4:1, 4, 6, 8: o parente sem nome ("fulano") ganhou o novo id `nearer_kinsman` ("Parente remidor").
+Rt 4:11-12: "todos os do povo que estavam à porta com os anciãos" ganhou o id combinado `gate_people_elders`.
+Rt 4:14-15: "as mulheres" reutilizam `bethlehem_women` de Rt 1:19; alternativa: id próprio para a cena do nascimento.
+Rt 4:17: "as vizinhas" ganharam o novo id `naomi_neighbors`, separado de `bethlehem_women` (v. 14), embora provavelmente sejam as mesmas mulheres; alternativa: reutilizar `bethlehem_women`.
+Rt 4:17: a fala "a Noemi nasceu um filho," está no meio da frase do narrador e virou bolha própria (começa com minúscula e termina com vírgula); alternativa: versículo inteiro como narrador.
+Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba preta; mudam a cor do pano, o manto listrado e o fundo).
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Rute a moabita disse a Noemi: Rogo-te que me deixes ir ao campo, e colherei espigas atrás daquele a cujos olhos achar favor. E ela lhe respondeu: Vai, filha minha."
+                    "text": "E Rute a moabita disse a Noemi:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "Rogo-te que me deixes ir ao campo, e colherei espigas atrás daquele a cujos olhos achar favor."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela lhe respondeu:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Vai, filha minha."
                 }
             ]
         },
@@ -34,7 +46,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que Boaz veio de Belém, e disse aos ceifeiros: O SENHOR seja convosco. E eles responderam: O SENHOR te abençoe."
+                    "text": "E eis que Boaz veio de Belém, e disse aos ceifeiros:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "O SENHOR seja convosco."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "boaz_reapers",
+                    "text": "O SENHOR te abençoe."
                 }
             ]
         },
@@ -43,7 +67,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Boaz disse a seu criado o supervisor dos ceifeiros: De quem é esta moça?"
+                    "text": "E Boaz disse a seu criado o supervisor dos ceifeiros:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "De quem é esta moça?"
                 }
             ]
         },
@@ -52,7 +80,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o criado, supervisor dos ceifeiros, respondeu e disse: É a moça de Moabe, que voltou com Noemi dos campos de Moabe;"
+                    "text": "E o criado, supervisor dos ceifeiros, respondeu e disse:"
+                },
+                {
+                    "speaker": "boaz_foreman",
+                    "text": "É a moça de Moabe, que voltou com Noemi dos campos de Moabe;"
                 }
             ]
         },
@@ -60,7 +92,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz_foreman",
                     "text": "E disse: Rogo-te que me deixes colher e juntar atrás dos ceifeiros entre os feixes; entrou, pois, e está desde pela manhã até agora, menos um pouco que se deteve em casa."
                 }
             ]
@@ -70,7 +102,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Boaz disse á Rute: Ouve, filha minha, não vás a tirar espigas em outro campo, nem passes daqui: e aqui estarás com minhas moças."
+                    "text": "Então Boaz disse á Rute:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Ouve, filha minha, não vás a tirar espigas em outro campo, nem passes daqui: e aqui estarás com minhas moças."
                 }
             ]
         },
@@ -78,7 +114,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz",
                     "text": "Olha bem o campo que colherem, e segue-as: porque eu mandei aos moços que não te toquem. E se tiveres sede, vai aos vasos, e bebe da água que os moços tirarem."
                 }
             ]
@@ -88,7 +124,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ela então baixando seu rosto inclinou-se à terra, e disse-lhe: Por que achei favor em teus olhos para que tu me reconheças, sendo eu estrangeira?"
+                    "text": "Ela então baixando seu rosto inclinou-se à terra, e disse-lhe:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "Por que achei favor em teus olhos para que tu me reconheças, sendo eu estrangeira?"
                 }
             ]
         },
@@ -97,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo Boaz, disse-lhe: Por certo se me declarou tudo o que fizeste com tua sogra depois da morte de teu marido, e que deixando teu pai e tua mãe e a terra de onde nasceste, vieste a um povo que não conheceste antes."
+                    "text": "E respondendo Boaz, disse-lhe:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Por certo se me declarou tudo o que fizeste com tua sogra depois da morte de teu marido, e que deixando teu pai e tua mãe e a terra de onde nasceste, vieste a um povo que não conheceste antes."
                 }
             ]
         },
@@ -105,7 +149,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz",
                     "text": "O SENHOR recompense tua obra, e tua remuneração seja cheia pelo SENHOR Deus de Israel, que vieste para cobrir-te debaixo de suas asas."
                 }
             ]
@@ -115,7 +159,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse: Senhor meu, ache eu favor diante de teus olhos; porque me consolaste, e porque falaste ao coração de tua serva, não sendo eu como uma de tuas criadas."
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "Senhor meu, ache eu favor diante de teus olhos; porque me consolaste, e porque falaste ao coração de tua serva, não sendo eu como uma de tuas criadas."
                 }
             ]
         },
@@ -124,7 +172,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Boaz lhe disse à hora de comer: Achega-te aqui, e come do pão, e molha teu bocado no vinagre. E sentou-se ela junto aos ceifeiros, e ele lhe deu grãos tostados, e comeu até que se fartou e lhe sobrou."
+                    "text": "E Boaz lhe disse à hora de comer:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Achega-te aqui, e come do pão, e molha teu bocado no vinagre."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E sentou-se ela junto aos ceifeiros, e ele lhe deu grãos tostados, e comeu até que se fartou e lhe sobrou."
                 }
             ]
         },
@@ -133,7 +189,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Levantou-se logo para tirar espigas. E Boaz mandou a seus criados, dizendo: Colha também espigas entre os feixes, e não a envergonheis;"
+                    "text": "Levantou-se logo para tirar espigas. E Boaz mandou a seus criados, dizendo:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Colha também espigas entre os feixes, e não a envergonheis;"
                 }
             ]
         },
@@ -141,7 +201,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz",
                     "text": "Antes lançareis de propósito dos feixes, e a deixareis que colha, e não a repreendais."
                 }
             ]
@@ -169,7 +229,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe sua sogra: Onde tiraste espigas hoje? e onde trabalhaste? Bendito seja o que te reconheceu. E ela declarou à sua sogra o que lhe havia acontecido com aquele, e disse: O nome do homem com quem hoje trabalhei é Boaz."
+                    "text": "E disse-lhe sua sogra:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Onde tiraste espigas hoje? e onde trabalhaste? Bendito seja o que te reconheceu."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela declarou à sua sogra o que lhe havia acontecido com aquele, e disse:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "O nome do homem com quem hoje trabalhei é Boaz."
                 }
             ]
         },
@@ -178,7 +250,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Noemi à sua nora: Seja ele bendito do SENHOR, pois que não recusou aos vivos a benevolência que teve para com os finados. Disse-lhe depois Noemi: Nosso parente é aquele homem, e de nossos remidores é."
+                    "text": "E disse Noemi à sua nora:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Seja ele bendito do SENHOR, pois que não recusou aos vivos a benevolência que teve para com os finados."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse-lhe depois Noemi:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Nosso parente é aquele homem, e de nossos remidores é."
                 }
             ]
         },
@@ -187,7 +271,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Rute moabita disse: a mais disto me disse: Junta-te com meus criados, até que tenham acabado toda minha colheita."
+                    "text": "E Rute moabita disse:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "a mais disto me disse: Junta-te com meus criados, até que tenham acabado toda minha colheita."
                 }
             ]
         },
@@ -196,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Noemi respondeu a Rute sua nora: Melhor é, filha minha, que saias com suas criadas, que não que te encontrem em outro campo."
+                    "text": "E Noemi respondeu a Rute sua nora:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Melhor é, filha minha, que saias com suas criadas, que não que te encontrem em outro campo."
                 }
             ]
         },
