@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou a terça parte do povo ao mando de Joabe, e outra terça parte ao mando de Abisai, filho de Zeruia, irmão de Joabe, e a outra terceira parte ao mando de Itai geteu. E disse o rei ao povo: Eu também sairei convosco."
+                    "text": "E enviou a terça parte do povo ao mando de Joabe, e outra terça parte ao mando de Abisai, filho de Zeruia, irmão de Joabe, e a outra terceira parte ao mando de Itai geteu. E disse o rei ao povo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu também sairei convosco."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o povo disse: Não sairás; porque se nós fugirmos, não farão caso de nós; e ainda que a metade de nós morra, não farão caso de nós: mas tu agora vales tanto quanto dez mil de nós. Será pois melhor que da cidade tu nos ajudes."
+                    "text": "Mas o povo disse:"
+                },
+                {
+                    "speaker": "david_army",
+                    "text": "Não sairás; porque se nós fugirmos, não farão caso de nós; e ainda que a metade de nós morra, não farão caso de nós: mas tu agora vales tanto quanto dez mil de nós. Será pois melhor que da cidade tu nos ajudes."
                 }
             ]
         },
@@ -34,7 +42,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei lhes disse: Eu farei o que bem vos parecer. E pôs-se o rei à entrada da porta, enquanto saía todo aquele povo de cento em cento e de mil em mil."
+                    "text": "Então o rei lhes disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu farei o que bem vos parecer."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E pôs-se o rei à entrada da porta, enquanto saía todo aquele povo de cento em cento e de mil em mil."
                 }
             ]
         },
@@ -43,7 +59,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei mandou a Joabe e a Abisai e a Itai, dizendo: Tratai benignamente por causa de mim ao jovem Absalão. E todo aquele povo ouviu quando deu o rei ordem acerca de Absalão a todos os capitães."
+                    "text": "E o rei mandou a Joabe e a Abisai e a Itai, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Tratai benignamente por causa de mim ao jovem Absalão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E todo aquele povo ouviu quando deu o rei ordem acerca de Absalão a todos os capitães."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo-o um, avisou a Joabe, dizendo: Eis que vi a Absalão pendurado em um carvalho."
+                    "text": "E vendo-o um, avisou a Joabe, dizendo:"
+                },
+                {
+                    "speaker": "joab_soldier",
+                    "text": "Eis que vi a Absalão pendurado em um carvalho."
                 }
             ]
         },
@@ -97,7 +125,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Joabe respondeu ao homem que lhe dava a nova: E vendo-o tu, por que não lhe feriste logo ali lançando-lhe à terra? E sobre mim, que te haveria dado dez siclos de prata, e um cinto."
+                    "text": "E Joabe respondeu ao homem que lhe dava a nova:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "E vendo-o tu, por que não lhe feriste logo ali lançando-lhe à terra? E sobre mim, que te haveria dado dez siclos de prata, e um cinto."
                 }
             ]
         },
@@ -106,7 +138,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o homem disse a Joabe: Ainda que me importasse em minhas mãos mil siclos de prata, não estenderia eu minha mão contra o filho do rei; porque nós o ouvimos quando o rei te mandou a ti e a Abisai e a Itai, dizendo: Olhai que ninguém toque no jovem Absalão."
+                    "text": "E o homem disse a Joabe:"
+                },
+                {
+                    "speaker": "joab_soldier",
+                    "text": "Ainda que me importasse em minhas mãos mil siclos de prata, não estenderia eu minha mão contra o filho do rei; porque nós o ouvimos quando o rei te mandou a ti e a Abisai e a Itai, dizendo: Olhai que ninguém toque no jovem Absalão."
                 }
             ]
         },
@@ -114,7 +150,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joab_soldier",
                     "text": "Por outra parte, haveria eu feito traição contra minha vida (pois que ao rei nada se lhe esconde), e tu mesmo estarias contra mim."
                 }
             ]
@@ -124,7 +160,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Joabe: Não perderei tempo contigo. E tomando três dardos em suas mãos, fincou-os no coração de Absalão, que ainda estava vivo em meio do carvalho."
+                    "text": "E respondeu Joabe:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Não perderei tempo contigo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tomando três dardos em suas mãos, fincou-os no coração de Absalão, que ainda estava vivo em meio do carvalho."
                 }
             ]
         },
@@ -160,7 +204,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havia Absalão em sua vida tomado e levantado-se uma coluna, a qual está no vale do rei; porque havia dito: Eu não tenho filho que conserve a memória de meu nome. E chamou aquela coluna de seu nome: e assim se chamou o Lugar de Absalão, até hoje."
+                    "text": "E havia Absalão em sua vida tomado e levantado-se uma coluna, a qual está no vale do rei; porque havia dito:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Eu não tenho filho que conserve a memória de meu nome."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E chamou aquela coluna de seu nome: e assim se chamou o Lugar de Absalão, até hoje."
                 }
             ]
         },
@@ -169,7 +221,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Aimaás filho de Zadoque disse: Correrei agora, e darei as novas ao rei de como o SENHOR defendeu sua causa da mão de seus inimigos?"
+                    "text": "Então Aimaás filho de Zadoque disse:"
+                },
+                {
+                    "speaker": "ahimaaz",
+                    "text": "Correrei agora, e darei as novas ao rei de como o SENHOR defendeu sua causa da mão de seus inimigos?"
                 }
             ]
         },
@@ -178,7 +234,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Joabe: Hoje não levarás as novas: as levarás outro dia: não darás hoje a nova, porque o filho do rei está morto."
+                    "text": "E respondeu Joabe:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Hoje não levarás as novas: as levarás outro dia: não darás hoje a nova, porque o filho do rei está morto."
                 }
             ]
         },
@@ -187,7 +247,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Joabe disse a um cuxita: Vai tu, e dize ao rei o que viste. E o cuxita fez reverência a Joabe, e correu."
+                    "text": "E Joabe disse a um cuxita:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Vai tu, e dize ao rei o que viste."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o cuxita fez reverência a Joabe, e correu."
                 }
             ]
         },
@@ -196,7 +264,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Aimaás filho de Zadoque voltou a dizer a Joabe: Seja o que for, eu correrei agora atrás do cuxita. E Joabe disse: Filho meu, para que hás tu de escorrer, pois que não acharás prêmio pelas novas?"
+                    "text": "Então Aimaás filho de Zadoque voltou a dizer a Joabe:"
+                },
+                {
+                    "speaker": "ahimaaz",
+                    "text": "Seja o que for, eu correrei agora atrás do cuxita."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Joabe disse:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Filho meu, para que hás tu de escorrer, pois que não acharás prêmio pelas novas?"
                 }
             ]
         },
@@ -205,7 +285,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele respondeu: Seja o que for, eu correrei. Então lhe disse: Corre. Correu, pois, Aimaás pelo caminho da planície, e passou diante do cuxita."
+                    "text": "Mas ele respondeu:"
+                },
+                {
+                    "speaker": "ahimaaz",
+                    "text": "Seja o que for, eu correrei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então lhe disse:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Corre."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Correu, pois, Aimaás pelo caminho da planície, e passou diante do cuxita."
                 }
             ]
         },
@@ -223,7 +319,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O vigilante deu logo vozes, e o fez saber ao rei. E o rei disse: Se está sozinho, boas novas traze. Em tanto que ele vinha aproximando-se,"
+                    "text": "O vigilante deu logo vozes, e o fez saber ao rei. E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Se está sozinho, boas novas traze."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Em tanto que ele vinha aproximando-se,"
                 }
             ]
         },
@@ -232,7 +336,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Viu o vigilante outro que corria; e deu vozes o vigilante ao porteiro, dizendo: Eis que outro homem que corre sozinho. E o rei disse: Este também é mensageiro."
+                    "text": "Viu o vigilante outro que corria; e deu vozes o vigilante ao porteiro, dizendo:"
+                },
+                {
+                    "speaker": "watchman_mahanaim",
+                    "text": "Eis que outro homem que corre sozinho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Este também é mensageiro."
                 }
             ]
         },
@@ -241,7 +357,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o vigilante voltou a dizer: Parece-me o correr do primeiro como o correr de Aimaás filho de Zadoque. E respondeu o rei: Esse é homem de bem, e vem com boa nova."
+                    "text": "E o vigilante voltou a dizer:"
+                },
+                {
+                    "speaker": "watchman_mahanaim",
+                    "text": "Parece-me o correr do primeiro como o correr de Aimaás filho de Zadoque."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondeu o rei:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Esse é homem de bem, e vem com boa nova."
                 }
             ]
         },
@@ -250,7 +378,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Aimaás disse em alta voz ao rei: Paz. E inclinou-se à terra diante do rei, e disse: Bendito seja o SENHOR Deus teu, que entregou aos homens que haviam levantado suas mãos contra meu senhor o rei."
+                    "text": "Então Aimaás disse em alta voz ao rei:"
+                },
+                {
+                    "speaker": "ahimaaz",
+                    "text": "Paz."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E inclinou-se à terra diante do rei, e disse:"
+                },
+                {
+                    "speaker": "ahimaaz",
+                    "text": "Bendito seja o SENHOR Deus teu, que entregou aos homens que haviam levantado suas mãos contra meu senhor o rei."
                 }
             ]
         },
@@ -259,7 +399,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse: O jovem Absalão tem paz? E Aimaás respondeu: Vi eu um grande alvoroço quando enviou Joabe ao servo do rei e a mim teu servo; mas não sei que era."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "O jovem Absalão tem paz?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Aimaás respondeu:"
+                },
+                {
+                    "speaker": "ahimaaz",
+                    "text": "Vi eu um grande alvoroço quando enviou Joabe ao servo do rei e a mim teu servo; mas não sei que era."
                 }
             ]
         },
@@ -268,7 +420,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse: Passa, e põe-te ali. E ele passou, e parou-se."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Passa, e põe-te ali."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele passou, e parou-se."
                 }
             ]
         },
@@ -277,7 +437,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo veio o cuxita, e disse: Receba notícia, meu senhor o rei, que hoje o SENHOR defendeu tua causa da mão de todos os que se haviam levantado contra ti."
+                    "text": "E logo veio o cuxita, e disse:"
+                },
+                {
+                    "speaker": "cushite",
+                    "text": "Receba notícia, meu senhor o rei, que hoje o SENHOR defendeu tua causa da mão de todos os que se haviam levantado contra ti."
                 }
             ]
         },
@@ -286,7 +450,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O rei então disse ao cuxita: O jovem Absalão tem paz? E o cuxita respondeu: Sejam como aquele jovem os inimigos de meu senhor o rei, e todos os que se levantam contra ti para mal."
+                    "text": "O rei então disse ao cuxita:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "O jovem Absalão tem paz?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o cuxita respondeu:"
+                },
+                {
+                    "speaker": "cushite",
+                    "text": "Sejam como aquele jovem os inimigos de meu senhor o rei, e todos os que se levantam contra ti para mal."
                 }
             ]
         },
@@ -295,7 +471,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei se perturbou, e subiu-se à sala da porta, e chorou; e indo, dizia assim: Filho meu Absalão, filho meu, filho meu Absalão! Quem me dera que morresse eu em lugar de ti, Absalão, filho meu, filho meu!"
+                    "text": "Então o rei se perturbou, e subiu-se à sala da porta, e chorou; e indo, dizia assim:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Filho meu Absalão, filho meu, filho meu Absalão! Quem me dera que morresse eu em lugar de ti, Absalão, filho meu, filho meu!"
                 }
             ]
         }

@@ -34,7 +34,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E este lhe disse: Filho do rei, por que de dia em dia vais assim enfraquecendo? Não o revelarás a mim? Amnom lhe respondeu: Eu amo a Tamar a irmã de Absalão meu irmão."
+                    "text": "E este lhe disse:"
+                },
+                {
+                    "speaker": "jonadab",
+                    "text": "Filho do rei, por que de dia em dia vais assim enfraquecendo? Não o revelarás a mim?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Amnom lhe respondeu:"
+                },
+                {
+                    "speaker": "amnon",
+                    "text": "Eu amo a Tamar a irmã de Absalão meu irmão."
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jonadabe lhe disse: Deita-te em tua cama, e finge que estás enfermo; e quando teu pai vier a visitar-te, dize-lhe: Rogo-te que venha minha irmã Tamar, para que me conforte com alguma comida, e prepare diante de mim alguma iguaria, para que vendo eu, a coma de sua mão."
+                    "text": "E Jonadabe lhe disse:"
+                },
+                {
+                    "speaker": "jonadab",
+                    "text": "Deita-te em tua cama, e finge que estás enfermo; e quando teu pai vier a visitar-te, dize-lhe: Rogo-te que venha minha irmã Tamar, para que me conforte com alguma comida, e prepare diante de mim alguma iguaria, para que vendo eu, a coma de sua mão."
                 }
             ]
         },
@@ -52,7 +68,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Deitou-se, pois, Amnom, e fingiu que estava enfermo, e veio o rei: a visitar-lhe: e disse Amnom ao rei: Eu te rogo que venha minha irmã Tamar, e faça diante de mim dois bolos, que coma eu de sua mão."
+                    "text": "Deitou-se, pois, Amnom, e fingiu que estava enfermo, e veio o rei: a visitar-lhe: e disse Amnom ao rei:"
+                },
+                {
+                    "speaker": "amnon",
+                    "text": "Eu te rogo que venha minha irmã Tamar, e faça diante de mim dois bolos, que coma eu de sua mão."
                 }
             ]
         },
@@ -61,7 +81,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi enviou a Tamar a sua casa, dizendo: Vai agora à casa de teu irmão Amnom, e faze-lhe de comer."
+                    "text": "E Davi enviou a Tamar a sua casa, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Vai agora à casa de teu irmão Amnom, e faze-lhe de comer."
                 }
             ]
         },
@@ -79,7 +103,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomou logo a panela, e tirou-os diante dele: mas ele não quis comer. E disse Amnom: Lançai fora daqui a todos. E todos se saíram dali."
+                    "text": "Tomou logo a panela, e tirou-os diante dele: mas ele não quis comer. E disse Amnom:"
+                },
+                {
+                    "speaker": "amnon",
+                    "text": "Lançai fora daqui a todos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E todos se saíram dali."
                 }
             ]
         },
@@ -88,7 +120,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Amnom disse a Tamar: Traze a comida ao quarto, para que eu coma de tua mão. E tomando Tamar os pães que havia preparado, levou-os a seu irmão Amnom ao quarto."
+                    "text": "Então Amnom disse a Tamar:"
+                },
+                {
+                    "speaker": "amnon",
+                    "text": "Traze a comida ao quarto, para que eu coma de tua mão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tomando Tamar os pães que havia preparado, levou-os a seu irmão Amnom ao quarto."
                 }
             ]
         },
@@ -97,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ela se as pôs diante para que comesse, ele a agarrou, dizendo-lhe: Vem, irmã minha deita-te comigo."
+                    "text": "E quando ela se as pôs diante para que comesse, ele a agarrou, dizendo-lhe:"
+                },
+                {
+                    "speaker": "amnon",
+                    "text": "Vem, irmã minha deita-te comigo."
                 }
             ]
         },
@@ -106,7 +150,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ela então lhe respondeu: Não, meu irmão, não me forces; porque não se deve assim com Israel. Não faças tal erro."
+                    "text": "Ela então lhe respondeu:"
+                },
+                {
+                    "speaker": "tamar_david",
+                    "text": "Não, meu irmão, não me forces; porque não se deve assim com Israel. Não faças tal erro."
                 }
             ]
         },
@@ -114,7 +162,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tamar_david",
                     "text": "Porque onde iria eu com minha desonra? E ainda tu serias estimado como um dos perversos em Israel. Rogo-te, pois, agora, que fales ao rei, que não me negará a ti."
                 }
             ]
@@ -133,7 +181,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Aborreceu-a logo Amnom de tão grande aborrecimiento, que o ódio com que a aborreceu foi maior que o amor com que a havia amado. E disse-lhe Amnom: Levanta-te e vai-te."
+                    "text": "Aborreceu-a logo Amnom de tão grande aborrecimiento, que o ódio com que a aborreceu foi maior que o amor com que a havia amado. E disse-lhe Amnom:"
+                },
+                {
+                    "speaker": "amnon",
+                    "text": "Levanta-te e vai-te."
                 }
             ]
         },
@@ -142,7 +194,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela lhe respondeu: Não está certo; maior mal é este de me rejeitar, que o que me fizeste. Mas ele não a quis ouvir:"
+                    "text": "E ela lhe respondeu:"
+                },
+                {
+                    "speaker": "tamar_david",
+                    "text": "Não está certo; maior mal é este de me rejeitar, que o que me fizeste."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas ele não a quis ouvir:"
                 }
             ]
         },
@@ -151,7 +211,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Antes, chamando seu criado que lhe servia, disse: Lança-me esta ali fora, e fecha a porta atrás dela."
+                    "text": "Antes, chamando seu criado que lhe servia, disse:"
+                },
+                {
+                    "speaker": "amnon",
+                    "text": "Lança-me esta ali fora, e fecha a porta atrás dela."
                 }
             ]
         },
@@ -178,7 +242,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe seu irmão Absalão: Esteve contigo teu irmão Amnom? Pois cala agora, irmã minha: teu irmão é; não ponhas teu coração neste negócio. E ficou Tamar desconsolada em casa de Absalão seu irmão."
+                    "text": "E disse-lhe seu irmão Absalão:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Esteve contigo teu irmão Amnom? Pois cala agora, irmã minha: teu irmão é; não ponhas teu coração neste negócio."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ficou Tamar desconsolada em casa de Absalão seu irmão."
                 }
             ]
         },
@@ -214,7 +286,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio Absalão ao rei, e disse-lhe: Eis que, teu servo tem agora tosquiadores: eu rogo que venha o rei e seus servos com teu servo."
+                    "text": "E veio Absalão ao rei, e disse-lhe:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Eis que, teu servo tem agora tosquiadores: eu rogo que venha o rei e seus servos com teu servo."
                 }
             ]
         },
@@ -223,7 +299,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu o rei a Absalão: Não, filho meu, não vamos todos, para não sermos pesados a ti. E ainda que tenha insistido com ele, não quis ir, mas abençoou-o."
+                    "text": "E respondeu o rei a Absalão:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Não, filho meu, não vamos todos, para não sermos pesados a ti."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ainda que tenha insistido com ele, não quis ir, mas abençoou-o."
                 }
             ]
         },
@@ -232,7 +316,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Absalão: Se não, rogo-te que venha conosco Amnom meu irmão. E o rei lhe respondeu: Para que há de ir contigo?"
+                    "text": "Então disse Absalão:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Se não, rogo-te que venha conosco Amnom meu irmão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o rei lhe respondeu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Para que há de ir contigo?"
                 }
             ]
         },
@@ -250,7 +346,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havia Absalão dado ordem a seus criados, dizendo: Agora bem, olhai quando o coração de Amnom estará alegre do vinho, e em dizendo-vos eu: Feri a Amnom, então matai-o, e não temais; que eu vos o mandei. Esforçai-vos, pois, e sede valentes."
+                    "text": "E havia Absalão dado ordem a seus criados, dizendo:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Agora bem, olhai quando o coração de Amnom estará alegre do vinho, e em dizendo-vos eu: Feri a Amnom, então matai-o, e não temais; que eu vos o mandei. Esforçai-vos, pois, e sede valentes."
                 }
             ]
         },
@@ -286,7 +386,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jonadabe, filho de Simeia irmão de Davi, falou e disse: Não diga meu senhor que mataram a todos os jovens filhos do rei, que somente Amnom é morto: porque em boca de Absalão estava posto desde o dia que Amnom forçou a Tamar sua irmã."
+                    "text": "E Jonadabe, filho de Simeia irmão de Davi, falou e disse:"
+                },
+                {
+                    "speaker": "jonadab",
+                    "text": "Não diga meu senhor que mataram a todos os jovens filhos do rei, que somente Amnom é morto: porque em boca de Absalão estava posto desde o dia que Amnom forçou a Tamar sua irmã."
                 }
             ]
         },
@@ -294,7 +398,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonadab",
                     "text": "Portanto, agora não ponha meu senhor o rei em seu coração essa voz que disse: Todos os filhos do rei foram mortos: porque somente Amnom é morto."
                 }
             ]
@@ -313,7 +417,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jonadabe ao rei: Eis ali os filhos do rei que vem: é assim como teu servo disse."
+                    "text": "E disse Jonadabe ao rei:"
+                },
+                {
+                    "speaker": "jonadab",
+                    "text": "Eis ali os filhos do rei que vem: é assim como teu servo disse."
                 }
             ]
         },

@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o rei a Joabe, general do exército que tinha consigo: Rodeia todas as tribos de Israel, desde Dã até Berseba, e contai o povo, para que eu saiba o número da gente."
+                    "text": "E disse o rei a Joabe, general do exército que tinha consigo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Rodeia todas as tribos de Israel, desde Dã até Berseba, e contai o povo, para que eu saiba o número da gente."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Joabe respondeu ao rei: Acrescente o SENHOR teu Deus ao povo cem vezes tanto quanto são, e que o veja meu senhor ao rei; mas para que quer isto meu senhor o rei?"
+                    "text": "E Joabe respondeu ao rei:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Acrescente o SENHOR teu Deus ao povo cem vezes tanto quanto são, e que o veja meu senhor ao rei; mas para que quer isto meu senhor o rei?"
                 }
             ]
         },
@@ -88,7 +96,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois que Davi contou o povo, sentiu-se atormentado em seu coração; e disse Davi ao SENHOR: Eu pequei gravemente por haver feito isto; mas agora, ó SENHOR, rogo-te que tires o pecado de teu servo, porque eu agi muito loucamente."
+                    "text": "E depois que Davi contou o povo, sentiu-se atormentado em seu coração; e disse Davi ao SENHOR:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu pequei gravemente por haver feito isto; mas agora, ó SENHOR, rogo-te que tires o pecado de teu servo, porque eu agi muito loucamente."
                 }
             ]
         },
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vai, e dize a Davi: Assim disse o SENHOR: Três coisas te ofereço: tu te escolherás uma delas, a qual eu faça."
                 }
             ]
@@ -115,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Veio, pois, Gade a Davi, e notificou-lhe, e disse-lhe: Queres que te venham sete anos de fome em tua terra? Ou que fujas três meses diante de teus inimigos, e que eles te persigam? Ou que três dias haja pestilência em tua terra? Pensa agora, e olha o que responderei ao que me enviou."
+                    "text": "Veio, pois, Gade a Davi, e notificou-lhe, e disse-lhe:"
+                },
+                {
+                    "speaker": "gad",
+                    "text": "Queres que te venham sete anos de fome em tua terra? Ou que fujas três meses diante de teus inimigos, e que eles te persigam? Ou que três dias haja pestilência em tua terra? Pensa agora, e olha o que responderei ao que me enviou."
                 }
             ]
         },
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Davi disse a Gade: Em grande angústia estou: rogo que caia na mão do SENHOR, porque suas misericórdias são muitas, e que não caia eu em mãos de homens."
+                    "text": "Então Davi disse a Gade:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Em grande angústia estou: rogo que caia na mão do SENHOR, porque suas misericórdias são muitas, e que não caia eu em mãos de homens."
                 }
             ]
         },
@@ -142,7 +162,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando o anjo estendeu sua mão sobre Jerusalém para destruí-la, o SENHOR se arrependeu daquele mal, e disse ao anjo que destruía o povo: Basta agora; detém tua mão. Então o anjo do SENHOR estava junto à eira de Araúna, o jebuseu."
+                    "text": "E quando o anjo estendeu sua mão sobre Jerusalém para destruí-la, o SENHOR se arrependeu daquele mal, e disse ao anjo que destruía o povo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Basta agora; detém tua mão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então o anjo do SENHOR estava junto à eira de Araúna, o jebuseu."
                 }
             ]
         },
@@ -151,7 +179,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi disse ao SENHOR, quando viu ao anjo que feria ao povo: Eu pequei, eu fiz a maldade: que fizeram estas ovelhas? Rogo-te que tua mão se torne contra mim, e contra a casa de meu pai."
+                    "text": "E Davi disse ao SENHOR, quando viu ao anjo que feria ao povo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu pequei, eu fiz a maldade: que fizeram estas ovelhas? Rogo-te que tua mão se torne contra mim, e contra a casa de meu pai."
                 }
             ]
         },
@@ -160,7 +192,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Gade veio a Davi aquele dia, e disse-lhe: Sobe, e faze um altar ao SENHOR na era de Araúna jebuseu."
+                    "text": "E Gade veio a Davi aquele dia, e disse-lhe:"
+                },
+                {
+                    "speaker": "gad",
+                    "text": "Sobe, e faze um altar ao SENHOR na era de Araúna jebuseu."
                 }
             ]
         },
@@ -187,7 +223,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Araúna disse: Por que vem meu senhor o rei a seu servo? E Davi respondeu: Para comprar de ti a eira, para edificar altar ao SENHOR, a fim de que a mortandade cesse do povo."
+                    "text": "E Araúna disse:"
+                },
+                {
+                    "speaker": "araunah",
+                    "text": "Por que vem meu senhor o rei a seu servo?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Davi respondeu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Para comprar de ti a eira, para edificar altar ao SENHOR, a fim de que a mortandade cesse do povo."
                 }
             ]
         },
@@ -196,7 +244,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Araúna disse a Davi: Tome e sacrifique meu senhor o rei o que bem lhe parecer; eis aqui bois para o holocausto; e trilhos e outros equipamentos de bois para lenha:"
+                    "text": "E Araúna disse a Davi:"
+                },
+                {
+                    "speaker": "araunah",
+                    "text": "Tome e sacrifique meu senhor o rei o que bem lhe parecer; eis aqui bois para o holocausto; e trilhos e outros equipamentos de bois para lenha:"
                 }
             ]
         },
@@ -204,8 +256,16 @@
             "verse": 23,
             "segments": [
                 {
+                    "speaker": "araunah",
+                    "text": "Tudo isto, ó rei, Araúna dá ao rei."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Tudo isto, ó rei, Araúna dá ao rei. Logo disse Araúna ao rei: o SENHOR teu Deus se agrade de ti."
+                    "text": "Logo disse Araúna ao rei:"
+                },
+                {
+                    "speaker": "araunah",
+                    "text": "o SENHOR teu Deus se agrade de ti."
                 }
             ]
         },
@@ -214,7 +274,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse a Araúna: Não, mas por preço o comprarei de ti; porque não oferecerei ao SENHOR meu Deus holocaustos gastando nada. Então Davi comprou a eira e os bois por cinquenta siclos de prata."
+                    "text": "E o rei disse a Araúna:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Não, mas por preço o comprarei de ti; porque não oferecerei ao SENHOR meu Deus holocaustos gastando nada."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Davi comprou a eira e os bois por cinquenta siclos de prata."
                 }
             ]
         },
