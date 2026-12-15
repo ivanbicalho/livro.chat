@@ -112,12 +112,28 @@
         "name": "Espias enviados a Betel"
     },
     {
+        "id": "bethlehem_women",
+        "name": "Mulheres de Belém"
+    },
+    {
         "id": "blind_man",
         "name": "Cego de nascença"
     },
     {
         "id": "blind_man_parents",
         "name": "Pais do cego"
+    },
+    {
+        "id": "boaz",
+        "name": "Boaz"
+    },
+    {
+        "id": "boaz_foreman",
+        "name": "Supervisor dos ceifeiros"
+    },
+    {
+        "id": "boaz_reapers",
+        "name": "Ceifeiros de Boaz"
     },
     {
         "id": "caiaphas",
@@ -290,6 +306,10 @@
     {
         "id": "galilee_crowd",
         "name": "Multidão da Galileia"
+    },
+    {
+        "id": "gate_people_elders",
+        "name": "Povo e anciãos da porta"
     },
     {
         "id": "gaza_men",
@@ -688,8 +708,24 @@
         "name": "Judeus que consolavam"
     },
     {
+        "id": "naomi",
+        "name": "Noemi"
+    },
+    {
+        "id": "naomi_daughters_in_law",
+        "name": "Noras de Noemi"
+    },
+    {
+        "id": "naomi_neighbors",
+        "name": "Vizinhas de Noemi"
+    },
+    {
         "id": "nathanael",
         "name": "Natanael"
+    },
+    {
+        "id": "nearer_kinsman",
+        "name": "Parente remidor"
     },
     {
         "id": "neighbours",
@@ -842,6 +878,10 @@
     {
         "id": "reuben",
         "name": "Rúben"
+    },
+    {
+        "id": "ruth",
+        "name": "Rute"
     },
     {
         "id": "samaritan_woman",

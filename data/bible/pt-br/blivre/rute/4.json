@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Boaz subiu à porta da cidade e sentou-se ali: e eis que passava aquele parente do qual havia Boaz falado, e disse-lhe: Ei, fulano, vem aqui e senta-te. E ele veio, e sentou-se."
+                    "text": "E Boaz subiu à porta da cidade e sentou-se ali: e eis que passava aquele parente do qual havia Boaz falado, e disse-lhe:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Ei, fulano, vem aqui e senta-te."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele veio, e sentou-se."
                 }
             ]
         },
@@ -16,7 +24,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele tomou dez homens dos anciãos da cidade, e disse: Sentai-vos aqui. E eles se sentaram."
+                    "text": "Então ele tomou dez homens dos anciãos da cidade, e disse:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Sentai-vos aqui."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles se sentaram."
                 }
             ]
         },
@@ -25,7 +41,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Logo disse ao parente: Noemi, que voltou do campo de Moabe, vende uma parte das terras que teve nosso irmão Elimeleque;"
+                    "text": "Logo disse ao parente:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Noemi, que voltou do campo de Moabe, vende uma parte das terras que teve nosso irmão Elimeleque;"
                 }
             ]
         },
@@ -33,8 +53,16 @@
             "verse": 4,
             "segments": [
                 {
+                    "speaker": "boaz",
+                    "text": "E eu decidi fazê-lo saber a ti, e dizer-te que a tomes diante dos que estão aqui sentados, e diante dos anciãos de meu povo. Se houveres de redimir, redime; e se não quiseres redimir, declara-o a mim para que eu o saiba: porque não há outro que redima a não ser tu, e eu depois de ti."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E eu decidi fazê-lo saber a ti, e dizer-te que a tomes diante dos que estão aqui sentados, e diante dos anciãos de meu povo. Se houveres de redimir, redime; e se não quiseres redimir, declara-o a mim para que eu o saiba: porque não há outro que redima a não ser tu, e eu depois de ti. E ele respondeu: Eu redimirei."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "nearer_kinsman",
+                    "text": "Eu redimirei."
                 }
             ]
         },
@@ -43,7 +71,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então replicou Boaz: O mesmo dia que tomares as terras da mão de Noemi, hás de tomar também a Rute moabita, mulher do defunto, para que suscites o nome do morto sobre sua possessão."
+                    "text": "Então replicou Boaz:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "O mesmo dia que tomares as terras da mão de Noemi, hás de tomar também a Rute moabita, mulher do defunto, para que suscites o nome do morto sobre sua possessão."
                 }
             ]
         },
@@ -52,7 +84,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu o parente: Não posso redimir por minha parte, porque lançaria a perder minha propriedade: redime tu usando de meu direito, porque eu não poderei redimir."
+                    "text": "E respondeu o parente:"
+                },
+                {
+                    "speaker": "nearer_kinsman",
+                    "text": "Não posso redimir por minha parte, porque lançaria a perder minha propriedade: redime tu usando de meu direito, porque eu não poderei redimir."
                 }
             ]
         },
@@ -70,7 +106,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o parente disse a Boaz: Toma-o tu. E descalçou seu sapato."
+                    "text": "Então o parente disse a Boaz:"
+                },
+                {
+                    "speaker": "nearer_kinsman",
+                    "text": "Toma-o tu."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E descalçou seu sapato."
                 }
             ]
         },
@@ -79,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Boaz disse aos anciãos e a todo aquele povo: Vós sois hoje testemunhas de que tomo todas as coisas que foram de Elimeleque, e tudo o que foi de Quiliom e de Malom, da mão de Noemi."
+                    "text": "E Boaz disse aos anciãos e a todo aquele povo:"
+                },
+                {
+                    "speaker": "boaz",
+                    "text": "Vós sois hoje testemunhas de que tomo todas as coisas que foram de Elimeleque, e tudo o que foi de Quiliom e de Malom, da mão de Noemi."
                 }
             ]
         },
@@ -87,7 +135,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "boaz",
                     "text": "E que também tomo por minha mulher a Rute moabita, mulher de Malom, para suscitar o nome do defunto sobre sua herança, para que o nome do morto não se apague dentre seus irmãos e da porta de seu lugar. Vós sois hoje testemunhas."
                 }
             ]
@@ -97,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram todos os do povo que estavam à porta com os anciãos: Testemunhas somos. O SENHOR faça à mulher que entra em tua casa como a Raquel e a Lia, as quais duas edificaram a casa de Israel; e tu sejas ilustre em Efrata, e tenhas renome em Belém."
+                    "text": "E disseram todos os do povo que estavam à porta com os anciãos:"
+                },
+                {
+                    "speaker": "gate_people_elders",
+                    "text": "Testemunhas somos. O SENHOR faça à mulher que entra em tua casa como a Raquel e a Lia, as quais duas edificaram a casa de Israel; e tu sejas ilustre em Efrata, e tenhas renome em Belém."
                 }
             ]
         },
@@ -105,7 +157,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gate_people_elders",
                     "text": "E da semente que o SENHOR te der desta moça, seja tua casa como a casa de Perez, o que Tamar deu a Judá."
                 }
             ]
@@ -124,7 +176,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E as mulheres diziam a Noemi: Louvado seja o SENHOR, que fez que não te faltasse hoje parente, cujo nome será nomeado em Israel."
+                    "text": "E as mulheres diziam a Noemi:"
+                },
+                {
+                    "speaker": "bethlehem_women",
+                    "text": "Louvado seja o SENHOR, que fez que não te faltasse hoje parente, cujo nome será nomeado em Israel."
                 }
             ]
         },
@@ -132,7 +188,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bethlehem_women",
                     "text": "O qual será restaurador de tua alma, e o que sustentará tua velhice; pois que tua nora, a qual te ama e te vale mais que sete filhos, o fez nascer."
                 }
             ]
@@ -151,7 +207,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E as vizinhas dizendo, a Noemi nasceu um filho, lhe puseram nome; e chamaram-lhe Obede. Este é pai de Jessé, pai de Davi."
+                    "text": "E as vizinhas dizendo,"
+                },
+                {
+                    "speaker": "naomi_neighbors",
+                    "text": "a Noemi nasceu um filho,"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "lhe puseram nome; e chamaram-lhe Obede. Este é pai de Jessé, pai de Davi."
                 }
             ]
         },

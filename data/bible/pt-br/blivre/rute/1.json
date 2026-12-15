@@ -70,7 +70,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Noemi disse a suas duas noras: Andai, voltai-vos cada uma à casa de sua mãe: o SENHOR faça convosco misericórdia, como a fizestes com os mortos e comigo."
+                    "text": "E Noemi disse a suas duas noras:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Andai, voltai-vos cada uma à casa de sua mãe: o SENHOR faça convosco misericórdia, como a fizestes com os mortos e comigo."
                 }
             ]
         },
@@ -78,8 +82,12 @@
             "verse": 9,
             "segments": [
                 {
+                    "speaker": "naomi",
+                    "text": "Dê-vos o SENHOR que acheis descanso, cada uma em casa de seu marido:"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Dê-vos o SENHOR que acheis descanso, cada uma em casa de seu marido: beijou-as logo, e elas choraram a voz em grito."
+                    "text": "beijou-as logo, e elas choraram a voz em grito."
                 }
             ]
         },
@@ -88,7 +96,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhe: Certamente nós voltaremos contigo a teu povo."
+                    "text": "E disseram-lhe:"
+                },
+                {
+                    "speaker": "naomi_daughters_in_law",
+                    "text": "Certamente nós voltaremos contigo a teu povo."
                 }
             ]
         },
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Noemi respondeu: Voltai, filhas minhas; para que ireis comigo? Tenho eu mais filhos no ventre, que possam ser vossos maridos?"
+                    "text": "E Noemi respondeu:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Voltai, filhas minhas; para que ireis comigo? Tenho eu mais filhos no ventre, que possam ser vossos maridos?"
                 }
             ]
         },
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "naomi",
                     "text": "Voltai, filhas minhas, e ide; que eu já sou velha para ser para me casar com homem. E ainda que dissesse: Tenho esperança; e esta noite me casasse com um homem, e ainda desse à luz filhos;"
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "naomi",
                     "text": "Teríeis vós de esperá-los até que fossem grandes? Ficaríeis vós sem se casar por causa deles? Não, filhas minhas; que maior amargura tenho eu que vós, pois a mão do SENHOR saiu contra mim."
                 }
             ]
@@ -133,7 +149,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Noemi disse: Eis que tua cunhada se voltou a seu povo e a seus deuses; volta-te atrás dela."
+                    "text": "E Noemi disse:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Eis que tua cunhada se voltou a seu povo e a seus deuses; volta-te atrás dela."
                 }
             ]
         },
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Rute respondeu: Não me rogues que te deixe, e que me aparte de ti: porque de onde quer que tu fores, irei eu; e de onde quer que viveres, viverei. Teu povo será meu povo, e teu Deus meu Deus."
+                    "text": "E Rute respondeu:"
+                },
+                {
+                    "speaker": "ruth",
+                    "text": "Não me rogues que te deixe, e que me aparte de ti: porque de onde quer que tu fores, irei eu; e de onde quer que viveres, viverei. Teu povo será meu povo, e teu Deus meu Deus."
                 }
             ]
         },
@@ -150,7 +174,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ruth",
                     "text": "Onde tu morreres, morrerei eu, e ali serei sepultada: assim me faça o SENHOR, e assim me dê, que somente a morte fará separação entre mim e ti."
                 }
             ]
@@ -169,7 +193,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Andaram, pois, elas duas até que chegaram a Belém: e aconteceu que entrando em Belém, toda a cidade se comoveu por razão delas, e diziam: Não é esta Noemi?"
+                    "text": "Andaram, pois, elas duas até que chegaram a Belém: e aconteceu que entrando em Belém, toda a cidade se comoveu por razão delas, e diziam:"
+                },
+                {
+                    "speaker": "bethlehem_women",
+                    "text": "Não é esta Noemi?"
                 }
             ]
         },
@@ -178,7 +206,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela lhes respondia: Não me chameis Noemi, mas sim me chamai Mara: porque em grande amargura me pôs o Todo-Poderoso."
+                    "text": "E ela lhes respondia:"
+                },
+                {
+                    "speaker": "naomi",
+                    "text": "Não me chameis Noemi, mas sim me chamai Mara: porque em grande amargura me pôs o Todo-Poderoso."
                 }
             ]
         },
@@ -186,7 +218,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "naomi",
                     "text": "Eu me fui cheia, mas vazia me fez voltar o SENHOR. Por que me chamareis Noemi, já que o SENHOR deu testemunho contra mim, e o Todo-Poderoso me afligiu?"
                 }
             ]
