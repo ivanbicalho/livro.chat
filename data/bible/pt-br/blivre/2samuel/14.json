@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Enviou Joabe a Tecoa, e tomou dali uma mulher astuta, e disse-lhe: Eu te rogo que te enlutes, e te vistas de roupas de luto, e não te unjas com óleo, antes sê como mulher que há muito tempo que traze luto por algum morto;"
+                    "text": "Enviou Joabe a Tecoa, e tomou dali uma mulher astuta, e disse-lhe:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Eu te rogo que te enlutes, e te vistas de roupas de luto, e não te unjas com óleo, antes sê como mulher que há muito tempo que traze luto por algum morto;"
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
+                    "speaker": "joab",
+                    "text": "E entrando ao rei, fala com ele desta maneira."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E entrando ao rei, fala com ele desta maneira. E pôs Joabe as palavras em sua boca."
+                    "text": "E pôs Joabe as palavras em sua boca."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Entrou, pois, aquela mulher de Tecoa ao rei, e prostrando-se em terra sobre seu rosto fez reverência, e disse: Ó rei, socorre-me!"
+                    "text": "Entrou, pois, aquela mulher de Tecoa ao rei, e prostrando-se em terra sobre seu rosto fez reverência, e disse:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Ó rei, socorre-me!"
                 }
             ]
         },
@@ -43,7 +55,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse: Que tens? E ela respondeu: Eu à verdade sou uma mulher viúva e meu marido é morto."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que tens?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Eu à verdade sou uma mulher viúva e meu marido é morto."
                 }
             ]
         },
@@ -51,7 +75,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tekoa_woman",
                     "text": "E tua serva tinha dois filhos e os dois brigaram no campo; e não havendo quem os separasse, feriu o um à outra, e o matou."
                 }
             ]
@@ -60,7 +84,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tekoa_woman",
                     "text": "E eis que toda a parentela se levantou contra tua serva, dizendo: Entrega ao que matou a seu irmão, para que lhe façamos morrer pela vida de seu irmão a quem ele matou, e tiremos também o herdeiro. Assim apagarão a brasa que me restou, não deixaram a meu marido nome nem remanescente sobre a terra."
                 }
             ]
@@ -70,7 +94,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei disse à mulher: Vai-te à tua casa, que eu mandarei acerca de ti."
+                    "text": "Então o rei disse à mulher:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Vai-te à tua casa, que eu mandarei acerca de ti."
                 }
             ]
         },
@@ -79,7 +107,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a mulher de Tecoa disse ao rei: Rei senhor meu, a maldade seja sobre mim e sobre a casa de meu pai; mas o rei e seu trono sem culpa."
+                    "text": "E a mulher de Tecoa disse ao rei:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Rei senhor meu, a maldade seja sobre mim e sobre a casa de meu pai; mas o rei e seu trono sem culpa."
                 }
             ]
         },
@@ -88,7 +120,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse: Ao que falar contra ti, traze-o a mim, que não te tocará mais."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ao que falar contra ti, traze-o a mim, que não te tocará mais."
                 }
             ]
         },
@@ -97,7 +133,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse ela então: Rogo-te, ó rei, que te lembres do SENHOR teu Deus, que não deixes ao vingador do sangue aumentar o dano em destruir meu filho. E ele respondeu: Vive o SENHOR, que não cairá nem um cabelo da cabeça de teu filho em terra."
+                    "text": "Disse ela então:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Rogo-te, ó rei, que te lembres do SENHOR teu Deus, que não deixes ao vingador do sangue aumentar o dano em destruir meu filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Vive o SENHOR, que não cairá nem um cabelo da cabeça de teu filho em terra."
                 }
             ]
         },
@@ -106,7 +154,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a mulher disse: Rogo-te que fale tua criada uma palavra a meu senhor o rei. E ele disse: Fala."
+                    "text": "E a mulher disse:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Rogo-te que fale tua criada uma palavra a meu senhor o rei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Fala."
                 }
             ]
         },
@@ -115,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então a mulher disse: Por que pois pensas tu outro tanto contra o povo de Deus? que falando o rei esta palavra, é como culpado, porquanto o rei não faz voltar a seu fugitivo."
+                    "text": "Então a mulher disse:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Por que pois pensas tu outro tanto contra o povo de Deus? que falando o rei esta palavra, é como culpado, porquanto o rei não faz voltar a seu fugitivo."
                 }
             ]
         },
@@ -123,7 +187,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tekoa_woman",
                     "text": "Porque de certo morremos, e somos como águas derramadas por terra, que não podem voltar a recolher-se: nem Deus tira a vida, mas sim planeja meio para que seu desviado não seja dele excluído."
                 }
             ]
@@ -132,7 +196,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tekoa_woman",
                     "text": "E que eu vim agora para dizer isto ao rei meu senhor, é porque o povo me pôs medo. Mas tua serva disse: Falarei agora ao rei: talvez ele faça o que sua serva diga."
                 }
             ]
@@ -141,7 +205,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tekoa_woman",
                     "text": "Pois o rei ouvirá, para livrar à sua serva da mão do homem que me quer exterminar a mim, e a meu filho juntamente, da propriedade de Deus."
                 }
             ]
@@ -150,7 +214,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tekoa_woman",
                     "text": "Tua serva, pois, disse: Que seja agora a resposta de meu senhor o rei para descanso; pois que meu senhor o rei é como um anjo de Deus para escutar o bem e o mal. Assim o SENHOR teu Deus seja contigo."
                 }
             ]
@@ -160,7 +224,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele respondeu, e disse à mulher: Eu te rogo que não me encubras nada do que eu te perguntar. E a mulher disse: Fale meu senhor o rei."
+                    "text": "Então ele respondeu, e disse à mulher:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu te rogo que não me encubras nada do que eu te perguntar."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a mulher disse:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Fale meu senhor o rei."
                 }
             ]
         },
@@ -169,7 +245,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse: Não foi a mão de Joabe contigo em todas estas coisas? E a mulher respondeu e disse: Vive tua alma, rei senhor meu, que não há que desviar-se à direita nem à esquerda de tudo o que meu senhor o rei falou: porque teu servo Joabe, ele me mandou, e ele pôs na boca de tua serva todas estas palavras."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Não foi a mão de Joabe contigo em todas estas coisas?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a mulher respondeu e disse:"
+                },
+                {
+                    "speaker": "tekoa_woman",
+                    "text": "Vive tua alma, rei senhor meu, que não há que desviar-se à direita nem à esquerda de tudo o que meu senhor o rei falou: porque teu servo Joabe, ele me mandou, e ele pôs na boca de tua serva todas estas palavras."
                 }
             ]
         },
@@ -177,7 +265,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tekoa_woman",
                     "text": "E Joabe, teu servo o fez, modificando a aparência do assunto; mas meu senhor é sábio, conforme a sabedoria de um anjo de Deus, para conhecer o que há na terra."
                 }
             ]
@@ -187,7 +275,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei disse a Joabe: Eis que eu faço isto: vai, e faze voltar ao jovem Absalão."
+                    "text": "Então o rei disse a Joabe:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eis que eu faço isto: vai, e faze voltar ao jovem Absalão."
                 }
             ]
         },
@@ -196,7 +288,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Joabe se prostrou em terra sobre seu rosto, e fez reverência, e depois que abençoou ao rei, disse: Hoje há entendido teu servo que achei favor em teus olhos, rei senhor meu; pois que fez o rei o que seu servo disse."
+                    "text": "E Joabe se prostrou em terra sobre seu rosto, e fez reverência, e depois que abençoou ao rei, disse:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Hoje há entendido teu servo que achei favor em teus olhos, rei senhor meu; pois que fez o rei o que seu servo disse."
                 }
             ]
         },
@@ -214,7 +310,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o rei disse: Vá-se à sua casa, e não veja meu rosto. E voltou-se Absalão à sua casa, e não viu o rosto do rei."
+                    "text": "Mas o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Vá-se à sua casa, e não veja meu rosto."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E voltou-se Absalão à sua casa, e não viu o rosto do rei."
                 }
             ]
         },
@@ -268,7 +372,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse a seus servos: Bem sabeis as terras de Joabe junto a meu lugar, de onde tem suas cevadas; ide, e pegai-lhes fogo; e os servos de Absalão pegaram fogo às terras."
+                    "text": "Então disse a seus servos:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Bem sabeis as terras de Joabe junto a meu lugar, de onde tem suas cevadas; ide, e pegai-lhes fogo;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e os servos de Absalão pegaram fogo às terras."
                 }
             ]
         },
@@ -277,7 +389,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Levantou-se, portanto, Joabe, e veio a Absalão à sua casa, e disse-lhe: Por que puseram fogo teus servos a minhas terras?"
+                    "text": "Levantou-se, portanto, Joabe, e veio a Absalão à sua casa, e disse-lhe:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Por que puseram fogo teus servos a minhas terras?"
                 }
             ]
         },
@@ -286,7 +402,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Absalão respondeu a Joabe: Eis que, eu enviei por ti, dizendo que viesses aqui, a fim de enviar-te eu ao rei a que lhe dissesses: Para que vim de Gesur? Melhor me fora estar ainda lá. Veja eu agora a cara do rei; e se há em mim pecado, mate-me."
+                    "text": "E Absalão respondeu a Joabe:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Eis que, eu enviei por ti, dizendo que viesses aqui, a fim de enviar-te eu ao rei a que lhe dissesses: Para que vim de Gesur? Melhor me fora estar ainda lá. Veja eu agora a cara do rei; e se há em mim pecado, mate-me."
                 }
             ]
         },

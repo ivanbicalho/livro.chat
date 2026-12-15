@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havia Saul tido uma concubina que se chamava Rispa, filha de Aiá. E disse Is-Bosete a Abner: Por que te deitaste com a concubina de meu pai?"
+                    "text": "E havia Saul tido uma concubina que se chamava Rispa, filha de Aiá. E disse Is-Bosete a Abner:"
+                },
+                {
+                    "speaker": "ish_bosheth",
+                    "text": "Por que te deitaste com a concubina de meu pai?"
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E irou-se Abner em grande maneira pelas palavras de Is-Bosete, e disse: Sou eu uma cabeça de cão pertencente a Judá? Eu fiz hoje misericórdia com a casa de Saul teu pai, com seus irmãos, e com seus amigos, e não te entreguei nas mãos de Davi; e tu me acusas de ter pecado acerca desta mulher?"
+                    "text": "E irou-se Abner em grande maneira pelas palavras de Is-Bosete, e disse:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Sou eu uma cabeça de cão pertencente a Judá? Eu fiz hoje misericórdia com a casa de Saul teu pai, com seus irmãos, e com seus amigos, e não te entreguei nas mãos de Davi; e tu me acusas de ter pecado acerca desta mulher?"
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abner",
                     "text": "Assim faça Deus a Abner e assim lhe acrescente, se como o SENHOR jurou a Davi eu não fizer assim com ele,"
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abner",
                     "text": "Transferindo o reino da casa de Saul, e confirmando o trono de Davi sobre Israel e sobre Judá, desde Dã até Berseba."
                 }
             ]
@@ -106,7 +114,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou Abner mensageiros a Davi de sua parte, dizendo: De quem é a terra? E que lhe dissessem: Faze aliança comigo, e eis que minha mão será contigo para virar a ti a todo Israel."
+                    "text": "E enviou Abner mensageiros a Davi de sua parte, dizendo:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "De quem é a terra?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E que lhe dissessem:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Faze aliança comigo, e eis que minha mão será contigo para virar a ti a todo Israel."
                 }
             ]
         },
@@ -115,7 +135,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi disse: Bem; eu farei contigo aliança: mas uma coisa te peço, e é, que não me venhas a ver sem que primeiro tragas a Mical a filha de Saul, quando vieres a ver-me."
+                    "text": "E Davi disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Bem; eu farei contigo aliança: mas uma coisa te peço, e é, que não me venhas a ver sem que primeiro tragas a Mical a filha de Saul, quando vieres a ver-me."
                 }
             ]
         },
@@ -124,7 +148,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disto enviou Davi mensageiros a Is-Bosete filho de Saul, dizendo: Restitui-me a minha mulher Mical, a qual eu desposei comigo por cem prepúcios de filisteus."
+                    "text": "Depois disto enviou Davi mensageiros a Is-Bosete filho de Saul, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Restitui-me a minha mulher Mical, a qual eu desposei comigo por cem prepúcios de filisteus."
                 }
             ]
         },
@@ -142,7 +170,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seu marido foi com ela, seguindo-a e chorando até Baurim. E disse-lhe Abner: Anda, volta-te. Então ele se voltou."
+                    "text": "E seu marido foi com ela, seguindo-a e chorando até Baurim. E disse-lhe Abner:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Anda, volta-te."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então ele se voltou."
                 }
             ]
         },
@@ -151,7 +187,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou Abner com os anciãos de Israel, dizendo: Ontem e antes procuráveis que Davi fosse rei sobre vós;"
+                    "text": "E falou Abner com os anciãos de Israel, dizendo:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Ontem e antes procuráveis que Davi fosse rei sobre vós;"
                 }
             ]
         },
@@ -159,7 +199,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "abner",
                     "text": "Agora, pois, fazei-o; porque o SENHOR falou a Davi, dizendo: Pela mão de meu servo Davi livrarei a meu povo Israel da mão dos filisteus, e da mão de todos os seus inimigos."
                 }
             ]
@@ -187,7 +227,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Abner a Davi: Eu me levantarei e irei, e juntarei a meu senhor o rei a todo Israel, para que façam contigo aliança, e tu reines como desejas. Davi despediu logo a Abner, e ele se foi em paz."
+                    "text": "E disse Abner a Davi:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Eu me levantarei e irei, e juntarei a meu senhor o rei a todo Israel, para que façam contigo aliança, e tu reines como desejas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Davi despediu logo a Abner, e ele se foi em paz."
                 }
             ]
         },
@@ -214,7 +262,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Joabe veio ao rei, e disse-lhe: Que fizeste? Eis que Abner veio a ti; por que pois o deixaste que se fosse?"
+                    "text": "Então Joabe veio ao rei, e disse-lhe:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Que fizeste? Eis que Abner veio a ti; por que pois o deixaste que se fosse?"
                 }
             ]
         },
@@ -222,7 +274,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joab",
                     "text": "Sabes tu que Abner filho de Ner veio para enganar-te, e para saber tua saída e tua entrada, e por entender tudo o que tu fazes?"
                 }
             ]
@@ -250,7 +302,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Davi soube depois isto, disse: Limpo estou eu e meu reino, pelo SENHOR, para sempre, do sangue de Abner filho de Ner."
+                    "text": "Quando Davi soube depois isto, disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Limpo estou eu e meu reino, pelo SENHOR, para sempre, do sangue de Abner filho de Ner."
                 }
             ]
         },
@@ -258,7 +314,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Caia sobre a cabeça de Joabe, e sobre toda a casa de seu pai; que nunca falte da casa de Joabe quem padeça fluxo, nem leproso, nem quem ande com cajado, nem quem morra à espada, nem quem tenha falta de pão."
                 }
             ]
@@ -277,7 +333,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Davi a Joabe, e a todo aquele povo que com ele estava: Rompei vossas roupas, e cingi-vos de sacos, e fazei luto por causa de Abner. E o rei ia detrás do féretro."
+                    "text": "Então disse Davi a Joabe, e a todo aquele povo que com ele estava:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Rompei vossas roupas, e cingi-vos de sacos, e fazei luto por causa de Abner."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o rei ia detrás do féretro."
                 }
             ]
         },
@@ -295,7 +359,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lamentando o rei pelo mesmo Abner, dizia: Morreu Abner como morre um tolo?"
+                    "text": "E lamentando o rei pelo mesmo Abner, dizia:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Morreu Abner como morre um tolo?"
                 }
             ]
         },
@@ -303,8 +371,12 @@
             "verse": 34,
             "segments": [
                 {
+                    "speaker": "david",
+                    "text": "Tuas mãos não estavam atadas, nem teus pés ligados com grilhões; caíste como os que caem diante de homens maus."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Tuas mãos não estavam atadas, nem teus pés ligados com grilhões; caíste como os que caem diante de homens maus. E todo aquele povo voltou a chorar por causa dele."
+                    "text": "E todo aquele povo voltou a chorar por causa dele."
                 }
             ]
         },
@@ -313,7 +385,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando todo aquele povo veio a dar de comer pão a Davi sendo ainda de dia, Davi jurou, dizendo: Assim me faça Deus e assim me acrescente, se antes que se ponha o sol provar eu pão, ou outra qualquer coisa."
+                    "text": "E quando todo aquele povo veio a dar de comer pão a Davi sendo ainda de dia, Davi jurou, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Assim me faça Deus e assim me acrescente, se antes que se ponha o sol provar eu pão, ou outra qualquer coisa."
                 }
             ]
         },
@@ -340,7 +416,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse a seus servos: Não sabeis que caiu hoje em Israel um príncipe, e grande?"
+                    "text": "E o rei disse a seus servos:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Não sabeis que caiu hoje em Israel um príncipe, e grande?"
                 }
             ]
         },
@@ -348,7 +428,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que eu agora ainda sou tenro rei ungido; e estes homens, os filhos de Zeruia, muito duros me são; o SENHOR retribua ao que faz o mal conforme sua malícia."
                 }
             ]

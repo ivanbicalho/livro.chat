@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E nos dias de Davi houve fome por três anos consecutivos. E Davi consultou ao SENHOR, e o SENHOR lhe disse: É por Saul, e por aquela casa de sangue; porque matou aos gibeonitas."
+                    "text": "E nos dias de Davi houve fome por três anos consecutivos. E Davi consultou ao SENHOR, e o SENHOR lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "É por Saul, e por aquela casa de sangue; porque matou aos gibeonitas."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois Davi aos gibeonitas: Que vos farei, e com que expiarei para que abençoeis à herança do SENHOR?"
+                    "text": "Disse, pois Davi aos gibeonitas:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que vos farei, e com que expiarei para que abençoeis à herança do SENHOR?"
                 }
             ]
         },
@@ -34,7 +42,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os gibeonitas lhe responderam: Não temos nós queixa sobre prata nem sobre ouro com Saul, e com sua casa: nem queremos que morra homem de Israel. E ele lhes disse: O que vós disserdes vos farei."
+                    "text": "E os gibeonitas lhe responderam:"
+                },
+                {
+                    "speaker": "gibeonites_david",
+                    "text": "Não temos nós queixa sobre prata nem sobre ouro com Saul, e com sua casa: nem queremos que morra homem de Israel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "O que vós disserdes vos farei."
                 }
             ]
         },
@@ -43,7 +63,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam ao rei: Daquele homem que nos destruiu, e que tramou contra nós, para nos exterminar sem deixar nada de nós em todo aquele termo de Israel;"
+                    "text": "E eles responderam ao rei:"
+                },
+                {
+                    "speaker": "gibeonites_david",
+                    "text": "Daquele homem que nos destruiu, e que tramou contra nós, para nos exterminar sem deixar nada de nós em todo aquele termo de Israel;"
                 }
             ]
         },
@@ -51,8 +75,16 @@
             "verse": 6,
             "segments": [
                 {
+                    "speaker": "gibeonites_david",
+                    "text": "Deem-se a nós sete homens de seus filhos, para que os enforquemos ao SENHOR em Gibeá de Saul, o escolhido do SENHOR."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Deem-se a nós sete homens de seus filhos, para que os enforquemos ao SENHOR em Gibeá de Saul, o escolhido do SENHOR. E o rei disse: Eu os darei."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu os darei."
                 }
             ]
         },
@@ -151,7 +183,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Abisai, filho de Zeruia, o socorreu, feriu o filisteu, e o matou. Então os homens de Davi lhe juraram, dizendo: “Nunca mais sairás conosco à batalha, para que não apagues a lâmpada de Israel.”"
+                    "text": "Mas Abisai, filho de Zeruia, o socorreu, feriu o filisteu, e o matou. Então os homens de Davi lhe juraram, dizendo:"
+                },
+                {
+                    "speaker": "david_men",
+                    "text": "Nunca mais sairás conosco à batalha, para que não apagues a lâmpada de Israel."
                 }
             ]
         },

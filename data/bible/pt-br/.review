@@ -164,6 +164,30 @@ Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba pr
 1Sm 30:22: "os maus e perversos dentre os que haviam ido com Davi" ganharam o id `david_wicked_men`.
 1Sm (imagens): `saul_servant`, `nabal_servant` e `saul_messenger` são parecidos (jovem de cabelo curto e barba preta; mudam o fundo, a faixa e o cajado); `david_men` e `ziphites` também (pano de cabeça claro e barba preta).
 1Sm (imagens): os grupos filisteus `philistine_army`, `philistine_garrison`, `philistine_princes`, `philistine_commanders` e o rei `achish` usam o mesmo cocar de penas (relevos de Medinet Habu); mudam as cores, a couraça e o fundo. Golias usa capacete de bronze, como em 1Sm 17:5.
+2Sm 1:19-27: o lamento pelo arco foi dado a `david` (v. 17: "lamentou Davi... com esta lamentação"), embora o v. 18 o apresente como citação do livro do Direito; alternativa: narrador.
+2Sm 2:4, 3:23, 6:12, 11:3, 11:10, 15:13, 15:31, 19:1, 19:8: avisos impessoais ("deram aviso", "disseram-lhe", "foi declarado") ficaram com o narrador; alternativa: id para os informantes.
+2Sm 2:5-7, 3:12, 3:14, 10:5, 11:6, 19:11-13: recados enviados por mensageiros foram dados a quem os manda (Davi, Abner).
+2Sm 4:8: Recabe e Baaná falando juntos ganharam o id de grupo `rechab_baanah`.
+2Sm 5:1-2 e 19:9-10: "as tribos de Israel" (Hebrom) e "todo aquele povo... em todas as tribos" (após Absalão) usam o mesmo id `israel_tribes`; alternativa: id novo para 19:9-10.
+2Sm 5:6: "e pensavam: Davi não entrará aqui" virou bolha dos `jebusites` (pensamento); 5:8 "Por isto se disse: Cego nem coxo..." ficou com o narrador (provérbio).
+2Sm 7:5-16: a mensagem a Natã ("Vai e dize a meu servo Davi: Assim disse o SENHOR...") é toda `god`, com as fórmulas aninhadas; 7:11 "Também o SENHOR te faz saber" continua como `god`.
+2Sm 9:11: "Mefibosete, disse o rei, comerá à minha mesa..." ficou dividido (david / narrador "disse o rei," / david), porque troca de falante depois de Ziba; alternativa: remover "disse o rei" e juntar a fala.
+2Sm 12:18-21 e 15:15: os servos da casa de Davi em Jerusalém ganharam o novo id `david_palace_servants`, separado de `david_servants` (1Sm 25) e `david_men` (guerreiros).
+2Sm 13: Tamar, filha de Davi, ganhou o id `tamar_david`, porque `tamar` já é a Tamar de Gn 38.
+2Sm 15:2: a resposta habitual do homem que vinha a juízo virou bolha do novo id `litigant`; alternativa: narrador.
+2Sm 16:2: a fala de Ziba tem "em que s;", palavra truncada na fonte (provavelmente "em que montem"); mantido como está.
+2Sm 17:14: "Absalão e todos os de Israel disseram" ganhou o id de grupo `absalom_israel`.
+2Sm 17:21: Aimaás e Jônatas falando juntos ganharam `ahimaaz_jonathan`; 18:19-29 Aimaás sozinho usa `ahimaaz`.
+2Sm 17:29: "porque disseram: Aquele povo está faminto..." foi dado a Sobi, Maquir e Barzilai (`mahanaim_hosts`); alternativa: narrador (pode ser só o motivo).
+2Sm 18:3: "o povo" que impede Davi de sair à batalha ganhou o novo id `david_army`, separado de `david_men` (1Sm) e `saul_army`.
+2Sm 18:10-13: "um" soldado que viu Absalão ganhou o id singular `joab_soldier`; 20:11 "um dos criados de Joabe" ganhou `joab_servant`.
+2Sm 19:14, 41-43, 21:4-6: `judah_men`, `israel_men` e `gibeonites` já existiam (Jz 15, Js 9-10); para 2 Samuel foram criados `judah_men_david`, `israel_men_david` e `gibeonites_david`; alternativa: reutilizar os antigos.
+2Sm 21:17: os homens de Davi que juram que ele não sairá mais à batalha reutilizam `david_men` (o mesmo grupo de guerreiros de 1Sm); alternativa: id novo `david_warriors`.
+2Sm 23:1: o título "Estas são as últimas palavras de Davi. Disse Davi filho de Jessé..." ficou com o narrador; 23:2-7 são `david`; alternativa: incluir 23:1b na fala de Davi.
+2Sm 24:1: "incitou a Davi contra eles a que dissesse: Vai, conta a Israel e a Judá" ficou com o narrador; alternativa: bolha de Davi.
+2Sm 24:23: "Tudo isto, ó rei, Araúna dá ao rei" foi tratado como fala de Araúna (pelo "ó rei"); alternativa: narrador.
+2Sm (imagens): `ish_bosheth`, `absalom` e `absalom_israel` são parecidos (cabelo longo e diadema; mudam o manto e o fundo); `joab_soldier`, `joab_servant` e `watchman_mahanaim` também (capacete de couro e barba preta).
+2Sm (imagens): `ittai` usa o cocar de penas filisteu, como os filisteus de 1 Samuel, por ser de Gate.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

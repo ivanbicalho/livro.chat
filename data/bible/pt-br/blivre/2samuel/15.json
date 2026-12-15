@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantava-se Absalão de manhã, e punha-se a um lado do caminho da porta; e a qualquer um que tinha pleito e vinha ao rei a juízo, Absalão lhe chamava a si, e dizia-lhe: De que cidade és? E ele respondia: Teu servo é de uma das tribos de Israel."
+                    "text": "E levantava-se Absalão de manhã, e punha-se a um lado do caminho da porta; e a qualquer um que tinha pleito e vinha ao rei a juízo, Absalão lhe chamava a si, e dizia-lhe:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "De que cidade és?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondia:"
+                },
+                {
+                    "speaker": "litigant",
+                    "text": "Teu servo é de uma das tribos de Israel."
                 }
             ]
         },
@@ -25,7 +37,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Absalão lhe dizia: Olha que tuas palavras são boas e justas: mas não tens quem te ouça pelo rei."
+                    "text": "Então Absalão lhe dizia:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Olha que tuas palavras são boas e justas: mas não tens quem te ouça pelo rei."
                 }
             ]
         },
@@ -34,7 +50,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia Absalão: Quem me dera se eu fosse constituído juiz na terra, para que viessem a mim todos os que têm pleito ou negócio, que eu lhes faria justiça!"
+                    "text": "E dizia Absalão:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Quem me dera se eu fosse constituído juiz na terra, para que viessem a mim todos os que têm pleito ou negócio, que eu lhes faria justiça!"
                 }
             ]
         },
@@ -61,7 +81,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao fim de quarenta anos aconteceu que Absalão disse ao rei: Eu te rogo me permitas que vá a Hebrom, a pagar meu voto que ei prometido ao SENHOR:"
+                    "text": "E ao fim de quarenta anos aconteceu que Absalão disse ao rei:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Eu te rogo me permitas que vá a Hebrom, a pagar meu voto que ei prometido ao SENHOR:"
                 }
             ]
         },
@@ -69,7 +93,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "absalom",
                     "text": "Porque teu servo fez voto quando estava em Gesur em Síria, dizendo: Se o SENHOR me voltar a Jerusalém, eu servirei ao SENHOR."
                 }
             ]
@@ -79,7 +103,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse: Vai em paz. E ele se levantou, e se foi a Hebrom."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Vai em paz."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele se levantou, e se foi a Hebrom."
                 }
             ]
         },
@@ -88,7 +120,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém enviou Absalão espias por todas as tribos de Israel, dizendo: Quando ouvirdes o som da trombeta, direis: Absalão reina em Hebrom."
+                    "text": "Porém enviou Absalão espias por todas as tribos de Israel, dizendo:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Quando ouvirdes o som da trombeta, direis: Absalão reina em Hebrom."
                 }
             ]
         },
@@ -124,7 +160,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Davi disse a todos os seus servos que estavam com ele em Jerusalém: Levantai-vos, e fujamos, porque não poderemos escapar diante de Absalão; apressai-vos a partir, não seja que se apressando ele nos alcance, e lance o mal sobre nós, e fira a cidade a fio de espada."
+                    "text": "Então Davi disse a todos os seus servos que estavam com ele em Jerusalém:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Levantai-vos, e fujamos, porque não poderemos escapar diante de Absalão; apressai-vos a partir, não seja que se apressando ele nos alcance, e lance o mal sobre nós, e fira a cidade a fio de espada."
                 }
             ]
         },
@@ -133,7 +173,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os servos do rei disseram ao rei: Eis que, teus servos estão prontos a tudo que nosso senhor, o rei, decidir fazer."
+                    "text": "E os servos do rei disseram ao rei:"
+                },
+                {
+                    "speaker": "david_palace_servants",
+                    "text": "Eis que, teus servos estão prontos a tudo que nosso senhor, o rei, decidir fazer."
                 }
             ]
         },
@@ -169,7 +213,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o rei a Itai giteu: Para que vens tu também conosco? Volta, e fica com o rei; porque tu és estrangeiro, e desterrado também de teu lugar."
+                    "text": "E disse o rei a Itai giteu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Para que vens tu também conosco? Volta, e fica com o rei; porque tu és estrangeiro, e desterrado também de teu lugar."
                 }
             ]
         },
@@ -177,7 +225,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ontem vieste, e tenho-te de fazer hoje que mudes lugar para ir conosco? Eu vou como vou: tu volta, e faze voltar a teus irmãos: em ti haja misericórdia e verdade."
                 }
             ]
@@ -187,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Itai ao rei, dizendo: Vive Deus, e vive meu senhor o rei, que, ou para morte ou para vida, de onde meu senhor o rei estiver, ali estará também teu servo."
+                    "text": "E respondeu Itai ao rei, dizendo:"
+                },
+                {
+                    "speaker": "ittai",
+                    "text": "Vive Deus, e vive meu senhor o rei, que, ou para morte ou para vida, de onde meu senhor o rei estiver, ali estará também teu servo."
                 }
             ]
         },
@@ -196,7 +248,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Davi disse a Itai: Vem, pois, e passa. E passou Itai giteu, e todos os seus homens, e toda sua família."
+                    "text": "Então Davi disse a Itai:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Vem, pois, e passa."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E passou Itai giteu, e todos os seus homens, e toda sua família."
                 }
             ]
         },
@@ -223,7 +283,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém disse o rei a Zadoque: Volta a arca de Deus à cidade; que se eu achar favor aos olhos do SENHOR, ele me voltará, e me fará ver a ela e a seu tabernáculo:"
+                    "text": "Porém disse o rei a Zadoque:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Volta a arca de Deus à cidade; que se eu achar favor aos olhos do SENHOR, ele me voltará, e me fará ver a ela e a seu tabernáculo:"
                 }
             ]
         },
@@ -231,7 +295,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E se disser: Não me agradas: aqui estou, faça de mim o que bem lhe parecer."
                 }
             ]
@@ -241,7 +305,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse ainda o rei a Zadoque sacerdote: Não és tu vidente? Volta-te em paz à cidade; e convosco vossos dois filhos, teu filho Aimaás, e Jônatas filho de Abiatar."
+                    "text": "Disse ainda o rei a Zadoque sacerdote:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Não és tu vidente? Volta-te em paz à cidade; e convosco vossos dois filhos, teu filho Aimaás, e Jônatas filho de Abiatar."
                 }
             ]
         },
@@ -249,7 +317,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Olhai que eu me deterei nos campos do deserto, até que venha resposta de vós que me dê aviso."
                 }
             ]
@@ -277,7 +345,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E deram aviso a Davi, dizendo: Aitofel está entre os que conspiraram com Absalão. Então disse Davi: Torna loucura agora, ó SENHOR, o conselho de Aitofel."
+                    "text": "E deram aviso a Davi, dizendo: Aitofel está entre os que conspiraram com Absalão. Então disse Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Torna loucura agora, ó SENHOR, o conselho de Aitofel."
                 }
             ]
         },
@@ -295,7 +367,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Davi: Se passares comigo, tu me serás prejudicial;"
+                    "text": "E disse-lhe Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Se passares comigo, tu me serás prejudicial;"
                 }
             ]
         },
@@ -303,7 +379,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas se voltares à cidade, e disseres a Absalão: Rei, eu serei teu servo; como até aqui fui servo de teu pai, assim serei agora servo teu, então tu me dissiparás o conselho de Aitofel."
                 }
             ]
@@ -312,7 +388,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Não estarão ali contigo Zadoque e Abiatar sacerdotes? Portanto, tudo o que ouvires na casa do rei, darás aviso disso a Zadoque e a Abiatar sacerdotes."
                 }
             ]
@@ -321,7 +397,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E eis que estão com eles seus dois filhos, Aimaás o de Zadoque, e Jônatas o de Abiatar; por meio deles me enviareis aviso de tudo o que ouvirdes."
                 }
             ]

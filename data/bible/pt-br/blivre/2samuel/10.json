@@ -16,7 +16,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi: Eu farei misericórdia com Hanum filho de Naás, como seu pai a fez comigo. E enviou Davi seus servos a consolá-lo por seu pai. Mas chegados os servos de Davi à terra dos filhos de Amom,"
+                    "text": "E disse Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu farei misericórdia com Hanum filho de Naás, como seu pai a fez comigo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E enviou Davi seus servos a consolá-lo por seu pai. Mas chegados os servos de Davi à terra dos filhos de Amom,"
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os príncipes dos filhos de Amom disseram a Hanum seu senhor: Parece-te que para Davi honrar a teu pai te enviou consoladores? Não enviou Davi seus servos a ti por reconhecer e inspecionar a cidade, para destruí-la?"
+                    "text": "Os príncipes dos filhos de Amom disseram a Hanum seu senhor:"
+                },
+                {
+                    "speaker": "ammonite_princes",
+                    "text": "Parece-te que para Davi honrar a teu pai te enviou consoladores? Não enviou Davi seus servos a ti por reconhecer e inspecionar a cidade, para destruí-la?"
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O qual quando foi feito saber a Davi, enviou a encontrar-lhes, porque eles estavam em extremo envergonhados; e o rei fez dizer lhes: Ficai-vos em Jericó até que vos volte a nascer a barba, e então regressareis."
+                    "text": "O qual quando foi feito saber a Davi, enviou a encontrar-lhes, porque eles estavam em extremo envergonhados; e o rei fez dizer lhes:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ficai-vos em Jericó até que vos volte a nascer a barba, e então regressareis."
                 }
             ]
         },
@@ -97,7 +113,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Se os sírios me forem superiores, tu me ajudarás; e se os filhos de Amom puderem mais que tu, eu te darei ajuda."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Se os sírios me forem superiores, tu me ajudarás; e se os filhos de Amom puderem mais que tu, eu te darei ajuda."
                 }
             ]
         },
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joab",
                     "text": "Esforça-te, e esforcemo-nos por nosso povo, e pelas cidades de nosso Deus: e faça o SENHOR o que bem lhe parecer."
                 }
             ]

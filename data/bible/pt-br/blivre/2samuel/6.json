@@ -79,7 +79,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E temendo Davi ao SENHOR aquele dia, disse: Como há de vir a mim a arca do SENHOR?"
+                    "text": "E temendo Davi ao SENHOR aquele dia, disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Como há de vir a mim a arca do SENHOR?"
                 }
             ]
         },
@@ -178,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Voltou logo Davi para abençoar sua casa: e saindo Mical a receber a Davi, disse: Quão honrado foi hoje o rei de Israel, desnudando-se hoje diante das criadas de seus servos, como se desnudasse um vulgar!"
+                    "text": "Voltou logo Davi para abençoar sua casa: e saindo Mical a receber a Davi, disse:"
+                },
+                {
+                    "speaker": "michal",
+                    "text": "Quão honrado foi hoje o rei de Israel, desnudando-se hoje diante das criadas de seus servos, como se desnudasse um vulgar!"
                 }
             ]
         },
@@ -187,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Davi respondeu a Mical: Diante do SENHOR, que me preferiu a teu pai e a toda sua casa, mandando-me que fosse príncipe sobre o povo do SENHOR, sobre Israel, dançarei diante do SENHOR."
+                    "text": "Então Davi respondeu a Mical:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Diante do SENHOR, que me preferiu a teu pai e a toda sua casa, mandando-me que fosse príncipe sobre o povo do SENHOR, sobre Israel, dançarei diante do SENHOR."
                 }
             ]
         },
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E ainda me farei mais vil que esta vez, e serei baixo em meus próprios olhos; e diante das criadas que disseste, diante delas serei honrado."
                 }
             ]

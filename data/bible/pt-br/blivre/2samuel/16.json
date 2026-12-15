@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o rei a Ziba: Que é isto? E Ziba respondeu: Os asnos são para a família do rei, em que s; os pães e a passa para os criados, que comam; e o vinho, para que bebam os que se cansarem no deserto."
+                    "text": "E disse o rei a Ziba:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que é isto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Ziba respondeu:"
+                },
+                {
+                    "speaker": "ziba",
+                    "text": "Os asnos são para a família do rei, em que s; os pães e a passa para os criados, que comam; e o vinho, para que bebam os que se cansarem no deserto."
                 }
             ]
         },
@@ -25,7 +37,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o rei: Onde está o filho de teu senhor? E Ziba respondeu ao rei: Eis que ele ficou em Jerusalém, porque disse: Hoje me devolverá a casa de Israel o reino de meu pai."
+                    "text": "E disse o rei:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Onde está o filho de teu senhor?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Ziba respondeu ao rei:"
+                },
+                {
+                    "speaker": "ziba",
+                    "text": "Eis que ele ficou em Jerusalém, porque disse: Hoje me devolverá a casa de Israel o reino de meu pai."
                 }
             ]
         },
@@ -34,7 +58,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei disse a Ziba: Eis que, seja teu tudo o que tem Mefibosete. E respondeu Ziba inclinando-se: Rei senhor meu, ache eu favor diante de ti."
+                    "text": "Então o rei disse a Ziba:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eis que, seja teu tudo o que tem Mefibosete."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondeu Ziba inclinando-se:"
+                },
+                {
+                    "speaker": "ziba",
+                    "text": "Rei senhor meu, ache eu favor diante de ti."
                 }
             ]
         },
@@ -61,7 +97,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia Simei, amaldiçoando-lhe: Sai, sai, homem sanguinário, e homem maligno!"
+                    "text": "E dizia Simei, amaldiçoando-lhe:"
+                },
+                {
+                    "speaker": "shimei",
+                    "text": "Sai, sai, homem sanguinário, e homem maligno!"
                 }
             ]
         },
@@ -69,7 +109,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shimei",
                     "text": "O SENHOR te retribuiu por todo o sangue da casa de Saul, em lugar do qual tu reinaste: mas o SENHOR entregou o reino em mãos de teu filho Absalão; e eis que estás em tua desgraça, porque és homem sanguinário."
                 }
             ]
@@ -79,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Abisai filho de Zeruia, disse ao rei: Por que almadiçoa este cão morto a meu senhor o rei? Eu te rogo que me deixes passar, e tirarei dele a cabeça."
+                    "text": "Então Abisai filho de Zeruia, disse ao rei:"
+                },
+                {
+                    "speaker": "abishai",
+                    "text": "Por que almadiçoa este cão morto a meu senhor o rei? Eu te rogo que me deixes passar, e tirarei dele a cabeça."
                 }
             ]
         },
@@ -88,7 +132,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei respondeu: Que tenho eu convosco, filhos de Zeruia? Ele almadiçoa assim, porque o SENHOR lhe disse que almadiçoasse a Davi; quem pois lhe dirá: Por que o fazes assim?"
+                    "text": "E o rei respondeu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que tenho eu convosco, filhos de Zeruia? Ele almadiçoa assim, porque o SENHOR lhe disse que almadiçoasse a Davi; quem pois lhe dirá: Por que o fazes assim?"
                 }
             ]
         },
@@ -97,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi a Abisai e a todos os seus servos: Eis que, meu filho que saiu de minhas entranhas, busca à minha vida: quanto mais agora um filho de Benjamim? Deixai-lhe que amaldiçoe, que o SENHOR se o disse."
+                    "text": "E disse Davi a Abisai e a todos os seus servos:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eis que, meu filho que saiu de minhas entranhas, busca à minha vida: quanto mais agora um filho de Benjamim? Deixai-lhe que amaldiçoe, que o SENHOR se o disse."
                 }
             ]
         },
@@ -105,7 +157,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Talvez o SENHOR olhe a minha aflição, e o SENHOR me conceda o bem por suas maldições de hoje."
                 }
             ]
@@ -142,7 +194,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu logo, que quando Husai arquita amigo de Davi chegou a Absalão, disse-lhe Husai: Viva o rei, viva o rei."
+                    "text": "E aconteceu logo, que quando Husai arquita amigo de Davi chegou a Absalão, disse-lhe Husai:"
+                },
+                {
+                    "speaker": "hushai",
+                    "text": "Viva o rei, viva o rei."
                 }
             ]
         },
@@ -151,7 +207,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Absalão disse a Husai: Este é teu agradecimento para com teu amigo? Por que não foste com teu amigo?"
+                    "text": "E Absalão disse a Husai:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Este é teu agradecimento para com teu amigo? Por que não foste com teu amigo?"
                 }
             ]
         },
@@ -160,7 +220,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Husai respondeu a Absalão: Não; mas sim a quem o SENHOR escolher, assim como este povo e todos os homens de Israel, dele serei eu, e com ele permanecerei."
+                    "text": "E Husai respondeu a Absalão:"
+                },
+                {
+                    "speaker": "hushai",
+                    "text": "Não; mas sim a quem o SENHOR escolher, assim como este povo e todos os homens de Israel, dele serei eu, e com ele permanecerei."
                 }
             ]
         },
@@ -168,7 +232,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hushai",
                     "text": "E a quem havia eu de servir? Não seria a seu filho? Como servi diante de teu pai, assim serei diante de ti."
                 }
             ]
@@ -178,7 +242,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Absalão a Aitofel: Consultai que faremos."
+                    "text": "Então disse Absalão a Aitofel:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Consultai que faremos."
                 }
             ]
         },
@@ -187,7 +255,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Aitofel disse a Absalão: Entra às concubinas de teu pai, que ele deixou para guardar a casa; e todo aquele povo de Israel ouvirá que te fizeste aborrecível a teu pai, e assim se esforçarão as mãos de todos os que estão contigo."
+                    "text": "E Aitofel disse a Absalão:"
+                },
+                {
+                    "speaker": "ahithophel",
+                    "text": "Entra às concubinas de teu pai, que ele deixou para guardar a casa; e todo aquele povo de Israel ouvirá que te fizeste aborrecível a teu pai, e assim se esforçarão as mãos de todos os que estão contigo."
                 }
             ]
         },

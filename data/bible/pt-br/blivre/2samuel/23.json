@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "O espírito do SENHOR falou por mim, E sua palavra foi em minha língua."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "O Deus de Israel disse, Falou-me o Forte de Israel: O dominador dos homens será justo. Dominador em temor de Deus."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Será como a luz da manhã quando sai o sol, Da manhã sem nuvens; Quando a erva da terra brota Por meio do resplendor depois da chuva."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Não está minha casa com Deus? Pois ele fez comigo um pacto perpétuo, Ordenado em todas as coisas, e será guardado; pois não é dele que brotará toda a minha salvação e todo o meu desejo?"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas os malignos serão todos eles como espinhos arrancados, os quais ninguém toma com a mão;"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Em vez disso o que quer tocar neles, Arma-se de ferro e de haste de lança, e são queimados em seu lugar."
                 }
             ]
@@ -133,7 +133,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi teve desejo, e disse: Quem me dera a beber da água da cisterna de Belém, que está à porta!"
+                    "text": "E Davi teve desejo, e disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Quem me dera a beber da água da cisterna de Belém, que está à porta!"
                 }
             ]
         },
@@ -150,8 +154,12 @@
             "verse": 17,
             "segments": [
                 {
+                    "speaker": "david",
+                    "text": "Longe seja de mim, ó SENHOR, que eu faça isto. Eis de beber eu o sangue dos homens que foram com perigo de sua vida?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Longe seja de mim, ó SENHOR, que eu faça isto. Eis de beber eu o sangue dos homens que foram com perigo de sua vida? E não quis bebê-la. Os três valentes fizeram isto."
+                    "text": "E não quis bebê-la. Os três valentes fizeram isto."
                 }
             ]
         },

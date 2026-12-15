@@ -4,6 +4,10 @@
         "name": "Arão"
     },
     {
+        "id": "abel_woman",
+        "name": "Mulher sábia de Abel"
+    },
+    {
         "id": "abigail",
         "name": "Abigail"
     },
@@ -30,6 +34,18 @@
     {
         "id": "abraham",
         "name": "Abraão"
+    },
+    {
+        "id": "absalom",
+        "name": "Absalão"
+    },
+    {
+        "id": "absalom_israel",
+        "name": "Absalão e os homens de Israel"
+    },
+    {
+        "id": "absalom_servants",
+        "name": "Criados de Absalão"
     },
     {
         "id": "achan",
@@ -72,12 +88,36 @@
         "name": "Aías"
     },
     {
+        "id": "ahimaaz",
+        "name": "Aimaás"
+    },
+    {
+        "id": "ahimaaz_jonathan",
+        "name": "Aimaás e Jônatas"
+    },
+    {
         "id": "ahimelech",
         "name": "Aimeleque"
     },
     {
+        "id": "ahithophel",
+        "name": "Aitofel"
+    },
+    {
         "id": "ai_scouts",
         "name": "Espias enviados a Ai"
+    },
+    {
+        "id": "amalekite_messenger",
+        "name": "Mensageiro amalequita"
+    },
+    {
+        "id": "ammonite_princes",
+        "name": "Príncipes dos amonitas"
+    },
+    {
+        "id": "amnon",
+        "name": "Amnom"
     },
     {
         "id": "andrew",
@@ -92,6 +132,10 @@
         "name": "Anjos"
     },
     {
+        "id": "araunah",
+        "name": "Araúna"
+    },
+    {
         "id": "army_commanders",
         "name": "Chefes do exército"
     },
@@ -104,8 +148,16 @@
         "name": "Tropa e oficiais"
     },
     {
+        "id": "asahel",
+        "name": "Asael"
+    },
+    {
         "id": "ashdod_men",
         "name": "Homens de Asdode"
+    },
+    {
+        "id": "bahurim_woman",
+        "name": "Mulher de Baurim"
     },
     {
         "id": "baker",
@@ -134,6 +186,14 @@
     {
         "id": "barak",
         "name": "Baraque"
+    },
+    {
+        "id": "barzillai",
+        "name": "Barzilai"
+    },
+    {
+        "id": "bathsheba",
+        "name": "Bate-Seba"
     },
     {
         "id": "beloved_disciple",
@@ -244,6 +304,10 @@
         "name": "Copeiro e padeiro"
     },
     {
+        "id": "cushite",
+        "name": "Cuxita"
+    },
+    {
         "id": "dancing_women",
         "name": "Mulheres que dançavam"
     },
@@ -264,8 +328,16 @@
         "name": "Davi"
     },
     {
+        "id": "david_army",
+        "name": "Exército de Davi"
+    },
+    {
         "id": "david_men",
         "name": "Homens de Davi"
+    },
+    {
+        "id": "david_palace_servants",
+        "name": "Servos do rei Davi"
     },
     {
         "id": "david_servants",
@@ -436,6 +508,10 @@
         "name": "Gibeonitas"
     },
     {
+        "id": "gibeonites_david",
+        "name": "Gibeonitas"
+    },
+    {
         "id": "gideon",
         "name": "Gideão"
     },
@@ -512,12 +588,20 @@
         "name": "Hobabe"
     },
     {
+        "id": "hushai",
+        "name": "Husai"
+    },
+    {
         "id": "isaac",
         "name": "Isaque"
     },
     {
         "id": "isaac_servants",
         "name": "Servos de Isaque"
+    },
+    {
+        "id": "ish_bosheth",
+        "name": "Is-Bosete"
     },
     {
         "id": "israel_elders_aphek",
@@ -533,6 +617,10 @@
     },
     {
         "id": "israel_men",
+        "name": "Homens de Israel"
+    },
+    {
+        "id": "israel_men_david",
         "name": "Homens de Israel"
     },
     {
@@ -552,6 +640,10 @@
         "name": "Soldados de Israel"
     },
     {
+        "id": "israel_tribes",
+        "name": "Tribos de Israel"
+    },
+    {
         "id": "israelite_foremen",
         "name": "Supervisores israelitas"
     },
@@ -562,6 +654,10 @@
     {
         "id": "israelites_mizpah",
         "name": "Israelitas em Mispá"
+    },
+    {
+        "id": "ittai",
+        "name": "Itai"
     },
     {
         "id": "jabesh_elders",
@@ -586,6 +682,10 @@
     {
         "id": "jael",
         "name": "Jael"
+    },
+    {
+        "id": "jebusites",
+        "name": "Jebuseus"
     },
     {
         "id": "jephthah",
@@ -632,6 +732,22 @@
         "name": "Judeus"
     },
     {
+        "id": "joab",
+        "name": "Joabe"
+    },
+    {
+        "id": "joab_messenger",
+        "name": "Mensageiro de Joabe"
+    },
+    {
+        "id": "joab_servant",
+        "name": "Criado de Joabe"
+    },
+    {
+        "id": "joab_soldier",
+        "name": "Soldado de Joabe"
+    },
+    {
         "id": "joash",
         "name": "Joás"
     },
@@ -642,6 +758,10 @@
     {
         "id": "john_disciples",
         "name": "Discípulos de João"
+    },
+    {
+        "id": "jonadab",
+        "name": "Jonadabe"
     },
     {
         "id": "jonathan",
@@ -681,6 +801,10 @@
     },
     {
         "id": "judah_men",
+        "name": "Homens de Judá"
+    },
+    {
+        "id": "judah_men_david",
         "name": "Homens de Judá"
     },
     {
@@ -748,6 +872,10 @@
         "name": "Criado do levita"
     },
     {
+        "id": "litigant",
+        "name": "Homem com uma causa"
+    },
+    {
         "id": "lot",
         "name": "Ló"
     },
@@ -758,6 +886,10 @@
     {
         "id": "magicians",
         "name": "Magos do Egito"
+    },
+    {
+        "id": "mahanaim_hosts",
+        "name": "Sobi, Maquir e Barzilai"
     },
     {
         "id": "man_of_god_eli",
@@ -798,6 +930,10 @@
     {
         "id": "melchizedek",
         "name": "Melquisedeque"
+    },
+    {
+        "id": "mephibosheth",
+        "name": "Mefibosete"
     },
     {
         "id": "micah",
@@ -894,6 +1030,10 @@
     {
         "id": "naomi_neighbors",
         "name": "Vizinhas de Noemi"
+    },
+    {
+        "id": "nathan",
+        "name": "Natã"
     },
     {
         "id": "nathanael",
@@ -1088,6 +1228,10 @@
         "name": "Família de Rebeca"
     },
     {
+        "id": "rechab_baanah",
+        "name": "Recabe e Baaná"
+    },
+    {
         "id": "reuben",
         "name": "Rúben"
     },
@@ -1184,6 +1328,10 @@
         "name": "Servos e oficiais"
     },
     {
+        "id": "sheba",
+        "name": "Seba"
+    },
+    {
         "id": "shechem",
         "name": "Siquém"
     },
@@ -1194,6 +1342,10 @@
     {
         "id": "shiloh_worshipper",
         "name": "Homem que sacrificava"
+    },
+    {
+        "id": "shimei",
+        "name": "Simei"
     },
     {
         "id": "sick_man",
@@ -1232,8 +1384,16 @@
         "name": "Tamar"
     },
     {
+        "id": "tamar_david",
+        "name": "Tamar, filha de Davi"
+    },
+    {
         "id": "taskmasters",
         "name": "Capatazes egípcios"
+    },
+    {
+        "id": "tekoa_woman",
+        "name": "Mulher de Tecoa"
     },
     {
         "id": "ten_spies",
@@ -1262,6 +1422,14 @@
     {
         "id": "unclean_men",
         "name": "Homens impuros"
+    },
+    {
+        "id": "uriah",
+        "name": "Urias"
+    },
+    {
+        "id": "watchman_mahanaim",
+        "name": "Vigia de Maanaim"
     },
     {
         "id": "water_girls",
@@ -1294,6 +1462,10 @@
     {
         "id": "zelophehad_daughters",
         "name": "Filhas de Zelofeade"
+    },
+    {
+        "id": "ziba",
+        "name": "Ziba"
     },
     {
         "id": "ziphites",

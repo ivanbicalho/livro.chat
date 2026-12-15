@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Aitofel disse a Absalão: Eu escolherei agora doze mil homens, e me levantarei, e seguirei a Davi esta noite;"
+                    "text": "Então Aitofel disse a Absalão:"
+                },
+                {
+                    "speaker": "ahithophel",
+                    "text": "Eu escolherei agora doze mil homens, e me levantarei, e seguirei a Davi esta noite;"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ahithophel",
                     "text": "E o atacarei quando ele estiver cansado e fraco das mãos; eu o atemorizarei, e todo aquele povo que está com ele fugirá, e ferirei ao rei somente."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ahithophel",
                     "text": "Assim farei tornar todo aquele povo a ti: e quando eles houverem voltado, (pois aquele homem é o que tu queres) todo aquele povo estará em paz."
                 }
             ]
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Absalão: Chama também agora a Husai arquita, para que também ouçamos o que ele dirá."
+                    "text": "E disse Absalão:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Chama também agora a Husai arquita, para que também ouçamos o que ele dirá."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Husai veio a Absalão, falou-lhe Absalão, dizendo: Assim disse Aitofel; seguiremos seu conselho, ou não? Dize tu."
+                    "text": "E quando Husai veio a Absalão, falou-lhe Absalão, dizendo:"
+                },
+                {
+                    "speaker": "absalom",
+                    "text": "Assim disse Aitofel; seguiremos seu conselho, ou não? Dize tu."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Husai disse a Absalão: O conselho que deu esta vez Aitofel não é bom."
+                    "text": "Então Husai disse a Absalão:"
+                },
+                {
+                    "speaker": "hushai",
+                    "text": "O conselho que deu esta vez Aitofel não é bom."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acrescentou Husai: Tu sabes que teu pai e os seus são homens valentes, e que estão com amargura de ânimo, como a ursa no campo quando lhe tiraram os filhos. Além disso, teu pai é homem de guerra, e não terá a noite com o povo."
+                    "text": "E acrescentou Husai:"
+                },
+                {
+                    "speaker": "hushai",
+                    "text": "Tu sabes que teu pai e os seus são homens valentes, e que estão com amargura de ânimo, como a ursa no campo quando lhe tiraram os filhos. Além disso, teu pai é homem de guerra, e não terá a noite com o povo."
                 }
             ]
         },
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hushai",
                     "text": "Eis que ele estará agora escondido em alguma cova, ou em outro lugar: e se ao princípio caírem alguns dos teus, ouvirá quem o ouvir, e dirá: O povo que segue a Absalão foi derrotado."
                 }
             ]
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hushai",
                     "text": "Assim ainda o homem valente, cujo coração seja como coração de leão, sem dúvida desmaiará: porque todo Israel sabe que teu pai é homem valente, e que os que estão com ele são esforçados."
                 }
             ]
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hushai",
                     "text": "Aconselho, pois, que todo Israel se junte a ti, desde Dã até Berseba, em multidão como a areia que está à beira do mar, e que tu em pessoa vás à batalha."
                 }
             ]
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hushai",
                     "text": "Então lhe acometeremos em qualquer lugar que puder achar-se, e viremos contra ele como quando o orvalho cai sobre a terra, e a ninguém deixaremos dele, e de todos os que com ele estão."
                 }
             ]
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hushai",
                     "text": "E se se recolher em alguma cidade, todos os de Israel trarão cordas àquela cidade, e a arrastaremos até o ribeiro, que nunca mais apareça pedra dela."
                 }
             ]
@@ -124,7 +144,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Absalão e todos os de Israel disseram: O conselho de Husai arquita é melhor que o conselho de Aitofel. Porque o SENHOR havia ordenado que o acertado conselho de Aitofel se frustrasse, para que o SENHOR fizesse vir o mal sobre Absalão."
+                    "text": "Então Absalão e todos os de Israel disseram:"
+                },
+                {
+                    "speaker": "absalom_israel",
+                    "text": "O conselho de Husai arquita é melhor que o conselho de Aitofel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porque o SENHOR havia ordenado que o acertado conselho de Aitofel se frustrasse, para que o SENHOR fizesse vir o mal sobre Absalão."
                 }
             ]
         },
@@ -133,7 +161,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse logo Husai a Zadoque e a Abiatar sacerdotes: Assim e assim aconselhou Aitofel a Absalão e aos anciãos de Israel: e desta maneira aconselhei eu."
+                    "text": "Disse logo Husai a Zadoque e a Abiatar sacerdotes:"
+                },
+                {
+                    "speaker": "hushai",
+                    "text": "Assim e assim aconselhou Aitofel a Absalão e aos anciãos de Israel: e desta maneira aconselhei eu."
                 }
             ]
         },
@@ -141,7 +173,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hushai",
                     "text": "Portanto enviai imediatamente, e dai aviso a Davi, dizendo: Não fiques esta noite nos campos do deserto, mas sim passa logo o Jordão, para que o rei não seja consumido, e todo aquele povo que com ele está."
                 }
             ]
@@ -178,7 +210,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chegando logo os criados de Absalão à casa à mulher, disseram-lhe: Onde estão Aimaás e Jônatas? E a mulher lhes respondeu: Já passaram o vau das águas. E quando eles os buscaram e não os acharam voltaram a Jerusalém."
+                    "text": "Chegando logo os criados de Absalão à casa à mulher, disseram-lhe:"
+                },
+                {
+                    "speaker": "absalom_servants",
+                    "text": "Onde estão Aimaás e Jônatas?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a mulher lhes respondeu:"
+                },
+                {
+                    "speaker": "bahurim_woman",
+                    "text": "Já passaram o vau das águas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E quando eles os buscaram e não os acharam voltaram a Jerusalém."
                 }
             ]
         },
@@ -187,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois que eles se houveram ido, aqueles saíram do poço, e foram-se, e deram aviso ao rei Davi; e disseram-lhe: Levantai-vos e apressai-vos a passar as águas, porque Aitofel deu tal conselho contra vós."
+                    "text": "E depois que eles se houveram ido, aqueles saíram do poço, e foram-se, e deram aviso ao rei Davi; e disseram-lhe:"
+                },
+                {
+                    "speaker": "ahimaaz_jonathan",
+                    "text": "Levantai-vos e apressai-vos a passar as águas, porque Aitofel deu tal conselho contra vós."
                 }
             ]
         },
@@ -259,7 +311,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mel, manteiga, ovelhas, e queijos de vacas, para que comessem; porque disseram: Aquele povo está faminto, e cansado, e terá sede no deserto."
+                    "text": "Mel, manteiga, ovelhas, e queijos de vacas, para que comessem; porque disseram:"
+                },
+                {
+                    "speaker": "mahanaim_hosts",
+                    "text": "Aquele povo está faminto, e cansado, e terá sede no deserto."
                 }
             ]
         }

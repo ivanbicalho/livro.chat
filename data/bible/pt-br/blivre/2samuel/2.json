@@ -7,7 +7,35 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disto aconteceu que Davi consultou ao SENHOR, dizendo: Subirei a alguma das cidades de Judá? E o SENHOR lhe respondeu: Sobe. E Davi voltou a dizer: Para onde subirei? E ele lhe disse: A Hebrom."
+                    "text": "Depois disto aconteceu que Davi consultou ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Subirei a alguma das cidades de Judá?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR lhe respondeu:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Sobe."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Davi voltou a dizer:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Para onde subirei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "A Hebrom."
                 }
             ]
         },
@@ -43,7 +71,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi enviou mensageiros aos de Jabes de Gileade, dizendo-lhes: Benditos sejais vós do SENHOR, que fizestes esta misericórdia com vosso senhor Saul em haver-lhe dado sepultura."
+                    "text": "E Davi enviou mensageiros aos de Jabes de Gileade, dizendo-lhes:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Benditos sejais vós do SENHOR, que fizestes esta misericórdia com vosso senhor Saul em haver-lhe dado sepultura."
                 }
             ]
         },
@@ -51,7 +83,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Agora, pois, o SENHOR faça convosco misericórdia e verdade; e eu também vos farei bem por isto que fizestes."
                 }
             ]
@@ -60,7 +92,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Esforcem-se, pois agora vossas mãos, e sede valentes; pois que morto Saul vosso senhor, os da casa de Judá me ungiram por rei sobre eles."
                 }
             ]
@@ -124,7 +156,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Abner a Joabe: Levantem-se agora os rapazes, e lutem diante de nós. E Joabe respondeu: Levante-se."
+                    "text": "E disse Abner a Joabe:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Levantem-se agora os rapazes, e lutem diante de nós."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Joabe respondeu:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Levante-se."
                 }
             ]
         },
@@ -178,7 +222,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Abner olhou atrás, e disse: Não és tu Asael? E ele respondeu: Sim."
+                    "text": "E Abner olhou atrás, e disse:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Não és tu Asael?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "asahel",
+                    "text": "Sim."
                 }
             ]
         },
@@ -187,7 +243,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Abner lhe disse: Aparta-te à direita ou à esquerda, e agarra-te algum dos rapazes, e toma para ti seus despojos. Porém Asael não quis desviar-se de detrás dele."
+                    "text": "Então Abner lhe disse:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Aparta-te à direita ou à esquerda, e agarra-te algum dos rapazes, e toma para ti seus despojos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém Asael não quis desviar-se de detrás dele."
                 }
             ]
         },
@@ -196,7 +260,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Abner voltou a dizer a Asael: Aparta-te de detrás de mim, porque te ferirei derrubando-te em terra, e depois como levantarei meu rosto a teu irmão Joabe?"
+                    "text": "E Abner voltou a dizer a Asael:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Aparta-te de detrás de mim, porque te ferirei derrubando-te em terra, e depois como levantarei meu rosto a teu irmão Joabe?"
                 }
             ]
         },
@@ -232,7 +300,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Abner deu vozes a Joabe, dizendo: Consumirá a espada perpetuamente? Não sabes tu que ao fim se segue amargura? Até quando não dirás ao povo que deixem de perseguir a seus irmãos?"
+                    "text": "E Abner deu vozes a Joabe, dizendo:"
+                },
+                {
+                    "speaker": "abner",
+                    "text": "Consumirá a espada perpetuamente? Não sabes tu que ao fim se segue amargura? Até quando não dirás ao povo que deixem de perseguir a seus irmãos?"
                 }
             ]
         },
@@ -241,7 +313,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Joabe respondeu: Vive Deus que se não houvesses falado, já desde esta manhã o povo haveria deixado de perseguir a seus irmãos."
+                    "text": "E Joabe respondeu:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Vive Deus que se não houvesses falado, já desde esta manhã o povo haveria deixado de perseguir a seus irmãos."
                 }
             ]
         },

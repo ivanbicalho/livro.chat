@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse o rei ao profeta Natã: Olha agora, eu moro em edifícios de cedro, e a arca de Deus está entre cortinas."
+                    "text": "Disse o rei ao profeta Natã:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Olha agora, eu moro em edifícios de cedro, e a arca de Deus está entre cortinas."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Natã disse ao rei: Anda, e faze tudo o que está em teu coração, que o SENHOR é contigo."
+                    "text": "E Natã disse ao rei:"
+                },
+                {
+                    "speaker": "nathan",
+                    "text": "Anda, e faze tudo o que está em teu coração, que o SENHOR é contigo."
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vai e dize a meu servo Davi: Assim disse o SENHOR: Tu me edificarás casa em que eu more?"
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Certamente não habitei em casas desde o dia que tirei aos filhos de Israel do Egito até hoje, mas sim que andei em tenda e em tabernáculo."
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E em tudo quanto andei com todos os filhos de Israel, falei palavra em alguma das tribos de Israel, a quem tenha mandado que apascente meu povo de Israel, para dizer: Por que não me edificastes casa de cedros?"
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora, pois, dirás assim a meu servo Davi: Assim disse o SENHOR dos exércitos: Eu te tomei da malhada, de detrás das ovelhas, para que fosses príncipe sobre meu povo, sobre Israel;"
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E fui contigo em tudo quanto andaste, e diante de ti exterminei todos teus inimigos, e te fiz nome grande, como o nome dos grandes que são na terra."
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Além disso, eu fixarei lugar a meu povo Israel; eu o plantarei, para que habite em seu lugar, e nunca mais seja removido, nem os iníquos lhe aflijam mais, como antes,"
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Desde o dia que pus juízes sobre meu povo Israel; e eu te darei descanso de todos teus inimigos. Também o SENHOR te faz saber, que ele te quer fazer casa."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando teus dias forem cumpridos, e descansares com teus pais, eu establecerei tua semente depois de ti, a qual procederá de tuas entranhas, e assegurarei seu reino."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ele edificará casa a meu nome, e eu afirmarei para sempre o trono de seu reino."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu serei a ele pai, e ele me será filho. E se ele fizer mal, eu lhe castigarei com vara de homens, e com açoites de filhos de homens;"
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém não removerei minha misericórdia dele, como a removi de Saul, ao qual tirei de diante de ti."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será firmada tua casa e teu reino para sempre diante de teu rosto; e teu trono será estável eternamente."
                 }
             ]
@@ -160,7 +168,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E entrou o rei Davi, e pôs-se diante do SENHOR, e disse: Senhor DEUS, Quem sou eu, e que é minha casa, para que tu me tragas até aqui?"
+                    "text": "E entrou o rei Davi, e pôs-se diante do SENHOR, e disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Senhor DEUS, Quem sou eu, e que é minha casa, para que tu me tragas até aqui?"
                 }
             ]
         },
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E ainda te pareceu pouco isto, Senhor DEUS, pois que também falaste da casa de teu servo no porvir. É esse o modo de agir do homem, Senhor DEUS?"
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E que mais pode acrescentar Davi falando contigo? Tu, pois, conheces teu servo, Senhor DEUS."
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Todas estas grandezas operaste por tua palavra e conforme teu coração, fazendo-as saber a teu servo."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Portanto tu te engrandeceste, SENHOR Deus: porquanto não há como tu, nem há Deus além de ti, conforme tudo o que ouvimos com nossos ouvidos."
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E quem como teu povo, como Israel, na terra? Uma gente por causa da qual Deus fosse a resgatá-la por povo, e lhe pusesse nome, e fizesse por vós, ó Israel, grandes e espantosas obras em tua terra, por causa de teu povo, ó Deus, que tu resgataste do Egito, das nações e de seus deuses?"
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque tu confirmaste a ti teu povo Israel por povo teu para sempre: e tu, ó SENHOR, foste a eles por Deus."
                 }
             ]
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Agora, pois, SENHOR Deus, a palavra que falaste sobre teu servo e sobre sua casa, desperta-a para sempre, e faze conforme o que disseste."
                 }
             ]
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que seja engrandecido teu nome para sempre, e diga-se: o SENHOR dos exércitos é Deus sobre Israel; e que a casa de teu servo Davi seja firme diante de ti."
                 }
             ]
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque tu, SENHOR dos exércitos, Deus de Israel, revelaste ao ouvido de teu servo, dizendo: Eu te edificarei casa. Por isto teu servo achou em seu coração para fazer diante de ti esta súplica."
                 }
             ]
@@ -249,7 +261,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Agora, pois, SENHOR Deus, tu és Deus, e tuas palavras serão firmes, já que disseste a teu servo este bem."
                 }
             ]
@@ -258,7 +270,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Agrada-te, pois, de abençoar a casa de teu servo, para que perpetuamente permaneça diante de ti: pois que tu, SENHOR Deus, o disseste, e com tua bênção será bendita a casa de teu servo para sempre."
                 }
             ]

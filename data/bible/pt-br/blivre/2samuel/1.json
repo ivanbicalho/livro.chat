@@ -25,7 +25,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntou-lhe Davi: De onde vens? E ele respondeu: Eu me escapei do acampamento de Israel."
+                    "text": "E perguntou-lhe Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "De onde vens?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "amalekite_messenger",
+                    "text": "Eu me escapei do acampamento de Israel."
                 }
             ]
         },
@@ -34,7 +46,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi lhe disse: Que aconteceu? Rogo-te que me digas. E ele respondeu: O povo fugiu da batalha, e também muitos do povo caíram e foram mortos: também Saul e Jônatas seu filho morreram."
+                    "text": "E Davi lhe disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que aconteceu? Rogo-te que me digas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "amalekite_messenger",
+                    "text": "O povo fugiu da batalha, e também muitos do povo caíram e foram mortos: também Saul e Jônatas seu filho morreram."
                 }
             ]
         },
@@ -43,7 +67,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi àquele rapaz que lhe dava as novas: Como sabes que Saul está morto, e Jônatas seu filho?"
+                    "text": "E disse Davi àquele rapaz que lhe dava as novas:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Como sabes que Saul está morto, e Jônatas seu filho?"
                 }
             ]
         },
@@ -52,7 +80,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rapaz que lhe dava as novas respondeu: Casualmente vim ao monte de Gilboa, e achei a Saul que estava recostado sobre sua lança, e vinham atrás dele carros e cavaleiros."
+                    "text": "E o rapaz que lhe dava as novas respondeu:"
+                },
+                {
+                    "speaker": "amalekite_messenger",
+                    "text": "Casualmente vim ao monte de Gilboa, e achei a Saul que estava recostado sobre sua lança, e vinham atrás dele carros e cavaleiros."
                 }
             ]
         },
@@ -60,7 +92,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amalekite_messenger",
                     "text": "E quando ele olhou atrás, viu-me e chamou-me; e eu disse: Eis-me aqui."
                 }
             ]
@@ -69,7 +101,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amalekite_messenger",
                     "text": "E ele me disse: Quem és tu? E eu lhe respondi: Sou amalequita."
                 }
             ]
@@ -78,7 +110,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amalekite_messenger",
                     "text": "E ele me voltou a dizer: Eu te rogo que te ponhas sobre mim, e me mates, porque me tomam angústias, e toda minha alma está ainda em mim."
                 }
             ]
@@ -87,7 +119,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amalekite_messenger",
                     "text": "Eu então me pus sobre ele, e matei-o, porque sabia que não podia viver depois de sua queda: e tomei a coroa que tinha em sua cabeça, e o bracelete que trazia em seu braço, e trouxe-os aqui a meu senhor."
                 }
             ]
@@ -115,7 +147,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi disse a aquele rapaz que lhe havia trazido as novas: De onde és tu? E ele respondeu: Eu sou filho de um estrangeiro, amalequita."
+                    "text": "E Davi disse a aquele rapaz que lhe havia trazido as novas:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "De onde és tu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "amalekite_messenger",
+                    "text": "Eu sou filho de um estrangeiro, amalequita."
                 }
             ]
         },
@@ -124,7 +168,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Davi: Como não tiveste temor de estender tua mão para matar ao ungido do SENHOR?"
+                    "text": "E disse-lhe Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Como não tiveste temor de estender tua mão para matar ao ungido do SENHOR?"
                 }
             ]
         },
@@ -133,7 +181,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então chamou Davi um dos rapazes, e disse-lhe: Chega, e mata-o. E ele o feriu, e morreu."
+                    "text": "Então chamou Davi um dos rapazes, e disse-lhe:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Chega, e mata-o."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele o feriu, e morreu."
                 }
             ]
         },
@@ -142,7 +198,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi lhe disse: Teu sangue seja sobre tua cabeça, pois que tua boca testemunhou contra ti, dizendo: Eu matei ao ungido do SENHOR."
+                    "text": "E Davi lhe disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Teu sangue seja sobre tua cabeça, pois que tua boca testemunhou contra ti, dizendo: Eu matei ao ungido do SENHOR."
                 }
             ]
         },
@@ -168,7 +228,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Pereceu a glória de Israel sobre tuas montanhas! Como caíram os valentes!"
                 }
             ]
@@ -177,7 +237,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Não o anuncieis em Gate, Não deis as novas nas praças de Asquelom; Para que não se alegrem as filhas dos filisteus, Para que não saltem de alegria as filhas dos incircuncisos."
                 }
             ]
@@ -186,7 +246,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Montes de Gilboa, nem orvalho nem chuva caia sobre vós, nem sejais terras de ofertas; Porque ali foi rejeitado o escudo dos valentes, O escudo de Saul, como se não houvesse sido ungido com azeite."
                 }
             ]
@@ -195,7 +255,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Do sangue de mortos, da gordura de valentes, o arco de Jônatas nunca retrocedeu, nem a espada de Saul voltou vazia."
                 }
             ]
@@ -204,7 +264,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Saul e Jônatas, amados e queridos em sua vida, Em sua morte tampouco foram separados: Mais ligeiros que águas, Mais fortes que leões."
                 }
             ]
@@ -213,7 +273,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Filhas de Israel, chorai sobre Saul, Que vos vestia de escarlata em regozijo, Que adornava vossas roupas com ornamentos de ouro."
                 }
             ]
@@ -222,7 +282,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Como caíram os valentes em meio da batalha! Jônatas, morto em tuas alturas!"
                 }
             ]
@@ -231,7 +291,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Angústia tenho por ti, irmão meu Jônatas, Que me foste muito doce: Mais maravilhoso me foi o teu amor, Que o amor das mulheres."
                 }
             ]
@@ -240,7 +300,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Como caíram os valentes, E pereceram as armas de guerra!"
                 }
             ]
