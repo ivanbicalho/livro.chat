@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltado que houve o povo ao acampamento, os anciãos de Israel disseram: Por que nos feriu hoje o SENHOR diante dos filisteus? Tragamos a nós de Siló a arca do pacto do SENHOR, para que vindo entre nós nos salve da mão de nossos inimigos."
+                    "text": "E voltado que houve o povo ao acampamento, os anciãos de Israel disseram:"
+                },
+                {
+                    "speaker": "israel_elders_aphek",
+                    "text": "Por que nos feriu hoje o SENHOR diante dos filisteus? Tragamos a nós de Siló a arca do pacto do SENHOR, para que vindo entre nós nos salve da mão de nossos inimigos."
                 }
             ]
         },
@@ -52,7 +56,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando os filisteus ouviram a voz de júbilo, disseram: Que voz de grande júbilo é esta no campo dos hebreus? E souberam que a arca do SENHOR havia vindo ao campo."
+                    "text": "E quando os filisteus ouviram a voz de júbilo, disseram:"
+                },
+                {
+                    "speaker": "philistine_army",
+                    "text": "Que voz de grande júbilo é esta no campo dos hebreus?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E souberam que a arca do SENHOR havia vindo ao campo."
                 }
             ]
         },
@@ -61,7 +73,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os filisteus tiveram medo, porque diziam: Veio Deus ao campo. E disseram: Ai de nós! pois antes de agora não foi assim."
+                    "text": "E os filisteus tiveram medo, porque diziam:"
+                },
+                {
+                    "speaker": "philistine_army",
+                    "text": "Veio Deus ao campo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disseram:"
+                },
+                {
+                    "speaker": "philistine_army",
+                    "text": "Ai de nós! pois antes de agora não foi assim."
                 }
             ]
         },
@@ -69,7 +93,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_army",
                     "text": "Ai de nós! Quem nos livrará das mãos destes deuses fortes? Estes são os deuses que feriram ao Egito com toda praga no deserto."
                 }
             ]
@@ -78,7 +102,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_army",
                     "text": "Esforçai-vos, ó filisteus, e sede homens, porque não sirvais aos hebreus, como eles vos serviram a vós: sede homens, e lutai."
                 }
             ]
@@ -124,7 +148,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Eli ouviu o estrondo da gritaria, disse: Que estrondo de alvoroço é este? E aquele homem veio depressa, e deu as novas a Eli."
+                    "text": "E quando Eli ouviu o estrondo da gritaria, disse:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Que estrondo de alvoroço é este?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E aquele homem veio depressa, e deu as novas a Eli."
                 }
             ]
         },
@@ -142,7 +174,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois, aquele homem a Eli: Eu venho da batalha, eu escapei hoje do combate. E ele disse: Que aconteceu, filho meu?"
+                    "text": "Disse, pois, aquele homem a Eli:"
+                },
+                {
+                    "speaker": "benjamite_messenger",
+                    "text": "Eu venho da batalha, eu escapei hoje do combate."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Que aconteceu, filho meu?"
                 }
             ]
         },
@@ -151,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o mensageiro respondeu, e disse: Israel fugiu diante dos filisteus, e também foi feita grande mortandade no povo; e também teus dois filhos, Hofni e Fineias, são mortos, e a arca de Deus foi tomada."
+                    "text": "E o mensageiro respondeu, e disse:"
+                },
+                {
+                    "speaker": "benjamite_messenger",
+                    "text": "Israel fugiu diante dos filisteus, e também foi feita grande mortandade no povo; e também teus dois filhos, Hofni e Fineias, são mortos, e a arca de Deus foi tomada."
                 }
             ]
         },
@@ -178,7 +226,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao tempo em que morria, diziam-lhe as que estavam junto a ela: Não tenhas medo, porque deste à luz um filho. Mas ela não respondeu, nem deu atenção."
+                    "text": "E ao tempo em que morria, diziam-lhe as que estavam junto a ela:"
+                },
+                {
+                    "speaker": "birth_attendants",
+                    "text": "Não tenhas medo, porque deste à luz um filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas ela não respondeu, nem deu atenção."
                 }
             ]
         },
@@ -187,7 +243,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chamou ao menino Icabode, dizendo: Passada foi a glória de Israel! Por causa arca de Deus que foi tomada, e porque era morto seu sogro, e seu marido."
+                    "text": "E chamou ao menino Icabode, dizendo:"
+                },
+                {
+                    "speaker": "phinehas_wife",
+                    "text": "Passada foi a glória de Israel!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Por causa arca de Deus que foi tomada, e porque era morto seu sogro, e seu marido."
                 }
             ]
         },
@@ -196,7 +260,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois: Passada foi a glória de Israel; porque a arca de Deus foi tomada."
+                    "text": "Disse, pois:"
+                },
+                {
+                    "speaker": "phinehas_wife",
+                    "text": "Passada foi a glória de Israel; porque a arca de Deus foi tomada."
                 }
             ]
         }

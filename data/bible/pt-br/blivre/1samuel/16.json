@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o SENHOR a Samuel: Até quando hás tu de chorar por Saul, havendo-o eu rejeitado para que não reine sobre Israel? Enche teu chifre de azeite, e vem, te enviarei a Jessé de Belém: porque de seus filhos me provi de rei."
+                    "text": "E disse o SENHOR a Samuel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Até quando hás tu de chorar por Saul, havendo-o eu rejeitado para que não reine sobre Israel? Enche teu chifre de azeite, e vem, te enviarei a Jessé de Belém: porque de seus filhos me provi de rei."
                 }
             ]
         },
@@ -16,7 +20,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Samuel: Como irei? Se Saul o entender, me matará. O SENHOR respondeu: Toma contigo uma bezerra das vacas, e dize: A sacrificar ao SENHOR vim."
+                    "text": "E disse Samuel:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Como irei? Se Saul o entender, me matará."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "O SENHOR respondeu:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Toma contigo uma bezerra das vacas, e dize: A sacrificar ao SENHOR vim."
                 }
             ]
         },
@@ -24,7 +40,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E chama a Jessé ao sacrifício, e eu te ensinarei o que hás de fazer; e ungirás a mim ao que eu te disser."
                 }
             ]
@@ -34,7 +50,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Fez pois Samuel como lhe disse o SENHOR: e logo que ele chegou a Belém, os anciãos da cidade lhe saíram a receber com medo, e disseram: É pacífica tua vinda?"
+                    "text": "Fez pois Samuel como lhe disse o SENHOR: e logo que ele chegou a Belém, os anciãos da cidade lhe saíram a receber com medo, e disseram:"
+                },
+                {
+                    "speaker": "bethlehem_elders",
+                    "text": "É pacífica tua vinda?"
                 }
             ]
         },
@@ -43,7 +63,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Sim, venho a sacrificar ao SENHOR; santificai-vos, e vinde comigo ao sacrifício. E santificando ele a Jessé e a seus filhos, chamou-os ao sacrifício."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Sim, venho a sacrificar ao SENHOR; santificai-vos, e vinde comigo ao sacrifício."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E santificando ele a Jessé e a seus filhos, chamou-os ao sacrifício."
                 }
             ]
         },
@@ -52,7 +80,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que quando eles vieram, ele viu a Eliabe, e disse: De certo diante do SENHOR está seu ungido."
+                    "text": "E aconteceu que quando eles vieram, ele viu a Eliabe, e disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "De certo diante do SENHOR está seu ungido."
                 }
             ]
         },
@@ -61,7 +93,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR respondeu a Samuel: Não olhes à sua aparência, nem à sua grande estatura, porque eu o rejeito; porque o SENHOR olha não o que o homem olha; pois que o homem olha o que está diante de seus olhos, mas o SENHOR olha o coração."
+                    "text": "E o SENHOR respondeu a Samuel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não olhes à sua aparência, nem à sua grande estatura, porque eu o rejeito; porque o SENHOR olha não o que o homem olha; pois que o homem olha o que está diante de seus olhos, mas o SENHOR olha o coração."
                 }
             ]
         },
@@ -70,7 +106,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então chamou Jessé a Abinadabe, e fez-lhe passar diante de Samuel, o qual disse: nem a este o SENHOR escolheu."
+                    "text": "Então chamou Jessé a Abinadabe, e fez-lhe passar diante de Samuel, o qual disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "nem a este o SENHOR escolheu."
                 }
             ]
         },
@@ -79,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Fez logo passar Jessé a Samá. E ele disse: Tampouco a este o SENHOR escolheu."
+                    "text": "Fez logo passar Jessé a Samá. E ele disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Tampouco a este o SENHOR escolheu."
                 }
             ]
         },
@@ -88,7 +132,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jessé fez passar seus sete filhos diante de Samuel; mas Samuel disse a Jessé: o SENHOR não escolheu a estes."
+                    "text": "E Jessé fez passar seus sete filhos diante de Samuel; mas Samuel disse a Jessé:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "o SENHOR não escolheu a estes."
                 }
             ]
         },
@@ -97,7 +145,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Samuel a Jessé: Acabaram-se os moços? E ele respondeu: Ainda resta o mais novo, que apascenta as ovelhas. E disse Samuel a Jessé: Envia por ele, porque não nos assentaremos à mesa até que ele venha aqui."
+                    "text": "Então disse Samuel a Jessé:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Acabaram-se os moços?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jesse",
+                    "text": "Ainda resta o mais novo, que apascenta as ovelhas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse Samuel a Jessé:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Envia por ele, porque não nos assentaremos à mesa até que ele venha aqui."
                 }
             ]
         },
@@ -106,7 +174,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Enviou, pois, por ele, e introduziu-o; o qual era ruivo, de bela aparência e de belo aspecto. Então o SENHOR disse: Levanta-te e unge-o, que este é."
+                    "text": "Enviou, pois, por ele, e introduziu-o; o qual era ruivo, de bela aparência e de belo aspecto. Então o SENHOR disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te e unge-o, que este é."
                 }
             ]
         },
@@ -133,7 +205,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os criados de Saul lhe disseram: Eis que agora, que o espírito mau da parte de Deus te atormenta."
+                    "text": "E os criados de Saul lhe disseram:"
+                },
+                {
+                    "speaker": "saul_servants",
+                    "text": "Eis que agora, que o espírito mau da parte de Deus te atormenta."
                 }
             ]
         },
@@ -141,7 +217,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul_servants",
                     "text": "Diga, pois, nosso senhor a teus servos que estão diante de ti, que busquem alguém que saiba tocar a harpa; para que quando for sobre ti o espírito mau da parte de Deus, ele toque com sua mão, e tenhas alívio."
                 }
             ]
@@ -151,7 +227,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul respondeu a seus criados: Buscai-me pois agora algum que toque bem, e traze-o a mim."
+                    "text": "E Saul respondeu a seus criados:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Buscai-me pois agora algum que toque bem, e traze-o a mim."
                 }
             ]
         },
@@ -160,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então um dos criados respondeu, dizendo: Eis que eu vi a um filho de Jessé de Belém, que sabe tocar, e é valente e vigoroso, e homem de guerra, prudente em suas palavras, e belo, e o SENHOR é com ele."
+                    "text": "Então um dos criados respondeu, dizendo:"
+                },
+                {
+                    "speaker": "saul_courtier",
+                    "text": "Eis que eu vi a um filho de Jessé de Belém, que sabe tocar, e é valente e vigoroso, e homem de guerra, prudente em suas palavras, e belo, e o SENHOR é com ele."
                 }
             ]
         },
@@ -169,7 +253,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul enviou mensageiros a Jessé, dizendo: Envia-me a Davi teu filho, o que está com as ovelhas."
+                    "text": "E Saul enviou mensageiros a Jessé, dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Envia-me a Davi teu filho, o que está com as ovelhas."
                 }
             ]
         },
@@ -196,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul enviou a dizer a Jessé: Eu te rogo que esteja Davi comigo; porque achou graça em meus olhos."
+                    "text": "E Saul enviou a dizer a Jessé:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Eu te rogo que esteja Davi comigo; porque achou graça em meus olhos."
                 }
             ]
         },

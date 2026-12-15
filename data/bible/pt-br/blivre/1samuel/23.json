@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi consultou ao SENHOR, dizendo: Irei a ferir a estes filisteus? E o SENHOR respondeu a Davi: Vai, fere aos filisteus, e livra a Queila."
+                    "text": "E Davi consultou ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Irei a ferir a estes filisteus?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR respondeu a Davi:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vai, fere aos filisteus, e livra a Queila."
                 }
             ]
         },
@@ -25,7 +37,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas os que estavam com Davi lhe disseram: Eis que nós aqui em Judá estamos com medo; quanto mais se formos a Queila contra o exército dos filisteus?"
+                    "text": "Mas os que estavam com Davi lhe disseram:"
+                },
+                {
+                    "speaker": "david_men",
+                    "text": "Eis que nós aqui em Judá estamos com medo; quanto mais se formos a Queila contra o exército dos filisteus?"
                 }
             ]
         },
@@ -34,7 +50,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Davi voltou a consultar ao SENHOR. E o SENHOR lhe respondeu, e disse: Levanta-te, desce a Queila, que eu entregarei em tuas mãos aos filisteus."
+                    "text": "Então Davi voltou a consultar ao SENHOR. E o SENHOR lhe respondeu, e disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te, desce a Queila, que eu entregarei em tuas mãos aos filisteus."
                 }
             ]
         },
@@ -61,7 +81,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi dito a Saul que Davi havia vindo a Queila. Então disse Saul: Deus o trouxe a minhas mãos; porque ele está escondido, havendo-se posto em cidade com portas e fechaduras."
+                    "text": "E foi dito a Saul que Davi havia vindo a Queila. Então disse Saul:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Deus o trouxe a minhas mãos; porque ele está escondido, havendo-se posto em cidade com portas e fechaduras."
                 }
             ]
         },
@@ -79,7 +103,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas entendendo Davi que Saul planejava o mal contra ele, disse a Abiatar sacerdote: Traze o éfode."
+                    "text": "Mas entendendo Davi que Saul planejava o mal contra ele, disse a Abiatar sacerdote:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Traze o éfode."
                 }
             ]
         },
@@ -88,7 +116,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi: o SENHOR Deus de Israel, teu servo tem entendido que Saul trata de vir contra Queila, a destruir a cidade por causa minha."
+                    "text": "E disse Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "o SENHOR Deus de Israel, teu servo tem entendido que Saul trata de vir contra Queila, a destruir a cidade por causa minha."
                 }
             ]
         },
@@ -96,8 +128,16 @@
             "verse": 11,
             "segments": [
                 {
+                    "speaker": "david",
+                    "text": "Os vizinhos de Queila me entregarão em suas mãos? Descerá Saul, como teu servo tem ouvido? O SENHOR Deus de Israel, rogo-te que o declares a teu servo."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Os vizinhos de Queila me entregarão em suas mãos? Descerá Saul, como teu servo tem ouvido? O SENHOR Deus de Israel, rogo-te que o declares a teu servo. E o SENHOR disse: Sim, descerá."
+                    "text": "E o SENHOR disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Sim, descerá."
                 }
             ]
         },
@@ -106,7 +146,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse logo Davi: Os vizinhos de Queila entregarão a mim e a meus homens em mãos de Saul? E o SENHOR respondeu: Eles te entregarão."
+                    "text": "Disse logo Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Os vizinhos de Queila entregarão a mim e a meus homens em mãos de Saul?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR respondeu:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eles te entregarão."
                 }
             ]
         },
@@ -151,7 +203,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Não temas, porque a mão de meu pai Saul não te achará, e tu reinarás sobre Israel, e eu serei segundo depois de ti; e ainda Saul meu pai assim o sabe."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Não temas, porque a mão de meu pai Saul não te achará, e tu reinarás sobre Israel, e eu serei segundo depois de ti; e ainda Saul meu pai assim o sabe."
                 }
             ]
         },
@@ -169,7 +225,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E subiram os de Zife a dizer a Saul em Gibeá: Não está Davi escondido em nossa terra nas penhas do bosque, no morro de Haquilá que está à direita do deserto?"
+                    "text": "E subiram os de Zife a dizer a Saul em Gibeá:"
+                },
+                {
+                    "speaker": "ziphites",
+                    "text": "Não está Davi escondido em nossa terra nas penhas do bosque, no morro de Haquilá que está à direita do deserto?"
                 }
             ]
         },
@@ -177,7 +237,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ziphites",
                     "text": "Portanto, rei, desce agora logo, segundo todo aquele desejo de tua alma, e nós o entregaremos na mão do rei."
                 }
             ]
@@ -187,7 +247,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul disse: Benditos sejais vós do SENHOR, que haveis tido compaixão de mim:"
+                    "text": "E Saul disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Benditos sejais vós do SENHOR, que haveis tido compaixão de mim:"
                 }
             ]
         },
@@ -195,7 +259,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "Ide, pois, agora, preparai ainda, considerai e vede seu lugar por onde ele passa, e quem o tenha visto ali; porque se me disse que ele é em grande maneira astuto."
                 }
             ]
@@ -204,7 +268,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "Considerai, pois, e vede todos os esconderijos de onde se oculta, e voltai a mim com a certeza, e eu irei convosco: que se ele estiver na terra, eu lhe buscarei entre todos os milhares de Judá."
                 }
             ]
@@ -241,7 +305,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então veio um mensageiro a Saul, dizendo: Vem logo, porque os filisteus fizeram uma invasão na terra."
+                    "text": "Então veio um mensageiro a Saul, dizendo:"
+                },
+                {
+                    "speaker": "saul_messenger",
+                    "text": "Vem logo, porque os filisteus fizeram uma invasão na terra."
                 }
             ]
         },

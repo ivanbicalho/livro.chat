@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E subiu Naás amonita, e assentou acampamento contra Jabes de Gileade. E todos os de Jabes disseram a Naás: Faze aliança conosco, e te serviremos."
+                    "text": "E subiu Naás amonita, e assentou acampamento contra Jabes de Gileade. E todos os de Jabes disseram a Naás:"
+                },
+                {
+                    "speaker": "jabesh_men",
+                    "text": "Faze aliança conosco, e te serviremos."
                 }
             ]
         },
@@ -16,7 +20,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Naás amonita lhes respondeu: Com esta condição farei aliança convosco, que a cada um de todos vós tire o olho direito, e ponha esta afronta sobre todo Israel."
+                    "text": "E Naás amonita lhes respondeu:"
+                },
+                {
+                    "speaker": "nahash",
+                    "text": "Com esta condição farei aliança convosco, que a cada um de todos vós tire o olho direito, e ponha esta afronta sobre todo Israel."
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os anciãos de Jabes lhe disseram: Dá-nos sete dias, para que enviemos mensageiros a todos os termos de Israel; e se ninguém houver que nos defenda, sairemos a ti."
+                    "text": "Então os anciãos de Jabes lhe disseram:"
+                },
+                {
+                    "speaker": "jabesh_elders",
+                    "text": "Dá-nos sete dias, para que enviemos mensageiros a todos os termos de Israel; e se ninguém houver que nos defenda, sairemos a ti."
                 }
             ]
         },
@@ -43,7 +55,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que Saul que vinha do campo, atrás os bois; e disse Saul: Que tem o povo, que choram? E contaram-lhe as palavras dos homens de Jabes."
+                    "text": "E eis que Saul que vinha do campo, atrás os bois; e disse Saul:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Que tem o povo, que choram?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E contaram-lhe as palavras dos homens de Jabes."
                 }
             ]
         },
@@ -61,7 +81,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando um par de bois, cortou-os em peças, e enviou-as por todos os termos de Israel por meio de mensageiros, dizendo: Qualquer um que não sair após Saul e após Samuel, assim será feito a seus bois. E caiu temor do SENHOR sobre o povo,"
+                    "text": "E tomando um par de bois, cortou-os em peças, e enviou-as por todos os termos de Israel por meio de mensageiros, dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Qualquer um que não sair após Saul e após Samuel, assim será feito a seus bois."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E caiu temor do SENHOR sobre o povo,"
                 }
             ]
         },
@@ -79,7 +107,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E responderam aos mensageiros que haviam vindo: Assim direis aos de Jabes de Gileade: Amanhã em aquecendo o sol, tereis salvamento. E vieram os mensageiros, e declararam-no aos de Jabes, os quais se alegraram."
+                    "text": "E responderam aos mensageiros que haviam vindo:"
+                },
+                {
+                    "speaker": "saul_army",
+                    "text": "Assim direis aos de Jabes de Gileade: Amanhã em aquecendo o sol, tereis salvamento."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E vieram os mensageiros, e declararam-no aos de Jabes, os quais se alegraram."
                 }
             ]
         },
@@ -88,7 +124,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os de Jabes disseram: Amanhã sairemos a vós, para que façais conosco tudo o que bem vos parecer."
+                    "text": "E os de Jabes disseram:"
+                },
+                {
+                    "speaker": "jabesh_men",
+                    "text": "Amanhã sairemos a vós, para que façais conosco tudo o que bem vos parecer."
                 }
             ]
         },
@@ -106,7 +146,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O povo então disse a Samuel: Quem são o que diziam: Reinará Saul sobre nós? Dai-nos esses homens, e os mataremos."
+                    "text": "O povo então disse a Samuel:"
+                },
+                {
+                    "speaker": "saul_army",
+                    "text": "Quem são o que diziam: Reinará Saul sobre nós? Dai-nos esses homens, e os mataremos."
                 }
             ]
         },
@@ -115,7 +159,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul disse: Não morrerá hoje ninguém, porque hoje operou o SENHOR salvação em Israel."
+                    "text": "E Saul disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Não morrerá hoje ninguém, porque hoje operou o SENHOR salvação em Israel."
                 }
             ]
         },
@@ -124,7 +172,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Samuel disse ao povo: Vinde, vamos a Gilgal para que renovemos ali o reino."
+                    "text": "Mas Samuel disse ao povo:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Vinde, vamos a Gilgal para que renovemos ali o reino."
                 }
             ]
         },

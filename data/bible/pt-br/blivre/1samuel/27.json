@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi em seu coração: Ao fim serei morto algum dia pela mão de Saul: nada portanto me será melhor que fugir à terra dos filisteus, para que Saul se deixe de mim, e não me ande buscando mais por todos os termos de Israel, e assim me escaparei de suas mãos."
+                    "text": "E disse Davi em seu coração:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ao fim serei morto algum dia pela mão de Saul: nada portanto me será melhor que fugir à terra dos filisteus, para que Saul se deixe de mim, e não me ande buscando mais por todos os termos de Israel, e assim me escaparei de suas mãos."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi disse a Aquis: Se achei agora favor em teus olhos, seja-me dado lugar em algumas das cidades da terra, de onde eu habite; por que teu servo deverá morar contigo na cidade real?"
+                    "text": "E Davi disse a Aquis:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Se achei agora favor em teus olhos, seja-me dado lugar em algumas das cidades da terra, de onde eu habite; por que teu servo deverá morar contigo na cidade real?"
                 }
             ]
         },
@@ -88,7 +96,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia Aquis: Onde atacastes hoje? E Davi dizia: Ao sul de Judá, e ao sul de Jerameel, ou contra o sul dos queneus."
+                    "text": "E dizia Aquis:"
+                },
+                {
+                    "speaker": "achish",
+                    "text": "Onde atacastes hoje?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Davi dizia:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ao sul de Judá, e ao sul de Jerameel, ou contra o sul dos queneus."
                 }
             ]
         },
@@ -97,7 +117,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Nem homem nem mulher deixava à vida Davi, que viesse a Gate; dizendo: Porque não deem aviso de nós, dizendo: Isto fez Davi. E este era seu costume todo aquele tempo que morou em terra dos filisteus."
+                    "text": "Nem homem nem mulher deixava à vida Davi, que viesse a Gate; dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Porque não deem aviso de nós, dizendo: Isto fez Davi."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E este era seu costume todo aquele tempo que morou em terra dos filisteus."
                 }
             ]
         },
@@ -106,7 +134,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Aquis confiava em Davi, dizendo assim: Ele se faz abominável em seu povo de Israel, e será meu servo para sempre."
+                    "text": "E Aquis confiava em Davi, dizendo assim:"
+                },
+                {
+                    "speaker": "achish",
+                    "text": "Ele se faz abominável em seu povo de Israel, e será meu servo para sempre."
                 }
             ]
         }

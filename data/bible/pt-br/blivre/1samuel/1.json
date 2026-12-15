@@ -70,7 +70,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Elcana seu marido lhe disse: Ana, por que choras? Por que não comes? E por que está afligido teu coração? Não te sou eu melhor que dez filhos?"
+                    "text": "E Elcana seu marido lhe disse:"
+                },
+                {
+                    "speaker": "elkanah",
+                    "text": "Ana, por que choras? Por que não comes? E por que está afligido teu coração? Não te sou eu melhor que dez filhos?"
                 }
             ]
         },
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E fez um voto, dizendo: “SENHOR dos exércitos, se olhares a aflição da tua serva, e te lembrares de mim, e não te esqueceres da tua serva, mas deres à tua serva um filho homem, eu o dedicarei ao SENHOR todos os dias da sua vida, e não subirá navalha sobre sua cabeça”."
+                    "text": "E fez um voto, dizendo:"
+                },
+                {
+                    "speaker": "hannah",
+                    "text": "SENHOR dos exércitos, se olhares a aflição da tua serva, e te lembrares de mim, e não te esqueceres da tua serva, mas deres à tua serva um filho homem, eu o dedicarei ao SENHOR todos os dias da sua vida, e não subirá navalha sobre sua cabeça."
                 }
             ]
         },
@@ -124,7 +132,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então, disse-lhe Eli: “Até quando estarás embriagada? Afasta-te do vinho”."
+                    "text": "Então, disse-lhe Eli:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Até quando estarás embriagada? Afasta-te do vinho."
                 }
             ]
         },
@@ -133,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ana lhe respondeu: Não, meu senhor; eu sou uma mulher sofredora de espírito. Não bebi vinho nem bebida forte, mas tenho derramado minha alma diante do SENHOR."
+                    "text": "E Ana lhe respondeu:"
+                },
+                {
+                    "speaker": "hannah",
+                    "text": "Não, meu senhor; eu sou uma mulher sofredora de espírito. Não bebi vinho nem bebida forte, mas tenho derramado minha alma diante do SENHOR."
                 }
             ]
         },
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Não consideres a tua serva como mulher ímpia, porque é da grandeza das minhas angústias e da minha aflição que tenho falado até agora."
                 }
             ]
@@ -151,7 +167,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Eli respondeu: “Vai em paz, e o Deus de Israel te conceda o pedido que lhe fizeste”."
+                    "text": "E Eli respondeu:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Vai em paz, e o Deus de Israel te conceda o pedido que lhe fizeste."
                 }
             ]
         },
@@ -160,7 +180,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse: “Que a tua serva ache favor diante de teus olhos”. E a mulher se foi seu caminho, e comeu, e não esteve mais triste."
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "hannah",
+                    "text": "Que a tua serva ache favor diante de teus olhos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a mulher se foi seu caminho, e comeu, e não esteve mais triste."
                 }
             ]
         },
@@ -178,7 +206,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sucedeu que, corrido o tempo, depois de Ana haver concebido, deu à luz um filho, e pôs-lhe o nome de Samuel, dizendo: “Pois eu o pedi ao SENHOR”."
+                    "text": "E sucedeu que, corrido o tempo, depois de Ana haver concebido, deu à luz um filho, e pôs-lhe o nome de Samuel, dizendo:"
+                },
+                {
+                    "speaker": "hannah",
+                    "text": "Pois eu o pedi ao SENHOR."
                 }
             ]
         },
@@ -196,7 +228,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Ana não subiu, mas sim disse a seu marido: Eu não subirei até que o menino seja desmamado; para que o leve e seja apresentado diante do SENHOR, e fique ali para sempre."
+                    "text": "Mas Ana não subiu, mas sim disse a seu marido:"
+                },
+                {
+                    "speaker": "hannah",
+                    "text": "Eu não subirei até que o menino seja desmamado; para que o leve e seja apresentado diante do SENHOR, e fique ali para sempre."
                 }
             ]
         },
@@ -205,7 +241,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Elcana seu marido lhe respondeu: Faze o que bem te parecer; fica-te até que o desmames; somente o SENHOR cumpra sua palavra. E ficou a mulher, e creu seu filho até que o desmamou."
+                    "text": "E Elcana seu marido lhe respondeu:"
+                },
+                {
+                    "speaker": "elkanah",
+                    "text": "Faze o que bem te parecer; fica-te até que o desmames; somente o SENHOR cumpra sua palavra."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ficou a mulher, e creu seu filho até que o desmamou."
                 }
             ]
         },
@@ -232,7 +276,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse: Oh, senhor meu! Vive tua alma, senhor meu, eu sou aquela mulher que esteve aqui junto a ti orando ao SENHOR."
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "hannah",
+                    "text": "Oh, senhor meu! Vive tua alma, senhor meu, eu sou aquela mulher que esteve aqui junto a ti orando ao SENHOR."
                 }
             ]
         },
@@ -240,7 +288,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Por este menino orava, e o SENHOR me deu o que lhe pedi."
                 }
             ]
@@ -249,8 +297,12 @@
             "verse": 28,
             "segments": [
                 {
+                    "speaker": "hannah",
+                    "text": "Eu, pois, o devolvo também ao SENHOR: todos os dias que viver, será do SENHOR."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Eu, pois, o devolvo também ao SENHOR: todos os dias que viver, será do SENHOR. E adorou ali ao SENHOR."
+                    "text": "E adorou ali ao SENHOR."
                 }
             ]
         }

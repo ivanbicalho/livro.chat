@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomando então Samuel um frasco de azeite, derramou-o sobre sua cabeça, e beijou-o, e disse-lhe: Não foi o SENHOR que te ungiu para que sejas líder sobre sua propriedade?"
+                    "text": "Tomando então Samuel um frasco de azeite, derramou-o sobre sua cabeça, e beijou-o, e disse-lhe:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Não foi o SENHOR que te ungiu para que sejas líder sobre sua propriedade?"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Hoje, depois que te tenhas apartado de mim, acharás dois homens junto ao sepulcro de Raquel, no termo de Benjamim, em Zelza, os quais te dirão: As asnas que havias ido a buscar, se acharam; teu pai pois há deixado já o negócio das asnas, porém está preocupado convosco, dizendo: Que farei acerca de meu filho?"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E quando dali te fores mais adiante, e chegares à campina de Tabor, te sairão ao encontro três homens que sobem a Deus em Betel, levando o um três cabritos, e o outro três tortas de pão, e o terceiro uma vasilha de vinho:"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Os quais, logo que te tenham saudado, te darão dois pães, os quais tomarás das mãos deles."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "De ali virás ao morro de Deus de onde está a guarnição dos filisteus; e quando entrares ali na cidade encontrarás uma companhia de profetas que descem do alto, e diante deles saltério, e adufe, e flauta, e harpa, e eles profetizando:"
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E o espírito do SENHOR te arrebatará, e profetizarás com eles, e serás transformado em outro homem."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E quando te houverem sobrevindo estas sinais, faze o que te vier à mão, porque Deus é contigo."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E descerás antes de mim a Gilgal; e logo descerei eu a ti para sacrificar holocaustos, e imolar sacrifícios pacíficos. Espera sete dias, até que eu venha a ti, e te ensine o que hás de fazer."
                 }
             ]
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, quando todos os que o conheciam de antes viram como profetizava com os profetas, o povo dizia o um ao outro: Que sucedeu ao filho de Quis? Saul também entre os profetas?"
+                    "text": "E aconteceu que, quando todos os que o conheciam de antes viram como profetizava com os profetas, o povo dizia o um ao outro:"
+                },
+                {
+                    "speaker": "saul_acquaintances",
+                    "text": "Que sucedeu ao filho de Quis? Saul também entre os profetas?"
                 }
             ]
         },
@@ -106,7 +114,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E algum dali respondeu, e disse: E quem é o pai deles? Por esta causa se tornou em provérbio: Também Saul entre os profetas?"
+                    "text": "E algum dali respondeu, e disse:"
+                },
+                {
+                    "speaker": "gibeah_man",
+                    "text": "E quem é o pai deles?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Por esta causa se tornou em provérbio: Também Saul entre os profetas?"
                 }
             ]
         },
@@ -124,7 +140,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um tio de Saul disse a ele e a seu criado: Aonde fostes? E ele respondeu: A buscar as asnas; e quando vimos que não apareciam, fomos a Samuel."
+                    "text": "E um tio de Saul disse a ele e a seu criado:"
+                },
+                {
+                    "speaker": "saul_uncle",
+                    "text": "Aonde fostes?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "A buscar as asnas; e quando vimos que não apareciam, fomos a Samuel."
                 }
             ]
         },
@@ -133,7 +161,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o tio de Saul: Eu te rogo me declares que vos disse Samuel."
+                    "text": "E disse o tio de Saul:"
+                },
+                {
+                    "speaker": "saul_uncle",
+                    "text": "Eu te rogo me declares que vos disse Samuel."
                 }
             ]
         },
@@ -142,7 +174,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul respondeu a seu tio: Declarou-nos expressamente que as asnas haviam aparecido. Mas do negócio do reino, de que Samuel lhe havia falado, não lhe revelou nada."
+                    "text": "E Saul respondeu a seu tio:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Declarou-nos expressamente que as asnas haviam aparecido."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas do negócio do reino, de que Samuel lhe havia falado, não lhe revelou nada."
                 }
             ]
         },
@@ -160,7 +200,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse aos filhos de Israel: Assim disse o SENHOR o Deus de Israel: Eu tirei a Israel do Egito, e vos livre da mão dos egípcios, e da mão de todos os reinos que vos afligiram:"
+                    "text": "E disse aos filhos de Israel:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Assim disse o SENHOR o Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu tirei a Israel do Egito, e vos livre da mão dos egípcios, e da mão de todos os reinos que vos afligiram:"
                 }
             ]
         },
@@ -168,8 +216,12 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas vós rejeitastes hoje a vosso Deus, que vos guarda de todas as vossas aflições e angústias, e dissestes: Não, mas sim põe rei sobre nós. Agora pois, ponde-vos diante do SENHOR por vossas tribos e por vossos milhares."
+                    "speaker": "god",
+                    "text": "Mas vós rejeitastes hoje a vosso Deus, que vos guarda de todas as vossas aflições e angústias, e dissestes: Não, mas sim põe rei sobre nós."
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Agora pois, ponde-vos diante do SENHOR por vossas tribos e por vossos milhares."
                 }
             ]
         },
@@ -196,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Perguntaram pois outra vez ao SENHOR, se havia ainda de vir ali aquele homem. E respondeu o SENHOR: Eis que ele está escondido entre a bagagem."
+                    "text": "Perguntaram pois outra vez ao SENHOR, se havia ainda de vir ali aquele homem. E respondeu o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que ele está escondido entre a bagagem."
                 }
             ]
         },
@@ -214,7 +270,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel disse a todo o povo: Vistes ao que o SENHOR escolheu, que não há semelhante a ele em todo o povo? Então o povo clamou com alegria, dizendo: Viva o rei!"
+                    "text": "E Samuel disse a todo o povo:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Vistes ao que o SENHOR escolheu, que não há semelhante a ele em todo o povo?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então o povo clamou com alegria, dizendo:"
+                },
+                {
+                    "speaker": "people_king",
+                    "text": "Viva o rei!"
                 }
             ]
         },
@@ -241,7 +309,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém os ímpios disseram: Como nos há de salvar este? E tiveram-lhe em pouco, e não lhe trouxeram presente: mas ele dissimulou."
+                    "text": "Porém os ímpios disseram:"
+                },
+                {
+                    "speaker": "worthless_men",
+                    "text": "Como nos há de salvar este?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tiveram-lhe em pouco, e não lhe trouxeram presente: mas ele dissimulou."
                 }
             ]
         }

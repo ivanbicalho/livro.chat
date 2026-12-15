@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um dia aconteceu, que Jônatas filho de Saul disse a seu criado que lhe trazia as armas: Vem, e passemos à guarnição dos filisteus, que está a aquele lado. E não o fez saber a seu pai."
+                    "text": "E um dia aconteceu, que Jônatas filho de Saul disse a seu criado que lhe trazia as armas:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Vem, e passemos à guarnição dos filisteus, que está a aquele lado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E não o fez saber a seu pai."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois, Jônatas a seu criado que lhe trazia as armas: Vem, passemos à guarnição destes incircuncisos: talvez fará o SENHOR por nós; que não é difícil ao SENHOR salvar com multidão ou com pouco número."
+                    "text": "Disse, pois, Jônatas a seu criado que lhe trazia as armas:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Vem, passemos à guarnição destes incircuncisos: talvez fará o SENHOR por nós; que não é difícil ao SENHOR salvar com multidão ou com pouco número."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seu pajem de armas lhe respondeu: Faze tudo o que tens em teu coração: vai, que aqui estou contigo à tua vontade."
+                    "text": "E seu pajem de armas lhe respondeu:"
+                },
+                {
+                    "speaker": "jonathan_armorbearer",
+                    "text": "Faze tudo o que tens em teu coração: vai, que aqui estou contigo à tua vontade."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jônatas disse: Eis que, nós passaremos aos homens, e nos mostraremos a eles."
+                    "text": "E Jônatas disse:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Eis que, nós passaremos aos homens, e nos mostraremos a eles."
                 }
             ]
         },
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan",
                     "text": "Se nos disserem assim: Esperai até que cheguemos a vós; então nos estaremos em nosso lugar, e não subiremos a eles."
                 }
             ]
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan",
                     "text": "Mas se nos disserem assim: Subi a nós: então subiremos, porque o SENHOR os entregou em nossas mãos: e isto nos será por sinal."
                 }
             ]
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mostraram-se, pois, ambos à guarnição dos filisteus, e os filisteus disseram: Eis que os hebreus, que saem das cavernas em que se haviam escondido."
+                    "text": "Mostraram-se, pois, ambos à guarnição dos filisteus, e os filisteus disseram:"
+                },
+                {
+                    "speaker": "philistine_garrison",
+                    "text": "Eis que os hebreus, que saem das cavernas em que se haviam escondido."
                 }
             ]
         },
@@ -106,7 +130,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os homens da guarnição responderam a Jônatas e a seu pajem de armas, e disseram: Subi a nós, e vos faremos saber uma coisa. Então Jônatas disse a seu pajem de armas: Sobe atrás mim, que o SENHOR os entregou na mão de Israel."
+                    "text": "E os homens da guarnição responderam a Jônatas e a seu pajem de armas, e disseram:"
+                },
+                {
+                    "speaker": "philistine_garrison",
+                    "text": "Subi a nós, e vos faremos saber uma coisa."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Jônatas disse a seu pajem de armas:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Sobe atrás mim, que o SENHOR os entregou na mão de Israel."
                 }
             ]
         },
@@ -151,7 +187,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Saul disse ao povo que tinha consigo: Reconhecei logo, e olhai quem tenha ido dos nossos. E depois de terem reconhecido, acharam que faltavam Jônatas e seu pajem de armas."
+                    "text": "Então Saul disse ao povo que tinha consigo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Reconhecei logo, e olhai quem tenha ido dos nossos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E depois de terem reconhecido, acharam que faltavam Jônatas e seu pajem de armas."
                 }
             ]
         },
@@ -160,7 +204,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul disse a Aías: Traze a arca de Deus. Porque a arca de Deus estava então com os filhos de Israel."
+                    "text": "E Saul disse a Aías:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Traze a arca de Deus."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porque a arca de Deus estava então com os filhos de Israel."
                 }
             ]
         },
@@ -169,7 +221,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que estando ainda falando Saul com o sacerdote, o alvoroço que havia no campo dos filisteus se aumentava, e ia crescendo em grande maneira. Então disse Saul ao sacerdote: Detém tua mão."
+                    "text": "E aconteceu que estando ainda falando Saul com o sacerdote, o alvoroço que havia no campo dos filisteus se aumentava, e ia crescendo em grande maneira. Então disse Saul ao sacerdote:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Detém tua mão."
                 }
             ]
         },
@@ -214,7 +270,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém os homens de Israel foram postos em apuros aquele dia; porque Saul havia conjurado ao povo, dizendo: Qualquer um que comer pão até a tarde, até que tenha tomado vingança de meus inimigos, seja maldito. E todo o povo não havia provado pão."
+                    "text": "Porém os homens de Israel foram postos em apuros aquele dia; porque Saul havia conjurado ao povo, dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Qualquer um que comer pão até a tarde, até que tenha tomado vingança de meus inimigos, seja maldito."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E todo o povo não havia provado pão."
                 }
             ]
         },
@@ -250,7 +314,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então falou um do povo, dizendo: Teu pai conjurou expressamente ao povo, dizendo: Maldito seja o homem que comer hoje alimento. E o povo desfalecia."
+                    "text": "Então falou um do povo, dizendo:"
+                },
+                {
+                    "speaker": "saul_soldier",
+                    "text": "Teu pai conjurou expressamente ao povo, dizendo: Maldito seja o homem que comer hoje alimento."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o povo desfalecia."
                 }
             ]
         },
@@ -259,7 +331,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jônatas respondeu: Meu pai perturbou esta terra. Vede agora como foram aclarados meus olhos, por haver provado um pouco deste mel;"
+                    "text": "E Jônatas respondeu:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Meu pai perturbou esta terra. Vede agora como foram aclarados meus olhos, por haver provado um pouco deste mel;"
                 }
             ]
         },
@@ -267,7 +343,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan",
                     "text": "Quanto mais se o povo houvesse hoje comido do despojo de seus inimigos que achou? não se haveria feito agora maior estrago nos filisteus?"
                 }
             ]
@@ -295,7 +371,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dando-lhe disso aviso a Saul, disseram-lhe: O povo peca contra o SENHOR comendo com sangue. E ele disse: Vós cometestes transgressão; rolai-me agora aqui uma grande pedra."
+                    "text": "E dando-lhe disso aviso a Saul, disseram-lhe:"
+                },
+                {
+                    "speaker": "saul_army",
+                    "text": "O povo peca contra o SENHOR comendo com sangue."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Vós cometestes transgressão; rolai-me agora aqui uma grande pedra."
                 }
             ]
         },
@@ -304,7 +392,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul voltou a dizer: Espalhai-vos pelo povo, e dizei-lhes que me tragam cada um sua vaca, e cada qual sua ovelha, e degolai-os aqui, e comei; e não pecareis contra o SENHOR comendo com sangue. E trouxe todo o povo cada qual por sua mão sua vaca aquela noite, e ali degolaram."
+                    "text": "E Saul voltou a dizer:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Espalhai-vos pelo povo, e dizei-lhes que me tragam cada um sua vaca, e cada qual sua ovelha, e degolai-os aqui, e comei; e não pecareis contra o SENHOR comendo com sangue."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E trouxe todo o povo cada qual por sua mão sua vaca aquela noite, e ali degolaram."
                 }
             ]
         },
@@ -322,7 +418,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Saul: Desçamos de noite contra os filisteus, e os saquearemos até a manhã, e não deixaremos deles ninguém. E eles disseram: Faze o que bem te parecer. Disse logo o sacerdote: Acheguemo-nos aqui a Deus."
+                    "text": "E disse Saul:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Desçamos de noite contra os filisteus, e os saquearemos até a manhã, e não deixaremos deles ninguém."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "saul_army",
+                    "text": "Faze o que bem te parecer."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse logo o sacerdote:"
+                },
+                {
+                    "speaker": "ahijah",
+                    "text": "Acheguemo-nos aqui a Deus."
                 }
             ]
         },
@@ -331,7 +447,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul consultou a Deus: Descerei atrás dos filisteus? os entregarás em mão de Israel? Mas o SENHOR não lhe deu resposta aquele dia."
+                    "text": "E Saul consultou a Deus:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Descerei atrás dos filisteus? os entregarás em mão de Israel?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas o SENHOR não lhe deu resposta aquele dia."
                 }
             ]
         },
@@ -340,7 +464,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Saul: Achegai-vos aqui todos os principais do povo; e sabei e olhai por quem foi hoje este pecado;"
+                    "text": "Então disse Saul:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Achegai-vos aqui todos os principais do povo; e sabei e olhai por quem foi hoje este pecado;"
                 }
             ]
         },
@@ -348,8 +476,12 @@
             "verse": 39,
             "segments": [
                 {
+                    "speaker": "saul",
+                    "text": "Porque vive o SENHOR, que salva a Israel, que se for em meu filho Jônatas, ele morrerá de certo."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Porque vive o SENHOR, que salva a Israel, que se for em meu filho Jônatas, ele morrerá de certo. E não houve em todo o povo quem lhe respondesse."
+                    "text": "E não houve em todo o povo quem lhe respondesse."
                 }
             ]
         },
@@ -358,7 +490,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse logo a todo Israel: Vós estareis a um lado, e eu e Jônatas meu filho estaremos a outro lado. E o povo respondeu a Saul: Faze o que bem te parecer."
+                    "text": "Disse logo a todo Israel:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Vós estareis a um lado, e eu e Jônatas meu filho estaremos a outro lado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o povo respondeu a Saul:"
+                },
+                {
+                    "speaker": "saul_army",
+                    "text": "Faze o que bem te parecer."
                 }
             ]
         },
@@ -367,7 +511,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Saul ao SENHOR Deus de Israel: Dá perfeição. E foram tomados Jônatas e Saul, e o povo saiu livre."
+                    "text": "Então disse Saul ao SENHOR Deus de Israel:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Dá perfeição."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foram tomados Jônatas e Saul, e o povo saiu livre."
                 }
             ]
         },
@@ -376,7 +528,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul disse: Lançai sorte entre mim e Jônatas meu filho. E foi tomado Jônatas."
+                    "text": "E Saul disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Lançai sorte entre mim e Jônatas meu filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foi tomado Jônatas."
                 }
             ]
         },
@@ -385,7 +545,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Saul disse a Jônatas: Declara-me que fizeste. E Jônatas se o declarou, e disse: Certo que provei com a ponta da vara que trazia em minha mão, um pouco de mel: e eis que ei de morrer?"
+                    "text": "Então Saul disse a Jônatas:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Declara-me que fizeste."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jônatas se o declarou, e disse:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Certo que provei com a ponta da vara que trazia em minha mão, um pouco de mel: e eis que ei de morrer?"
                 }
             ]
         },
@@ -394,7 +566,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul respondeu: Assim me faça Deus e assim me acrescente, que sem dúvida morrerás, Jônatas."
+                    "text": "E Saul respondeu:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Assim me faça Deus e assim me acrescente, que sem dúvida morrerás, Jônatas."
                 }
             ]
         },
@@ -403,7 +579,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o povo disse a Saul: Há, pois, de morrer Jônatas, o que fez esta salvação grande em Israel? Não será assim. Vive o SENHOR, que não há de cair um cabelo de sua cabeça em terra, pois que operou hoje com Deus. Assim livrou o povo a Jônatas, para que não morresse."
+                    "text": "Mas o povo disse a Saul:"
+                },
+                {
+                    "speaker": "saul_army",
+                    "text": "Há, pois, de morrer Jônatas, o que fez esta salvação grande em Israel? Não será assim. Vive o SENHOR, que não há de cair um cabelo de sua cabeça em terra, pois que operou hoje com Deus."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Assim livrou o povo a Jônatas, para que não morresse."
                 }
             ]
         },

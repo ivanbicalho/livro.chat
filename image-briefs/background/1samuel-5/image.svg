@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <filter id="mist" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.003 0.015" numOctaves="4" seed="5"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.97  0 0 0 0 0.95  0 0 0 0 0.9  1.8 0 0 0 -0.45"/>
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <filter id="clouds" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.0015 0.006" numOctaves="4" seed="6"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.98  0 0 0 0 0.95  1.6 0 0 0 -0.7"/>
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+  <filter id="ground" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="4" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0 0.18  1.8 0 0 0 -0.75" result="c"/>
+    <feComposite in="c" in2="SourceGraphic" operator="in"/>
+  </filter>
+  <filter id="leaf" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="8" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="smokef" x="-200%" y="-20%" width="500%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03 0.012" numOctaves="2" seed="9" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="24" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+  <linearGradient id="smoke" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#e8e2d8" stop-opacity="0.7"/><stop offset="1" stop-color="#e8e2d8" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="far" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="b3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="b20" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="near" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.4"/></filter>
+
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8c0b0"/><stop offset="1" stop-color="#d8d0c0"/></linearGradient>
+  <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8ae9a"/><stop offset="1" stop-color="#9a907c"/></linearGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#sky)"/>
+
+
+
+<rect x="-40" y="1340" width="1160" height="620" fill="url(#land)"/>
+<rect x="-40" y="1340" width="1160" height="620" fill="#000" filter="url(#ground)" opacity="0.12"/>
+<rect x="0" y="0" width="1080" height="1340" fill="#cfc6b4"/><rect x="380" y="380" width="320" height="960" fill="#ece6d8" opacity="0.7"/><rect x="-12.0" y="234" width="324.0" height="26" fill="#a9a090"/><rect x="49" y="260" width="22" height="1100" fill="#bcb2a0"/><path d="M40 260 C42 282 78 282 80 260 Z" fill="#a89a80"/><rect x="63" y="260" width="8" height="1100" fill="#000" opacity="0.08"/><rect x="229" y="260" width="22" height="1100" fill="#bcb2a0"/><path d="M220 260 C222 282 258 282 260 260 Z" fill="#a89a80"/><rect x="243" y="260" width="8" height="1100" fill="#000" opacity="0.08"/><rect x="768.0" y="234" width="324.0" height="26" fill="#a9a090"/><rect x="829" y="260" width="22" height="1100" fill="#bcb2a0"/><path d="M820 260 C822 282 858 282 860 260 Z" fill="#a89a80"/><rect x="843" y="260" width="8" height="1100" fill="#000" opacity="0.08"/><rect x="1009" y="260" width="22" height="1100" fill="#bcb2a0"/><path d="M1000 260 C1002 282 1038 282 1040 260 Z" fill="#a89a80"/><rect x="1023" y="260" width="8" height="1100" fill="#000" opacity="0.08"/><rect x="452.0" y="1276.0" width="176.0" height="64.0" fill="#c8a04a"/><rect x="445.6" y="1266.4" width="188.8" height="11.200000000000001" fill="#d8b860"/><path d="M412.0 1316.0 H668.0" stroke="#8a6a2a" stroke-width="6.4" stroke-linecap="round"/><path d="M484.0 1266.4 C492.0 1220.0 524.0 1196.0 535.2 1220.0 C516.0 1228.0 508.0 1252.0 508.0 1266.4 Z" fill="#d8b860"/><path d="M596.0 1266.4 C588.0 1220.0 556.0 1196.0 544.8 1220.0 C564.0 1228.0 572.0 1252.0 572.0 1266.4 Z" fill="#d8b860"/><circle cx="540" cy="1244.0" r="176.0" fill="#ffe0a0" opacity="0.25" filter="url(#b20)" style="mix-blend-mode:screen"/><path d="M220 1600 L760 1630 L770 1680 L230 1660 Z" fill="#9a8e7a"/><path d="M760 1630 C820 1600 880 1640 860 1680 L770 1680 Z" fill="#8a7e6a"/><ellipse cx="300" cy="1760" rx="50" ry="36" fill="#9a8e7a"/><rect x="560" y="1740" width="70" height="26" rx="10" fill="#9a8e7a"/><rect x="660" y="1750" width="70" height="26" rx="10" fill="#9a8e7a"/><rect x="0" y="1720" width="1080" height="16" fill="#8a7e6a"/>
+</svg>

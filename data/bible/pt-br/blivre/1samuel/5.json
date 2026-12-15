@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo isto os de Asdode, disseram: Não fique conosco a arca do Deus de Israel, porque sua mão é dura sobre nós, e sobre nosso deus Dagom."
+                    "text": "E vendo isto os de Asdode, disseram:"
+                },
+                {
+                    "speaker": "ashdod_men",
+                    "text": "Não fique conosco a arca do Deus de Israel, porque sua mão é dura sobre nós, e sobre nosso deus Dagom."
                 }
             ]
         },
@@ -70,7 +74,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mandaram, pois, juntar a si todos os príncipes dos filisteus, e disseram: Que faremos da arca do Deus de Israel? E eles responderam: Passe-se a arca do Deus de Israel a Gate. E passaram ali a arca do Deus de Israel."
+                    "text": "Mandaram, pois, juntar a si todos os príncipes dos filisteus, e disseram:"
+                },
+                {
+                    "speaker": "ashdod_men",
+                    "text": "Que faremos da arca do Deus de Israel?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "philistine_princes",
+                    "text": "Passe-se a arca do Deus de Israel a Gate."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E passaram ali a arca do Deus de Israel."
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então enviaram a arca de Deus a Ecrom. E quando a arca de Deus veio a Ecrom, os ecronitas deram vozes dizendo: Passaram a mim a arca do Deus de Israel para matar a mim e a meu povo."
+                    "text": "Então enviaram a arca de Deus a Ecrom. E quando a arca de Deus veio a Ecrom, os ecronitas deram vozes dizendo:"
+                },
+                {
+                    "speaker": "ekronites",
+                    "text": "Passaram a mim a arca do Deus de Israel para matar a mim e a meu povo."
                 }
             ]
         },
@@ -97,7 +121,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviaram a juntar todos os príncipes dos filisteus, dizendo: Despachai a arca do Deus de Israel, e torne-se a seu lugar, e não mate a mim nem a meu povo: porque havia tormento de morte em toda a cidade, e a mão de Deus se havia ali agravado."
+                    "text": "E enviaram a juntar todos os príncipes dos filisteus, dizendo:"
+                },
+                {
+                    "speaker": "ekronites",
+                    "text": "Despachai a arca do Deus de Israel, e torne-se a seu lugar, e não mate a mim nem a meu povo:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque havia tormento de morte em toda a cidade, e a mão de Deus se havia ali agravado."
                 }
             ]
         },

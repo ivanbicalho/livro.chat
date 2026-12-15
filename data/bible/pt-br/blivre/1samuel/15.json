@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel disse a Saul: o SENHOR me enviou a que te ungisse por rei sobre seu povo Israel: ouve pois a voz das palavras do SENHOR."
+                    "text": "E Samuel disse a Saul:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "o SENHOR me enviou a que te ungisse por rei sobre seu povo Israel: ouve pois a voz das palavras do SENHOR."
                 }
             ]
         },
@@ -15,8 +19,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim disse o SENHOR dos exércitos: Lembro-me do que fez Amaleque a Israel; que se lhe opôs no caminho, quando subia do Egito."
+                    "speaker": "samuel",
+                    "text": "Assim disse o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Lembro-me do que fez Amaleque a Israel; que se lhe opôs no caminho, quando subia do Egito."
                 }
             ]
         },
@@ -24,7 +32,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vai pois, e fere a Amaleque, e destruireis nele tudo o que tiver: e não te apiedes dele: mata homens e mulheres, crianças e bebês que mamam, vacas e ovelhas, camelos e asnos."
                 }
             ]
@@ -52,7 +60,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Saul aos queneus: Ide-vos, apartai-vos, e saí de entre os de Amaleque, para que não te destrua juntamente com ele: pois que tu fizeste misericórdia com todos os filhos de Israel, quando subiam do Egito. Apartaram-se, pois os queneus dentre os de Amaleque."
+                    "text": "E disse Saul aos queneus:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Ide-vos, apartai-vos, e saí de entre os de Amaleque, para que não te destrua juntamente com ele: pois que tu fizeste misericórdia com todos os filhos de Israel, quando subiam do Egito."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Apartaram-se, pois os queneus dentre os de Amaleque."
                 }
             ]
         },
@@ -96,8 +112,12 @@
             "verse": 11,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Pesa-me de haver posto por rei a Saul, porque se desviou de me seguir, e não cumpriu minhas palavras."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Pesa-me de haver posto por rei a Saul, porque se desviou de me seguir, e não cumpriu minhas palavras. E entristeceu-se Samuel, e clamou ao SENHOR toda aquela noite."
+                    "text": "E entristeceu-se Samuel, e clamou ao SENHOR toda aquela noite."
                 }
             ]
         },
@@ -115,7 +135,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Veio, pois, Samuel a Saul, e Saul lhe disse: Bendito sejas tu do SENHOR; eu cumpri a palavra do SENHOR."
+                    "text": "Veio, pois, Samuel a Saul, e Saul lhe disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Bendito sejas tu do SENHOR; eu cumpri a palavra do SENHOR."
                 }
             ]
         },
@@ -124,7 +148,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Samuel então disse: Pois que balido de gados e bramido de bois é este que eu ouço com meus ouvidos?"
+                    "text": "Samuel então disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Pois que balido de gados e bramido de bois é este que eu ouço com meus ouvidos?"
                 }
             ]
         },
@@ -133,7 +161,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul respondeu: De Amaleque os trouxeram; porque o povo poupou ao melhor das ovelhas e das vacas, para sacrificá-las ao SENHOR teu Deus; mas destruímos o resto."
+                    "text": "E Saul respondeu:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "De Amaleque os trouxeram; porque o povo poupou ao melhor das ovelhas e das vacas, para sacrificá-las ao SENHOR teu Deus; mas destruímos o resto."
                 }
             ]
         },
@@ -142,7 +174,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Samuel a Saul: Deixa-me declarar-te o que o SENHOR me disse esta noite. E ele lhe respondeu: Dize."
+                    "text": "Então disse Samuel a Saul:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Deixa-me declarar-te o que o SENHOR me disse esta noite."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe respondeu:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Dize."
                 }
             ]
         },
@@ -151,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Samuel: Sendo tu pequeno em teus olhos não foste feito cabeça às tribos de Israel, e o SENHOR te ungiu por rei sobre Israel?"
+                    "text": "E disse Samuel:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Sendo tu pequeno em teus olhos não foste feito cabeça às tribos de Israel, e o SENHOR te ungiu por rei sobre Israel?"
                 }
             ]
         },
@@ -159,7 +207,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E enviou-te o SENHOR em jornada, e disse: Vai, e destrói os pecadores de Amaleque, e faze-lhes guerra até que os acabes."
                 }
             ]
@@ -168,7 +216,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Por que, pois, não ouviste a voz do SENHOR, mas em vez disso te voltaste ao despojo, e fizeste o que era mau aos olhos do SENHOR?"
                 }
             ]
@@ -178,7 +226,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul respondeu a Samuel: Antes ouvi a voz do SENHOR, e fui à jornada que o SENHOR me enviou, e trouxe a Agague rei de Amaleque, e destruí aos amalequitas:"
+                    "text": "E Saul respondeu a Samuel:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Antes ouvi a voz do SENHOR, e fui à jornada que o SENHOR me enviou, e trouxe a Agague rei de Amaleque, e destruí aos amalequitas:"
                 }
             ]
         },
@@ -186,7 +238,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "Mas o povo tomou do despojo ovelhas e vacas, as primícias do anátema, para sacrificá-las ao SENHOR teu Deus em Gilgal."
                 }
             ]
@@ -196,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel disse: Tem o SENHOR tanto contentamento com os holocaustos e vítimas, como em obedecer às palavras do SENHOR? Certamente o obedecer é melhor que os sacrifícios; e o prestar atenção que a gordura dos carneiros:"
+                    "text": "E Samuel disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Tem o SENHOR tanto contentamento com os holocaustos e vítimas, como em obedecer às palavras do SENHOR? Certamente o obedecer é melhor que os sacrifícios; e o prestar atenção que a gordura dos carneiros:"
                 }
             ]
         },
@@ -204,7 +260,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Porque como pecado de adivinhação é a rebelião, e como ídolos e idolatria o infringir. Porquanto tu rejeitaste a palavra do SENHOR, ele também te rejeitou para que não sejas rei."
                 }
             ]
@@ -214,7 +270,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Saul disse a Samuel: Eu pequei; porque violei o dito do SENHOR e tuas palavras, porque temi ao povo, consenti à voz deles. Perdoa, pois, agora meu pecado,"
+                    "text": "Então Saul disse a Samuel:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Eu pequei; porque violei o dito do SENHOR e tuas palavras, porque temi ao povo, consenti à voz deles. Perdoa, pois, agora meu pecado,"
                 }
             ]
         },
@@ -222,7 +282,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "E volta comigo para que adore ao SENHOR."
                 }
             ]
@@ -232,7 +292,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel respondeu a Saul: Não voltarei contigo; porque rejeitaste a palavra do SENHOR, e o SENHOR te rejeitou para que não sejas rei sobre Israel."
+                    "text": "E Samuel respondeu a Saul:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Não voltarei contigo; porque rejeitaste a palavra do SENHOR, e o SENHOR te rejeitou para que não sejas rei sobre Israel."
                 }
             ]
         },
@@ -250,7 +314,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Samuel lhe disse: o SENHOR rasgou hoje de ti o reino de Israel, e o deu a teu próximo melhor que tu."
+                    "text": "Então Samuel lhe disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "o SENHOR rasgou hoje de ti o reino de Israel, e o deu a teu próximo melhor que tu."
                 }
             ]
         },
@@ -258,7 +326,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E também o Poderoso de Israel não mentirá, nem se arrependerá: porque não é homem para que se arrependa."
                 }
             ]
@@ -268,7 +336,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Eu pequei: mas rogo-te que me honres diante dos anciãos de meu povo, e diante de Israel; e volta comigo para que adore ao SENHOR teu Deus."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Eu pequei: mas rogo-te que me honres diante dos anciãos de meu povo, e diante de Israel; e volta comigo para que adore ao SENHOR teu Deus."
                 }
             ]
         },
@@ -286,7 +358,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disse Samuel: Trazei-me a Agague rei de Amaleque. E Agague veio a ele delicadamente. E disse Agague: Certamente se passou a amargura da morte."
+                    "text": "Depois disse Samuel:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Trazei-me a Agague rei de Amaleque."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Agague veio a ele delicadamente. E disse Agague:"
+                },
+                {
+                    "speaker": "agag",
+                    "text": "Certamente se passou a amargura da morte."
                 }
             ]
         },
@@ -295,7 +379,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel disse: Como tua espada deixou as mulheres sem filhos, assim tua mãe será sem filho entre as mulheres. Então Samuel cortou em pedaços a Agague diante do SENHOR em Gilgal."
+                    "text": "E Samuel disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Como tua espada deixou as mulheres sem filhos, assim tua mãe será sem filho entre as mulheres."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Samuel cortou em pedaços a Agague diante do SENHOR em Gilgal."
                 }
             ]
         },

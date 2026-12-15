@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E cantavam as mulheres que dançavam, e diziam: Saul feriu seus milhares, E Davi seus dez milhares."
+                    "text": "E cantavam as mulheres que dançavam, e diziam:"
+                },
+                {
+                    "speaker": "dancing_women",
+                    "text": "Saul feriu seus milhares, E Davi seus dez milhares."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E irou-se Saul em grande maneira, e desagradou esta palavra em seus olhos, e disse: A Davi deram dez milhares, e a mim milhares; não lhe falta mais que o reino."
+                    "text": "E irou-se Saul em grande maneira, e desagradou esta palavra em seus olhos, e disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "A Davi deram dez milhares, e a mim milhares; não lhe falta mais que o reino."
                 }
             ]
         },
@@ -97,7 +105,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lançou Saul a lança, dizendo: Encravarei a Davi na parede. E duas vezes se afastou dele Davi."
+                    "text": "E lançou Saul a lança, dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Encravarei a Davi na parede."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E duas vezes se afastou dele Davi."
                 }
             ]
         },
@@ -151,7 +167,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Saul a Davi: Eis que eu te darei a Merabe minha filha maior por mulher: somente que me sejas homem valente, e faças as guerras do SENHOR. Mas Saul dizia: Não será minha mão contra ele, mas a mão dos filisteus será contra ele."
+                    "text": "E disse Saul a Davi:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Eis que eu te darei a Merabe minha filha maior por mulher: somente que me sejas homem valente, e faças as guerras do SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas Saul dizia:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Não será minha mão contra ele, mas a mão dos filisteus será contra ele."
                 }
             ]
         },
@@ -160,7 +188,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi respondeu a Saul: Quem sou eu, ou que é minha vida, ou a família de meu pai em Israel, para ser genro do rei?"
+                    "text": "E Davi respondeu a Saul:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Quem sou eu, ou que é minha vida, ou a família de meu pai em Israel, para ser genro do rei?"
                 }
             ]
         },
@@ -187,7 +219,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul disse: Eu a darei a ele, para que lhe seja por armadilha, e para que a mão dos filisteus seja contra ele. Disse, pois, Saul a Davi: Com a outra serás meu genro hoje."
+                    "text": "E Saul disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Eu a darei a ele, para que lhe seja por armadilha, e para que a mão dos filisteus seja contra ele."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse, pois, Saul a Davi:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Com a outra serás meu genro hoje."
                 }
             ]
         },
@@ -196,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandou Saul a seus criados: Falai em secreto a Davi, dizendo-lhe: Eis que, o rei te ama, e todos seus criados te querem bem; sê, pois, genro do rei."
+                    "text": "E mandou Saul a seus criados:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Falai em secreto a Davi, dizendo-lhe: Eis que, o rei te ama, e todos seus criados te querem bem; sê, pois, genro do rei."
                 }
             ]
         },
@@ -205,7 +253,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os criados de Saul falaram estas palavras aos ouvidos de Davi. E Davi disse: Parece-vos que é pouco ser genro do rei, sendo eu um homem pobre e de nenhuma estima?"
+                    "text": "E os criados de Saul falaram estas palavras aos ouvidos de Davi. E Davi disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Parece-vos que é pouco ser genro do rei, sendo eu um homem pobre e de nenhuma estima?"
                 }
             ]
         },
@@ -214,7 +266,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os criados de Saul lhe deram a resposta dizendo: Tais palavras disse Davi."
+                    "text": "E os criados de Saul lhe deram a resposta dizendo:"
+                },
+                {
+                    "speaker": "saul_servants",
+                    "text": "Tais palavras disse Davi."
                 }
             ]
         },
@@ -223,7 +279,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul disse: Dizei assim a Davi: Não está o contentamento do rei no dote, mas sim em cem prepúcios de filisteus, para que seja tomada vingança dos inimigos do rei. Mas Saul pensava lançar a Davi em mãos dos filisteus."
+                    "text": "E Saul disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Dizei assim a Davi: Não está o contentamento do rei no dote, mas sim em cem prepúcios de filisteus, para que seja tomada vingança dos inimigos do rei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas Saul pensava lançar a Davi em mãos dos filisteus."
                 }
             ]
         },

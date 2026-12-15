@@ -34,7 +34,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os de Davi lhe disseram: Eis que o dia que te disse o SENHOR: Eis que entregou tu inimigo em tuas mãos, e farás com ele como te parecer. E levantou-se Davi, e caladamente cortou a beira do manto de Saul."
+                    "text": "Então os de Davi lhe disseram:"
+                },
+                {
+                    "speaker": "david_men",
+                    "text": "Eis que o dia que te disse o SENHOR: Eis que entregou tu inimigo em tuas mãos, e farás com ele como te parecer."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E levantou-se Davi, e caladamente cortou a beira do manto de Saul."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse aos seus: o SENHOR me guarde de fazer tal coisa contra meu senhor, o ungido do SENHOR, que eu estenda minha mão contra ele; porque é o ungido do SENHOR."
+                    "text": "E disse aos seus:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "o SENHOR me guarde de fazer tal coisa contra meu senhor, o ungido do SENHOR, que eu estenda minha mão contra ele; porque é o ungido do SENHOR."
                 }
             ]
         },
@@ -70,7 +82,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Também Davi se levantou depois, e saindo da cova deu vozes às costas de Saul, dizendo: Meu senhor o rei! E quando Saul olhou atrás, Davi inclinou seu rosto em terra, e fez reverência."
+                    "text": "Também Davi se levantou depois, e saindo da cova deu vozes às costas de Saul, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Meu senhor o rei!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E quando Saul olhou atrás, Davi inclinou seu rosto em terra, e fez reverência."
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi a Saul: Por que ouves as palavras dos que dizem: Olha que Davi procura teu mal?"
+                    "text": "E disse Davi a Saul:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Por que ouves as palavras dos que dizem: Olha que Davi procura teu mal?"
                 }
             ]
         },
@@ -87,7 +111,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eis que viram hoje teus olhos como o SENHOR te pôs hoje em minhas mãos na cova: e disseram que te matasse, mas te poupei, porque disse: Não estenderei minha mão contra meu senhor, porque ungido é do SENHOR."
                 }
             ]
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E olha, meu pai, olha ainda a beira de teu manto em minha mão: porque eu cortei a beira de tua manto, e não te matei. Conhece, pois, e vê que não há mal nem traição em minha mão, nem pequei contra ti; contudo, tu andas à caça de minha vida para tirá-la de mim."
                 }
             ]
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Julgue o SENHOR entre mim e ti, e vingue-me de ti o SENHOR: porém minha mão não será contra ti."
                 }
             ]
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Como diz o provérbio dos antigos: Dos ímpios sairá a impiedade: assim que minha mão não será contra ti."
                 }
             ]
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Atrás de quem saiu o rei de Israel? a quem persegues? a um cão morto? a uma pulga?"
                 }
             ]
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "O SENHOR, pois, será juiz, e ele julgará entre mim e ti. Ele veja, e sustente minha causa, e me defenda de tua mão."
                 }
             ]
@@ -142,7 +166,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, quando Davi acabou de dizer estas palavras a Saul, Saul disse: Não é esta a tua voz, meu filho Davi? E Saul, levantando sua voz, chorou."
+                    "text": "E aconteceu que, quando Davi acabou de dizer estas palavras a Saul, Saul disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Não é esta a tua voz, meu filho Davi?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Saul, levantando sua voz, chorou."
                 }
             ]
         },
@@ -151,7 +183,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a Davi: Mais justo és tu que eu, que me pagaste com bem, havendo-te eu pagado com mal."
+                    "text": "E disse a Davi:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Mais justo és tu que eu, que me pagaste com bem, havendo-te eu pagado com mal."
                 }
             ]
         },
@@ -159,7 +195,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "Tu mostraste hoje que fizeste comigo bem; pois não me mataste, havendo-me o SENHOR posto em tuas mãos."
                 }
             ]
@@ -168,7 +204,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "Porque quem achará a seu inimigo, e o deixará ir saro e salvo? O SENHOR te pague com bem pelo que neste dia fizeste comigo."
                 }
             ]
@@ -177,7 +213,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "E agora, como eu entendo que tu hás de reinar, e que o reino de Israel será em tua mão firme e estável,"
                 }
             ]
@@ -186,7 +222,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "Jura-me, pois, agora pelo SENHOR, que não cortarás minha descendência depois de mim, nem apagarás meu nome da casa de meu pai."
                 }
             ]
