@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhe: Eis que tu envelheceste, e teus filhos não vão por teus caminhos: portanto, constitui-nos agora um rei que nos julgue, como todas as nações."
+                    "text": "E disseram-lhe:"
+                },
+                {
+                    "speaker": "israel_elders_ramah",
+                    "text": "Eis que tu envelheceste, e teus filhos não vão por teus caminhos: portanto, constitui-nos agora um rei que nos julgue, como todas as nações."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o SENHOR a Samuel: Ouve a voz do povo em tudo o que te disserem: porque não rejeitaram a ti, mas sim a mim me rejeitaram, para que eu não reine sobre eles."
+                    "text": "E disse o SENHOR a Samuel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ouve a voz do povo em tudo o que te disserem: porque não rejeitaram a ti, mas sim a mim me rejeitaram, para que eu não reine sobre eles."
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Conforme todas as obras que fizeram desde o dia que os tirei do Egito até hoje, que me deixaram e serviram a deuses alheios, assim fazem também contigo."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora, pois, ouve sua voz: mas protesta contra eles declarando-lhes o direito do rei que há de reinar sobre eles."
                 }
             ]
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois: Este será o direito do rei que houver de reinar sobre vós: tomará vossos filhos, e os porá em seus carros, e em seus cavaleiros, para que corram diante de seu carro:"
+                    "text": "Disse, pois:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Este será o direito do rei que houver de reinar sobre vós: tomará vossos filhos, e os porá em seus carros, e em seus cavaleiros, para que corram diante de seu carro:"
                 }
             ]
         },
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E se escolherá capitães de mil, e capitães de cinquenta: os porá também a que arem seus campos, e ceifem suas plantações, e a que façam suas armas de guerra, e os equipamentos de seus carros:"
                 }
             ]
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Tomará também vossas filhas para que sejam perfumistas, cozinheiras, e padeiras."
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Também tomará vossas terras, vossas vinhas, e vossos bons olivais, e os dará a seus servos."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Ele tomará o dízimo de vossas sementes e vossas vinhas, para dar a seus eunucos e a seus servos."
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Ele tomará vossos servos, e vossas servas, e vossos bons rapazes, e vossos asnos, e com eles fará suas obras."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Tomará o dízimo também do vosso rebanho, e sereis seus servos."
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E clamareis aquele dia por causa de vosso rei que vos havereis escolhido, mas o SENHOR não vos ouvirá naquele dia."
                 }
             ]
@@ -169,7 +181,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém o povo não quis ouvir a voz de Samuel; antes disseram: Não, mas sim que haverá rei sobre nós:"
+                    "text": "Porém o povo não quis ouvir a voz de Samuel; antes disseram:"
+                },
+                {
+                    "speaker": "people_king",
+                    "text": "Não, mas sim que haverá rei sobre nós:"
                 }
             ]
         },
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "people_king",
                     "text": "E nós seremos também como todas as nações, e nosso rei nos governará, e sairá diante de nós, e fará nossas guerras."
                 }
             ]
@@ -196,7 +212,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Samuel: Ouve sua voz, e põe rei sobre eles. Então disse Samuel aos homens de Israel: Ide-vos cada um à sua cidade."
+                    "text": "E o SENHOR disse a Samuel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ouve sua voz, e põe rei sobre eles."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então disse Samuel aos homens de Israel:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Ide-vos cada um à sua cidade."
                 }
             ]
         }

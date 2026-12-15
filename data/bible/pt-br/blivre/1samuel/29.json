@@ -25,7 +25,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram os príncipes dos filisteus: Que fazem aqui estes hebreus? E Aquis respondeu aos príncipes dos filisteus: Não é este Davi, o servo de Saul rei de Israel? Ele esteve comigo alguns dias ou alguns anos, e não achei coisa alguma nele desde o dia que ele veio a mim até hoje."
+                    "text": "E disseram os príncipes dos filisteus:"
+                },
+                {
+                    "speaker": "philistine_commanders",
+                    "text": "Que fazem aqui estes hebreus?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Aquis respondeu aos príncipes dos filisteus:"
+                },
+                {
+                    "speaker": "achish",
+                    "text": "Não é este Davi, o servo de Saul rei de Israel? Ele esteve comigo alguns dias ou alguns anos, e não achei coisa alguma nele desde o dia que ele veio a mim até hoje."
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os príncipes dos filisteus se iraram contra ele, e disseram-lhe: Envia a este homem, que se volte ao lugar que lhe determinaste, e não venha conosco à batalha, não seja que na batalha se nos volte inimigo; pois com que coisa ele se reconciliaria com seu senhor, se não com as cabeças destes homens?"
+                    "text": "Então os príncipes dos filisteus se iraram contra ele, e disseram-lhe:"
+                },
+                {
+                    "speaker": "philistine_commanders",
+                    "text": "Envia a este homem, que se volte ao lugar que lhe determinaste, e não venha conosco à batalha, não seja que na batalha se nos volte inimigo; pois com que coisa ele se reconciliaria com seu senhor, se não com as cabeças destes homens?"
                 }
             ]
         },
@@ -42,7 +58,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_commanders",
                     "text": "Não é este Davi de quem cantavam nas danças, dizendo: Saul feriu seus milhares, E Davi seus dez milhares?"
                 }
             ]
@@ -52,7 +68,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Aquis chamou a Davi, e disse-lhe: Vive o SENHOR, que tu foste reto, e que me pareceu bem tua saída e entrada no campo comigo, e que nenhuma coisa má achei em ti desde o dia que vieste a mim até hoje; mas aos olhos dos príncipes não agradas."
+                    "text": "E Aquis chamou a Davi, e disse-lhe:"
+                },
+                {
+                    "speaker": "achish",
+                    "text": "Vive o SENHOR, que tu foste reto, e que me pareceu bem tua saída e entrada no campo comigo, e que nenhuma coisa má achei em ti desde o dia que vieste a mim até hoje; mas aos olhos dos príncipes não agradas."
                 }
             ]
         },
@@ -60,7 +80,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "achish",
                     "text": "Volta-te, pois, e vai-te em paz; e não faças o mal aos olhos dos príncipes dos filisteus."
                 }
             ]
@@ -70,7 +90,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi respondeu a Aquis: Que fiz? que achaste em teu servo desde o dia que estou contigo até hoje, para que eu não vá e lute contra os inimigos de meu senhor o rei?"
+                    "text": "E Davi respondeu a Aquis:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que fiz? que achaste em teu servo desde o dia que estou contigo até hoje, para que eu não vá e lute contra os inimigos de meu senhor o rei?"
                 }
             ]
         },
@@ -79,7 +103,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Aquis respondeu a Davi, e disse: Eu sei que tu és bom em meus olhos, como um anjo de Deus; mas os príncipes dos filisteus disseram: Não venha conosco à batalha."
+                    "text": "E Aquis respondeu a Davi, e disse:"
+                },
+                {
+                    "speaker": "achish",
+                    "text": "Eu sei que tu és bom em meus olhos, como um anjo de Deus; mas os príncipes dos filisteus disseram: Não venha conosco à batalha."
                 }
             ]
         },
@@ -87,7 +115,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "achish",
                     "text": "Levanta-te, pois de manhã, tu e os servos de teu senhor que vieram contigo; e levantando-vos de manhã, logo ao amanhecer parti-vos."
                 }
             ]

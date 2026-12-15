@@ -4,6 +4,10 @@
         "name": "Arão"
     },
     {
+        "id": "abigail",
+        "name": "Abigail"
+    },
+    {
         "id": "abimelech",
         "name": "Abimeleque"
     },
@@ -16,12 +20,28 @@
         "name": "Abimeleque e seus homens"
     },
     {
+        "id": "abishai",
+        "name": "Abisai"
+    },
+    {
+        "id": "abner",
+        "name": "Abner"
+    },
+    {
         "id": "abraham",
         "name": "Abraão"
     },
     {
         "id": "achan",
         "name": "Acã"
+    },
+    {
+        "id": "achish",
+        "name": "Aquis"
+    },
+    {
+        "id": "achish_servants",
+        "name": "Servos de Aquis"
     },
     {
         "id": "achsah",
@@ -42,6 +62,18 @@
     {
         "id": "adulteress",
         "name": "Mulher adúltera"
+    },
+    {
+        "id": "agag",
+        "name": "Agague"
+    },
+    {
+        "id": "ahijah",
+        "name": "Aías"
+    },
+    {
+        "id": "ahimelech",
+        "name": "Aimeleque"
     },
     {
         "id": "ai_scouts",
@@ -70,6 +102,10 @@
     {
         "id": "arresting_party",
         "name": "Tropa e oficiais"
+    },
+    {
+        "id": "ashdod_men",
+        "name": "Homens de Asdode"
     },
     {
         "id": "baker",
@@ -104,16 +140,32 @@
         "name": "Discípulo amado"
     },
     {
+        "id": "benjamite_messenger",
+        "name": "Mensageiro benjamita"
+    },
+    {
         "id": "benjamites",
         "name": "Filhos de Benjamim"
+    },
+    {
+        "id": "beth_shemesh_men",
+        "name": "Homens de Bete-Semes"
     },
     {
         "id": "bethel_spies",
         "name": "Espias enviados a Betel"
     },
     {
+        "id": "bethlehem_elders",
+        "name": "Anciãos de Belém"
+    },
+    {
         "id": "bethlehem_women",
         "name": "Mulheres de Belém"
+    },
+    {
+        "id": "birth_attendants",
+        "name": "Mulheres do parto"
     },
     {
         "id": "blind_man",
@@ -192,6 +244,10 @@
         "name": "Copeiro e padeiro"
     },
     {
+        "id": "dancing_women",
+        "name": "Mulheres que dançavam"
+    },
+    {
         "id": "danite_scouts",
         "name": "Espias de Dã"
     },
@@ -202,6 +258,22 @@
     {
         "id": "dathan_abiram",
         "name": "Datã e Abirão"
+    },
+    {
+        "id": "david",
+        "name": "Davi"
+    },
+    {
+        "id": "david_men",
+        "name": "Homens de Davi"
+    },
+    {
+        "id": "david_servants",
+        "name": "Criados de Davi"
+    },
+    {
+        "id": "david_wicked_men",
+        "name": "Homens maus de Davi"
     },
     {
         "id": "deborah",
@@ -218,6 +290,10 @@
     {
         "id": "disciples",
         "name": "Discípulos"
+    },
+    {
+        "id": "doeg",
+        "name": "Doegue"
     },
     {
         "id": "doorkeeper",
@@ -240,6 +316,10 @@
         "name": "Exército egípcio"
     },
     {
+        "id": "egyptian_servant",
+        "name": "Jovem egípcio"
+    },
+    {
         "id": "egyptians",
         "name": "Egípcios"
     },
@@ -252,8 +332,28 @@
         "name": "Eúde"
     },
     {
+        "id": "ekronites",
+        "name": "Ecronitas"
+    },
+    {
         "id": "eleazar",
         "name": "Eleazar"
+    },
+    {
+        "id": "eli",
+        "name": "Eli"
+    },
+    {
+        "id": "eliab",
+        "name": "Eliabe"
+    },
+    {
+        "id": "elkanah",
+        "name": "Elcana"
+    },
+    {
+        "id": "endor_medium",
+        "name": "Necromante de En-Dor"
     },
     {
         "id": "ephraim_fugitive",
@@ -300,6 +400,10 @@
         "name": "Gaal"
     },
     {
+        "id": "gad",
+        "name": "Gade"
+    },
+    {
         "id": "gad_reuben",
         "name": "Filhos de Gade e de Rúben"
     },
@@ -318,6 +422,10 @@
     {
         "id": "gerar_herdsmen",
         "name": "Pastores de Gerar"
+    },
+    {
+        "id": "gibeah_man",
+        "name": "Homem de Gibeá"
     },
     {
         "id": "gibeah_men",
@@ -356,6 +464,10 @@
         "name": "Deus"
     },
     {
+        "id": "goliath",
+        "name": "Golias"
+    },
+    {
         "id": "greeks",
         "name": "Gregos"
     },
@@ -370,6 +482,10 @@
     {
         "id": "hamor_shechem",
         "name": "Hamor e Siquém"
+    },
+    {
+        "id": "hannah",
+        "name": "Ana"
     },
     {
         "id": "haran_shepherds",
@@ -404,6 +520,14 @@
         "name": "Servos de Isaque"
     },
     {
+        "id": "israel_elders_aphek",
+        "name": "Anciãos de Israel"
+    },
+    {
+        "id": "israel_elders_ramah",
+        "name": "Anciãos de Israel em Ramá"
+    },
+    {
         "id": "israel_envoys",
         "name": "Embaixadores de Israel"
     },
@@ -424,12 +548,28 @@
         "name": "Profeta"
     },
     {
+        "id": "israel_soldiers_elah",
+        "name": "Soldados de Israel"
+    },
+    {
         "id": "israelite_foremen",
         "name": "Supervisores israelitas"
     },
     {
         "id": "israelites",
         "name": "Israelitas"
+    },
+    {
+        "id": "israelites_mizpah",
+        "name": "Israelitas em Mispá"
+    },
+    {
+        "id": "jabesh_elders",
+        "name": "Anciãos de Jabes"
+    },
+    {
+        "id": "jabesh_men",
+        "name": "Homens de Jabes"
     },
     {
         "id": "jacob",
@@ -468,6 +608,10 @@
         "name": "Moradores de Jerusalém"
     },
     {
+        "id": "jesse",
+        "name": "Jessé"
+    },
+    {
         "id": "jesus",
         "name": "Jesus"
     },
@@ -498,6 +642,14 @@
     {
         "id": "john_disciples",
         "name": "Discípulos de João"
+    },
+    {
+        "id": "jonathan",
+        "name": "Jônatas"
+    },
+    {
+        "id": "jonathan_armorbearer",
+        "name": "Pajem de armas de Jônatas"
     },
     {
         "id": "jordan_crowd",
@@ -560,6 +712,10 @@
         "name": "Rei de Sodoma"
     },
     {
+        "id": "kish",
+        "name": "Quis"
+    },
+    {
         "id": "korah_party",
         "name": "Coré e seu grupo"
     },
@@ -602,6 +758,10 @@
     {
         "id": "magicians",
         "name": "Magos do Egito"
+    },
+    {
+        "id": "man_of_god_eli",
+        "name": "Homem de Deus"
     },
     {
         "id": "manoah",
@@ -650,6 +810,10 @@
     {
         "id": "micah_mother",
         "name": "Mãe de Mica"
+    },
+    {
+        "id": "michal",
+        "name": "Mical"
     },
     {
         "id": "midianite_dreamer",
@@ -706,6 +870,18 @@
     {
         "id": "mourners",
         "name": "Judeus que consolavam"
+    },
+    {
+        "id": "nabal",
+        "name": "Nabal"
+    },
+    {
+        "id": "nabal_servant",
+        "name": "Criado de Nabal"
+    },
+    {
+        "id": "nahash",
+        "name": "Naás"
     },
     {
         "id": "naomi",
@@ -780,6 +956,14 @@
         "name": "Povo"
     },
     {
+        "id": "people_gilgal",
+        "name": "Povo em Gilgal"
+    },
+    {
+        "id": "people_king",
+        "name": "Povo que pede rei"
+    },
+    {
         "id": "people_shechem",
         "name": "Povo em Siquém"
     },
@@ -820,12 +1004,32 @@
         "name": "Filipe"
     },
     {
+        "id": "philistine_army",
+        "name": "Exército filisteu"
+    },
+    {
+        "id": "philistine_commanders",
+        "name": "Príncipes dos filisteus em Afeque"
+    },
+    {
+        "id": "philistine_garrison",
+        "name": "Guarnição filisteia"
+    },
+    {
         "id": "philistine_lords",
         "name": "Príncipes dos filisteus"
     },
     {
         "id": "philistine_people",
         "name": "Povo filisteu"
+    },
+    {
+        "id": "philistine_priests",
+        "name": "Sacerdotes e adivinhos filisteus"
+    },
+    {
+        "id": "philistine_princes",
+        "name": "Príncipes dos filisteus"
     },
     {
         "id": "philistines",
@@ -840,12 +1044,20 @@
         "name": "Fineias e os príncipes"
     },
     {
+        "id": "phinehas_wife",
+        "name": "Mulher de Fineias"
+    },
+    {
         "id": "pilate",
         "name": "Pilatos"
     },
     {
         "id": "potiphar_wife",
         "name": "Mulher de Potifar"
+    },
+    {
+        "id": "priest_servant",
+        "name": "Criado do sacerdote"
     },
     {
         "id": "priests_levites",
@@ -908,8 +1120,52 @@
         "name": "Mulher de Sansão"
     },
     {
+        "id": "samuel",
+        "name": "Samuel"
+    },
+    {
         "id": "sarah",
         "name": "Sara"
+    },
+    {
+        "id": "saul",
+        "name": "Saul"
+    },
+    {
+        "id": "saul_acquaintances",
+        "name": "Conhecidos de Saul"
+    },
+    {
+        "id": "saul_and_servant",
+        "name": "Saul e o criado"
+    },
+    {
+        "id": "saul_army",
+        "name": "Exército de Saul"
+    },
+    {
+        "id": "saul_courtier",
+        "name": "Um dos criados de Saul"
+    },
+    {
+        "id": "saul_messenger",
+        "name": "Mensageiro"
+    },
+    {
+        "id": "saul_servant",
+        "name": "Criado de Saul"
+    },
+    {
+        "id": "saul_servants",
+        "name": "Criados de Saul"
+    },
+    {
+        "id": "saul_soldier",
+        "name": "Soldado de Saul"
+    },
+    {
+        "id": "saul_uncle",
+        "name": "Tio de Saul"
     },
     {
         "id": "scribes_pharisees",
@@ -934,6 +1190,10 @@
     {
         "id": "shechem_men",
         "name": "Homens de Siquém"
+    },
+    {
+        "id": "shiloh_worshipper",
+        "name": "Homem que sacrificava"
     },
     {
         "id": "sick_man",
@@ -1004,12 +1264,24 @@
         "name": "Homens impuros"
     },
     {
+        "id": "water_girls",
+        "name": "Moças que buscavam água"
+    },
+    {
+        "id": "worthless_men",
+        "name": "Homens ímpios"
+    },
+    {
         "id": "wrestler",
         "name": "O homem que lutou com Jacó"
     },
     {
         "id": "young_messenger",
         "name": "Jovem mensageiro"
+    },
+    {
+        "id": "young_samuel",
+        "name": "Samuel menino"
     },
     {
         "id": "zebah_zalmunna",
@@ -1022,6 +1294,10 @@
     {
         "id": "zelophehad_daughters",
         "name": "Filhas de Zelofeade"
+    },
+    {
+        "id": "ziphites",
+        "name": "Zifeus"
     },
     {
         "id": "zipporah",

@@ -124,6 +124,46 @@ Rt 4:14-15: "as mulheres" reutilizam `bethlehem_women` de Rt 1:19; alternativa: 
 Rt 4:17: "as vizinhas" ganharam o novo id `naomi_neighbors`, separado de `bethlehem_women` (v. 14), embora provavelmente sejam as mesmas mulheres; alternativa: reutilizar `bethlehem_women`.
 Rt 4:17: a fala "a Noemi nasceu um filho," está no meio da frase do narrador e virou bolha própria (começa com minúscula e termina com vírgula); alternativa: versículo inteiro como narrador.
 Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba preta; mudam a cor do pano, o manto listrado e o fundo).
+1Sm 1-3: Samuel menino ganhou o id `young_samuel`, separado de `samuel` (adulto, a partir do cap. 7), porque o avatar não representa os dois igualmente; alternativa: um só id `samuel`.
+1Sm 1-3: aspas “ ” que envolviam falas inteiras removidas (edição de apresentação com force); o mesmo vale para os capítulos seguintes de 1 Samuel.
+1Sm 2:15-16: a fala habitual do criado do sacerdote e a resposta hipotética do ofertante viraram bolhas (`priest_servant`, `shiloh_worshipper`); alternativa: deixar como narrador.
+1Sm 2:27-36: o homem de Deus ganhou o id `man_of_god_eli`; o oráculo depois de "Assim diz o SENHOR" é `god`, e as aspas simples ‘ ’ que o envolviam foram removidas (edição de apresentação).
+1Sm 4:6-9: os filisteus no acampamento ganharam o novo id `philistine_army`, em vez de reutilizar `philistines` (Juízes).
+1Sm 4:20: as mulheres que assistiam o parto ganharam o id `birth_attendants`.
+1Sm 5:8, 6:2, 6:4: os príncipes dos filisteus ganharam o novo id `philistine_princes` (em 1Sm 29, comandantes de outra época, o id é `philistine_commanders`), em vez de reutilizar `philistine_lords` (Jz 16); em 6:2 e 6:4 o texto diz só "os filisteus"; alternativa: `philistines`.
+1Sm 6:21: a mensagem a Quiriate-Jearim é de `beth_shemesh_men` (os mensageiros só a levam); alternativa: id próprio para os mensageiros.
+1Sm 8:6: "esta palavra que disseram: Dá-nos rei que nos julgue" ficou com o narrador (o narrador relembra o pedido); alternativa: bolha de `people_king`.
+1Sm 8:19-20 e 10:24: o povo que pede rei (Ramá) e o que aclama Saul (Mispá) usam o mesmo id `people_king`; alternativa: ids separados.
+1Sm 9:11: Saul e o criado perguntando juntos ganharam o id de grupo `saul_and_servant`.
+1Sm 9:27: o parêntese "(e adiantou-se o jovem);" virou segmento do narrador no meio da fala de Samuel.
+1Sm 10:12: "Também Saul entre os profetas?" ficou com o narrador (provérbio).
+1Sm 10:19: "Mas vós rejeitastes hoje a vosso Deus... põe rei sobre nós." continua o oráculo (`god`), e "Agora pois, ponde-vos diante do SENHOR..." é `samuel`; alternativa: o versículo inteiro para Samuel.
+1Sm 11:1-3, 10: "os de Jabes" (`jabesh_men`) e "os anciãos de Jabes" (`jabesh_elders`) têm ids separados; alternativa: um só id.
+1Sm 11:9, 12: quem responde aos mensageiros e "o povo" que fala a Samuel após a vitória ganharam o id `saul_army`.
+1Sm 12:4-5, 19: o povo reunido em Gilgal ganhou o novo id `people_gilgal`, separado de `people_king` e `saul_army`; alternativa: reutilizar um deles.
+1Sm 13:19: "os filisteus haviam dito: Para que os hebreus não façam espada ou lança" ficou com o narrador (relato de uma política, sem cena).
+1Sm 14:28: "um do povo" ganhou o id singular `saul_soldier`; 14:33, 36, 40, 45: "o povo" e os que avisam Saul usam `saul_army`.
+1Sm 14:33: o aviso "O povo peca contra o SENHOR..." ficou com `saul_army` porque Saul responde aos informantes; alternativa: narrador (aviso impessoal) ou id próprio `saul_informants`.
+1Sm 15:12: "foi dado aviso a Samuel, dizendo: ..." ficou com o narrador (aviso impessoal).
+1Sm 16-17: Davi usa um só id `david` em todo o livro (jovem pastor ruivo); alternativa: id separado para o Davi menino de 1Sm 16-17.
+1Sm 16:6: "ele viu a Eliabe, e disse: De certo diante do SENHOR está seu ungido" foi tratado como fala de Samuel (talvez seja pensamento).
+1Sm 16:15-16 e 16:18: os criados de Saul ganharam `saul_servants`, e "um dos criados" ganhou o id singular `saul_courtier`.
+1Sm 17:25, 27: "cada um dos de Israel" e "o povo" no vale de Elá ganharam o id `israel_soldiers_elah`.
+1Sm 18:7: as mulheres que cantavam ganharam o id `dancing_women`.
+1Sm 18:17: "Mas Saul dizia: Não será minha mão contra ele..." é pensamento de Saul e ficou como fala dele (fala interior).
+1Sm 19:19, 19:22: "foi dado aviso a Saul, dizendo: ..." e "foi-lhe respondido: ..." ficaram com o narrador (avisos impessoais); 19:24 "Também Saul entre os profetas?" é provérbio (narrador).
+1Sm 20:26: "porque se dizia: Haverá lhe acontecido algo..." é pensamento de Saul e virou bolha dele (fala interior); alternativa: narrador.
+1Sm 20:29: "E disse: Rogo-te..." fica dentro da fala de Jônatas (ele cita Davi).
+1Sm 23:1: "deram aviso a Davi, dizendo: ..." ficou com o narrador (aviso impessoal).
+1Sm 23:3: "os que estavam com Davi" ganharam o id `david_men`, usado também nos capítulos seguintes para os homens de Davi.
+1Sm 24:1: "deram-lhe aviso dizendo: ..." ficou com o narrador (aviso impessoal).
+1Sm 25:14-17: "um dos criados" de Nabal ganhou o id singular `nabal_servant`; 25:40 os criados de Davi ganharam `david_servants`, separado de `david_men` (seus guerreiros).
+1Sm 27:11-12: "dizendo: Porque não deem aviso de nós..." (Davi) e "Aquis confiava em Davi, dizendo assim: ..." (pensamento de Aquis) viraram bolhas.
+1Sm 28:7-25: a mulher de En-Dor ganhou o id `endor_medium`; o espírito de Samuel usa o mesmo id `samuel` (o próprio texto o chama de Samuel); alternativa: id próprio para a aparição.
+1Sm 30:20: "diziam: Esta é a presa de Davi" foi dado a `david_men`; alternativa: narrador (sujeito indefinido).
+1Sm 30:22: "os maus e perversos dentre os que haviam ido com Davi" ganharam o id `david_wicked_men`.
+1Sm (imagens): `saul_servant`, `nabal_servant` e `saul_messenger` são parecidos (jovem de cabelo curto e barba preta; mudam o fundo, a faixa e o cajado); `david_men` e `ziphites` também (pano de cabeça claro e barba preta).
+1Sm (imagens): os grupos filisteus `philistine_army`, `philistine_garrison`, `philistine_princes`, `philistine_commanders` e o rei `achish` usam o mesmo cocar de penas (relevos de Medinet Habu); mudam as cores, a couraça e o fundo. Golias usa capacete de bronze, como em 1Sm 17:5.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

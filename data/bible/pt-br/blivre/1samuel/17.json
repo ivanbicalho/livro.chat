@@ -70,7 +70,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E parou-se, e deu vozes aos esquadrões de Israel, dizendo-lhes: Para que saís a dar batalha? não sou eu o filisteu, e vós os servos de Saul? Escolhei dentre vós um homem que venha contra mim:"
+                    "text": "E parou-se, e deu vozes aos esquadrões de Israel, dizendo-lhes:"
+                },
+                {
+                    "speaker": "goliath",
+                    "text": "Para que saís a dar batalha? não sou eu o filisteu, e vós os servos de Saul? Escolhei dentre vós um homem que venha contra mim:"
                 }
             ]
         },
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "goliath",
                     "text": "Se ele puder lutar comigo, e me vencer, nós seremos vossos servos: e se eu puder mais que ele, e o vencer, vós sereis nossos servos e nos servireis."
                 }
             ]
@@ -88,7 +92,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acrescentou o filisteu: Hoje eu desafiei o acampamento de Israel; dá-me um homem que lute comigo."
+                    "text": "E acrescentou o filisteu:"
+                },
+                {
+                    "speaker": "goliath",
+                    "text": "Hoje eu desafiei o acampamento de Israel; dá-me um homem que lute comigo."
                 }
             ]
         },
@@ -151,7 +159,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jessé a Davi seu filho: Toma agora para teus irmãos um efá deste grão tostado, e estes dez pães, e leva-o logo ao acampamento a teus irmãos."
+                    "text": "E disse Jessé a Davi seu filho:"
+                },
+                {
+                    "speaker": "jesse",
+                    "text": "Toma agora para teus irmãos um efá deste grão tostado, e estes dez pães, e leva-o logo ao acampamento a teus irmãos."
                 }
             ]
         },
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesse",
                     "text": "Levarás também estes dez queijos de leite ao capitão, e cuida de ver se teus irmãos estão bem, e toma garantias deles."
                 }
             ]
@@ -223,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E cada um dos de Israel dizia: Não vistes aquele homem que saiu? Ele se adianta para provocar a Israel. Ao que lhe vencer, o rei lhe enriquecerá com grandes riquezas, e lhe dará sua filha, e fará livre de tributos a casa de seu pai em Israel."
+                    "text": "E cada um dos de Israel dizia:"
+                },
+                {
+                    "speaker": "israel_soldiers_elah",
+                    "text": "Não vistes aquele homem que saiu? Ele se adianta para provocar a Israel. Ao que lhe vencer, o rei lhe enriquecerá com grandes riquezas, e lhe dará sua filha, e fará livre de tributos a casa de seu pai em Israel."
                 }
             ]
         },
@@ -232,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então falou Davi aos que junto a ele estavam, dizendo: Que farão ao homem que vencer a este filisteu, e tirar a humilhação de Israel? Porque quem é este filisteu incircunciso, para que provoque aos esquadrões do Deus vivente?"
+                    "text": "Então falou Davi aos que junto a ele estavam, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que farão ao homem que vencer a este filisteu, e tirar a humilhação de Israel? Porque quem é este filisteu incircunciso, para que provoque aos esquadrões do Deus vivente?"
                 }
             ]
         },
@@ -241,7 +261,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o povo lhe respondeu as mesmas palavras, dizendo: Assim se fará ao homem que o vencer."
+                    "text": "E o povo lhe respondeu as mesmas palavras, dizendo:"
+                },
+                {
+                    "speaker": "israel_soldiers_elah",
+                    "text": "Assim se fará ao homem que o vencer."
                 }
             ]
         },
@@ -250,7 +274,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouvindo-lhe falar Eliabe seu irmão mais velho com aqueles homens, Eliabe se acendeu em ira contra Davi, e disse: Para que hás descido aqui? e a quem deixaste aquelas poucas ovelhas no deserto? Eu conheço tua soberba e a malícia de teu coração, que vieste para ver a batalha."
+                    "text": "E ouvindo-lhe falar Eliabe seu irmão mais velho com aqueles homens, Eliabe se acendeu em ira contra Davi, e disse:"
+                },
+                {
+                    "speaker": "eliab",
+                    "text": "Para que hás descido aqui? e a quem deixaste aquelas poucas ovelhas no deserto? Eu conheço tua soberba e a malícia de teu coração, que vieste para ver a batalha."
                 }
             ]
         },
@@ -259,7 +287,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi respondeu: Que fiz eu agora? Não são estas apenas palavras?"
+                    "text": "E Davi respondeu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que fiz eu agora? Não são estas apenas palavras?"
                 }
             ]
         },
@@ -286,7 +318,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi a Saul: Não desmaie ninguém por causa dele; teu servo irá e lutará com este filisteu."
+                    "text": "E disse Davi a Saul:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Não desmaie ninguém por causa dele; teu servo irá e lutará com este filisteu."
                 }
             ]
         },
@@ -295,7 +331,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Saul a Davi: Não poderás tu ir contra aquele filisteu, para lutar com ele; porque tu és jovem, e ele um homem de guerra desde sua juventude."
+                    "text": "E disse Saul a Davi:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Não poderás tu ir contra aquele filisteu, para lutar com ele; porque tu és jovem, e ele um homem de guerra desde sua juventude."
                 }
             ]
         },
@@ -304,7 +344,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi respondeu a Saul: Teu servo era pastor das ovelhas de seu pai, e vinha um leão, ou um urso, e tomava algum cordeiro do rebanho,"
+                    "text": "E Davi respondeu a Saul:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Teu servo era pastor das ovelhas de seu pai, e vinha um leão, ou um urso, e tomava algum cordeiro do rebanho,"
                 }
             ]
         },
@@ -312,7 +356,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E saía eu atrás dele, e feria-o, e livrava-lhe de sua boca: e se se levantava contra mim, eu o segurava pelo queixo, feria-o, e o matava."
                 }
             ]
@@ -321,7 +365,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Fosse leão, fosse urso, teu servo o matava; pois este filisteu incircunciso será como um deles, porque provocou ao exército do Deus vivente."
                 }
             ]
@@ -331,7 +375,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acrescentou Davi: o SENHOR que me livrou das garras do leão e das garras do urso, ele também me livrará da mão deste filisteu. E disse Saul a Davi: Vai, e o SENHOR seja contigo."
+                    "text": "E acrescentou Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "o SENHOR que me livrou das garras do leão e das garras do urso, ele também me livrará da mão deste filisteu."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse Saul a Davi:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Vai, e o SENHOR seja contigo."
                 }
             ]
         },
@@ -349,7 +405,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E cingiu Davi sua espada sobre suas roupas, e provou a andar, porque nunca havia provado. E disse Davi a Saul: Eu não posso andar com isto, porque nunca o pratiquei. E lançando de si Davi aquelas coisas,"
+                    "text": "E cingiu Davi sua espada sobre suas roupas, e provou a andar, porque nunca havia provado. E disse Davi a Saul:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu não posso andar com isto, porque nunca o pratiquei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E lançando de si Davi aquelas coisas,"
                 }
             ]
         },
@@ -385,7 +449,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o filisteu a Davi: Sou eu cão para que venhas a mim com paus? E amaldiçoou a Davi por seus deuses."
+                    "text": "E disse o filisteu a Davi:"
+                },
+                {
+                    "speaker": "goliath",
+                    "text": "Sou eu cão para que venhas a mim com paus?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E amaldiçoou a Davi por seus deuses."
                 }
             ]
         },
@@ -394,7 +466,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse logo o filisteu a Davi: Vem a mim, e darei tua carne às aves do céu, e aos animais do campo."
+                    "text": "Disse logo o filisteu a Davi:"
+                },
+                {
+                    "speaker": "goliath",
+                    "text": "Vem a mim, e darei tua carne às aves do céu, e aos animais do campo."
                 }
             ]
         },
@@ -403,7 +479,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Davi ao filisteu: Tu vens a mim com espada e lança e escudo; mas eu venho a ti no nome do SENHOR dos exércitos, o Deus dos esquadrões de Israel, que tu provocaste."
+                    "text": "Então disse Davi ao filisteu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Tu vens a mim com espada e lança e escudo; mas eu venho a ti no nome do SENHOR dos exércitos, o Deus dos esquadrões de Israel, que tu provocaste."
                 }
             ]
         },
@@ -411,7 +491,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "o SENHOR te entregará hoje em minha mão, e eu te vencerei, e tirarei tua cabeça de ti: e darei hoje os corpos dos filisteus às aves do céu e aos animais da terra: e saberá a terra toda que há Deus em Israel."
                 }
             ]
@@ -420,7 +500,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E saberá toda esta congregação que o SENHOR não salva com espada e lança; porque do SENHOR é la guerra, e ele vos entregará em nossas mãos."
                 }
             ]
@@ -493,7 +573,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Saul viu a Davi que saía a encontrar-se com o filisteu, disse a Abner general do exército: Abner, de quem é filho aquele rapaz? E Abner respondeu:"
+                    "text": "E quando Saul viu a Davi que saía a encontrar-se com o filisteu, disse a Abner general do exército:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Abner, de quem é filho aquele rapaz?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Abner respondeu:"
                 }
             ]
         },
@@ -501,8 +589,16 @@
             "verse": 56,
             "segments": [
                 {
+                    "speaker": "abner",
+                    "text": "Vive tua alma, ó rei, que não o sei."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Vive tua alma, ó rei, que não o sei. E o rei disse: Pergunta, pois, de quem é filho aquele rapaz."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Pergunta, pois, de quem é filho aquele rapaz."
                 }
             ]
         },
@@ -520,7 +616,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Saul: Rapaz, de quem és filho? E Davi respondeu: Eu sou filho de teu servo Jessé de Belém."
+                    "text": "E disse-lhe Saul:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Rapaz, de quem és filho?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Davi respondeu:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu sou filho de teu servo Jessé de Belém."
                 }
             ]
         }

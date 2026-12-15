@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "o SENHOR chamou a Samuel; e ele respondeu: Eis-me aqui."
+                    "text": "o SENHOR chamou a Samuel; e ele respondeu:"
+                },
+                {
+                    "speaker": "young_samuel",
+                    "text": "Eis-me aqui."
                 }
             ]
         },
@@ -43,7 +47,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E correndo logo a Eli, disse: Eis-me aqui; para que me chamaste? E Eli lhe disse: Eu não chamei; volta-te a deitar. E ele se voltou, e deitou-se."
+                    "text": "E correndo logo a Eli, disse:"
+                },
+                {
+                    "speaker": "young_samuel",
+                    "text": "Eis-me aqui; para que me chamaste?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Eli lhe disse:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Eu não chamei; volta-te a deitar."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele se voltou, e deitou-se."
                 }
             ]
         },
@@ -52,7 +72,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR voltou a chamar outra vez a Samuel. E levantando-se Samuel veio a Eli, e disse: Eis-me aqui; para que me chamaste? E ele disse: Filho meu, eu não chamei; volta, e deita-te."
+                    "text": "E o SENHOR voltou a chamar outra vez a Samuel. E levantando-se Samuel veio a Eli, e disse:"
+                },
+                {
+                    "speaker": "young_samuel",
+                    "text": "Eis-me aqui; para que me chamaste?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Filho meu, eu não chamei; volta, e deita-te."
                 }
             ]
         },
@@ -70,7 +102,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O SENHOR, então, chamou pela terceira vez a Samuel. E ele levantando-se veio a Eli, e disse: Eis-me aqui; para que me chamaste? Então entendeu Eli que o SENHOR chamava ao jovem."
+                    "text": "O SENHOR, então, chamou pela terceira vez a Samuel. E ele levantando-se veio a Eli, e disse:"
+                },
+                {
+                    "speaker": "young_samuel",
+                    "text": "Eis-me aqui; para que me chamaste?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então entendeu Eli que o SENHOR chamava ao jovem."
                 }
             ]
         },
@@ -79,7 +119,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Eli a Samuel: Vai, e deita-te: e se te chamar, dirás: Fala, SENHOR, que teu servo ouve. Assim se foi Samuel, e deitou-se em seu lugar."
+                    "text": "E disse Eli a Samuel:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Vai, e deita-te: e se te chamar, dirás: Fala, SENHOR, que teu servo ouve."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Assim se foi Samuel, e deitou-se em seu lugar."
                 }
             ]
         },
@@ -88,7 +136,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio o SENHOR, e ficou ali, e chamou como das outras vezes: Samuel, Samuel! Então Samuel disse: Fala, que o teu servo está ouvindo."
+                    "text": "E veio o SENHOR, e ficou ali, e chamou como das outras vezes:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Samuel, Samuel!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Samuel disse:"
+                },
+                {
+                    "speaker": "young_samuel",
+                    "text": "Fala, que o teu servo está ouvindo."
                 }
             ]
         },
@@ -97,7 +157,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Samuel: Eis que farei eu uma coisa em Israel, que a quem a ouvir, lhe retinirão ambos ouvidos."
+                    "text": "E o SENHOR disse a Samuel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que farei eu uma coisa em Israel, que a quem a ouvir, lhe retinirão ambos ouvidos."
                 }
             ]
         },
@@ -105,7 +169,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Aquele dia eu despertarei contra Eli todas as coisas que disse sobre sua casa. Em começando, acabarei também."
                 }
             ]
@@ -114,7 +178,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E lhe mostrarei que eu julgarei sua casa para sempre, pela iniquidade que ele sabe; porque seus filhos se corromperam, e ele não os repreendeu."
                 }
             ]
@@ -123,7 +187,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E portanto eu jurei à casa de Eli, que a iniquidade da casa de Eli não será expiada jamais, nem com sacrifícios nem com ofertas."
                 }
             ]
@@ -142,7 +206,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chamando, pois, Eli a Samuel, disse-lhe: Filho meu, Samuel. E ele respondeu: Eis-me aqui."
+                    "text": "Chamando, pois, Eli a Samuel, disse-lhe:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Filho meu, Samuel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "young_samuel",
+                    "text": "Eis-me aqui."
                 }
             ]
         },
@@ -151,7 +227,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Que é a palavra que te falou o SENHOR? Rogo-te que não a encubras a mim; assim te faça Deus e assim te acrescente, se me encobrires palavra de tudo o que falou contigo."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Que é a palavra que te falou o SENHOR? Rogo-te que não a encubras a mim; assim te faça Deus e assim te acrescente, se me encobrires palavra de tudo o que falou contigo."
                 }
             ]
         },
@@ -160,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel se o manifestou tudo, sem encobrir-lhe nada. Então ele disse: o SENHOR é; faça o que bem lhe parecer."
+                    "text": "E Samuel se o manifestou tudo, sem encobrir-lhe nada. Então ele disse:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "o SENHOR é; faça o que bem lhe parecer."
                 }
             ]
         },

@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os filisteus, chamando os sacerdotes e adivinhos, perguntaram: Que faremos da arca do SENHOR? Declarai-nos como a devemos tornar a enviar a seu lugar."
+                    "text": "Então os filisteus, chamando os sacerdotes e adivinhos, perguntaram:"
+                },
+                {
+                    "speaker": "philistine_princes",
+                    "text": "Que faremos da arca do SENHOR? Declarai-nos como a devemos tornar a enviar a seu lugar."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: Se enviais a arca do Deus de Israel, não a envieis vazia; mas lhe pagareis a expiação: e então sereis sãos, e conhecereis por que não se afastou de vós sua mão."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "philistine_priests",
+                    "text": "Se enviais a arca do Deus de Israel, não a envieis vazia; mas lhe pagareis a expiação: e então sereis sãos, e conhecereis por que não se afastou de vós sua mão."
                 }
             ]
         },
@@ -34,7 +42,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: E que será a expiação que lhe pagaremos? E eles responderam: Conforme o número dos príncipes dos filisteus, cinco chagas de ouro, e cinco ratos de ouro, porque a mesma praga que todos têm, têm também vossos príncipes."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "philistine_princes",
+                    "text": "E que será a expiação que lhe pagaremos?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "philistine_priests",
+                    "text": "Conforme o número dos príncipes dos filisteus, cinco chagas de ouro, e cinco ratos de ouro, porque a mesma praga que todos têm, têm também vossos príncipes."
                 }
             ]
         },
@@ -42,7 +62,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_priests",
                     "text": "Fareis, pois, as formas de vossas chagas, e as formas de vossos ratos que destroem a terra, e dareis glória ao Deus de Israel: talvez aliviará sua mão de sobre vós, e de sobre vossos deuses, e de sobre vossa terra."
                 }
             ]
@@ -51,7 +71,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_priests",
                     "text": "Mas por que endureceis vosso coração, como os egípcios e Faraó endureceram seu coração? Depois que os houve assim tratado, não os deixaram que se fossem, e se foram?"
                 }
             ]
@@ -60,7 +80,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_priests",
                     "text": "Fazei, pois, agora um carro novo, e tomai logo duas vacas que criem, às quais não haja sido posto jugo, e preparai as vacas ao carro, e fazei voltar de detrás delas seus bezerros a casa."
                 }
             ]
@@ -69,7 +89,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_priests",
                     "text": "Tomareis logo a arca do SENHOR, e a poreis sobre o carro; e ponde em uma caixa ao lado dela as joias de ouro que lhe pagais em expiação: e a deixareis que se vá."
                 }
             ]
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "philistine_priests",
                     "text": "E olhai: se sobe pelo caminho de seu termo a Bete-Semes, ele nos fez este mal tão grande; e se não, teremos certeza de que não foi sua mão que nos feriu, mas nos foi coincidência."
                 }
             ]
@@ -178,7 +198,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram os de Bete-Semes: Quem poderá estar diante do SENHOR o Deus santo? e a quem subirá desde nós?"
+                    "text": "E disseram os de Bete-Semes:"
+                },
+                {
+                    "speaker": "beth_shemesh_men",
+                    "text": "Quem poderá estar diante do SENHOR o Deus santo? e a quem subirá desde nós?"
                 }
             ]
         },
@@ -187,7 +211,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviaram mensageiros aos de Quriate-Jearim, dizendo: Os filisteus devolveram a arca do SENHOR: descei, pois, e levai-a a vós."
+                    "text": "E enviaram mensageiros aos de Quriate-Jearim, dizendo:"
+                },
+                {
+                    "speaker": "beth_shemesh_men",
+                    "text": "Os filisteus devolveram a arca do SENHOR: descei, pois, e levai-a a vós."
                 }
             ]
         }

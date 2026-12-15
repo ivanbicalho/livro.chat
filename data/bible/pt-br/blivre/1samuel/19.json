@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E deu aviso a Davi, dizendo: Saul meu pai procura matar-te; portanto olha agora por ti até a manhã, e fica-te em lugar oculto, e esconde-te:"
+                    "text": "E deu aviso a Davi, dizendo:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Saul meu pai procura matar-te; portanto olha agora por ti até a manhã, e fica-te em lugar oculto, e esconde-te:"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan",
                     "text": "E eu sairei e estarei junto a meu pai no campo de onde estiveres: e falarei de ti a meu pai, e te farei saber o que notar."
                 }
             ]
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jônatas falou bem de Davi a Saul seu pai, e disse-lhe: Não peque o rei contra seu servo Davi, pois que nenhuma coisa cometeu contra ti: antes suas obras te foram muito boas;"
+                    "text": "E Jônatas falou bem de Davi a Saul seu pai, e disse-lhe:"
+                },
+                {
+                    "speaker": "jonathan",
+                    "text": "Não peque o rei contra seu servo Davi, pois que nenhuma coisa cometeu contra ti: antes suas obras te foram muito boas;"
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan",
                     "text": "Porque ele pôs sua alma em sua palma, e feriu ao filisteu, e o SENHOR fez uma grande salvação a todo Israel. Tu o viste, e te alegraste: por que, pois, pecarás contra o sangue inocente, matando a Davi sem causa?"
                 }
             ]
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouvindo Saul a voz de Jônatas, jurou: Vive o SENHOR, que não morrerá."
+                    "text": "E ouvindo Saul a voz de Jônatas, jurou:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Vive o SENHOR, que não morrerá."
                 }
             ]
         },
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Saul enviou logo mensageiros à casa de Davi para que o guardassem, e o matassem à manhã. Mas Mical sua mulher o revelou a Davi, dizendo: Se não salvares tua vida esta noite, amanhã serás morto."
+                    "text": "Saul enviou logo mensageiros à casa de Davi para que o guardassem, e o matassem à manhã. Mas Mical sua mulher o revelou a Davi, dizendo:"
+                },
+                {
+                    "speaker": "michal",
+                    "text": "Se não salvares tua vida esta noite, amanhã serás morto."
                 }
             ]
         },
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Saul enviou mensageiros que tomassem a Davi, ela respondeu: Está enfermo."
+                    "text": "E quando Saul enviou mensageiros que tomassem a Davi, ela respondeu:"
+                },
+                {
+                    "speaker": "michal",
+                    "text": "Está enfermo."
                 }
             ]
         },
@@ -133,7 +153,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltou Saul a enviar mensageiros para que vissem a Davi, dizendo: Trazei-o a mim na cama para que o mate."
+                    "text": "E voltou Saul a enviar mensageiros para que vissem a Davi, dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Trazei-o a mim na cama para que o mate."
                 }
             ]
         },
@@ -151,7 +175,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Saul disse a Mical: Por que me enganaste assim, e deixaste escapar a meu inimigo? E Mical respondeu a Saul: Porque ele me disse: Deixa-me ir; se não, eu te matarei."
+                    "text": "Então Saul disse a Mical:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Por que me enganaste assim, e deixaste escapar a meu inimigo?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Mical respondeu a Saul:"
+                },
+                {
+                    "speaker": "michal",
+                    "text": "Porque ele me disse: Deixa-me ir; se não, eu te matarei."
                 }
             ]
         },
@@ -196,7 +232,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele mesmo veio a Ramá; e chegando ao poço grande que está em Socó, perguntou dizendo: Onde estão Samuel e Davi? E foi-lhe respondido: Eis que estão em Naiote em Ramá."
+                    "text": "Então ele mesmo veio a Ramá; e chegando ao poço grande que está em Socó, perguntou dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Onde estão Samuel e Davi?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foi-lhe respondido: Eis que estão em Naiote em Ramá."
                 }
             ]
         },

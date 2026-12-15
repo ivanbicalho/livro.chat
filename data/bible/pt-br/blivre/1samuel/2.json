@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ana orou e disse: Meu coração se regozija no SENHOR, Meu poder é exaltado no SENHOR; Minha boca fala triunfante sobre meus inimigos, Porquanto me alegrei em tua salvação."
+                    "text": "E Ana orou e disse:"
+                },
+                {
+                    "speaker": "hannah",
+                    "text": "Meu coração se regozija no SENHOR, Meu poder é exaltado no SENHOR; Minha boca fala triunfante sobre meus inimigos, Porquanto me alegrei em tua salvação."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Não há santo como o SENHOR: Porque não há ninguém além de ti; E não há refúgio como o nosso Deus."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Não faleis tantas coisas soberbas; Cessem as palavras arrogantes de vossa boca; Porque o Deus de todo conhecimento é o SENHOR, E a ele cabe pesar as ações."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Os arcos dos fortes foram quebrados, E os fracos se cingiram de força."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Os fartos se alugaram por pão: E cessaram os famintos; até a estéril deu à luz sete, e a que tinha muitos filhos se enfraqueceu."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "O SENHOR mata e dá vida; ele faz descer ao Xeol, e faz [de lá] subir."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "O SENHOR empobrece e enriquece; abate e exalta."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Ele levanta do pó ao pobre, e ao necessitado ergue do esterco, para assentá-lo com os príncipes; e faz que tenham por propriedade assento de honra; porque do SENHOR são os alicerces da terra, e assentou o mundo sobre eles."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Ele guarda os pés de seus santos, Mas os ímpios perecem em trevas; Porque ninguém será forte por sua força."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hannah",
                     "text": "Diante do SENHOR serão quebrantados seus adversários, E sobre eles trovejará desde os céus: o SENHOR julgará os termos da terra, E dará força a seu Rei, E exaltará o poder de seu ungido."
                 }
             ]
@@ -133,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Também, antes de queimar a gordura, vinha o criado do sacerdote, e dizia ao que sacrificava: Da carne que asse para o sacerdote; porque não tomará de ti carne cozida, mas sim crua."
+                    "text": "Também, antes de queimar a gordura, vinha o criado do sacerdote, e dizia ao que sacrificava:"
+                },
+                {
+                    "speaker": "priest_servant",
+                    "text": "Da carne que asse para o sacerdote; porque não tomará de ti carne cozida, mas sim crua."
                 }
             ]
         },
@@ -142,7 +150,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E se lhe respondia o homem, Queimem logo a gordura hoje, e depois toma tanta quanto quiseres; ele respondia: Não, mas sim agora a darás: de outra maneira eu a tomarei por força."
+                    "text": "E se lhe respondia o homem,"
+                },
+                {
+                    "speaker": "shiloh_worshipper",
+                    "text": "Queimem logo a gordura hoje, e depois toma tanta quanto quiseres;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "ele respondia:"
+                },
+                {
+                    "speaker": "priest_servant",
+                    "text": "Não, mas sim agora a darás: de outra maneira eu a tomarei por força."
                 }
             ]
         },
@@ -178,7 +198,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Eli abençoou Elcana e a sua mulher, dizendo: “O SENHOR te dê descendência desta mulher por causa dessa petição que ela fez ao SENHOR.” E voltaram para sua casa."
+                    "text": "E Eli abençoou Elcana e a sua mulher, dizendo:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "O SENHOR te dê descendência desta mulher por causa dessa petição que ela fez ao SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E voltaram para sua casa."
                 }
             ]
         },
@@ -205,7 +233,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: “Por que fazeis essas coisas? Pois eu ouço de todo este povo os vossos maus atos."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "eli",
+                    "text": "Por que fazeis essas coisas? Pois eu ouço de todo este povo os vossos maus atos."
                 }
             ]
         },
@@ -213,7 +245,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "eli",
                     "text": "Não, meus filhos; pois não é boa a fama que eu ouço, que fazeis pecar ao povo do SENHOR."
                 }
             ]
@@ -222,8 +254,12 @@
             "verse": 25,
             "segments": [
                 {
+                    "speaker": "eli",
+                    "text": "Se o homem pecar contra o homem, os juízes o julgarão; mas, se alguém pecar contra o SENHOR, quem rogará por ele?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Se o homem pecar contra o homem, os juízes o julgarão; mas, se alguém pecar contra o SENHOR, quem rogará por ele?” Porém eles não ouviram a voz de seu pai, porque o SENHOR queria matá-los."
+                    "text": "Porém eles não ouviram a voz de seu pai, porque o SENHOR queria matá-los."
                 }
             ]
         },
@@ -241,7 +277,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio um homem de Deus a Eli, e disse-lhe: “Assim diz o SENHOR: ‘Acaso não me manifestei à casa do teu pai, quando estavam no Egito, na casa de Faraó?"
+                    "text": "E veio um homem de Deus a Eli, e disse-lhe:"
+                },
+                {
+                    "speaker": "man_of_god_eli",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Acaso não me manifestei à casa do teu pai, quando estavam no Egito, na casa de Faraó?"
                 }
             ]
         },
@@ -249,7 +293,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu o escolhi para ser o meu sacerdote dentre todas as tribos de Israel, para que oferecesse sobre o meu altar, e queimasse incenso, e para que vestisse o éfode diante de mim; e dei à casa do teu pai todas as ofertas dos filhos de Israel."
                 }
             ]
@@ -258,8 +302,8 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por que pisaste os meus sacrifícios e as minhas ofertas, que eu mandei oferecer no tabernáculo? E por que honraste aos teus filhos mais que a mim, para vos engordardes do principal de todas as ofertas do meu povo Israel?’"
+                    "speaker": "god",
+                    "text": "Por que pisaste os meus sacrifícios e as minhas ofertas, que eu mandei oferecer no tabernáculo? E por que honraste aos teus filhos mais que a mim, para vos engordardes do principal de todas as ofertas do meu povo Israel?"
                 }
             ]
         },
@@ -267,8 +311,20 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso, o SENHOR, o Deus de Israel, diz: ‘Eu havia dito que a tua casa e a casa de teu pai andariam diante de mim perpetuamente;’ mas agora diz o SENHOR: ‘Longe de mim tal coisa, porque eu honrarei aos que me honram, e os que me desprezam serão rejeitados."
+                    "speaker": "man_of_god_eli",
+                    "text": "Por isso, o SENHOR, o Deus de Israel, diz:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu havia dito que a tua casa e a casa de teu pai andariam diante de mim perpetuamente;"
+                },
+                {
+                    "speaker": "man_of_god_eli",
+                    "text": "mas agora diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Longe de mim tal coisa, porque eu honrarei aos que me honram, e os que me desprezam serão rejeitados."
                 }
             ]
         },
@@ -276,7 +332,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que vêm dias em que cortarei o teu braço, e o braço da casa de teu pai, para que não haja idoso em tua casa."
                 }
             ]
@@ -285,7 +341,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E verás competidor no tabernáculo, em todas as coisas em que fizer bem a Israel; e em nenhum tempo haverá idoso em tua casa."
                 }
             ]
@@ -294,7 +350,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E não te cortarei de todo homem de meu altar, para fazer-te consumir os teus olhos, e encher teu ânimo de dor; mas toda a descendência de tua casa morrerá no princípio da fase adulta."
                 }
             ]
@@ -303,7 +359,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E te será por sinal isto que acontecerá a teus dois filhos, Hofni e Fineias: ambos morrerão em um dia."
                 }
             ]
@@ -312,7 +368,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu suscitarei para mim um sacerdote fiel, que faça conforme o meu coração e a minha alma; e eu lhe edificarei casa firme, e andará diante de meu ungido todos os dias."
                 }
             ]
@@ -321,7 +377,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que o que houver restado em tua casa, virá a prostrar-se-lhe por um dinheiro de prata e um bocado de pão, dizendo-lhe: Rogo-te que me constituas em algum ministério, para que coma um bocado de pão."
                 }
             ]

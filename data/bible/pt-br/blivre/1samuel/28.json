@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que em aqueles dias os filisteus juntaram seus acampamentos para lutar contra Israel. E disse Aquis a Davi: Sabe de certo que hás de sair comigo à campanha, tu e os teus."
+                    "text": "E aconteceu que em aqueles dias os filisteus juntaram seus acampamentos para lutar contra Israel. E disse Aquis a Davi:"
+                },
+                {
+                    "speaker": "achish",
+                    "text": "Sabe de certo que hás de sair comigo à campanha, tu e os teus."
                 }
             ]
         },
@@ -16,7 +20,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi respondeu a Aquis: Saberás, pois, o que fará teu servo. E Aquis disse a Davi: Portanto te farei guarda de minha cabeça todos os dias."
+                    "text": "E Davi respondeu a Aquis:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Saberás, pois, o que fará teu servo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Aquis disse a Davi:"
+                },
+                {
+                    "speaker": "achish",
+                    "text": "Portanto te farei guarda de minha cabeça todos os dias."
                 }
             ]
         },
@@ -61,7 +77,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Saul disse a seus criados: Buscai-me uma mulher que tenha espírito de necromante, para que eu vá a ela, e por meio dela pergunte. E seus criados lhe responderam: Eis que há uma mulher em En-Dor que tem espírito de necromante."
+                    "text": "Então Saul disse a seus criados:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Buscai-me uma mulher que tenha espírito de necromante, para que eu vá a ela, e por meio dela pergunte."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E seus criados lhe responderam:"
+                },
+                {
+                    "speaker": "saul_servants",
+                    "text": "Eis que há uma mulher em En-Dor que tem espírito de necromante."
                 }
             ]
         },
@@ -70,7 +98,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul se disfarçou, vestiu outras roupas, e foi-se com dois homens, e vieram àquela mulher de noite; e ele disse: Eu te rogo que me adivinhes pelo espírito de pitonisa, e me faças subir a quem eu te disser."
+                    "text": "E Saul se disfarçou, vestiu outras roupas, e foi-se com dois homens, e vieram àquela mulher de noite; e ele disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Eu te rogo que me adivinhes pelo espírito de pitonisa, e me faças subir a quem eu te disser."
                 }
             ]
         },
@@ -79,7 +111,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a mulher lhe disse: Eis que tu sabes o que Saul fez, como exterminou da terra os necromantes e os adivinhos; por que, pois, pões tropeço à minha vida, para me fazer morrer?"
+                    "text": "E a mulher lhe disse:"
+                },
+                {
+                    "speaker": "endor_medium",
+                    "text": "Eis que tu sabes o que Saul fez, como exterminou da terra os necromantes e os adivinhos; por que, pois, pões tropeço à minha vida, para me fazer morrer?"
                 }
             ]
         },
@@ -88,7 +124,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Saul jurou a ela pelo SENHOR, dizendo: Vive o SENHOR, que nenhum mal te virá por isto."
+                    "text": "Então Saul jurou a ela pelo SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Vive o SENHOR, que nenhum mal te virá por isto."
                 }
             ]
         },
@@ -97,7 +137,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A mulher então disse: A quem te farei vir? E ele respondeu: Faze-me vir a Samuel."
+                    "text": "A mulher então disse:"
+                },
+                {
+                    "speaker": "endor_medium",
+                    "text": "A quem te farei vir?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Faze-me vir a Samuel."
                 }
             ]
         },
@@ -114,8 +166,24 @@
             "verse": 13,
             "segments": [
                 {
+                    "speaker": "endor_medium",
+                    "text": "Por que me enganaste? que tu és Saul."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Por que me enganaste? que tu és Saul. E o rei lhe disse: Não temas: que viste? E a mulher respondeu a Saul: Vi deuses que sobem da terra."
+                    "text": "E o rei lhe disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Não temas: que viste?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a mulher respondeu a Saul:"
+                },
+                {
+                    "speaker": "endor_medium",
+                    "text": "Vi deuses que sobem da terra."
                 }
             ]
         },
@@ -124,7 +192,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Qual é sua forma? E ela respondeu: Um homem ancião vem, coberto de um manto. Saul então entendeu que era Samuel, e humilhando o rosto à terra, fez grande reverência."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Qual é sua forma?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "endor_medium",
+                    "text": "Um homem ancião vem, coberto de um manto."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Saul então entendeu que era Samuel, e humilhando o rosto à terra, fez grande reverência."
                 }
             ]
         },
@@ -133,7 +217,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel disse a Saul: Por que me inquietaste fazendo-me vir? E Saul respondeu: Estou muito angustiado; pois os filisteus lutam contra mim, e Deus se afastou de mim, e não me responde mais, nem por meio de profetas, nem por sonhos: por isto te chamei, para que me declares o que tenho de fazer."
+                    "text": "E Samuel disse a Saul:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Por que me inquietaste fazendo-me vir?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Saul respondeu:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Estou muito angustiado; pois os filisteus lutam contra mim, e Deus se afastou de mim, e não me responde mais, nem por meio de profetas, nem por sonhos: por isto te chamei, para que me declares o que tenho de fazer."
                 }
             ]
         },
@@ -142,7 +238,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Samuel disse: E para que perguntas a mim, havendo-se afastado de ti o SENHOR, e é teu inimigo?"
+                    "text": "Então Samuel disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "E para que perguntas a mim, havendo-se afastado de ti o SENHOR, e é teu inimigo?"
                 }
             ]
         },
@@ -150,7 +250,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "o SENHOR pois fez como falou por meio de mim; pois cortou o SENHOR o reino de tua mão, e o deu a tua companheiro Davi."
                 }
             ]
@@ -159,7 +259,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "Como tu não obedeceste à voz do SENHOR, nem cumpriste o furor de sua ira sobre Amaleque, por isso o SENHOR te fez isto hoje."
                 }
             ]
@@ -168,7 +268,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E o SENHOR entregará a Israel também contigo nas mãos dos filisteus: e amanhã estareis comigo, tu e teus filhos; e ainda o acampamento de Israel o SENHOR entregará nas mãos dos filisteus."
                 }
             ]
@@ -187,7 +287,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então a mulher veio a Saul, e vendo-lhe em grande maneira perturbado, disse-lhe: Eis que tua criada obedeceu à tua voz, e pus minha vida em minha mão, e ouvi as palavras que tu me disseste."
+                    "text": "Então a mulher veio a Saul, e vendo-lhe em grande maneira perturbado, disse-lhe:"
+                },
+                {
+                    "speaker": "endor_medium",
+                    "text": "Eis que tua criada obedeceu à tua voz, e pus minha vida em minha mão, e ouvi as palavras que tu me disseste."
                 }
             ]
         },
@@ -195,7 +299,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "endor_medium",
                     "text": "Rogo-te, pois, que tu também ouças a voz de tua serva: porei eu diante de ti um bocado de pão que comas, para que te fortaleças, e vás teu caminho."
                 }
             ]
@@ -205,7 +309,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele o recusou, dizendo: Não comerei. Mas seus criados juntamente com a mulher lhe obrigaram, e ele os obedeceu. Levantou-se, pois, do chão, e sentou-se sobre uma cama."
+                    "text": "E ele o recusou, dizendo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Não comerei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas seus criados juntamente com a mulher lhe obrigaram, e ele os obedeceu. Levantou-se, pois, do chão, e sentou-se sobre uma cama."
                 }
             ]
         },

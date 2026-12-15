@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou Samuel a toda a casa de Israel, dizendo: Se de todo vosso coração vos volteis ao SENHOR, tirai os deuses alheios e a Astarote de entre vós, e preparai vosso coração ao SENHOR, e a somente ele servi, e vos livrará da mão dos filisteus."
+                    "text": "E falou Samuel a toda a casa de Israel, dizendo:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Se de todo vosso coração vos volteis ao SENHOR, tirai os deuses alheios e a Astarote de entre vós, e preparai vosso coração ao SENHOR, e a somente ele servi, e vos livrará da mão dos filisteus."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel disse: Juntai a todo Israel em Mispá, e eu orarei por vós ao SENHOR."
+                    "text": "E Samuel disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Juntai a todo Israel em Mispá, e eu orarei por vós ao SENHOR."
                 }
             ]
         },
@@ -52,7 +60,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E juntando-se em Mispá, tiraram água, e derramaram-na diante do SENHOR, e jejuaram aquele dia, e disseram ali: Contra o SENHOR temos pecado. E julgou Samuel aos filhos de Israel em Mispá."
+                    "text": "E juntando-se em Mispá, tiraram água, e derramaram-na diante do SENHOR, e jejuaram aquele dia, e disseram ali:"
+                },
+                {
+                    "speaker": "israelites_mizpah",
+                    "text": "Contra o SENHOR temos pecado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E julgou Samuel aos filhos de Israel em Mispá."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram os filhos de Israel a Samuel: Não cesses de clamar por nós ao SENHOR nosso Deus, que nos guarde da mão dos filisteus."
+                    "text": "E disseram os filhos de Israel a Samuel:"
+                },
+                {
+                    "speaker": "israelites_mizpah",
+                    "text": "Não cesses de clamar por nós ao SENHOR nosso Deus, que nos guarde da mão dos filisteus."
                 }
             ]
         },
@@ -106,7 +126,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomou logo Samuel uma pedra, e a pôs entre Mispá e Sem, e pôs-lhe por nome Ebenézer, dizendo: Até aqui nos ajudou o SENHOR."
+                    "text": "Tomou logo Samuel uma pedra, e a pôs entre Mispá e Sem, e pôs-lhe por nome Ebenézer, dizendo:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Até aqui nos ajudou o SENHOR."
                 }
             ]
         },

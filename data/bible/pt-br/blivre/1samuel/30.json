@@ -61,7 +61,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi ao sacerdote Abiatar filho de Aimeleque: Eu te rogo que me tragas o éfode. E Abiatar trouxe o éfode a Davi."
+                    "text": "E disse Davi ao sacerdote Abiatar filho de Aimeleque:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu te rogo que me tragas o éfode."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Abiatar trouxe o éfode a Davi."
                 }
             ]
         },
@@ -70,7 +78,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi consultou ao SENHOR, dizendo: Seguirei esta tropa? Poderei alcançá-la? E ele lhe disse: Segue-a que de certo a alcançarás, e sem falta livrarás a presa."
+                    "text": "E Davi consultou ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Seguirei esta tropa? Poderei alcançá-la?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Segue-a que de certo a alcançarás, e sem falta livrarás a presa."
                 }
             ]
         },
@@ -115,7 +135,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Davi: De quem és tu? E de onde és? E respondeu o jovem egípcio: Eu sou servo de um amalequita, e deixou-me meu amo hoje há três dias, porque estava enfermo;"
+                    "text": "E disse-lhe Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "De quem és tu? E de onde és?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondeu o jovem egípcio:"
+                },
+                {
+                    "speaker": "egyptian_servant",
+                    "text": "Eu sou servo de um amalequita, e deixou-me meu amo hoje há três dias, porque estava enfermo;"
                 }
             ]
         },
@@ -123,7 +155,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "egyptian_servant",
                     "text": "Pois fizemos uma incursão à parte do sul dos queretitas, e a Judá, e ao sul de Calebe; e pusemos fogo a Ziclague."
                 }
             ]
@@ -133,7 +165,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Davi: Tu me levarás a essa tropa? E ele disse: Faze-me juramento por Deus que não me matarás, nem me entregarás nas mãos de meu amo, e eu te levarei a essa gente."
+                    "text": "E disse-lhe Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Tu me levarás a essa tropa?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "egyptian_servant",
+                    "text": "Faze-me juramento por Deus que não me matarás, nem me entregarás nas mãos de meu amo, e eu te levarei a essa gente."
                 }
             ]
         },
@@ -178,7 +222,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomou também Davi todas as ovelhas e gados maiores; e trazendo-o todo adiante, diziam: Esta é a presa de Davi."
+                    "text": "Tomou também Davi todas as ovelhas e gados maiores; e trazendo-o todo adiante, diziam:"
+                },
+                {
+                    "speaker": "david_men",
+                    "text": "Esta é a presa de Davi."
                 }
             ]
         },
@@ -196,7 +244,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então todos os maus e perversos dentre os que haviam ido com Davi, responderam e disseram: Pois que não foram conosco, não lhes daremos da presa que tiramos, a não ser a cada um sua mulher e seus filhos; os quais tomem e se vão."
+                    "text": "Então todos os maus e perversos dentre os que haviam ido com Davi, responderam e disseram:"
+                },
+                {
+                    "speaker": "david_wicked_men",
+                    "text": "Pois que não foram conosco, não lhes daremos da presa que tiramos, a não ser a cada um sua mulher e seus filhos; os quais tomem e se vão."
                 }
             ]
         },
@@ -205,7 +257,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi disse: Não façais isso, irmãos meus, do que nos deu o SENHOR; o qual nos guardou, e entregou em nossas mãos a caterva que veio sobre nós."
+                    "text": "E Davi disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Não façais isso, irmãos meus, do que nos deu o SENHOR; o qual nos guardou, e entregou em nossas mãos a caterva que veio sobre nós."
                 }
             ]
         },
@@ -213,7 +269,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E quem vos escutará neste caso? Porque igual parte será a dos que vem à batalha, e a dos que ficam com a bagagem; que repartam juntos."
                 }
             ]
@@ -232,7 +288,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Davi chegou a Ziclague, enviou da presa aos anciãos de Judá, seus amigos, dizendo: Eis aqui uma bênção para vós, da presa dos inimigos do SENHOR."
+                    "text": "E quando Davi chegou a Ziclague, enviou da presa aos anciãos de Judá, seus amigos, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eis aqui uma bênção para vós, da presa dos inimigos do SENHOR."
                 }
             ]
         },

@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi-se Davi dali a Mispá de Moabe, e disse ao rei de Moabe: Eu te rogo que meu pai e minha mãe estejam convosco, até que saiba o que Deus fará de mim."
+                    "text": "E foi-se Davi dali a Mispá de Moabe, e disse ao rei de Moabe:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu te rogo que meu pai e minha mãe estejam convosco, até que saiba o que Deus fará de mim."
                 }
             ]
         },
@@ -43,7 +47,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Gade profeta disse a Davi: Não fiques nesta fortaleza, parte-te, e vai-te à terra de Judá. E Davi se partiu, e veio ao bosque de Herete."
+                    "text": "E Gade profeta disse a Davi:"
+                },
+                {
+                    "speaker": "gad",
+                    "text": "Não fiques nesta fortaleza, parte-te, e vai-te à terra de Judá."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Davi se partiu, e veio ao bosque de Herete."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Saul a seus criados que estavam em derredor dele: Ouvi agora, filhos de Benjamim: O filho de Jessé também dará a todos vós terras e vinhas, e vos fará a todos comandantes de mim e comandantes de cem,"
+                    "text": "E disse Saul a seus criados que estavam em derredor dele:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Ouvi agora, filhos de Benjamim: O filho de Jessé também dará a todos vós terras e vinhas, e vos fará a todos comandantes de mim e comandantes de cem,"
                 }
             ]
         },
@@ -69,7 +85,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "saul",
                     "text": "Que todos vós conspirastes contra mim, e não há quem me revele ao ouvido como meu filho fez aliança com o filho de Jessé, nem alguém de vós que se condoa de mim, e me revele como meu filho levantou meu servo contra mim, para que me prepare ciladas, como ele hoje faz?"
                 }
             ]
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Doegue edomita, que era superior entre os servos de Saul, respondeu e disse: Eu vi ao filho de Jessé que veio a Nobe, a Aimeleque filho de Aitube;"
+                    "text": "Então Doegue edomita, que era superior entre os servos de Saul, respondeu e disse:"
+                },
+                {
+                    "speaker": "doeg",
+                    "text": "Eu vi ao filho de Jessé que veio a Nobe, a Aimeleque filho de Aitube;"
                 }
             ]
         },
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "doeg",
                     "text": "O qual consultou por ele ao SENHOR, e deu-lhe provisão, e também lhe deu a espada de Golias o filisteu."
                 }
             ]
@@ -106,7 +126,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul lhe disse: Ouve agora, filho de Aitube. E ele disse: Eis-me aqui, senhor meu."
+                    "text": "E Saul lhe disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Ouve agora, filho de Aitube."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "ahimelech",
+                    "text": "Eis-me aqui, senhor meu."
                 }
             ]
         },
@@ -115,7 +147,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Saul: Por que conspirastes contra mim, tu e o filho de Jessé, quando tu lhe deste pão e espada, e consultaste por ele a Deus, para que se levantasse contra mim e me armasse cilada, como o faz hoje dia?"
+                    "text": "E disse-lhe Saul:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Por que conspirastes contra mim, tu e o filho de Jessé, quando tu lhe deste pão e espada, e consultaste por ele a Deus, para que se levantasse contra mim e me armasse cilada, como o faz hoje dia?"
                 }
             ]
         },
@@ -124,7 +160,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Aimeleque respondeu ao rei, e disse: E quem entre todos teus servos é tão fiel como Davi, genro também do rei, e que vai por teu mandado, e é ilustre em tua casa?"
+                    "text": "Então Aimeleque respondeu ao rei, e disse:"
+                },
+                {
+                    "speaker": "ahimelech",
+                    "text": "E quem entre todos teus servos é tão fiel como Davi, genro também do rei, e que vai por teu mandado, e é ilustre em tua casa?"
                 }
             ]
         },
@@ -132,7 +172,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ahimelech",
                     "text": "Comecei eu desde hoje a consultar por ele a Deus? Longe seja de mim: não impute o rei coisa alguma a seu servo, nem a toda a casa de meu pai; porque teu servo nenhuma coisa sabe deste negócio, grande nem pequena."
                 }
             ]
@@ -142,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse: Sem dúvida morrerás, Aimeleque, tu e toda a casa de teu pai."
+                    "text": "E o rei disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Sem dúvida morrerás, Aimeleque, tu e toda a casa de teu pai."
                 }
             ]
         },
@@ -151,7 +195,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse o rei à gente de sua guarda que estava ao redor dele: Voltai-vos e matai aos sacerdotes do SENHOR; porque também a mão deles é com Davi, pois sabendo eles que fugia, não o revelaram a mim. Mas os servos do rei não quiseram estender suas mãos para matar os sacerdotes do SENHOR."
+                    "text": "Então disse o rei à gente de sua guarda que estava ao redor dele:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Voltai-vos e matai aos sacerdotes do SENHOR; porque também a mão deles é com Davi, pois sabendo eles que fugia, não o revelaram a mim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas os servos do rei não quiseram estender suas mãos para matar os sacerdotes do SENHOR."
                 }
             ]
         },
@@ -160,7 +212,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse o rei a Doegue: Volta tu, e arremete contra os sacerdotes. E revolvendo-se Doegue edomita, arremeteu contra os sacerdotes, e matou naquele dia oitenta e cinco homens que vestiam éfode de linho."
+                    "text": "Então disse o rei a Doegue:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Volta tu, e arremete contra os sacerdotes."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E revolvendo-se Doegue edomita, arremeteu contra os sacerdotes, e matou naquele dia oitenta e cinco homens que vestiam éfode de linho."
                 }
             ]
         },
@@ -196,7 +256,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi a Abiatar: Eu sabia que estando ali aquele dia Doegue o edomita, ele o havia de fazer saber a Saul. Eu dei ocasião contra todas as pessoas da casa de teu pai."
+                    "text": "E disse Davi a Abiatar:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu sabia que estando ali aquele dia Doegue o edomita, ele o havia de fazer saber a Saul. Eu dei ocasião contra todas as pessoas da casa de teu pai."
                 }
             ]
         },
@@ -204,7 +268,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Fica-te comigo, não temas: quem buscar minha vida, buscará também a tua: bem que comigo tu estarás seguro."
                 }
             ]

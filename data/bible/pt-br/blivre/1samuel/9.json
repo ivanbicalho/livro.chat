@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E haviam-se perdido as asnas de Quis, pai de Saul; pelo que disse Quis a Saul seu filho: Toma agora contigo algum dos criados, e levanta-te, e vai a buscar as asnas."
+                    "text": "E haviam-se perdido as asnas de Quis, pai de Saul; pelo que disse Quis a Saul seu filho:"
+                },
+                {
+                    "speaker": "kish",
+                    "text": "Toma agora contigo algum dos criados, e levanta-te, e vai a buscar as asnas."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando vieram à terra de Zufe, Saul disse a seu criado que tinha consigo: Vem, voltemo-nos; porque talvez meu pai, deixado o cuidado das asnas, estará aflito por nós."
+                    "text": "E quando vieram à terra de Zufe, Saul disse a seu criado que tinha consigo:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Vem, voltemo-nos; porque talvez meu pai, deixado o cuidado das asnas, estará aflito por nós."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe respondeu: Eis que agora há nesta cidade um homem de Deus, que é homem ilustre: todas as coisas que ele disser, sem dúvida virão a suceder. Vamos pois ali; talvez nos ensinará nosso caminho por onde havemos de ir."
+                    "text": "E ele lhe respondeu:"
+                },
+                {
+                    "speaker": "saul_servant",
+                    "text": "Eis que agora há nesta cidade um homem de Deus, que é homem ilustre: todas as coisas que ele disser, sem dúvida virão a suceder. Vamos pois ali; talvez nos ensinará nosso caminho por onde havemos de ir."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul respondeu a seu criado: Vamos agora: mas que levaremos ao homem? Porque o pão de nossos alforjes se acabou, e não temos que presentear ao homem de Deus: que temos?"
+                    "text": "E Saul respondeu a seu criado:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Vamos agora: mas que levaremos ao homem? Porque o pão de nossos alforjes se acabou, e não temos que presentear ao homem de Deus: que temos?"
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então voltou o criado a responder a Saul, dizendo: Eis que se acha em minha mão a quarta parte de um siclo de prata: isto darei ao homem de Deus, porque nos declare nosso caminho."
+                    "text": "Então voltou o criado a responder a Saul, dizendo:"
+                },
+                {
+                    "speaker": "saul_servant",
+                    "text": "Eis que se acha em minha mão a quarta parte de um siclo de prata: isto darei ao homem de Deus, porque nos declare nosso caminho."
                 }
             ]
         },
@@ -88,7 +108,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse então Saul a seu criado: Bem dizes; eia, pois, vamos. E foram à cidade de onde estava o homem de Deus."
+                    "text": "Disse então Saul a seu criado:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Bem dizes; eia, pois, vamos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foram à cidade de onde estava o homem de Deus."
                 }
             ]
         },
@@ -97,7 +125,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando subiam pela encosta da cidade, acharam umas moças que saíam por água, às quais disseram: Está neste lugar o vidente?"
+                    "text": "E quando subiam pela encosta da cidade, acharam umas moças que saíam por água, às quais disseram:"
+                },
+                {
+                    "speaker": "saul_and_servant",
+                    "text": "Está neste lugar o vidente?"
                 }
             ]
         },
@@ -106,7 +138,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E elas respondendo-lhes, disseram: Sim; ei-lo aqui diante de ti: apressa-te, pois, porque hoje veio à cidade porque o povo tem hoje sacrifício no alto."
+                    "text": "E elas respondendo-lhes, disseram:"
+                },
+                {
+                    "speaker": "water_girls",
+                    "text": "Sim; ei-lo aqui diante de ti: apressa-te, pois, porque hoje veio à cidade porque o povo tem hoje sacrifício no alto."
                 }
             ]
         },
@@ -114,7 +150,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "water_girls",
                     "text": "E quando entrardes na cidade, vós o encontrareis logo, antes que suba ao alto a comer; pois o povo não comerá até que ele tenha vindo, porquanto ele deve abençoar o sacrifício, e depois comerão os convidados. Subi, pois agora, porque agora o achareis."
                 }
             ]
@@ -141,7 +177,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Amanhã a esta mesma hora eu enviarei a ti um homem da terra de Benjamim, ao qual ungirás por príncipe sobre meu povo Israel, e salvará meu povo da mão dos filisteus: pois eu olhei a meu povo, porque seu clamor há chegado até mim."
                 }
             ]
@@ -151,7 +187,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo que Samuel viu a Saul, o SENHOR lhe disse: Eis que este é o homem do qual te falei; este dominará a meu povo."
+                    "text": "E logo que Samuel viu a Saul, o SENHOR lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que este é o homem do qual te falei; este dominará a meu povo."
                 }
             ]
         },
@@ -160,7 +200,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chegando Saul a Samuel em meio da porta, disse-lhe: Rogo-te que me ensines onde está a casa do vidente."
+                    "text": "E chegando Saul a Samuel em meio da porta, disse-lhe:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Rogo-te que me ensines onde está a casa do vidente."
                 }
             ]
         },
@@ -169,7 +213,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Samuel respondeu a Saul, e disse: Eu sou o vidente: sobe diante de mim ao alto, e comei hoje comigo, e pela manhã te despacharei, e te revelarei tudo o que está em teu coração."
+                    "text": "E Samuel respondeu a Saul, e disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Eu sou o vidente: sobe diante de mim ao alto, e comei hoje comigo, e pela manhã te despacharei, e te revelarei tudo o que está em teu coração."
                 }
             ]
         },
@@ -177,7 +225,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "samuel",
                     "text": "E das asnas que se te perderam hoje há três dias, deixa de se preocupar com elas, porque se acharam. Mas a quem é todo o desejo de Israel, se não a ti e a toda a casa de teu pai?"
                 }
             ]
@@ -187,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Saul respondeu, e disse: Não sou eu filho de Benjamim, das menores tribos de Israel? e minha família não é a mais pequena de todas as famílias da tribo de Benjamim? por que pois me disseste coisa semelhante?"
+                    "text": "E Saul respondeu, e disse:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Não sou eu filho de Benjamim, das menores tribos de Israel? e minha família não é a mais pequena de todas as famílias da tribo de Benjamim? por que pois me disseste coisa semelhante?"
                 }
             ]
         },
@@ -205,7 +257,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Samuel ao cozinheiro: Traze aqui a porção que te dei, a qual te disse que guardasses à parte."
+                    "text": "E disse Samuel ao cozinheiro:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Traze aqui a porção que te dei, a qual te disse que guardasses à parte."
                 }
             ]
         },
@@ -214,7 +270,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então levantou o cozinheiro uma coxa, com o que estava sobre ela, e a pôs diante de Saul. E Samuel disse: Eis que o que estava reservado: põe-o diante de ti, e come; porque foi intencionalmente guardado para ti, quando disse: Eu convidei ao povo. E Saul comeu aquele dia com Samuel."
+                    "text": "Então levantou o cozinheiro uma coxa, com o que estava sobre ela, e a pôs diante de Saul. E Samuel disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Eis que o que estava reservado: põe-o diante de ti, e come; porque foi intencionalmente guardado para ti, quando disse: Eu convidei ao povo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Saul comeu aquele dia com Samuel."
                 }
             ]
         },
@@ -232,7 +296,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao outro dia madrugaram: e quando ao raiar da alva, Samuel chamou a Saul, que estava no terraço; e disse: Levanta-te, para que te despache. Levantou-se logo Saul, e saíram fora ambos, ele e Samuel."
+                    "text": "E ao outro dia madrugaram: e quando ao raiar da alva, Samuel chamou a Saul, que estava no terraço; e disse:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Levanta-te, para que te despache."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Levantou-se logo Saul, e saíram fora ambos, ele e Samuel."
                 }
             ]
         },
@@ -241,7 +313,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E descendo eles ao fim da cidade, disse Samuel a Saul: Dize ao jovem que vá diante, (e adiantou-se o jovem); mas espera tu um pouco para que te declare palavra de Deus."
+                    "text": "E descendo eles ao fim da cidade, disse Samuel a Saul:"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "Dize ao jovem que vá diante,"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(e adiantou-se o jovem);"
+                },
+                {
+                    "speaker": "samuel",
+                    "text": "mas espera tu um pouco para que te declare palavra de Deus."
                 }
             ]
         }
