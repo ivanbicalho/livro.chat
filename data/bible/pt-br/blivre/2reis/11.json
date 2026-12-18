@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandou-lhes, dizendo: Isto é o que haveis de fazer: a terceira parte de vós, os que entrarão o sábado, terão a guarda da casa do rei;"
+                    "text": "E mandou-lhes, dizendo:"
+                },
+                {
+                    "speaker": "jehoiada",
+                    "text": "Isto é o que haveis de fazer: a terceira parte de vós, os que entrarão o sábado, terão a guarda da casa do rei;"
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoiada",
                     "text": "E a outra terceira parte estará à porta do Sur, e a outra terceira parte à porta da entrada dos da guarda: assim guardareis a casa, para que não seja invadida."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoiada",
                     "text": "E as duas partes de vós, a saber, todos os que saem o sábado, tereis a guarda da casa do SENHOR junto ao rei."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoiada",
                     "text": "E estareis ao redor do rei de todas as partes, tendo cada um suas armas nas mãos, e qualquer um que entrar por estas fileiras, seja morto. E haveis de estar com o rei quando sair, e quando entrar."
                 }
             ]
@@ -106,7 +110,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tirando logo Joiada ao filho do rei, pôs-lhe a coroa e o testemunho, e fizeram-lhe rei ungindo-lhe; e batendo as mãos disseram: Viva o rei!"
+                    "text": "Tirando logo Joiada ao filho do rei, pôs-lhe a coroa e o testemunho, e fizeram-lhe rei ungindo-lhe; e batendo as mãos disseram:"
+                },
+                {
+                    "speaker": "joash_crowd",
+                    "text": "Viva o rei!"
                 }
             ]
         },
@@ -124,7 +132,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando olhou, eis que o rei que estava junto à coluna, conforme o costume, e os príncipes e os trombetas junto ao rei; e que todo o povo daquela terra se alegrava, e que tocavam as trombetas. Então Atalia, rasgando suas roupas, clamou em gritos: Traição! Traição!"
+                    "text": "E quando olhou, eis que o rei que estava junto à coluna, conforme o costume, e os príncipes e os trombetas junto ao rei; e que todo o povo daquela terra se alegrava, e que tocavam as trombetas. Então Atalia, rasgando suas roupas, clamou em gritos:"
+                },
+                {
+                    "speaker": "athaliah",
+                    "text": "Traição! Traição!"
                 }
             ]
         },
@@ -133,7 +145,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o sacerdote Joiada mandou aos comandantes de cem que governavam o exército, e disse-lhes: Tirai-a fora do recinto do templo, e ao que a seguir, matai-o à espada. (Porque o sacerdote disse que não a matassem no templo do SENHOR.)"
+                    "text": "Mas o sacerdote Joiada mandou aos comandantes de cem que governavam o exército, e disse-lhes:"
+                },
+                {
+                    "speaker": "jehoiada",
+                    "text": "Tirai-a fora do recinto do templo, e ao que a seguir, matai-o à espada."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(Porque o sacerdote disse que não a matassem no templo do SENHOR.)"
                 }
             ]
         },

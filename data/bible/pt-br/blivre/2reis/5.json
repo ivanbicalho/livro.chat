@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "disse à sua senhora: Se meu senhor rogasse ao profeta que está em Samaria, ele o sararia de sua lepra."
+                    "text": "disse à sua senhora:"
+                },
+                {
+                    "speaker": "naaman_maid",
+                    "text": "Se meu senhor rogasse ao profeta que está em Samaria, ele o sararia de sua lepra."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Naamã, vindo a seu senhor, declarou-o a ele, dizendo: Assim e assim disse uma menina que é da terra de Israel."
+                    "text": "E Naamã, vindo a seu senhor, declarou-o a ele, dizendo:"
+                },
+                {
+                    "speaker": "naaman",
+                    "text": "Assim e assim disse uma menina que é da terra de Israel."
                 }
             ]
         },
@@ -43,7 +51,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe o rei da Síria: Anda, vai, e eu enviarei cartas ao rei de Israel. Partiu, pois, ele, levando consigo dez talentos de prata, e seis mil peças de ouro, e dez mudas de roupas."
+                    "text": "E disse-lhe o rei da Síria:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Anda, vai, e eu enviarei cartas ao rei de Israel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Partiu, pois, ele, levando consigo dez talentos de prata, e seis mil peças de ouro, e dez mudas de roupas."
                 }
             ]
         },
@@ -52,7 +68,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomou também cartas para o rei de Israel, que diziam assim: Logo em chegando a ti estas cartas, sabe por elas que eu envio a ti meu servo Naamã, para que o sares de sua lepra."
+                    "text": "Tomou também cartas para o rei de Israel, que diziam assim:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Logo em chegando a ti estas cartas, sabe por elas que eu envio a ti meu servo Naamã, para que o sares de sua lepra."
                 }
             ]
         },
@@ -61,7 +81,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo que o rei de Israel leu as cartas, rasgou suas roupas, e disse: Sou eu Deus, que mate e dê vida, para que este envie a mim a que sare um homem de sua lepra? Considerai agora, e vede como busca ocasião contra mim."
+                    "text": "E logo que o rei de Israel leu as cartas, rasgou suas roupas, e disse:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Sou eu Deus, que mate e dê vida, para que este envie a mim a que sare um homem de sua lepra? Considerai agora, e vede como busca ocasião contra mim."
                 }
             ]
         },
@@ -70,7 +94,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Eliseu, homem de Deus ouviu que o rei de Israel havia rasgado suas roupas, enviou a dizer ao rei: Por que rasgaste tuas vestes? Venha agora a mim, e saberá que há profeta em Israel."
+                    "text": "E quando Eliseu, homem de Deus ouviu que o rei de Israel havia rasgado suas roupas, enviou a dizer ao rei:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Por que rasgaste tuas vestes? Venha agora a mim, e saberá que há profeta em Israel."
                 }
             ]
         },
@@ -88,7 +116,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Eliseu lhe enviou um mensageiro, dizendo: Vai, e lava-te sete vezes no Jordão, e tua carne se te restaurará, e serás limpo."
+                    "text": "Então Eliseu lhe enviou um mensageiro, dizendo:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vai, e lava-te sete vezes no Jordão, e tua carne se te restaurará, e serás limpo."
                 }
             ]
         },
@@ -97,7 +129,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Naamã se foi irritado, dizendo: Eis que eu dizia para mim: Sairá ele logo, e estando em pé invocará o nome do SENHOR seu Deus, e levantará sua mão, e tocará o lugar, e sarará a lepra."
+                    "text": "E Naamã se foi irritado, dizendo:"
+                },
+                {
+                    "speaker": "naaman",
+                    "text": "Eis que eu dizia para mim: Sairá ele logo, e estando em pé invocará o nome do SENHOR seu Deus, e levantará sua mão, e tocará o lugar, e sarará a lepra."
                 }
             ]
         },
@@ -105,8 +141,12 @@
             "verse": 12,
             "segments": [
                 {
+                    "speaker": "naaman",
+                    "text": "Abana e Farpar, rios de Damasco, não são melhores que todas as águas de Israel? Se me lavar neles, não serei também limpo?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Abana e Farpar, rios de Damasco, não são melhores que todas as águas de Israel? Se me lavar neles, não serei também limpo? E voltou-se, e foi-se irritado."
+                    "text": "E voltou-se, e foi-se irritado."
                 }
             ]
         },
@@ -115,7 +155,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas seus criados se chegaram a ele, e falaram-lhe, dizendo: Pai meu, se o profeta te mandasse alguma grande coisa, não a farias? Quanto mais, dizendo-te: Lava-te, e serás limpo?"
+                    "text": "Mas seus criados se chegaram a ele, e falaram-lhe, dizendo:"
+                },
+                {
+                    "speaker": "naaman_servants",
+                    "text": "Pai meu, se o profeta te mandasse alguma grande coisa, não a farias? Quanto mais, dizendo-te: Lava-te, e serás limpo?"
                 }
             ]
         },
@@ -133,7 +177,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltou ao homem de Deus, ele e toda sua companhia, e pôs-se diante dele, e disse: Eis que agora conheço que não há Deus em toda a terra, a não ser em Israel. Rogo-te que recebas algum presente do teu servo."
+                    "text": "E voltou ao homem de Deus, ele e toda sua companhia, e pôs-se diante dele, e disse:"
+                },
+                {
+                    "speaker": "naaman",
+                    "text": "Eis que agora conheço que não há Deus em toda a terra, a não ser em Israel. Rogo-te que recebas algum presente do teu servo."
                 }
             ]
         },
@@ -142,7 +190,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele disse: Vive o SENHOR, diante do qual estou, que não o tomarei. E insistindo-lhe que tomasse, ele não quis."
+                    "text": "Mas ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vive o SENHOR, diante do qual estou, que não o tomarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E insistindo-lhe que tomasse, ele não quis."
                 }
             ]
         },
@@ -151,7 +207,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Naamã disse: Rogo-te, pois, não se dará a teu servo uma carga de um par de mulas desta terra? Porque de agora em diante teu servo não sacrificará holocausto nem sacrifício a outros deuses, a não ser ao SENHOR."
+                    "text": "Então Naamã disse:"
+                },
+                {
+                    "speaker": "naaman",
+                    "text": "Rogo-te, pois, não se dará a teu servo uma carga de um par de mulas desta terra? Porque de agora em diante teu servo não sacrificará holocausto nem sacrifício a outros deuses, a não ser ao SENHOR."
                 }
             ]
         },
@@ -159,7 +219,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "naaman",
                     "text": "Em isto perdoe o SENHOR a teu servo: que quando meu senhor entrar no templo de Rimom, e para adorar nele se apoiar sobre minha mão, se eu também me inclinar no templo de Rimom, se no templo de Rimom me inclino, o SENHOR perdoe nisto a teu servo."
                 }
             ]
@@ -169,7 +229,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Vai em paz. Partiu-se, pois, dele, e caminhou como o espaço de uma milha."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vai em paz."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Partiu-se, pois, dele, e caminhou como o espaço de uma milha."
                 }
             ]
         },
@@ -178,7 +246,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Geazi, criado de Eliseu o homem de Deus, disse entre si: Eis que meu senhor poupou a este sírio Naamã, não tomando de sua mão as coisas que havia trazido. Vive o SENHOR, que correrei eu atrás dele, e tomarei dele alguma coisa."
+                    "text": "Então Geazi, criado de Eliseu o homem de Deus, disse entre si:"
+                },
+                {
+                    "speaker": "gehazi",
+                    "text": "Eis que meu senhor poupou a este sírio Naamã, não tomando de sua mão as coisas que havia trazido. Vive o SENHOR, que correrei eu atrás dele, e tomarei dele alguma coisa."
                 }
             ]
         },
@@ -187,7 +259,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Geazi seguiu Naamã; e quando Naamã lhe viu que vinha correndo atrás dele, desceu do carro para receber-lhe, e disse: Vai bem?"
+                    "text": "E Geazi seguiu Naamã; e quando Naamã lhe viu que vinha correndo atrás dele, desceu do carro para receber-lhe, e disse:"
+                },
+                {
+                    "speaker": "naaman",
+                    "text": "Vai bem?"
                 }
             ]
         },
@@ -196,7 +272,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Bem. Meu senhor me envia a dizer: Eis que vieram a mim nesta hora do monte de Efraim dois rapazes dos filhos dos profetas: rogo-te que lhes dês um talento de prata, e duas mudas de roupas."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "gehazi",
+                    "text": "Bem. Meu senhor me envia a dizer: Eis que vieram a mim nesta hora do monte de Efraim dois rapazes dos filhos dos profetas: rogo-te que lhes dês um talento de prata, e duas mudas de roupas."
                 }
             ]
         },
@@ -205,7 +285,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Naamã disse: Rogo-te que tomes dois talentos. E ele lhe constrangeu, e atou dois talentos de prata em dois sacos, e duas mudas de roupas, e o pôs às costas a dois de seus criados, que o levassem diante dele."
+                    "text": "E Naamã disse:"
+                },
+                {
+                    "speaker": "naaman",
+                    "text": "Rogo-te que tomes dois talentos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe constrangeu, e atou dois talentos de prata em dois sacos, e duas mudas de roupas, e o pôs às costas a dois de seus criados, que o levassem diante dele."
                 }
             ]
         },
@@ -223,7 +311,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele entrou, e pôs-se diante de seu senhor. E Eliseu lhe disse: De onde vens, Geazi? E ele disse: Teu servo não foi a nenhuma parte."
+                    "text": "E ele entrou, e pôs-se diante de seu senhor. E Eliseu lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "De onde vens, Geazi?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "gehazi",
+                    "text": "Teu servo não foi a nenhuma parte."
                 }
             ]
         },
@@ -232,7 +332,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O então lhe disse: Não foi também meu coração, quando o homem voltou de seu carro a receber-te? É tempo de tomar prata, e de tomar roupas, olivais, vinhas, ovelhas, bois, servos e servas?"
+                    "text": "O então lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Não foi também meu coração, quando o homem voltou de seu carro a receber-te? É tempo de tomar prata, e de tomar roupas, olivais, vinhas, ovelhas, bois, servos e servas?"
                 }
             ]
         },
@@ -240,8 +344,12 @@
             "verse": 27,
             "segments": [
                 {
+                    "speaker": "elisha",
+                    "text": "A lepra de Naamã se apegará a ti e à tua semente para sempre."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "A lepra de Naamã se apegará a ti e à tua semente para sempre. E saiu de diante dele leproso, branco como a neve."
+                    "text": "E saiu de diante dele leproso, branco como a neve."
                 }
             ]
         }

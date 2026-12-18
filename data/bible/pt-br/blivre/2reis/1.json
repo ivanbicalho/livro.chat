@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Acazias caiu pela sacada de uma sala da casa que tinha em Samaria; e estando enfermo enviou mensageiros, e disse-lhes: Ide, e consultai a Baal-Zebube deus de Ecrom, se sararei desta minha enfermidade."
+                    "text": "E Acazias caiu pela sacada de uma sala da casa que tinha em Samaria; e estando enfermo enviou mensageiros, e disse-lhes:"
+                },
+                {
+                    "speaker": "ahaziah_israel",
+                    "text": "Ide, e consultai a Baal-Zebube deus de Ecrom, se sararei desta minha enfermidade."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o anjo do SENHOR falou a Elias Tisbita, dizendo: Levanta-te, e sobe a encontrar-te com os mensageiros do rei de Samaria, e lhes dirás: Acaso não há Deus em Israel, para que vades a consultar Baal-Zebube, deus de Ecrom?"
+                    "text": "Então o anjo do SENHOR falou a Elias Tisbita, dizendo:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Levanta-te, e sobe a encontrar-te com os mensageiros do rei de Samaria, e lhes dirás: Acaso não há Deus em Israel, para que vades a consultar Baal-Zebube, deus de Ecrom?"
                 }
             ]
         },
@@ -33,8 +41,16 @@
             "verse": 4,
             "segments": [
                 {
+                    "speaker": "angel",
+                    "text": "Portanto assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Do leito em que subiste não descerás, antes certamente morrerás."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Portanto assim disse o SENHOR: Do leito em que subiste não descerás, antes certamente morrerás. E Elias se foi."
+                    "text": "E Elias se foi."
                 }
             ]
         },
@@ -43,7 +59,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando os mensageiros voltaram ao rei, ele lhes disse: Por que, pois, voltastes?"
+                    "text": "E quando os mensageiros voltaram ao rei, ele lhes disse:"
+                },
+                {
+                    "speaker": "ahaziah_israel",
+                    "text": "Por que, pois, voltastes?"
                 }
             ]
         },
@@ -52,7 +72,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe responderam: Encontramos um homem que nos disse: Ide, e voltai ao rei que vos enviou, e dizei-lhe: Assim disse o SENHOR: Acaso não há Deus em Israel, para que tu envias a consultar Baal-Zebube, deus de Ecrom? Portanto, do leito em que subiste não descerás, antes certamente morrerás."
+                    "text": "E eles lhe responderam:"
+                },
+                {
+                    "speaker": "ahaziah_messengers",
+                    "text": "Encontramos um homem que nos disse: Ide, e voltai ao rei que vos enviou, e dizei-lhe: Assim disse o SENHOR: Acaso não há Deus em Israel, para que tu envias a consultar Baal-Zebube, deus de Ecrom? Portanto, do leito em que subiste não descerás, antes certamente morrerás."
                 }
             ]
         },
@@ -61,7 +85,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele lhes disse: Qual era a roupa daquele homem que encontrastes, e que vos disse tais palavras?"
+                    "text": "Então ele lhes disse:"
+                },
+                {
+                    "speaker": "ahaziah_israel",
+                    "text": "Qual era a roupa daquele homem que encontrastes, e que vos disse tais palavras?"
                 }
             ]
         },
@@ -70,7 +98,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe responderam: Um homem vestido de pelos, e cingia seus lombos com um cinto de couro. Então ele disse: É Elias, o tisbita."
+                    "text": "E eles lhe responderam:"
+                },
+                {
+                    "speaker": "ahaziah_messengers",
+                    "text": "Um homem vestido de pelos, e cingia seus lombos com um cinto de couro."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então ele disse:"
+                },
+                {
+                    "speaker": "ahaziah_israel",
+                    "text": "É Elias, o tisbita."
                 }
             ]
         },
@@ -79,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou logo a ele um capitão de cinquenta com seus cinquenta, o qual subiu a ele; e eis que ele estava sentado no cume do monte. E ele lhe disse: Homem de Deus, o rei disse que desças."
+                    "text": "E enviou logo a ele um capitão de cinquenta com seus cinquenta, o qual subiu a ele; e eis que ele estava sentado no cume do monte. E ele lhe disse:"
+                },
+                {
+                    "speaker": "first_captain",
+                    "text": "Homem de Deus, o rei disse que desças."
                 }
             ]
         },
@@ -88,7 +132,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Elias respondeu, e disse ao capitão de cinquenta: Se eu sou homem de Deus, desça fogo do céu, e consuma-te com teus cinquenta. E desceu fogo do céu, que o consumiu a ele e a seus cinquenta."
+                    "text": "E Elias respondeu, e disse ao capitão de cinquenta:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Se eu sou homem de Deus, desça fogo do céu, e consuma-te com teus cinquenta."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E desceu fogo do céu, que o consumiu a ele e a seus cinquenta."
                 }
             ]
         },
@@ -97,7 +149,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Voltou o rei a enviar a ele outro capitão de cinquenta com seus cinquenta; e falou-lhe, e disse: Homem de Deus, o rei disse assim: Desce logo."
+                    "text": "Voltou o rei a enviar a ele outro capitão de cinquenta com seus cinquenta; e falou-lhe, e disse:"
+                },
+                {
+                    "speaker": "second_captain",
+                    "text": "Homem de Deus, o rei disse assim: Desce logo."
                 }
             ]
         },
@@ -106,7 +162,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhe Elias, e disse: Se eu sou homem de Deus, desça fogo do céu, e consuma-te com teus cinquenta. E desceu fogo do céu, que o consumiu a ele e a seus cinquenta."
+                    "text": "E respondeu-lhe Elias, e disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Se eu sou homem de Deus, desça fogo do céu, e consuma-te com teus cinquenta."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E desceu fogo do céu, que o consumiu a ele e a seus cinquenta."
                 }
             ]
         },
@@ -115,7 +179,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltou a enviar o terceiro capitão de cinquenta com seus cinquenta; e subindo aquele terceiro capitão de cinquenta, ficou de joelhos diante de Elias, e rogou-lhe, dizendo: Homem de Deus, rogo-te que diante dos teus olhos seja preciosa minha vida e a vida destes teus cinquenta servos."
+                    "text": "E voltou a enviar o terceiro capitão de cinquenta com seus cinquenta; e subindo aquele terceiro capitão de cinquenta, ficou de joelhos diante de Elias, e rogou-lhe, dizendo:"
+                },
+                {
+                    "speaker": "third_captain",
+                    "text": "Homem de Deus, rogo-te que diante dos teus olhos seja preciosa minha vida e a vida destes teus cinquenta servos."
                 }
             ]
         },
@@ -123,7 +191,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "third_captain",
                     "text": "Eis que desceu fogo do céu, e consumiu os dois primeiros capitães de cinquenta, com seus cinquenta; seja agora minha vida preciosa diante de teus olhos."
                 }
             ]
@@ -133,7 +201,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o anjo do SENHOR disse a Elias: Desce com ele; não tenhas dele medo. E ele se levantou, e desceu com ele ao rei."
+                    "text": "Então o anjo do SENHOR disse a Elias:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Desce com ele; não tenhas dele medo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele se levantou, e desceu com ele ao rei."
                 }
             ]
         },
@@ -142,7 +218,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Assim disse o SENHOR: Por que enviaste mensageiros a consultar Baal-Zebube, deus de Ecrom? Acaso não há Deus em Israel para consultar a sua palavra? Não descerás, portanto, do leito em que subiste, antes certamente morrerás."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por que enviaste mensageiros a consultar Baal-Zebube, deus de Ecrom? Acaso não há Deus em Israel para consultar a sua palavra? Não descerás, portanto, do leito em que subiste, antes certamente morrerás."
                 }
             ]
         },

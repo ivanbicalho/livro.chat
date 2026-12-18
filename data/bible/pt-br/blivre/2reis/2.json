@@ -16,7 +16,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Elias a Eliseu: Fica-te agora aqui, porque o SENHOR me enviou a Betel. E Eliseu disse: Vive o SENHOR, e vive tua alma, que não te deixarei. Desceram pois a Betel."
+                    "text": "E disse Elias a Eliseu:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Fica-te agora aqui, porque o SENHOR me enviou a Betel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Eliseu disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vive o SENHOR, e vive tua alma, que não te deixarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Desceram pois a Betel."
                 }
             ]
         },
@@ -25,7 +41,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saindo a Eliseu os filhos dos profetas que estavam em Betel, disseram-lhe: Sabes como o SENHOR tirará hoje o teu senhor de tua cabeça? E ele disse: Sim, eu o sei; calai."
+                    "text": "E saindo a Eliseu os filhos dos profetas que estavam em Betel, disseram-lhe:"
+                },
+                {
+                    "speaker": "bethel_prophets",
+                    "text": "Sabes como o SENHOR tirará hoje o teu senhor de tua cabeça?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Sim, eu o sei; calai."
                 }
             ]
         },
@@ -34,7 +62,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Elias lhe voltou a dizer: Eliseu, fica-te aqui agora, porque o SENHOR me enviou a Jericó. E ele disse: Vive o SENHOR, e vive tua alma, que não te deixarei. Vieram, pois, a Jericó."
+                    "text": "E Elias lhe voltou a dizer:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Eliseu, fica-te aqui agora, porque o SENHOR me enviou a Jericó."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vive o SENHOR, e vive tua alma, que não te deixarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Vieram, pois, a Jericó."
                 }
             ]
         },
@@ -43,7 +87,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E achegaram-se a Eliseu os filhos dos profetas que estavam em Jericó, e disseram-lhe: Sabes como o SENHOR tirará hoje o teu senhor de tua cabeça? E ele respondeu: Sim, eu o sei; calai."
+                    "text": "E achegaram-se a Eliseu os filhos dos profetas que estavam em Jericó, e disseram-lhe:"
+                },
+                {
+                    "speaker": "jericho_prophets",
+                    "text": "Sabes como o SENHOR tirará hoje o teu senhor de tua cabeça?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Sim, eu o sei; calai."
                 }
             ]
         },
@@ -52,7 +108,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Elias lhe disse: Rogo-te que te fiques aqui, porque o SENHOR me enviou ao Jordão. E ele disse: Vive o SENHOR, e vive tua alma, que não te deixarei. Foram, pois, ambos."
+                    "text": "E Elias lhe disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Rogo-te que te fiques aqui, porque o SENHOR me enviou ao Jordão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vive o SENHOR, e vive tua alma, que não te deixarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Foram, pois, ambos."
                 }
             ]
         },
@@ -79,7 +151,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando houveram passado, Elias disse a Eliseu: Pede o que queres que faça por ti, antes que seja tirado de contigo. E disse Eliseu: Rogo-te que a porção dobrada de teu espírito seja sobre mim."
+                    "text": "E quando houveram passado, Elias disse a Eliseu:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Pede o que queres que faça por ti, antes que seja tirado de contigo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse Eliseu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Rogo-te que a porção dobrada de teu espírito seja sobre mim."
                 }
             ]
         },
@@ -88,7 +172,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Coisa difícil pediste. Se me vires quando for tirado de ti, te será assim feito; mas se não, não."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Coisa difícil pediste. Se me vires quando for tirado de ti, te será assim feito; mas se não, não."
                 }
             ]
         },
@@ -106,7 +194,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo-o Eliseu, clamava: Meu pai, meu pai! Carro de Israel e seus cavaleiros! E nunca mais lhe viu, e segurando de suas roupas, rompeu-os em duas partes."
+                    "text": "E vendo-o Eliseu, clamava:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Meu pai, meu pai! Carro de Israel e seus cavaleiros!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E nunca mais lhe viu, e segurando de suas roupas, rompeu-os em duas partes."
                 }
             ]
         },
@@ -124,7 +220,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando o manto de Elias que se lhe havia caído, feriu as águas, e disse: Onde está o SENHOR, o Deus de Elias? E assim que houve do mesmo modo ferido as águas, apartaram-se a um e a outro lado, e passou Eliseu."
+                    "text": "E tomando o manto de Elias que se lhe havia caído, feriu as águas, e disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Onde está o SENHOR, o Deus de Elias?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E assim que houve do mesmo modo ferido as águas, apartaram-se a um e a outro lado, e passou Eliseu."
                 }
             ]
         },
@@ -133,7 +237,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo-lhe os filhos dos profetas que estavam em Jericó da outra parte, disseram: O espírito de Elias repousou sobre Eliseu. E vieram-lhe a receber, e inclinaram-se a ele até a terra."
+                    "text": "E vendo-lhe os filhos dos profetas que estavam em Jericó da outra parte, disseram:"
+                },
+                {
+                    "speaker": "jericho_prophets",
+                    "text": "O espírito de Elias repousou sobre Eliseu."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E vieram-lhe a receber, e inclinaram-se a ele até a terra."
                 }
             ]
         },
@@ -142,7 +254,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhe: Eis que há com teus servos cinquenta homens fortes; vão agora e busquem o teu senhor; talvez o Espírito do SENHOR o levantou, e o lançou em algum monte ou em algum vale. E ele lhes disse: Não envieis."
+                    "text": "E disseram-lhe:"
+                },
+                {
+                    "speaker": "jericho_prophets",
+                    "text": "Eis que há com teus servos cinquenta homens fortes; vão agora e busquem o teu senhor; talvez o Espírito do SENHOR o levantou, e o lançou em algum monte ou em algum vale."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Não envieis."
                 }
             ]
         },
@@ -151,7 +275,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas eles lhe importunaram, até que envergonhando-se, disse: Enviai. Então eles enviaram cinquenta homens, os quais o buscaram três dias, mas não o acharam."
+                    "text": "Mas eles lhe importunaram, até que envergonhando-se, disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Enviai."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então eles enviaram cinquenta homens, os quais o buscaram três dias, mas não o acharam."
                 }
             ]
         },
@@ -160,7 +292,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando voltaram a ele, que se havia restado em Jericó, ele lhes disse: Não vos disse eu que não fôsseis?"
+                    "text": "E quando voltaram a ele, que se havia restado em Jericó, ele lhes disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Não vos disse eu que não fôsseis?"
                 }
             ]
         },
@@ -169,7 +305,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os homens da cidade disseram a Eliseu: Eis que o assento desta cidade é bom, como meu senhor vai; mas as águas são más, e a terra enferma."
+                    "text": "E os homens da cidade disseram a Eliseu:"
+                },
+                {
+                    "speaker": "jericho_men",
+                    "text": "Eis que o assento desta cidade é bom, como meu senhor vai; mas as águas são más, e a terra enferma."
                 }
             ]
         },
@@ -178,7 +318,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele disse: Trazei-me uma botija nova, e ponde nela sal. E trouxeram-na."
+                    "text": "Então ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Trazei-me uma botija nova, e ponde nela sal."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E trouxeram-na."
                 }
             ]
         },
@@ -187,7 +335,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saindo ele aos mananciais das águas, lançou dentro o sal, e disse: Assim disse o SENHOR: Eu sarei estas águas, e não haverá mais nelas morte nem enfermidade."
+                    "text": "E saindo ele aos mananciais das águas, lançou dentro o sal, e disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sarei estas águas, e não haverá mais nelas morte nem enfermidade."
                 }
             ]
         },
@@ -205,7 +361,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois subiu dali a Betel; e subindo pelo caminho, saíram os meninos da cidade, e se ridicularizavam dele, dizendo: Sobe, calvo! Sobe, calvo!"
+                    "text": "Depois subiu dali a Betel; e subindo pelo caminho, saíram os meninos da cidade, e se ridicularizavam dele, dizendo:"
+                },
+                {
+                    "speaker": "bethel_boys",
+                    "text": "Sobe, calvo! Sobe, calvo!"
                 }
             ]
         },

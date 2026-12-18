@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Acaz enviou embaixadores a Tiglate-Pileser rei da Assíria, dizendo: Eu sou teu servo e teu filho: sobe, e defende-me da mão do rei da Síria, e da mão do rei de Israel, que se levantaram contra mim."
+                    "text": "Então Acaz enviou embaixadores a Tiglate-Pileser rei da Assíria, dizendo:"
+                },
+                {
+                    "speaker": "ahaz",
+                    "text": "Eu sou teu servo e teu filho: sobe, e defende-me da mão do rei da Síria, e da mão do rei de Israel, que se levantaram contra mim."
                 }
             ]
         },
@@ -133,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei Acaz mandou ao sacerdote Urias, dizendo: No grande altar acenderás o holocausto da manhã e a oferta de alimentos da noite, e o holocausto do rei e sua oferta de alimentos, e também o holocausto de todo o povo da terra e suas ofertas de alimentos e suas libações; e espargirás sobre ele todo o sangue do holocausto, e todo o sangue do sacrifício; e o altar de bronze será meu para nele consultar."
+                    "text": "E o rei Acaz mandou ao sacerdote Urias, dizendo:"
+                },
+                {
+                    "speaker": "ahaz",
+                    "text": "No grande altar acenderás o holocausto da manhã e a oferta de alimentos da noite, e o holocausto do rei e sua oferta de alimentos, e também o holocausto de todo o povo da terra e suas ofertas de alimentos e suas libações; e espargirás sobre ele todo o sangue do holocausto, e todo o sangue do sacrifício; e o altar de bronze será meu para nele consultar."
                 }
             ]
         },

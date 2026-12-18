@@ -106,7 +106,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E esta foi a palavra do SENHOR que havia falado a Jeú, dizendo: Teus filhos até a quarta geração se sentarão no trono de Israel. E assim foi."
+                    "text": "E esta foi a palavra do SENHOR que havia falado a Jeú, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Teus filhos até a quarta geração se sentarão no trono de Israel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E assim foi."
                 }
             ]
         },

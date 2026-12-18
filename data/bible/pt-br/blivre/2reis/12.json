@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Joás disse aos sacerdotes: Todo o dinheiro das santificações que se costuma trazer à casa do SENHOR, o dinheiro dos que passam no censo, o dinheiro pelas pessoas, cada qual segundo seu valor, e todo o dinheiro que cada um de sua própria vontade põe na casa do SENHOR."
+                    "text": "E Joás disse aos sacerdotes:"
+                },
+                {
+                    "speaker": "joash_judah",
+                    "text": "Todo o dinheiro das santificações que se costuma trazer à casa do SENHOR, o dinheiro dos que passam no censo, o dinheiro pelas pessoas, cada qual segundo seu valor, e todo o dinheiro que cada um de sua própria vontade põe na casa do SENHOR."
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joash_judah",
                     "text": "Recebam-no os sacerdotes, cada um de seus familiares, e reparem as fendas do templo de onde quer que se achar abertura."
                 }
             ]
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chamando então o rei Joás ao sacerdote Joiada e aos sacerdotes, disse-lhes: Por que não reparais as aberturas do templo? Agora, pois, não tomeis mais o dinheiro de vossos familiares, mas sim dai-o para reparar as fendas do templo."
+                    "text": "Chamando então o rei Joás ao sacerdote Joiada e aos sacerdotes, disse-lhes:"
+                },
+                {
+                    "speaker": "joash_judah",
+                    "text": "Por que não reparais as aberturas do templo? Agora, pois, não tomeis mais o dinheiro de vossos familiares, mas sim dai-o para reparar as fendas do templo."
                 }
             ]
         },

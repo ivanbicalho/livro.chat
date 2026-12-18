@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o profeta Eliseu chamou a um dos filhos dos profetas, e disse-lhe: Cinge teus lombos, e toma esta vasilha de azeite em tua mão, e vai a Ramote de Gileade."
+                    "text": "Então o profeta Eliseu chamou a um dos filhos dos profetas, e disse-lhe:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Cinge teus lombos, e toma esta vasilha de azeite em tua mão, e vai a Ramote de Gileade."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elisha",
                     "text": "E quando chegares ali, verás ali a Jeú filho de Josafá filho de Ninsi; e entrando, faze-o se levantar dentre seus irmãos, e mete-o na recâmara."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elisha",
                     "text": "Toma logo a vasilha de azeite, e derrama-a sobre sua cabeça, e dize: Assim disse o SENHOR: Eu te ungi por rei sobre Israel. E abrindo a porta, lança-te a fugir, e não esperes."
                 }
             ]
@@ -43,7 +47,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ele entrou, eis que os príncipes do exército que estavam sentados. E ele disse: Príncipe, uma palavra tenho que dizer-te. E Jeú disse: A qual de todos nós? E ele disse: A ti, príncipe."
+                    "text": "E quando ele entrou, eis que os príncipes do exército que estavam sentados. E ele disse:"
+                },
+                {
+                    "speaker": "young_prophet",
+                    "text": "Príncipe, uma palavra tenho que dizer-te."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jeú disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "A qual de todos nós?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "young_prophet",
+                    "text": "A ti, príncipe."
                 }
             ]
         },
@@ -52,7 +76,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele se levantou, e entrou-se em casa; e o outro derramou o azeite sobre sua cabeça, e disse-lhe: Assim disse o SENHOR Deus de Israel: Eu te ungi por rei sobre o povo do SENHOR, sobre Israel."
+                    "text": "E ele se levantou, e entrou-se em casa; e o outro derramou o azeite sobre sua cabeça, e disse-lhe:"
+                },
+                {
+                    "speaker": "young_prophet",
+                    "text": "Assim disse o SENHOR Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu te ungi por rei sobre o povo do SENHOR, sobre Israel."
                 }
             ]
         },
@@ -60,7 +92,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E ferirás a casa de Acabe teu senhor, para que eu vingue o sangue de meus servos os profetas, e o sangue de todos os servos do SENHOR, da mão de Jezabel."
                 }
             ]
@@ -69,7 +101,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E perecerá toda a casa de Acabe, e exterminarei de Acabe todo macho, tanto ao escravo como ao livre em Israel."
                 }
             ]
@@ -78,7 +110,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu porei a casa de Acabe como a casa de Jeroboão filho de Nebate, e como a casa de Baasa filho de Aías."
                 }
             ]
@@ -87,8 +119,12 @@
             "verse": 10,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "E a Jezabel comerão cães no campo de Jezreel, e não haverá quem a sepulte."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E a Jezabel comerão cães no campo de Jezreel, e não haverá quem a sepulte. Em seguida abriu a porta, e lançou a fugir."
+                    "text": "Em seguida abriu a porta, e lançou a fugir."
                 }
             ]
         },
@@ -97,7 +133,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois saiu Jeú aos servos de seu senhor, e disseram-lhe: Há paz? para que entrou a ti aquele louco? E ele lhes disse: Vós conheceis ao homem e suas palavras."
+                    "text": "Depois saiu Jeú aos servos de seu senhor, e disseram-lhe:"
+                },
+                {
+                    "speaker": "jehu_officers",
+                    "text": "Há paz? para que entrou a ti aquele louco?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Vós conheceis ao homem e suas palavras."
                 }
             ]
         },
@@ -106,7 +154,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: Mentira; declara-o a nós agora. E ele disse: Assim e assim me falou, dizendo: Assim disse o SENHOR: Eu te ungi por rei sobre Israel."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "jehu_officers",
+                    "text": "Mentira; declara-o a nós agora."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Assim e assim me falou, dizendo: Assim disse o SENHOR: Eu te ungi por rei sobre Israel."
                 }
             ]
         },
@@ -115,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então tomaram prontamente sua roupa, e a pôs cada um debaixo dele em um trono alto, e tocaram trombeta, e disseram: Jeú é rei."
+                    "text": "Então tomaram prontamente sua roupa, e a pôs cada um debaixo dele em um trono alto, e tocaram trombeta, e disseram:"
+                },
+                {
+                    "speaker": "jehu_officers",
+                    "text": "Jeú é rei."
                 }
             ]
         },
@@ -133,7 +197,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Havia-se, porém, voltado o rei Jorão a Jezreel, para curar-se das feridas que os sírios lhe haviam feito, lutando contra Hazael rei da Síria.) E Jeú disse: Se é vossa vontade, ninguém escape da cidade, para ir a dar as novas em Jezreel."
+                    "text": "Havia-se, porém, voltado o rei Jorão a Jezreel, para curar-se das feridas que os sírios lhe haviam feito, lutando contra Hazael rei da Síria.) E Jeú disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Se é vossa vontade, ninguém escape da cidade, para ir a dar as novas em Jezreel."
                 }
             ]
         },
@@ -151,7 +219,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o atalaia que estava na torre de Jezreel, viu a tropa de Jeú, que vinha, e disse: Eu vejo uma tropa. E Jorão disse: Toma um cavaleiro, e envia a reconhecê-los, e que lhes diga: Há paz?"
+                    "text": "E o atalaia que estava na torre de Jezreel, viu a tropa de Jeú, que vinha, e disse:"
+                },
+                {
+                    "speaker": "jezreel_watchman",
+                    "text": "Eu vejo uma tropa."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jorão disse:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Toma um cavaleiro, e envia a reconhecê-los, e que lhes diga: Há paz?"
                 }
             ]
         },
@@ -160,7 +240,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Foi pois o cavaleiro a reconhecê-los, e disse: O rei diz assim: Há paz? E Jeú lhe disse: Que tens tu que ver com a paz? Sai da minha frente. O atalaia deu logo aviso, dizendo: O mensageiro chegou até eles, e não volta."
+                    "text": "Foi pois o cavaleiro a reconhecê-los, e disse:"
+                },
+                {
+                    "speaker": "first_rider",
+                    "text": "O rei diz assim: Há paz?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jeú lhe disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Que tens tu que ver com a paz? Sai da minha frente."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "O atalaia deu logo aviso, dizendo:"
+                },
+                {
+                    "speaker": "jezreel_watchman",
+                    "text": "O mensageiro chegou até eles, e não volta."
                 }
             ]
         },
@@ -169,7 +269,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então enviou outro cavaleiro, o qual chegando a eles, disse: O rei diz assim: Há paz? E Jeú respondeu: Que tens tu que ver com a paz? Sai da minha frente."
+                    "text": "Então enviou outro cavaleiro, o qual chegando a eles, disse:"
+                },
+                {
+                    "speaker": "second_rider",
+                    "text": "O rei diz assim: Há paz?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jeú respondeu:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Que tens tu que ver com a paz? Sai da minha frente."
                 }
             ]
         },
@@ -178,7 +290,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O atalaia voltou a dizer: Também este chegou a eles e não volta: mas o marchar do que vem é como o marchar de Jeú filho de Ninsi, porque vem impetuosamente."
+                    "text": "O atalaia voltou a dizer:"
+                },
+                {
+                    "speaker": "jezreel_watchman",
+                    "text": "Também este chegou a eles e não volta: mas o marchar do que vem é como o marchar de Jeú filho de Ninsi, porque vem impetuosamente."
                 }
             ]
         },
@@ -187,7 +303,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jorão disse: Prepara. E preparado que foi seu carro, saiu Jorão rei de Israel, e Acazias rei de Judá, cada um em seu carro, e saíram a encontrar a Jeú, ao qual acharam na propriedade de Nabote de Jezreel."
+                    "text": "Então Jorão disse:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Prepara."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E preparado que foi seu carro, saiu Jorão rei de Israel, e Acazias rei de Judá, cada um em seu carro, e saíram a encontrar a Jeú, ao qual acharam na propriedade de Nabote de Jezreel."
                 }
             ]
         },
@@ -196,7 +320,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E em vendo Jorão a Jeú, disse: Há paz, Jeú? E ele respondeu: Que paz, com as fornicações de Jezabel tua mãe, e suas muitas feitiçarias?"
+                    "text": "E em vendo Jorão a Jeú, disse:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Há paz, Jeú?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Que paz, com as fornicações de Jezabel tua mãe, e suas muitas feitiçarias?"
                 }
             ]
         },
@@ -205,7 +341,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jorão virando a mão fugiu, e disse a Acazias: Traição, Acazias!"
+                    "text": "Então Jorão virando a mão fugiu, e disse a Acazias:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Traição, Acazias!"
                 }
             ]
         },
@@ -223,7 +363,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse logo Jeú a Bidcar seu capitão: Toma-o e lança-o em um lugar da propriedade de Nabote de Jezreel. Lembra-te que quando tu e eu íamos juntos com a gente de Acabe seu pai, o SENHOR pronunciou esta sentença sobre ele, dizendo:"
+                    "text": "Disse logo Jeú a Bidcar seu capitão:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Toma-o e lança-o em um lugar da propriedade de Nabote de Jezreel. Lembra-te que quando tu e eu íamos juntos com a gente de Acabe seu pai, o SENHOR pronunciou esta sentença sobre ele, dizendo:"
                 }
             ]
         },
@@ -231,7 +375,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehu",
                     "text": "Que eu vi ontem os sangues de Nabote, e os sangues de seus filhos, disse o SENHOR; e tenho de dar-te a paga nesta propriedade, disse o SENHOR. Toma-lhe pois agora, e lança-o na propriedade, conforme à palavra do SENHOR."
                 }
             ]
@@ -241,7 +385,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo isto Acazias rei de Judá, fugiu pelo caminho da casa da horta. E siguiu-o Jeú, dizendo: Feri também a este no carro. E lhe feriram à subida de Gur, junto a Ibleão. E ele fugiu a Megido, e morreu ali."
+                    "text": "E vendo isto Acazias rei de Judá, fugiu pelo caminho da casa da horta. E siguiu-o Jeú, dizendo:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Feri também a este no carro."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E lhe feriram à subida de Gur, junto a Ibleão. E ele fugiu a Megido, e morreu ali."
                 }
             ]
         },
@@ -277,7 +429,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando entrava Jeú pela porta, ela disse: Sucedeu bem a Zinri, que matou a seu senhor?"
+                    "text": "E quando entrava Jeú pela porta, ela disse:"
+                },
+                {
+                    "speaker": "jezebel",
+                    "text": "Sucedeu bem a Zinri, que matou a seu senhor?"
                 }
             ]
         },
@@ -286,7 +442,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Levantando ele então seu rosto até a janela, disse: Quem é comigo? Quem? E olharam até ele dois ou três eunucos."
+                    "text": "Levantando ele então seu rosto até a janela, disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Quem é comigo? Quem?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E olharam até ele dois ou três eunucos."
                 }
             ]
         },
@@ -295,7 +459,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Lançai-a abaixo. E eles a lançaram: e parte de seu sangue foi salpicado na parede, e nos cavalos; e ele a atropelou."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Lançai-a abaixo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles a lançaram: e parte de seu sangue foi salpicado na parede, e nos cavalos; e ele a atropelou."
                 }
             ]
         },
@@ -304,7 +476,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Entrou logo, e depois que comeu e bebeu, disse: Ide agora a ver aquela maldita, e sepultai-a; que é filha de rei."
+                    "text": "Entrou logo, e depois que comeu e bebeu, disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Ide agora a ver aquela maldita, e sepultai-a; que é filha de rei."
                 }
             ]
         },
@@ -322,7 +498,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltaram, e disseram-no. E ele disse: A palavra de Deus é esta, a qual ele falou por meio de seu servo Elias Tisbita, dizendo: Na propriedade de Jezreel comerão os cães as carnes de Jezabel."
+                    "text": "E voltaram, e disseram-no. E ele disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "A palavra de Deus é esta, a qual ele falou por meio de seu servo Elias Tisbita, dizendo: Na propriedade de Jezreel comerão os cães as carnes de Jezabel."
                 }
             ]
         },

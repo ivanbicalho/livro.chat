@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas não matou aos filhos dos que lhe mataram, conforme o que está escrito no livro da lei de Moisés, de onde o SENHOR mandou, dizendo: Não matarão aos pais pelos filhos, nem aos filhos pelos pais: mas cada um morrerá por seu pecado."
+                    "text": "Mas não matou aos filhos dos que lhe mataram, conforme o que está escrito no livro da lei de Moisés, de onde o SENHOR mandou, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não matarão aos pais pelos filhos, nem aos filhos pelos pais: mas cada um morrerá por seu pecado."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Amazias enviou embaixadores a Joás, filho de Jeoacaz filho de Jeú, rei de Israel, dizendo: Vem, e vejamo-nos face a face."
+                    "text": "Então Amazias enviou embaixadores a Joás, filho de Jeoacaz filho de Jeú, rei de Israel, dizendo:"
+                },
+                {
+                    "speaker": "amaziah",
+                    "text": "Vem, e vejamo-nos face a face."
                 }
             ]
         },
@@ -79,7 +87,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Joás rei de Israel enviou a Amazias rei de Judá esta resposta: O cardo que está no Líbano enviou a dizer ao cedro que está no Líbano: Da tua filha por mulher a meu filho. E passaram os animais selvagens que estão no Líbano, e pisaram o cardo."
+                    "text": "E Joás rei de Israel enviou a Amazias rei de Judá esta resposta:"
+                },
+                {
+                    "speaker": "joash_israel",
+                    "text": "O cardo que está no Líbano enviou a dizer ao cedro que está no Líbano: Da tua filha por mulher a meu filho. E passaram os animais selvagens que estão no Líbano, e pisaram o cardo."
                 }
             ]
         },
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joash_israel",
                     "text": "Certamente feriste a Edom, e teu coração te envaideceu: gloria-te, pois, mas fica-te em tua casa. E por que te intrometerás em um mal, para que caias tu, e Judá contigo?"
                 }
             ]
