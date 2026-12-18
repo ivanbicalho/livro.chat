@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então enviou Jezabel a Elias um mensageiro, dizendo: Assim me façam os deuses, e assim me acrescentem, se amanhã a estas horas eu não haja posto tua pessoa como a de um deles."
+                    "text": "Então enviou Jezabel a Elias um mensageiro, dizendo:"
+                },
+                {
+                    "speaker": "jezebel",
+                    "text": "Assim me façam os deuses, e assim me acrescentem, se amanhã a estas horas eu não haja posto tua pessoa como a de um deles."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele se foi pelo deserto um dia de caminho, e veio e sentou-se debaixo de um junípero; e desejando morrer, disse: Basta já, ó SENHOR, tira minha alma; que não sou eu melhor que meus pais."
+                    "text": "E ele se foi pelo deserto um dia de caminho, e veio e sentou-se debaixo de um junípero; e desejando morrer, disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Basta já, ó SENHOR, tira minha alma; que não sou eu melhor que meus pais."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lançando-se debaixo do junípero, ficou dormido: e eis que logo um anjo que lhe tocou, e lhe disse: Levanta-te, come."
+                    "text": "E lançando-se debaixo do junípero, ficou dormido: e eis que logo um anjo que lhe tocou, e lhe disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Levanta-te, come."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltando o anjo do SENHOR a segunda vez, tocou-lhe, dizendo: Levanta-te, come: porque grande caminho te resta."
+                    "text": "E voltando o anjo do SENHOR a segunda vez, tocou-lhe, dizendo:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Levanta-te, come: porque grande caminho te resta."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ali se meteu em uma cova, de onde teve a noite. E foi a ele palavra do SENHOR, o qual lhe disse: Que fazes aqui, Elias?"
+                    "text": "E ali se meteu em uma cova, de onde teve a noite. E foi a ele palavra do SENHOR, o qual lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Que fazes aqui, Elias?"
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Tenho sentido um zelo intenso pelo SENHOR Deus dos exércitos; porque os filhos de Israel deixaram tua aliança, derrubaram teus altares, e mataram à espada teus profetas: e eu só restei, e me buscam para tirar-me a vida."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Tenho sentido um zelo intenso pelo SENHOR Deus dos exércitos; porque os filhos de Israel deixaram tua aliança, derrubaram teus altares, e mataram à espada teus profetas: e eu só restei, e me buscam para tirar-me a vida."
                 }
             ]
         },
@@ -97,7 +121,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Sai fora, e põe-te no monte diante do SENHOR. E eis que o SENHOR que passava, e um grande e poderoso vento que rompia os montes, e quebrava as penhas diante do SENHOR: mas o SENHOR não estava no vento. E depois do vento um terremoto: mas o SENHOR não estava no terremoto."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Sai fora, e põe-te no monte diante do SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eis que o SENHOR que passava, e um grande e poderoso vento que rompia os montes, e quebrava as penhas diante do SENHOR: mas o SENHOR não estava no vento. E depois do vento um terremoto: mas o SENHOR não estava no terremoto."
                 }
             ]
         },
@@ -115,7 +147,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando o ouviu Elias, cobriu seu rosto com seu manto, e saiu, e parou-se à porta da cova. E eis que chegou uma voz a ele, dizendo: Que fazes aqui, Elias?"
+                    "text": "E quando o ouviu Elias, cobriu seu rosto com seu manto, e saiu, e parou-se à porta da cova. E eis que chegou uma voz a ele, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Que fazes aqui, Elias?"
                 }
             ]
         },
@@ -124,7 +160,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Tenho sentido um zelo intenso pelo SENHOR Deus dos exércitos; porque os filhos de Israel deixaram tua aliança, derrubaram teus altares, e mataram à espada teus profetas: e eu só restei, e me buscam para tirar-me a vida."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Tenho sentido um zelo intenso pelo SENHOR Deus dos exércitos; porque os filhos de Israel deixaram tua aliança, derrubaram teus altares, e mataram à espada teus profetas: e eu só restei, e me buscam para tirar-me a vida."
                 }
             ]
         },
@@ -133,7 +173,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe o SENHOR: Vai, volta-te por teu caminho, pelo deserto de Damasco: e chegarás, e ungirás a Hazael por rei da Síria;"
+                    "text": "E disse-lhe o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vai, volta-te por teu caminho, pelo deserto de Damasco: e chegarás, e ungirás a Hazael por rei da Síria;"
                 }
             ]
         },
@@ -141,7 +185,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a Jeú, filho de Ninsi, ungirás por rei sobre Israel; e a Eliseu filho de Safate, de Abel-Meolá, ungirás para que seja profeta em lugar de ti."
                 }
             ]
@@ -150,7 +194,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será, que o que escapar da espada, de Hazael, Jeú o matará; e o que escapar da espada de Jeú, Eliseu o matará."
                 }
             ]
@@ -159,7 +203,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu farei que restem em Israel sete mil; todos os joelhos que não se encurvaram a Baal, e bocas todas que não o beijaram."
                 }
             ]
@@ -178,7 +222,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então deixando ele os bois, veio correndo após Elias, e disse: Rogo-te que me deixes beijar meu pai e minha mãe, e logo te seguirei. E ele lhe disse: Vai, volta: que te fiz eu?"
+                    "text": "Então deixando ele os bois, veio correndo após Elias, e disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Rogo-te que me deixes beijar meu pai e minha mãe, e logo te seguirei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Vai, volta: que te fiz eu?"
                 }
             ]
         },

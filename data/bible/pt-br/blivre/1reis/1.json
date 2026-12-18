@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disseram-lhe portanto seus servos: Busquem a meu senhor o rei uma moça virgem, para que esteja diante do rei, e o abrigue, e durma a seu lado, e aquecerá a meu senhor o rei."
+                    "text": "Disseram-lhe portanto seus servos:"
+                },
+                {
+                    "speaker": "david_palace_servants",
+                    "text": "Busquem a meu senhor o rei uma moça virgem, para que esteja diante do rei, e o abrigue, e durma a seu lado, e aquecerá a meu senhor o rei."
                 }
             ]
         },
@@ -43,7 +47,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Adonias filho de Hagite se levantou, dizendo: Eu reinarei. E preparou carros e cavaleiros, e cinquenta homens que corressem adiante dele."
+                    "text": "Então Adonias filho de Hagite se levantou, dizendo:"
+                },
+                {
+                    "speaker": "adonijah",
+                    "text": "Eu reinarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E preparou carros e cavaleiros, e cinquenta homens que corressem adiante dele."
                 }
             ]
         },
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou Natã a Bate-Seba mãe de Salomão, dizendo: Não ouviste que reina Adonias filho de Hagite, sem sabê-lo Davi nosso senhor?"
+                    "text": "E falou Natã a Bate-Seba mãe de Salomão, dizendo:"
+                },
+                {
+                    "speaker": "nathan",
+                    "text": "Não ouviste que reina Adonias filho de Hagite, sem sabê-lo Davi nosso senhor?"
                 }
             ]
         },
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nathan",
                     "text": "Vem pois agora, e toma meu conselho, para que guardes tua vida, e a vida de teu filho Salomão."
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nathan",
                     "text": "Vai, e entra ao rei Davi, e dize-lhe: Rei senhor meu, não juraste tu à tua serva, dizendo: Salomão teu filho reinará depois de mim, e ele se sentará em meu trono? por que pois reina Adonias?"
                 }
             ]
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nathan",
                     "text": "E estando tu ainda falando com o rei, eu entrarei atrás de ti, e acabarei teus argumentos."
                 }
             ]
@@ -142,7 +158,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Bate-Seba se inclinou, e fez reverência ao rei. E o rei disse: Que tens?"
+                    "text": "E Bate-Seba se inclinou, e fez reverência ao rei. E o rei disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Que tens?"
                 }
             ]
         },
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela lhe respondeu: Senhor meu, tu juraste à tua serva pelo SENHOR teu Deus, dizendo: Salomão teu filho reinará depois de mim, e ele se sentará em meu trono;"
+                    "text": "E ela lhe respondeu:"
+                },
+                {
+                    "speaker": "bathsheba",
+                    "text": "Senhor meu, tu juraste à tua serva pelo SENHOR teu Deus, dizendo: Salomão teu filho reinará depois de mim, e ele se sentará em meu trono;"
                 }
             ]
         },
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bathsheba",
                     "text": "E eis que agora Adonias reina: e tu, meu senhor rei, agora não o soubeste."
                 }
             ]
@@ -168,7 +192,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bathsheba",
                     "text": "Matou bois, e animais engordados, e muitas ovelhas, e convidou a todos os filhos do rei, e a Abiatar sacerdote, e a Joabe general do exército; mas a Salomão teu servo não convidou."
                 }
             ]
@@ -177,7 +201,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bathsheba",
                     "text": "Entretanto, rei senhor meu, os olhos de todo Israel estão sobre ti, para que lhes declares quem se há de sentar no trono de meu senhor o rei depois dele."
                 }
             ]
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bathsheba",
                     "text": "De outra sorte acontecerá, quando meu senhor o rei descansar com seus pais, que eu e meu filho Salomão seremos tidos por culpados."
                 }
             ]
@@ -214,7 +238,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Natã: Rei senhor meu, disseste tu: Adonias reinará depois de mim, e ele se sentará em meu trono?"
+                    "text": "E disse Natã:"
+                },
+                {
+                    "speaker": "nathan",
+                    "text": "Rei senhor meu, disseste tu: Adonias reinará depois de mim, e ele se sentará em meu trono?"
                 }
             ]
         },
@@ -222,7 +250,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nathan",
                     "text": "Porque hoje desceu, e matou bois, e animais engordados, e muitas ovelhas, e convidou a todos os filhos do rei, e aos capitães do exército, e também a Abiatar sacerdote; e eis que, estão comendo e bebendo diante dele, e disseram: Viva o rei Adonias!"
                 }
             ]
@@ -231,7 +259,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nathan",
                     "text": "Mas nem a mim teu servo, nem a Zadoque sacerdote, nem a Benaia filho de Joiada, nem a Salomão teu servo, convidou."
                 }
             ]
@@ -240,7 +268,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nathan",
                     "text": "É este negócio ordenado por meu senhor o rei, sem haver declarado a teu servo quem se havia de sentar no trono de meu senhor o rei depois dele?"
                 }
             ]
@@ -250,7 +278,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei Davi respondeu, e disse: Chamai-me a Bate-Seba. E ela entrou à presença do rei, e pôs-se diante do rei."
+                    "text": "Então o rei Davi respondeu, e disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Chamai-me a Bate-Seba."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela entrou à presença do rei, e pôs-se diante do rei."
                 }
             ]
         },
@@ -259,7 +295,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei jurou, dizendo: Vive o SENHOR, que redimiu minha alma de toda angústia,"
+                    "text": "E o rei jurou, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Vive o SENHOR, que redimiu minha alma de toda angústia,"
                 }
             ]
         },
@@ -267,7 +307,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que como eu te ei jurado pelo SENHOR Deus de Israel, dizendo: Teu filho Salomão reinará depois de mim, e ele se sentará em meu trono em lugar meu; que assim o farei hoje."
                 }
             ]
@@ -277,7 +317,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Bate-Seba se inclinou ao rei, seu rosto à terra, e fazendo reverência ao rei, disse: Viva meu senhor o rei Davi para sempre."
+                    "text": "Então Bate-Seba se inclinou ao rei, seu rosto à terra, e fazendo reverência ao rei, disse:"
+                },
+                {
+                    "speaker": "bathsheba",
+                    "text": "Viva meu senhor o rei Davi para sempre."
                 }
             ]
         },
@@ -286,7 +330,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei Davi disse: Chamai-me a Zadoque sacerdote, e a Natã profeta, e a Benaia filho de Joiada. E eles entraram à presença do rei."
+                    "text": "E o rei Davi disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Chamai-me a Zadoque sacerdote, e a Natã profeta, e a Benaia filho de Joiada."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles entraram à presença do rei."
                 }
             ]
         },
@@ -295,7 +347,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei lhes disse: Tomai convosco os servos de vosso senhor, e fazei subir a Salomão meu filho em minha mula, e levai-o a Giom:"
+                    "text": "E o rei lhes disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Tomai convosco os servos de vosso senhor, e fazei subir a Salomão meu filho em minha mula, e levai-o a Giom:"
                 }
             ]
         },
@@ -303,7 +359,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E ali o ungirão Zadoque sacerdote e Natã profeta por rei sobre Israel; e tocareis trombeta, dizendo: Viva o rei Salomão!"
                 }
             ]
@@ -312,7 +368,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Depois ireis vós detrás dele, e virá e se sentará em meu trono, e ele reinará por mim; porque a ele ordenei para que seja príncipe sobre Israel e sobre Judá."
                 }
             ]
@@ -322,7 +378,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Benaia filho de Joiada respondeu ao rei, e disse: Amém. Assim o diga o SENHOR, Deus de meu senhor o rei."
+                    "text": "Então Benaia filho de Joiada respondeu ao rei, e disse:"
+                },
+                {
+                    "speaker": "benaiah",
+                    "text": "Amém. Assim o diga o SENHOR, Deus de meu senhor o rei."
                 }
             ]
         },
@@ -330,7 +390,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "benaiah",
                     "text": "Da maneira que o SENHOR foi com meu senhor o rei, assim seja com Salomão; e ele faça maior seu trono que o trono de meu senhor o rei Davi."
                 }
             ]
@@ -349,7 +409,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando Zadoque sacerdote o chifre do azeite do tabernáculo, ungiu a Salomão: e tocaram trombeta, e disse todo o povo: Viva o rei Salomão!"
+                    "text": "E tomando Zadoque sacerdote o chifre do azeite do tabernáculo, ungiu a Salomão: e tocaram trombeta, e disse todo o povo:"
+                },
+                {
+                    "speaker": "people_gihon",
+                    "text": "Viva o rei Salomão!"
                 }
             ]
         },
@@ -367,7 +431,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouviu-o Adonias, e todos os convidados que com ele estavam, quando já haviam acabado de comer. E ouvindo Joabe o som da trombeta, disse: Por que se alvoroça a cidade com estrondo?"
+                    "text": "E ouviu-o Adonias, e todos os convidados que com ele estavam, quando já haviam acabado de comer. E ouvindo Joabe o som da trombeta, disse:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Por que se alvoroça a cidade com estrondo?"
                 }
             ]
         },
@@ -376,7 +444,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Estando ainda ele falando, eis que Jônatas, filho do sacerdote Abiatar, veio, ao qual Adonias disse: Entra, porque és homem digno, e trarás boas notícias."
+                    "text": "Estando ainda ele falando, eis que Jônatas, filho do sacerdote Abiatar, veio, ao qual Adonias disse:"
+                },
+                {
+                    "speaker": "adonijah",
+                    "text": "Entra, porque és homem digno, e trarás boas notícias."
                 }
             ]
         },
@@ -385,7 +457,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jônatas respondeu, e disse a Adonias: Certamente nosso senhor, o rei Davi, constituiu rei a Salomão;"
+                    "text": "E Jônatas respondeu, e disse a Adonias:"
+                },
+                {
+                    "speaker": "jonathan_abiathar",
+                    "text": "Certamente nosso senhor, o rei Davi, constituiu rei a Salomão;"
                 }
             ]
         },
@@ -393,7 +469,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan_abiathar",
                     "text": "E o rei enviou com ele o sacerdote Zadoque o profeta Natã, Benaia, filho de Joiada, e também os quereteus e os peleteus, os quais lhe fizeram subir na mula do rei;"
                 }
             ]
@@ -402,7 +478,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan_abiathar",
                     "text": "E o sacerdote Zadoque e o profeta Natã o ungiram em Giom como rei, e dali subiram alegres, e a cidade está cheia de alvoroço. Este é o barulho que ouvistes."
                 }
             ]
@@ -411,7 +487,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan_abiathar",
                     "text": "E também Salomão se assentou no trono do reino."
                 }
             ]
@@ -420,7 +496,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan_abiathar",
                     "text": "E ainda os servos do rei vieram a bendizer ao nosso senhor,o rei Davi, dizendo: Deus faça o nome de Salomão melhor que o teu nome, e faça o seu trono maior que o teu. E o rei se inclinou no leito."
                 }
             ]
@@ -429,7 +505,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonathan_abiathar",
                     "text": "E também o rei falou assim: Bendito seja o SENHOR, Deus de Israel, que hoje deu quem se assente em meu trono, vendo-o meus olhos."
                 }
             ]
@@ -466,7 +542,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Salomão disse: Se ele for virtuoso, nenhum de seus cabelos cairá em terra: mas se se achar mal nele, morrerá."
+                    "text": "E Salomão disse:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "Se ele for virtuoso, nenhum de seus cabelos cairá em terra: mas se se achar mal nele, morrerá."
                 }
             ]
         },
@@ -475,7 +555,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou o rei Salomão, e trouxeram-no do altar; e ele veio, e inclinou-se ao rei Salomão. E Salomão lhe disse: Vai-te à tua casa."
+                    "text": "E enviou o rei Salomão, e trouxeram-no do altar; e ele veio, e inclinou-se ao rei Salomão. E Salomão lhe disse:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "Vai-te à tua casa."
                 }
             ]
         }

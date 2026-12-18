@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Passados muitos dias, veio a palavra do SENHOR a Elias no terceiro ano, dizendo: Vai, mostra-te a Acabe, e eu darei chuva sobre a face da terra."
+                    "text": "Passados muitos dias, veio a palavra do SENHOR a Elias no terceiro ano, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vai, mostra-te a Acabe, e eu darei chuva sobre a face da terra."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Acabe a Obadias: Vai pela terra a todas as fontes de águas, e a todos os ribeiros; que acaso acharemos grama com que conservemos a vida aos cavalos e às mulas, para que não nos fiquemos sem animais."
+                    "text": "E disse Acabe a Obadias:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Vai pela terra a todas as fontes de águas, e a todos os ribeiros; que acaso acharemos grama com que conservemos a vida aos cavalos e às mulas, para que não nos fiquemos sem animais."
                 }
             ]
         },
@@ -61,7 +69,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E indo Obadias pelo caminho, encontrou-se com Elias; e como lhe conheceu, prostrou-se sobre seu rosto, e disse: Não és tu meu senhor Elias?"
+                    "text": "E indo Obadias pelo caminho, encontrou-se com Elias; e como lhe conheceu, prostrou-se sobre seu rosto, e disse:"
+                },
+                {
+                    "speaker": "obadiah",
+                    "text": "Não és tu meu senhor Elias?"
                 }
             ]
         },
@@ -70,7 +82,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Eu sou; vai, dize a teu amo: Eis que Elias."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Eu sou; vai, dize a teu amo: Eis que Elias."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém ele disse: Em que ei pecado, para que tu entregues teu servo em mão de Acabe para que me mate?"
+                    "text": "Porém ele disse:"
+                },
+                {
+                    "speaker": "obadiah",
+                    "text": "Em que ei pecado, para que tu entregues teu servo em mão de Acabe para que me mate?"
                 }
             ]
         },
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah",
                     "text": "Vive o SENHOR teu Deus, que não houve nação nem reino de onde meu senhor não haja enviado a buscar-te; e respondendo eles: Não está aqui, ele conjurou a reinos e nações se não te acharam."
                 }
             ]
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah",
                     "text": "E agora tu dizes: Vai, dize a teu amo: Aqui está Elias?"
                 }
             ]
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah",
                     "text": "E acontecerá que, logo que eu me haja partido de ti, o espírito do SENHOR te levará de onde eu não saiba; e vindo eu, e dando as novas a Acabe, e se ele não te achar, me matará; e teu servo teme ao SENHOR desde sua juventude."
                 }
             ]
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah",
                     "text": "Não foi dito a meu senhor o que fiz, quando Jezabel matava aos profetas do SENHOR: que escondi cem homens dos profetas do SENHOR de cinquenta em cinquenta em covas, e os mantive a pão e água?"
                 }
             ]
@@ -123,7 +143,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah",
                     "text": "E agora dizes tu: Vai, dize a teu amo: Aqui está Elias: para que ele me mate?"
                 }
             ]
@@ -133,7 +153,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Elias: Vive o SENHOR dos exércitos, diante do qual estou, que hoje me mostrarei a ele."
+                    "text": "E disse-lhe Elias:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Vive o SENHOR dos exércitos, diante do qual estou, que hoje me mostrarei a ele."
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Acabe viu a Elias, disse-lhe Acabe: És tu o que perturbas a Israel?"
+                    "text": "E quando Acabe viu a Elias, disse-lhe Acabe:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "És tu o que perturbas a Israel?"
                 }
             ]
         },
@@ -160,7 +188,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Eu não perturbei a Israel, mas sim tu e a casa de teu pai, deixando os mandamentos do SENHOR, e seguindo aos baalins."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Eu não perturbei a Israel, mas sim tu e a casa de teu pai, deixando os mandamentos do SENHOR, e seguindo aos baalins."
                 }
             ]
         },
@@ -168,7 +200,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elijah",
                     "text": "Envia, pois, agora e juntai-me a todo Israel no monte de Carmelo, e os quatrocentos e cinquenta profetas de Baal, e os quatrocentos profetas dos bosques, que comem da mesa de Jezabel."
                 }
             ]
@@ -187,7 +219,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aproximando-se Elias a todo o povo, disse: Até quando hesitareis vós entre dois pensamentos? Se o SENHOR é Deus, segui-lhe; e se Baal, ide depois dele. E o povo não respondeu palavra."
+                    "text": "E aproximando-se Elias a todo o povo, disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Até quando hesitareis vós entre dois pensamentos? Se o SENHOR é Deus, segui-lhe; e se Baal, ide depois dele."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o povo não respondeu palavra."
                 }
             ]
         },
@@ -196,7 +236,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Elias converteu a dizer ao povo: Só eu restei profeta do SENHOR; mas dos profetas de Baal há quatrocentos e cinquenta homens."
+                    "text": "E Elias converteu a dizer ao povo:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Só eu restei profeta do SENHOR; mas dos profetas de Baal há quatrocentos e cinquenta homens."
                 }
             ]
         },
@@ -204,7 +248,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elijah",
                     "text": "Deem-se a nós, pois, dois bois, e escolham-se eles o um, e cortem-no em pedaços, e ponham-no sobre lenha, mas não ponham fogo debaixo; e eu prepararei o outro boi, e o porei sobre lenha, e nenhum fogo porei debaixo."
                 }
             ]
@@ -213,8 +257,16 @@
             "verse": 24,
             "segments": [
                 {
+                    "speaker": "elijah",
+                    "text": "Invocai logo vós no nome de vossos deuses, e eu invocarei no nome do SENHOR: e o Deus que responder por fogo, esse seja Deus."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Invocai logo vós no nome de vossos deuses, e eu invocarei no nome do SENHOR: e o Deus que responder por fogo, esse seja Deus. E todo o povo respondeu, dizendo: Bem dito."
+                    "text": "E todo o povo respondeu, dizendo:"
+                },
+                {
+                    "speaker": "carmel_people",
+                    "text": "Bem dito."
                 }
             ]
         },
@@ -223,7 +275,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Elias disse aos profetas de Baal: Escolhei-vos o um boi, e fazei primeiro, pois que vós sois os mais: e invocai no nome de vossos deuses, mas não ponhais fogo debaixo."
+                    "text": "Então Elias disse aos profetas de Baal:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Escolhei-vos o um boi, e fazei primeiro, pois que vós sois os mais: e invocai no nome de vossos deuses, mas não ponhais fogo debaixo."
                 }
             ]
         },
@@ -232,7 +288,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles tomaram o boi que lhes foi dado, e prepararam-no, e invocaram no nome de Baal desde a manhã até o meio dia, dizendo: Baal, responde-nos! Mas não havia voz, nem quem respondesse; entretanto, eles andavam saltando próximo do altar que haviam feito."
+                    "text": "E eles tomaram o boi que lhes foi dado, e prepararam-no, e invocaram no nome de Baal desde a manhã até o meio dia, dizendo:"
+                },
+                {
+                    "speaker": "baal_prophets",
+                    "text": "Baal, responde-nos!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas não havia voz, nem quem respondesse; entretanto, eles andavam saltando próximo do altar que haviam feito."
                 }
             ]
         },
@@ -241,7 +305,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu ao meio dia, que Elias se ridicularizava deles, dizendo: Gritai em alta voz, que deus é: talvez esteja conversando, ou tem alguma ocupação, ou está caminhando; acaso dorme, e despertará."
+                    "text": "E aconteceu ao meio dia, que Elias se ridicularizava deles, dizendo:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Gritai em alta voz, que deus é: talvez esteja conversando, ou tem alguma ocupação, ou está caminhando; acaso dorme, e despertará."
                 }
             ]
         },
@@ -268,7 +336,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Elias disse então a todo o povo: Aproximai-vos a mim. E todo o povo se chegou a ele: e ele reparou o altar do SENHOR que estava arruinado."
+                    "text": "Elias disse então a todo o povo:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Aproximai-vos a mim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E todo o povo se chegou a ele: e ele reparou o altar do SENHOR que estava arruinado."
                 }
             ]
         },
@@ -277,7 +353,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando Elias doze pedras, conforme ao número das tribos dos filhos de Jacó, ao qual havia sido palavra do SENHOR, dizendo: Israel será teu nome;"
+                    "text": "E tomando Elias doze pedras, conforme ao número das tribos dos filhos de Jacó, ao qual havia sido palavra do SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Israel será teu nome;"
                 }
             ]
         },
@@ -304,7 +384,31 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Enchei quatro cântaros de água, e derramai-a sobre o holocausto e sobre a lenha. E disse: Fazei-o outra vez; e outra vez o fizeram. Disse ainda: Fazei-o a terceira vez; e fizeram-no a terceira vez."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Enchei quatro cântaros de água, e derramai-a sobre o holocausto e sobre a lenha."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Fazei-o outra vez;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e outra vez o fizeram. Disse ainda:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Fazei-o a terceira vez;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e fizeram-no a terceira vez."
                 }
             ]
         },
@@ -322,7 +426,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando chegou a hora de oferecer-se o holocausto, chegou-se o profeta Elias, e disse: SENHOR Deus de Abraão, de Isaque, e de Israel, seja hoje manifesto que tu és Deus em Israel, e que eu sou teu servo, e que por mandado teu fiz todas estas coisas."
+                    "text": "E quando chegou a hora de oferecer-se o holocausto, chegou-se o profeta Elias, e disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "SENHOR Deus de Abraão, de Isaque, e de Israel, seja hoje manifesto que tu és Deus em Israel, e que eu sou teu servo, e que por mandado teu fiz todas estas coisas."
                 }
             ]
         },
@@ -330,7 +438,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elijah",
                     "text": "Responde-me, SENHOR, responde-me; para que conheça este povo que tu, ó SENHOR, és o Deus, e que tu voltaste atrás o coração deles."
                 }
             ]
@@ -349,7 +457,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo-o todo o povo, caíram sobre seus rostos, e disseram: o SENHOR é o Deus! o SENHOR é o Deus!"
+                    "text": "E vendo-o todo o povo, caíram sobre seus rostos, e disseram:"
+                },
+                {
+                    "speaker": "carmel_people",
+                    "text": "o SENHOR é o Deus! o SENHOR é o Deus!"
                 }
             ]
         },
@@ -358,7 +470,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Elias: Prendei aos profetas de Baal, que não escape ninguém. E eles os prenderam; e levou-os Elias ao ribeiro de Quisom, e ali os degolou."
+                    "text": "E disse-lhes Elias:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Prendei aos profetas de Baal, que não escape ninguém."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles os prenderam; e levou-os Elias ao ribeiro de Quisom, e ali os degolou."
                 }
             ]
         },
@@ -367,7 +487,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E então Elias disse a Acabe: Sobe, come e bebe; porque uma grande chuva faz ruído."
+                    "text": "E então Elias disse a Acabe:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Sobe, come e bebe; porque uma grande chuva faz ruído."
                 }
             ]
         },
@@ -385,7 +509,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a seu criado: Sobe agora, e olha até o mar. E ele subiu, e olhou, e disse: Não há nada. E ele lhe voltou a dizer: Volta sete vezes."
+                    "text": "E disse a seu criado:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Sobe agora, e olha até o mar."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele subiu, e olhou, e disse:"
+                },
+                {
+                    "speaker": "elijah_servant",
+                    "text": "Não há nada."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe voltou a dizer:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Volta sete vezes."
                 }
             ]
         },
@@ -394,7 +538,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E à sétima vez disse: Eu vejo uma pequena nuvem como a palma da mão de um homem, que sobe do mar. E ele disse: Vai, e dize a Acabe: Unge e desce, porque a chuva não te interrompa."
+                    "text": "E à sétima vez disse:"
+                },
+                {
+                    "speaker": "elijah_servant",
+                    "text": "Eu vejo uma pequena nuvem como a palma da mão de um homem, que sobe do mar."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Vai, e dize a Acabe: Unge e desce, porque a chuva não te interrompa."
                 }
             ]
         },

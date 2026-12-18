@@ -16,7 +16,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Nações das quais o SENHOR havia dito aos filhos de Israel: Não entrareis a elas, nem elas entrarão a vós; porque certamente farão inclinar vossos corações atrás seus deuses. A estas, pois, juntou-se Salomão com amor."
+                    "text": "Nações das quais o SENHOR havia dito aos filhos de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não entrareis a elas, nem elas entrarão a vós; porque certamente farão inclinar vossos corações atrás seus deuses."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "A estas, pois, juntou-se Salomão com amor."
                 }
             ]
         },
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o SENHOR a Salomão: Como houve isso em ti, e não guardaste o meu pacto e os meus estatutos que eu te mandei, romperei o reino de ti, e o entregarei a teu servo."
+                    "text": "E disse o SENHOR a Salomão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Como houve isso em ti, e não guardaste o meu pacto e os meus estatutos que eu te mandei, romperei o reino de ti, e o entregarei a teu servo."
                 }
             ]
         },
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém não o farei em teus dias, por amor de Davi teu pai; eu o romperei da mão de teu filho."
                 }
             ]
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Todavia não romperei todo o reino, mas sim que darei uma tribo a teu filho, por amor de Davi meu servo, e por amor de Jerusalém que eu escolhi."
                 }
             ]
@@ -187,7 +199,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouvindo Hadade em Egito que Davi havia dormido com seus pais, e que era morto Joabe general do exército, Hadade disse a Faraó: Deixa-me ir a minha terra."
+                    "text": "E ouvindo Hadade em Egito que Davi havia dormido com seus pais, e que era morto Joabe general do exército, Hadade disse a Faraó:"
+                },
+                {
+                    "speaker": "hadad_edomite",
+                    "text": "Deixa-me ir a minha terra."
                 }
             ]
         },
@@ -196,7 +212,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhe Faraó: Por que? O que te falta comigo, que procuras ir-te a tua terra? E ele respondeu: Nada; contudo, rogo-te que me deixes ir."
+                    "text": "E respondeu-lhe Faraó:"
+                },
+                {
+                    "speaker": "pharaoh_hadad",
+                    "text": "Por que? O que te falta comigo, que procuras ir-te a tua terra?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "hadad_edomite",
+                    "text": "Nada; contudo, rogo-te que me deixes ir."
                 }
             ]
         },
@@ -277,7 +305,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a Jeroboão: Toma para ti os dez pedaços; porque assim disse o SENHOR Deus de Israel: Eis que que eu rompo o reino da mão de Salomão, e a ti darei dez tribos;"
+                    "text": "E disse a Jeroboão:"
+                },
+                {
+                    "speaker": "ahijah_prophet",
+                    "text": "Toma para ti os dez pedaços; porque assim disse o SENHOR Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que que eu rompo o reino da mão de Salomão, e a ti darei dez tribos;"
                 }
             ]
         },
@@ -285,7 +321,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "(E ele terá uma tribo, por amor de Davi meu servo, e por amor de Jerusalém, cidade que eu escolhi de todas as tribos de Israel:)"
                 }
             ]
@@ -294,7 +330,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porquanto me deixaram, e adoraram a Astarote deusa dos sidônios, e a Camos deus de Moabe, e a Moloque deus dos filhos de Amom; e não andaram em meus caminhos, para fazer o reto diante de meus olhos, e meus estatutos, e meus direitos, como fez seu pai Davi."
                 }
             ]
@@ -303,7 +339,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém não tirarei nada de seu reino de suas mãos, mas sim que o manterei por chefe todos os dias de sua vida, por amor de Davi meu servo, ao qual eu escolhi, e ele guardou meus mandamentos e meus estatutos:"
                 }
             ]
@@ -312,7 +348,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas eu tirarei o reino da mão de seu filho, e o darei a ti, as dez tribos."
                 }
             ]
@@ -321,7 +357,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a seu filho darei uma tribo, para que meu servo Davi tenha lâmpada todos os dias diante de mim em Jerusalém, cidade que eu me escolhi para pôr nela meu nome."
                 }
             ]
@@ -330,7 +366,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu pois te tomarei a ti, e tu reinarás em todas as coisas que desejar tua alma, e serás rei sobre Israel."
                 }
             ]
@@ -339,7 +375,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que, se prestares ouvido a todas as coisas que te mandar, e andares em meus caminhos, e fizeres o reto diante de meus olhos, guardando meus estatutos e meus mandamentos, como fez Davi meu servo, eu serei contigo, e te edificarei casa firme, como a edifiquei a Davi, e eu te entregarei a Israel."
                 }
             ]
@@ -348,7 +384,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu afligirei a semente de Davi por causa disto, mas não para sempre."
                 }
             ]

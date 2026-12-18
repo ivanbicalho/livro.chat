@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israel_assembly",
                     "text": "Teu pai agravou nosso jugo, mas agora tu diminui algo da dura servidão de teu pai, e do jugo pesado que ele pôs sobre nós, e te serviremos."
                 }
             ]
@@ -43,7 +43,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Ide, e daqui a três dias voltai a mim. E o povo se foi."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "rehoboam",
+                    "text": "Ide, e daqui a três dias voltai a mim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o povo se foi."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei Roboão tomou conselho com os anciãos que haviam estado diante de Salomão seu pai quando vivia, e disse: Como aconselhais vós que responda a este povo?"
+                    "text": "Então o rei Roboão tomou conselho com os anciãos que haviam estado diante de Salomão seu pai quando vivia, e disse:"
+                },
+                {
+                    "speaker": "rehoboam",
+                    "text": "Como aconselhais vós que responda a este povo?"
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe falaram, dizendo: Se tu fores hoje servo deste povo, e o servires, e respondendo-lhe boas palavras lhes falares, eles te servirão para sempre."
+                    "text": "E eles lhe falaram, dizendo:"
+                },
+                {
+                    "speaker": "solomon_elders",
+                    "text": "Se tu fores hoje servo deste povo, e o servires, e respondendo-lhe boas palavras lhes falares, eles te servirão para sempre."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Como aconselhais vós que respondamos a este povo, que me falou, dizendo: Diminui algo do jugo que teu pai pôs sobre nós?"
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "rehoboam",
+                    "text": "Como aconselhais vós que respondamos a este povo, que me falou, dizendo: Diminui algo do jugo que teu pai pôs sobre nós?"
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os rapazes que se haviam criado com ele lhe responderam, dizendo: Assim falarás a este povo que te disse estas palavras: Teu pai agravou nosso jugo; mas tu diminui-nos algo: assim lhes falarás: O menor dedo dos meus é mais espesso que os lombos de meu pai."
+                    "text": "Então os rapazes que se haviam criado com ele lhe responderam, dizendo:"
+                },
+                {
+                    "speaker": "rehoboam_young_men",
+                    "text": "Assim falarás a este povo que te disse estas palavras: Teu pai agravou nosso jugo; mas tu diminui-nos algo: assim lhes falarás: O menor dedo dos meus é mais espesso que os lombos de meu pai."
                 }
             ]
         },
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rehoboam_young_men",
                     "text": "Agora, pois, meu pai vos impôs carga de pesado jugo, mas eu acrescentarei a vosso jugo; meu pai vos feriu com açoites, mas eu vos ferirei com escorpiões."
                 }
             ]
@@ -106,7 +130,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao terceiro dia veio Jeroboão com todo o povo a Roboão; segundo o rei o havia mandado, dizendo: Voltai a mim ao terceiro dia."
+                    "text": "E ao terceiro dia veio Jeroboão com todo o povo a Roboão; segundo o rei o havia mandado, dizendo:"
+                },
+                {
+                    "speaker": "rehoboam",
+                    "text": "Voltai a mim ao terceiro dia."
                 }
             ]
         },
@@ -124,7 +152,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou-lhes conforme ao conselho dos rapazes, dizendo: Meu pai agravou vosso jugo, mas eu acrescentarei a vosso jugo; meu pai vos feriu com açoites, mas eu vos ferirei com escorpiões."
+                    "text": "E falou-lhes conforme ao conselho dos rapazes, dizendo:"
+                },
+                {
+                    "speaker": "rehoboam",
+                    "text": "Meu pai agravou vosso jugo, mas eu acrescentarei a vosso jugo; meu pai vos feriu com açoites, mas eu vos ferirei com escorpiões."
                 }
             ]
         },
@@ -142,7 +174,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando todo o povo viu que o rei não lhes havia ouvido, respondeu-lhe estas palavras, dizendo: Que parte temos nós com Davi? Não temos propriedade no filho de Jessé. Israel, a tuas moradas! Provê agora em tua casa, Davi! Então Israel se foi a suas moradas."
+                    "text": "E quando todo o povo viu que o rei não lhes havia ouvido, respondeu-lhe estas palavras, dizendo:"
+                },
+                {
+                    "speaker": "israel_assembly",
+                    "text": "Que parte temos nós com Davi? Não temos propriedade no filho de Jessé. Israel, a tuas moradas! Provê agora em tua casa, Davi!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Israel se foi a suas moradas."
                 }
             ]
         },
@@ -204,7 +244,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala a Roboão filho de Salomão, rei de Judá, e a toda a casa de Judá e de Benjamim, e aos demais do povo, dizendo:"
                 }
             ]
@@ -213,8 +253,12 @@
             "verse": 24,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Assim disse o SENHOR: Não vades, nem luteis contra vossos irmãos os filhos de Israel; voltai-vos cada um à sua casa; porque este negócio eu o fiz."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Assim disse o SENHOR: Não vades, nem luteis contra vossos irmãos os filhos de Israel; voltai-vos cada um à sua casa; porque este negócio eu o fiz. E eles ouviram a palavra de Deus, e voltaram, e foram-se, conforme à palavra do SENHOR."
+                    "text": "E eles ouviram a palavra de Deus, e voltaram, e foram-se, conforme à palavra do SENHOR."
                 }
             ]
         },
@@ -232,7 +276,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jeroboão em seu coração: Agora se voltará o reino à casa de Davi,"
+                    "text": "E disse Jeroboão em seu coração:"
+                },
+                {
+                    "speaker": "jeroboam",
+                    "text": "Agora se voltará o reino à casa de Davi,"
                 }
             ]
         },
@@ -240,7 +288,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeroboam",
                     "text": "Se este povo subir a sacrificar à casa do SENHOR em Jerusalém: porque o coração deste povo se converterá a seu senhor Roboão rei de Judá, e me matarão a mim, e se tornarão a Roboão rei de Judá."
                 }
             ]
@@ -250,7 +298,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havido conselho, fez o rei dois bezerros de ouro, e disse ao povo: Demais subistes a Jerusalém: eis que teus deuses, ó Israel, que te fizeram subir da terra do Egito."
+                    "text": "E havido conselho, fez o rei dois bezerros de ouro, e disse ao povo:"
+                },
+                {
+                    "speaker": "jeroboam",
+                    "text": "Demais subistes a Jerusalém: eis que teus deuses, ó Israel, que te fizeram subir da terra do Egito."
                 }
             ]
         },

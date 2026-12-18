@@ -188,6 +188,35 @@ Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba pr
 2Sm 24:23: "Tudo isto, ó rei, Araúna dá ao rei" foi tratado como fala de Araúna (pelo "ó rei"); alternativa: narrador.
 2Sm (imagens): `ish_bosheth`, `absalom` e `absalom_israel` são parecidos (cabelo longo e diadema; mudam o manto e o fundo); `joab_soldier`, `joab_servant` e `watchman_mahanaim` também (capacete de couro e barba preta).
 2Sm (imagens): `ittai` usa o cocar de penas filisteu, como os filisteus de 1 Samuel, por ser de Gate.
+1Rs 1-2: Davi velho reutiliza o id `david`, cujo avatar o mostra jovem e ruivo; o mesmo vale para `bathsheba`; alternativa: ids ou avatares para a velhice.
+1Rs 1:2: os servos do rei idoso reutilizam `david_palace_servants` (2Sm 12 e 15), cujo avatar tem expressão aflita; alternativa: id novo.
+1Rs 1:23, 1:51, 2:39: avisos impessoais ("deram aviso", "foi feito saber", "avisaram") ficaram com o narrador; em 1:51 o pedido de Adonias fica aninhado no aviso.
+1Rs 1:48: "E também o rei falou assim: Bendito seja o SENHOR..." ficou dentro da fala de `jonathan_abiathar`, que relata as palavras de Davi.
+1Rs 3:16, 3:21: "Naquela muita vieram" e "eis que que" são erros da fonte; mantidos (também "eis que que" em 1:51, 11:31 e 13:3).
+1Rs 3:17-27: as duas mulheres ganharam os ids `first_mother` (a que fala primeiro) e `second_mother`; em 3:26 a mãe do menino vivo foi identificada com a primeira; alternativa: trocar os ids em 3:26.
+1Rs 8:37: "Quando nesta herra houver fome" é erro da fonte (terra); mantido.
+1Rs 11:2 e 18:31: palavras de Deus citadas pelo narrador ("havia dito...", "dizendo: Israel será teu nome") viraram bolhas de `god`; alternativa: narrador.
+1Rs 11:22: o faraó que acolhe Hadade ganhou o novo id `pharaoh_hadad`, separado dos faraós anteriores.
+1Rs 11:31 e 14:6: o profeta Aías ganhou o id `ahijah_prophet`, porque `ahijah` já é o sacerdote de 1Sm 14.
+1Rs 12:4, 12:16: "Jeroboão e toda a congregação" e "todo o povo" usam o mesmo id de grupo `israel_assembly`, em vez de `israel_tribes` (2Sm).
+1Rs 12:12: "Voltai a mim ao terceiro dia", ordem de Roboão lembrada pelo narrador, virou bolha de `rehoboam`; alternativa: versículo inteiro como narrador.
+1Rs 12:32: o versículo termina no meio da frase na fonte ("Ordenou também em Betel sacerdote"); mantido; conferir com outra edição da Bíblia Livre.
+1Rs 13:21-22: o oráculo dito pelo velho profeta de Betel foi dado a `god` após "Assim disse o SENHOR:"; 13:18, a mentira sobre o anjo, ficou toda com ele.
+1Rs 13:30: "Ai, irmão meu!" foi dado ao grupo `old_prophet_sons` (velho profeta e seus filhos), pelo plural "lamentaram-lhe"; alternativa: só `old_prophet_bethel`.
+1Rs 14:11: "porque o SENHOR o disse" ficou no fim da fala de `god`; 14:12-16 são de Aías, que fala do SENHOR em terceira pessoa.
+1Rs 17:4, 17:13: "eu ei mandado" e "face como disseste" são erros da fonte (hei, faze); mantidos.
+1Rs 19:5: "um anjo" usa `angel`, como "o anjo do SENHOR" no v. 7.
+1Rs 20:3, 20:5-6: "Assim disse Ben-Hadade..." ficou com `ben_hadad_messengers`, que levam a mensagem; 20:10 ficou com `ben_hadad`; alternativa: tudo com o rei.
+1Rs 20:13, 20:28, 20:35: três profetas sem nome ganharam ids separados (`samaria_prophet`, `man_of_god_ahab`, `disguised_prophet`); alternativa: usar `samaria_prophet` também em 20:28.
+1Rs 20:17: "Saíram homens de Samaria" foi dado ao novo id `syrian_scouts`; alternativa: narrador.
+1Rs 20:34: "E eu, disse Acabe, te deixarei partir..." ficou dividido (ahab / narrador / ahab), porque o falante muda sem outra indicação; alternativa: remover "disse Acabe" e juntar a fala.
+1Rs 21:4: "Não te darei a propriedade de meus pais" (fala de Nabote repetida pelo narrador) virou bolha de `naboth`; alternativa: narrador.
+1Rs 21:20-24: a partir de "Eis que eu trago mal sobre ti" a fala de Elias passa a `god` sem introdução, pela primeira pessoa; "De Jezabel também falou o SENHOR, dizendo:" ficou com Elias; alternativa: 21:21-22 com Elias e a introdução do v. 23 com o narrador.
+1Rs 22:11: o falso oráculo de Zedequias ("Assim disse o SENHOR: Com estes chifrarás...") ficou todo com ele, não com `god`; talvez mereça uma regra (falsos profetas).
+1Rs 22:19-23: a visão de Micaías, com as falas do SENHOR e do espírito, ficou aninhada em `micaiah`.
+1Rs 22:31: "o rei da Síria" foi identificado com `ben_hadad` (1Rs 20); alternativa: id próprio.
+1Rs 22:36: o clamor "Cada um à sua cidade" ficou com o narrador; alternativa: id para o exército de Israel.
+1Rs (imagens): `old_prophet_sons` e `false_witnesses` mostram a segunda pessoa pequena, ao lado; conferir se lê bem em 40px.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

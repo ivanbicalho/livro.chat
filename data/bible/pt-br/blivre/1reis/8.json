@@ -106,7 +106,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Salomão: o SENHOR disse que ele habitaria na escuridão."
+                    "text": "Então disse Salomão:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "o SENHOR disse que ele habitaria na escuridão."
                 }
             ]
         },
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Eu edifiquei casa por morada para ti, assento em que tu habites para sempre."
                 }
             ]
@@ -133,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Bendito seja o SENHOR Deus de Israel, que falou de sua boca a Davi meu pai, e com sua mão o cumpriu, dizendo:"
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "Bendito seja o SENHOR Deus de Israel, que falou de sua boca a Davi meu pai, e com sua mão o cumpriu, dizendo:"
                 }
             ]
         },
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Desde o dia que tirei meu povo Israel do Egito, não escolhi cidade de todas as tribos de Israel para edificar casa na qual estivesse meu nome, ainda que escolhi a Davi para que presidisse em meu povo Israel."
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "E Davi meu pai teve no coração edificar casa ao nome do SENHOR Deus de Israel."
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Mas o SENHOR disse a Davi meu pai: Quanto a haver tu tido no coração edificar casa a meu nome, bem fizeste em ter tal vontade;"
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Porém tu não edificarás a casa, mas sim teu filho que sairá de teus lombos, ele edificará casa a meu nome."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "E o SENHOR verificou sua palavra que havia dito; que me levantei eu em lugar de Davi meu pai, e sentei-me no trono de Israel, como o SENHOR havia dito, e edifiquei a casa ao nome do SENHOR Deus de Israel."
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "E pus nela lugar para a arca, na qual está o pacto do SENHOR, que ele fez com nossos pais quando os tirou da terra do Egito."
                 }
             ]
@@ -205,7 +213,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse: Ó SENHOR, Deus de Israel, não há Deus como tu, nem acima nos céus nem abaixo na terra, que guardas o pacto e a misericórdia aos teus servos que andam com todo o seu coração diante de ti;"
+                    "text": "Disse:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "Ó SENHOR, Deus de Israel, não há Deus como tu, nem acima nos céus nem abaixo na terra, que guardas o pacto e a misericórdia aos teus servos que andam com todo o seu coração diante de ti;"
                 }
             ]
         },
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "que guardaste ao teu servo Davi, meu pai, o que lhe disseste: pois com a tua boca o disseste, e com a tua mão o cumpriste, como hoje se sucede."
                 }
             ]
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Agora, pois, ó SENHOR Deus de Israel, guarda ao teu servo Davi, meu pai, o que lhe prometeste, dizendo: Não te faltará sucessor diante de mim que se assente no trono de Israel; contanto que os teus descendentes guardem o seu caminho para andarem diante de mim como tu andaste diante de mim."
                 }
             ]
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Portanto agora, ó Deus de Israel, cumpra-se a tua palavra que disseste ao teu servo Davi, meu pai."
                 }
             ]
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Mas, na verdade, haveria Deus de habitar na terra? Eis que os céus, e até o céu dos céus, não te podem conter; quanto menos esta casa que eu edifiquei!"
                 }
             ]
@@ -249,7 +261,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Contudo, volta-te à oração do teu servo, e à sua súplica, ó SENHOR, meu Deus, para ouvires o clamor e a oração que o teu servo faz hoje diante de ti."
                 }
             ]
@@ -258,7 +270,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Que teus olhos noite e dia estejam abertos sobre esta casa, sobre este lugar do qual disseste: Meu nome estará ali; e que ouças a oração que teu servo fizer neste lugar."
                 }
             ]
@@ -267,7 +279,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Ouve, pois, a oração do teu servo, e do teu povo Israel; quando orarem neste lugar, também tu ouve no lugar da tua habitação nos céus; que ouças e perdoes."
                 }
             ]
@@ -276,7 +288,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Quando alguém pecar contra o seu próximo, e lhe impuserem um juramento de maldição, e o juramento de maldição vier diante do teu altar nesta casa,"
                 }
             ]
@@ -285,7 +297,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "ouve tu nos céus, age, e julga teus servos, condenando ao culpado, fazendo recair o seu proceder sobre a sua cabeça, e inocentando ao justo, para dar-lhe conforme a sua justiça."
                 }
             ]
@@ -294,7 +306,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Quando teu povo Israel for derrotado diante do inimigo, por haver pecado contra ti, e a ti se converterem, e confessarem o teu nome, e orarem, e suplicarem a ti nesta casa,"
                 }
             ]
@@ -303,7 +315,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "ouve tu nos céus, e perdoa o pecado do teu povo Israel, e traze-os de volta à terra que deste aos seus pais."
                 }
             ]
@@ -312,7 +324,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Quando os céus se fecharem, e não chover, por terem pecado contra ti, e orarem voltados a este lugar, e confessarem o teu nome, e se converterem do pecado deles, quando tu os afligires,"
                 }
             ]
@@ -321,7 +333,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "ouve tu nos céus, e perdoa o pecado dos teus servos e do teu povo Israel, ensinando-lhes o bom caminho em que devem andar; e dá chuva na tua terra que deste ao teu povo por herança."
                 }
             ]
@@ -330,7 +342,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Quando nesta herra houver fome, ou pestilência, ou ferrugem, ou mofo, ou gafanhoto, ou pulgão, quando o seu inimigo o tiverem cercados na terra de suas cidades; qualquer praga ou doença,"
                 }
             ]
@@ -339,7 +351,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "toda oração e toda súplica que qualquer homem, ou todo o teu povo Israel [fizer] , quando qualquer um reconhecer a ferida de seu coração, e estender suas mãos para esta casa,"
                 }
             ]
@@ -348,7 +360,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "ouve tu nos céus, o lugar de tua habitação, e perdoa, age, e dá a cada um conforme a todos os seus caminhos, cujo coração tu conheces (porque somente tu conheces o coração de todos os filhos dos homens),"
                 }
             ]
@@ -357,7 +369,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "para que te temam todos os dias que viverem na terra que deste aos nossos pais."
                 }
             ]
@@ -366,7 +378,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Também o estrangeiro, que não for do teu povo Israel, vier de terras distantes por causa do teu nome,"
                 }
             ]
@@ -375,7 +387,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "(porque ouvirão do teu grande nome, e da tua mão forte, e do teu braço estendido), e vier orar voltado a esta casa,"
                 }
             ]
@@ -384,7 +396,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "ouve tu nos céus, o lugar da tua habitação, e faze conforme a tudo o que o estrangeiro a ti clamar, a fim de que todos os povos da terra conheçam o teu nome, e te temam como o teu povo Israel, e saibam que o teu nome é invocado sobre esta casa que eu edifiquei."
                 }
             ]
@@ -393,7 +405,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Quando o teu povo sair em batalha contra o seu inimigo, pelo caminho que os enviares, e orarem ao SENHOR, voltados à cidade que tu escolheste, e a esta casa que eu edifiquei ao teu nome,"
                 }
             ]
@@ -402,7 +414,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "ouve, então, nos céus a sua oração e a sua súplica, e faze-lhes justiça."
                 }
             ]
@@ -411,7 +423,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Quando pecarem contra ti (porque ninguém há que não peque) e te irares contra eles, e os entregares ao inimigo, para que os prendam e os levem à terra do inimigo, esteja longe ou próxima,"
                 }
             ]
@@ -420,7 +432,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "e na terra onde forem levados cativos eles caírem em si, e se converterem, e te suplicarem na terra do seu cativeiro, dizendo: Pecamos, praticamos perversidade, cometemos maldade;"
                 }
             ]
@@ -429,7 +441,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "e se converterem a ti com todo o seu coração e com toda a sua alma, na terra do seus inimigos que os levaram cativos, e orarem a ti voltados à sua terra, que deste a seus pais, à cidade que tu escolheste e a casa que edifiquei ao teu nome;"
                 }
             ]
@@ -438,7 +450,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Tu ouvirás nos céus, na habitação de tua morada, sua oração e sua súplica, e lhes farás direito;"
                 }
             ]
@@ -447,7 +459,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "E perdoa ao teu povo que houver pecado contra ti, e todas suas transgressões com que se houverem rebelado contra ti; e concede-lhes misericórdia da parte dos que os teem cativos, para que tenham compaixão deles."
                 }
             ]
@@ -456,7 +468,7 @@
             "verse": 51,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Porque eles são o teu povo e a tua propriedade, que tiraste do Egito, do meio do forno de ferro."
                 }
             ]
@@ -465,7 +477,7 @@
             "verse": 52,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Que os teus olhos estejam abertos à súplica do teu servo e à súplica do teu povo Israel, a fim de os ouvires em tudo pelo qual clamarem a ti."
                 }
             ]
@@ -474,7 +486,7 @@
             "verse": 53,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Pois tu os separaste de todos os povos da terra para que fossem propriedade tua, como o disseste por meio do teu servo Moisés, quando tiraste os nossos antepassados do Egito, ó Senhor DEUS."
                 }
             ]
@@ -501,7 +513,7 @@
             "verse": 56,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Bendito seja o SENHOR, que deu repouso ao seu povo Israel, conforme a tudo o que disse; nenhuma palavra falhou de todas as suas boas promessas que falou por meio de seu servo Moisés."
                 }
             ]
@@ -510,7 +522,7 @@
             "verse": 57,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Seja conosco o SENHOR, nosso Deus, como foi com nossos antepassados; que ele não nos desampare, nem nos deixe;"
                 }
             ]
@@ -519,7 +531,7 @@
             "verse": 58,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "mas incline os nossos corações a ele, para que andemos em todos os seus caminhos, e guardemos os seus mandamentos, seus estatutos e suas ordenanças, os quais ele prescreveu aos nossos antepassados."
                 }
             ]
@@ -528,7 +540,7 @@
             "verse": 59,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "E que estas minhas palavras com que supliquei diante do SENHOR estejam próximas do SENHOR, nosso Deus, de dia e de noite, para que ele proteja a causa de seu servo, e a causa de seu povo Israel, cada coisa em seu dia;"
                 }
             ]
@@ -537,7 +549,7 @@
             "verse": 60,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "a fim de que todos os povos da terra saibam que o SENHOR é Deus, e que não há outro."
                 }
             ]
@@ -546,7 +558,7 @@
             "verse": 61,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Seja, pois, o vosso coração íntegro com o SENHOR, nosso Deus, para andardes nos seus estatutos, e guardardes os seus mandamentos, como hoje."
                 }
             ]
