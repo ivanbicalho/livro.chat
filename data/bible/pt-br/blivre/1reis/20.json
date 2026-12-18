@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ben_hadad_messengers",
                     "text": "Assim disse Ben-Hadade: Tua prata e teu ouro são meus, e tuas mulheres e teus filhos belos são meus."
                 }
             ]
@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei de Israel respondeu, e disse: Como tu dizes, rei senhor meu, eu sou teu, e tudo o que tenho."
+                    "text": "E o rei de Israel respondeu, e disse:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Como tu dizes, rei senhor meu, eu sou teu, e tudo o que tenho."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltando os mensageiros outra vez, disseram: Assim disse Ben-Hadade: Eu te enviei a dizer: Tua prata e teu ouro, e tuas mulheres e teus filhos me darás."
+                    "text": "E voltando os mensageiros outra vez, disseram:"
+                },
+                {
+                    "speaker": "ben_hadad_messengers",
+                    "text": "Assim disse Ben-Hadade: Eu te enviei a dizer: Tua prata e teu ouro, e tuas mulheres e teus filhos me darás."
                 }
             ]
         },
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ben_hadad_messengers",
                     "text": "Além disso, amanhã a estas horas enviarei eu a ti meus servos, os quais vasculharão a tua casa, e as casas de teus servos; e tomarão com suas mãos, e levarão tudo o que for precioso que tiveres."
                 }
             ]
@@ -61,7 +69,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei de Israel chamou a todos os anciãos da terra, e disse-lhes: Entendei, e vede agora como este não busca a não ser mal: pois que enviou a mim por minhas mulheres e meus filhos, e por minha prata e por meu ouro; e eu não se o neguei."
+                    "text": "Então o rei de Israel chamou a todos os anciãos da terra, e disse-lhes:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Entendei, e vede agora como este não busca a não ser mal: pois que enviou a mim por minhas mulheres e meus filhos, e por minha prata e por meu ouro; e eu não se o neguei."
                 }
             ]
         },
@@ -70,7 +82,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos os anciãos e todo o povo lhe responderam: Não lhe obedeças, nem faças o que te pede."
+                    "text": "E todos os anciãos e todo o povo lhe responderam:"
+                },
+                {
+                    "speaker": "elders_people_samaria",
+                    "text": "Não lhe obedeças, nem faças o que te pede."
                 }
             ]
         },
@@ -79,7 +95,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele respondeu aos embaixadores de Ben-Hadade: Dizei ao rei meu senhor: Farei tudo o que mandaste a teu servo ao princípio; mas isto não posso fazer. E os embaixadores foram, e deram-lhe a resposta."
+                    "text": "Então ele respondeu aos embaixadores de Ben-Hadade:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Dizei ao rei meu senhor: Farei tudo o que mandaste a teu servo ao princípio; mas isto não posso fazer."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os embaixadores foram, e deram-lhe a resposta."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ben-Hadade converteu a enviar-lhe a dizer: Assim me façam os deuses, e assim me acrescentem, que o pó de Samaria não bastará aos punhos de todo o povo que me segue."
+                    "text": "E Ben-Hadade converteu a enviar-lhe a dizer:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Assim me façam os deuses, e assim me acrescentem, que o pó de Samaria não bastará aos punhos de todo o povo que me segue."
                 }
             ]
         },
@@ -97,7 +125,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei de Israel respondeu, e disse: Dizei-lhe, que não se glorie o que se cinge, como o que já se descinge."
+                    "text": "E o rei de Israel respondeu, e disse:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Dizei-lhe, que não se glorie o que se cinge, como o que já se descinge."
                 }
             ]
         },
@@ -106,7 +138,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ele ouviu esta palavra, estando bebendo com os reis nas tendas, disse a seus servos: Ponde. E eles puseram contra a cidade."
+                    "text": "E quando ele ouviu esta palavra, estando bebendo com os reis nas tendas, disse a seus servos:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Ponde."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles puseram contra a cidade."
                 }
             ]
         },
@@ -115,7 +155,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que um profeta se chegou a Acabe rei de Israel; e lhe disse: Assim disse o SENHOR: Viste esta grande multidão? Eis que eu a entregarei hoje em tua mão, para que conheças que eu sou o SENHOR."
+                    "text": "E eis que um profeta se chegou a Acabe rei de Israel; e lhe disse:"
+                },
+                {
+                    "speaker": "samaria_prophet",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Viste esta grande multidão? Eis que eu a entregarei hoje em tua mão, para que conheças que eu sou o SENHOR."
                 }
             ]
         },
@@ -124,7 +172,39 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Acabe: Por meio de quem? E ele disse: Assim disse o SENHOR: Por meio dos criados dos príncipes das províncias. E disse Acabe: Quem começará a batalha? E ele respondeu: Tu."
+                    "text": "E respondeu Acabe:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Por meio de quem?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "samaria_prophet",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por meio dos criados dos príncipes das províncias."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse Acabe:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Quem começará a batalha?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "samaria_prophet",
+                    "text": "Tu."
                 }
             ]
         },
@@ -151,7 +231,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os criados dos príncipes das províncias saíram os primeiros. E havia Ben-Hadade enviado quem lhe deu aviso, dizendo: Saíram homens de Samaria."
+                    "text": "E os criados dos príncipes das províncias saíram os primeiros. E havia Ben-Hadade enviado quem lhe deu aviso, dizendo:"
+                },
+                {
+                    "speaker": "syrian_scouts",
+                    "text": "Saíram homens de Samaria."
                 }
             ]
         },
@@ -160,7 +244,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele então disse: Se saíram por paz, tomai-os vivos; e se saíram para lutar, tomai-os vivos."
+                    "text": "Ele então disse:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Se saíram por paz, tomai-os vivos; e se saíram para lutar, tomai-os vivos."
                 }
             ]
         },
@@ -196,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chegando-se logo o profeta ao rei de Israel, lhe disse: Vai, fortalece-te, e considera e olha o que hás de fazer; porque passado o ano, o rei da Síria há de vir contra ti."
+                    "text": "Chegando-se logo o profeta ao rei de Israel, lhe disse:"
+                },
+                {
+                    "speaker": "samaria_prophet",
+                    "text": "Vai, fortalece-te, e considera e olha o que hás de fazer; porque passado o ano, o rei da Síria há de vir contra ti."
                 }
             ]
         },
@@ -205,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os servos do rei da Síria lhe disseram: seus deuses são deuses dos montes, por isso nos venceram; mas se lutássemos com eles na planície, se verá se não os vencemos."
+                    "text": "E os servos do rei da Síria lhe disseram:"
+                },
+                {
+                    "speaker": "ben_hadad_servants",
+                    "text": "seus deuses são deuses dos montes, por isso nos venceram; mas se lutássemos com eles na planície, se verá se não os vencemos."
                 }
             ]
         },
@@ -213,7 +309,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ben_hadad_servants",
                     "text": "Faze, pois assim: Tira aos reis cada um de seu posto, e põe capitães em lugar deles."
                 }
             ]
@@ -222,8 +318,12 @@
             "verse": 25,
             "segments": [
                 {
+                    "speaker": "ben_hadad_servants",
+                    "text": "E tu, forma-te outro exército como o exército que perdeste, cavalos por cavalos, e carros por carros; logo lutaremos com eles em campo raso, e veremos se não os vencemos."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E tu, forma-te outro exército como o exército que perdeste, cavalos por cavalos, e carros por carros; logo lutaremos com eles em campo raso, e veremos se não os vencemos. E ele lhes deu ouvido, e o fez assim."
+                    "text": "E ele lhes deu ouvido, e o fez assim."
                 }
             ]
         },
@@ -250,7 +350,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chegando-se então o homem de Deus ao rei de Israel, falou-lhe dizendo: Assim disse o SENHOR: Porquanto os sírios disseram, o SENHOR é Deus dos montes, não Deus dos vales, eu entregarei toda esta grande multidão em tua mão, para que conheçais que eu sou o SENHOR."
+                    "text": "Chegando-se então o homem de Deus ao rei de Israel, falou-lhe dizendo:"
+                },
+                {
+                    "speaker": "man_of_god_ahab",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Porquanto os sírios disseram, o SENHOR é Deus dos montes, não Deus dos vales, eu entregarei toda esta grande multidão em tua mão, para que conheçais que eu sou o SENHOR."
                 }
             ]
         },
@@ -277,7 +385,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então seus servos lhe disseram: Eis que, ouvimos dos reis da casa de Israel que são reis clementes: ponhamos, pois, agora sacos em nossos lombos, e cordas em nossas cabeças, e saiamos ao rei de Israel: porventura te salvará a vida."
+                    "text": "Então seus servos lhe disseram:"
+                },
+                {
+                    "speaker": "ben_hadad_servants",
+                    "text": "Eis que, ouvimos dos reis da casa de Israel que são reis clementes: ponhamos, pois, agora sacos em nossos lombos, e cordas em nossas cabeças, e saiamos ao rei de Israel: porventura te salvará a vida."
                 }
             ]
         },
@@ -286,7 +398,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cingiram, pois seus lombos de sacos, e cordas a suas cabeças, e vieram ao rei de Israel, e disseram-lhe: Teu servo Ben-Hadade disse: Rogo-te que viva minha alma. E ele respondeu: Se ele vive ainda, meu irmão é."
+                    "text": "Cingiram, pois seus lombos de sacos, e cordas a suas cabeças, e vieram ao rei de Israel, e disseram-lhe:"
+                },
+                {
+                    "speaker": "ben_hadad_servants",
+                    "text": "Teu servo Ben-Hadade disse: Rogo-te que viva minha alma."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Se ele vive ainda, meu irmão é."
                 }
             ]
         },
@@ -295,7 +419,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Isto tomaram aqueles homens por bom presságio, e logo tomaram esta palavra de sua boca, e disseram: Teu irmão Ben-Hadade! E ele disse: Ide, e trazei-lhe. Ben-Hadade então se apresentou a Acabe, e ele lhe fez subir em um carro."
+                    "text": "Isto tomaram aqueles homens por bom presságio, e logo tomaram esta palavra de sua boca, e disseram:"
+                },
+                {
+                    "speaker": "ben_hadad_servants",
+                    "text": "Teu irmão Ben-Hadade!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Ide, e trazei-lhe."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ben-Hadade então se apresentou a Acabe, e ele lhe fez subir em um carro."
                 }
             ]
         },
@@ -304,7 +444,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Ben-Hadade: As cidades que meu pai tomou ao teu, eu as restituirei; e faze praças em Damasco para ti, como meu pai as fez em Samaria. E eu, disse Acabe, te deixarei partir com esta aliança. Fez, pois com ele aliança, e deixou-lhe ir."
+                    "text": "E disse-lhe Ben-Hadade:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "As cidades que meu pai tomou ao teu, eu as restituirei; e faze praças em Damasco para ti, como meu pai as fez em Samaria."
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "E eu,"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "disse Acabe,"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "te deixarei partir com esta aliança."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Fez, pois com ele aliança, e deixou-lhe ir."
                 }
             ]
         },
@@ -313,7 +473,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então um homem dos filhos dos profetas disse a seu companheiro por palavra de Deus: Fere-me agora. Mas o outro homem não quis ferir-lhe."
+                    "text": "Então um homem dos filhos dos profetas disse a seu companheiro por palavra de Deus:"
+                },
+                {
+                    "speaker": "disguised_prophet",
+                    "text": "Fere-me agora."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas o outro homem não quis ferir-lhe."
                 }
             ]
         },
@@ -322,7 +490,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Porquanto não obedeceste à palavra do SENHOR, eis que em apartando-te de mim, te ferirá um leão. E quando se separou dele, encontrou-lhe um leão, e feriu-lhe."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "disguised_prophet",
+                    "text": "Porquanto não obedeceste à palavra do SENHOR, eis que em apartando-te de mim, te ferirá um leão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E quando se separou dele, encontrou-lhe um leão, e feriu-lhe."
                 }
             ]
         },
@@ -331,7 +507,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Encontrou-se logo com outro homem, e disse-lhe: Fere-me agora. E o homem lhe deu um golpe, e fez-lhe uma ferida."
+                    "text": "Encontrou-se logo com outro homem, e disse-lhe:"
+                },
+                {
+                    "speaker": "disguised_prophet",
+                    "text": "Fere-me agora."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o homem lhe deu um golpe, e fez-lhe uma ferida."
                 }
             ]
         },
@@ -349,7 +533,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando o rei passava, ele deu vozes ao rei, e disse: Teu servo saiu entre a tropa: e eis que um, que estava a sair, trouxe-me um homem, dizendo: Guarda a este homem, e se ele vier a faltar, tua vida será pela dele, ou pagarás um talento de prata."
+                    "text": "E quando o rei passava, ele deu vozes ao rei, e disse:"
+                },
+                {
+                    "speaker": "disguised_prophet",
+                    "text": "Teu servo saiu entre a tropa: e eis que um, que estava a sair, trouxe-me um homem, dizendo: Guarda a este homem, e se ele vier a faltar, tua vida será pela dele, ou pagarás um talento de prata."
                 }
             ]
         },
@@ -357,8 +545,16 @@
             "verse": 40,
             "segments": [
                 {
+                    "speaker": "disguised_prophet",
+                    "text": "E quando o teu servo estava ocupado à uma parte e à outra, ele desapareceu."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E quando o teu servo estava ocupado à uma parte e à outra, ele desapareceu. Então o rei de Israel lhe disse: Essa será tua sentença: tu a pronunciaste."
+                    "text": "Então o rei de Israel lhe disse:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Essa será tua sentença: tu a pronunciaste."
                 }
             ]
         },
@@ -376,7 +572,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Assim disse o SENHOR: Porquanto soltaste da mão o homem de meu anátema, tua vida será pela sua, e teu povo pelo seu."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "disguised_prophet",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Porquanto soltaste da mão o homem de meu anátema, tua vida será pela sua, e teu povo pelo seu."
                 }
             ]
         },

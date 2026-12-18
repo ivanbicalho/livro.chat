@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Tu sabes como meu pai Davi não pôde edificar uma casa ao nome do SENHOR, seu Deus, por causa das guerras que o cercaram, até que o SENHOR pôs os seus inimigos debaixo das plantas de seus pés."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Porém agora o SENHOR, meu Deus, me deu repouso por todos os lados; nem há adversários, nem encontro mal algum."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Eu, portanto, decidi edificar uma casa ao nome do SENHOR, meu Deus, como o SENHOR o falou ao meu pai Davi, dizendo: Teu filho, que eu porei em teu lugar no teu trono, ele edificará uma casa ao meu nome."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Manda, pois, agora, que me cortem cedros do Líbano; e meus servos estarão com os teus servos, e eu te darei o salário dos teus servos conforme a tudo o que disseres; porque tu sabes que ninguém há entre nós que saiba cortar a madeira como os sidônios."
                 }
             ]
@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Hirão ouviu as palavras de Salomão, alegrou-se em grande maneira, e disse: Bendito seja hoje o SENHOR, que deu filho sábio a Davi sobre este povo tão grande."
+                    "text": "E quando Hirão ouviu as palavras de Salomão, alegrou-se em grande maneira, e disse:"
+                },
+                {
+                    "speaker": "hiram",
+                    "text": "Bendito seja hoje o SENHOR, que deu filho sábio a Davi sobre este povo tão grande."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou Hirão a dizer a Salomão: Ouvi o que me mandaste a dizer: eu farei tudo o que te satisfizer acerca da madeira de cedro, e a madeira de faia."
+                    "text": "E enviou Hirão a dizer a Salomão:"
+                },
+                {
+                    "speaker": "hiram",
+                    "text": "Ouvi o que me mandaste a dizer: eu farei tudo o que te satisfizer acerca da madeira de cedro, e a madeira de faia."
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hiram",
                     "text": "Meus servos a levarão desde o Líbano à mar; e eu a porei em balsas pelo mar até o lugar que tu me assinalares, e ali se desatará, e tu a tomarás: e tu farás minha vontade em dar de comer à minha família."
                 }
             ]

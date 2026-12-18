@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Elias Tisbita, que era dos moradores de Gileade, disse a Acabe: Vive o SENHOR Deus de Israel, diante do qual estou, que não haverá chuva nem orvalho nestes anos, a não ser por minha palavra."
+                    "text": "Então Elias Tisbita, que era dos moradores de Gileade, disse a Acabe:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Vive o SENHOR Deus de Israel, diante do qual estou, que não haverá chuva nem orvalho nestes anos, a não ser por minha palavra."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Aparta-te daqui, e volta-te ao oriente, e esconde-te no ribeiro de Querite, que está diante do Jordão;"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E beberás do ribeiro; e eu ei mandado aos corvos que te deem ali de comer."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Levanta-te, vai-te a Sarepta de Sidom, e ali morarás: eis que eu mandei ali a uma mulher viúva que te sustente."
                 }
             ]
@@ -88,7 +92,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele se levantou, e se foi a Sarepta. E quando chegou à porta da cidade, eis que uma mulher viúva que estava ali colhendo gravetos; e ele a chamou, e disse-lhe: Rogo-te que me tragas um pouco de água em um vaso, para que beba."
+                    "text": "Então ele se levantou, e se foi a Sarepta. E quando chegou à porta da cidade, eis que uma mulher viúva que estava ali colhendo gravetos; e ele a chamou, e disse-lhe:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Rogo-te que me tragas um pouco de água em um vaso, para que beba."
                 }
             ]
         },
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E indo ela para trazê-la, ele a voltou a chamar, e disse-lhe: Rogo-te que me tragas também um bocado de pão em tua mão."
+                    "text": "E indo ela para trazê-la, ele a voltou a chamar, e disse-lhe:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Rogo-te que me tragas também um bocado de pão em tua mão."
                 }
             ]
         },
@@ -106,7 +118,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela respondeu: Vive o SENHOR Deus teu, que não tenho pão cozido; que somente um punhado de farinha tenho no jarro, e um pouco de azeite em uma botija: e agora cozia dois gravetos, para entrar-me e prepará-lo para mim e para meu filho, e que o comamos, e morramos."
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "widow_zarephath",
+                    "text": "Vive o SENHOR Deus teu, que não tenho pão cozido; que somente um punhado de farinha tenho no jarro, e um pouco de azeite em uma botija: e agora cozia dois gravetos, para entrar-me e prepará-lo para mim e para meu filho, e que o comamos, e morramos."
                 }
             ]
         },
@@ -115,7 +131,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Elias lhe disse: Não tenhas temor; vai, face como disseste: porém faze-me a mim primeiro disso uma pequena torta cozida debaixo da cinza, e traze-a a mim; e depois farás para ti e para teu filho."
+                    "text": "E Elias lhe disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Não tenhas temor; vai, face como disseste: porém faze-me a mim primeiro disso uma pequena torta cozida debaixo da cinza, e traze-a a mim; e depois farás para ti e para teu filho."
                 }
             ]
         },
@@ -123,8 +143,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque o SENHOR Deus de Israel disse assim: O jarro da farinha não esvaziará, nem se diminuirá a botija do azeite, até aquele dia que o SENHOR dará chuva sobre a face da terra."
+                    "speaker": "elijah",
+                    "text": "Porque o SENHOR Deus de Israel disse assim:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O jarro da farinha não esvaziará, nem se diminuirá a botija do azeite, até aquele dia que o SENHOR dará chuva sobre a face da terra."
                 }
             ]
         },
@@ -160,7 +184,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse a Elias: Que tenho eu contigo, homem de Deus? Vieste a mim para trazer em memória minhas iniquidades, e para fazer-me morrer meu filho?"
+                    "text": "E ela disse a Elias:"
+                },
+                {
+                    "speaker": "widow_zarephath",
+                    "text": "Que tenho eu contigo, homem de Deus? Vieste a mim para trazer em memória minhas iniquidades, e para fazer-me morrer meu filho?"
                 }
             ]
         },
@@ -169,7 +197,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Dá-me aqui teu filho. Então ele o tomou de seu colo, e levou-o à câmara de onde ele estava, e pôs-lhe sobre sua cama;"
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Dá-me aqui teu filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então ele o tomou de seu colo, e levou-o à câmara de onde ele estava, e pôs-lhe sobre sua cama;"
                 }
             ]
         },
@@ -178,7 +214,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E clamando ao SENHOR, disse: SENHOR Deus meu, ainda à viúva em cuja casa eu estou hospedado afligiste, matando-lhe seu filho?"
+                    "text": "E clamando ao SENHOR, disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "SENHOR Deus meu, ainda à viúva em cuja casa eu estou hospedado afligiste, matando-lhe seu filho?"
                 }
             ]
         },
@@ -187,7 +227,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele se estendeu sobre o menino três vezes, e clamou ao SENHOR, e disse: SENHOR Deus meu, rogo-te que volte a alma deste menino a suas entranhas."
+                    "text": "E ele se estendeu sobre o menino três vezes, e clamou ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "SENHOR Deus meu, rogo-te que volte a alma deste menino a suas entranhas."
                 }
             ]
         },
@@ -205,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomando logo Elias ao menino, trouxe-o da câmara à casa, e deu-o à sua mãe, e disse-lhe Elias: Olha, teu filho vive."
+                    "text": "Tomando logo Elias ao menino, trouxe-o da câmara à casa, e deu-o à sua mãe, e disse-lhe Elias:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Olha, teu filho vive."
                 }
             ]
         },
@@ -214,7 +262,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então a mulher disse a Elias: Agora conheço que tu és homem de Deus, e que a palavra do SENHOR é verdade em tua boca."
+                    "text": "Então a mulher disse a Elias:"
+                },
+                {
+                    "speaker": "widow_zarephath",
+                    "text": "Agora conheço que tu és homem de Deus, e que a palavra do SENHOR é verdade em tua boca."
                 }
             ]
         }

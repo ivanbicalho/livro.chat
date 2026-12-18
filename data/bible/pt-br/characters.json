@@ -76,6 +76,10 @@
         "name": "Adoni-Zedeque"
     },
     {
+        "id": "adonijah",
+        "name": "Adonias"
+    },
+    {
         "id": "adulteress",
         "name": "Mulher adúltera"
     },
@@ -84,8 +88,24 @@
         "name": "Agague"
     },
     {
+        "id": "ahab",
+        "name": "Acabe"
+    },
+    {
+        "id": "ahab_prophets",
+        "name": "Profetas de Acabe"
+    },
+    {
+        "id": "ahaziah_israel",
+        "name": "Acazias"
+    },
+    {
         "id": "ahijah",
         "name": "Aías"
+    },
+    {
+        "id": "ahijah_prophet",
+        "name": "Aías, o profeta"
     },
     {
         "id": "ahimaaz",
@@ -148,12 +168,20 @@
         "name": "Tropa e oficiais"
     },
     {
+        "id": "asa",
+        "name": "Asa"
+    },
+    {
         "id": "asahel",
         "name": "Asael"
     },
     {
         "id": "ashdod_men",
         "name": "Homens de Asdode"
+    },
+    {
+        "id": "baal_prophets",
+        "name": "Profetas de Baal"
     },
     {
         "id": "bahurim_woman",
@@ -198,6 +226,22 @@
     {
         "id": "beloved_disciple",
         "name": "Discípulo amado"
+    },
+    {
+        "id": "ben_hadad",
+        "name": "Ben-Hadade"
+    },
+    {
+        "id": "ben_hadad_messengers",
+        "name": "Mensageiros de Ben-Hadade"
+    },
+    {
+        "id": "ben_hadad_servants",
+        "name": "Servos de Ben-Hadade"
+    },
+    {
+        "id": "benaiah",
+        "name": "Benaia"
     },
     {
         "id": "benjamite_messenger",
@@ -270,6 +314,14 @@
     {
         "id": "capernaum_jews",
         "name": "Judeus de Cafarnaum"
+    },
+    {
+        "id": "carmel_people",
+        "name": "Povo no Carmelo"
+    },
+    {
+        "id": "chariot_captains",
+        "name": "Capitães dos carros"
     },
     {
         "id": "chief_priests",
@@ -364,6 +416,10 @@
         "name": "Discípulos"
     },
     {
+        "id": "disguised_prophet",
+        "name": "Profeta disfarçado"
+    },
+    {
         "id": "doeg",
         "name": "Doegue"
     },
@@ -408,6 +464,10 @@
         "name": "Ecronitas"
     },
     {
+        "id": "elders_people_samaria",
+        "name": "Anciãos e povo de Samaria"
+    },
+    {
         "id": "eleazar",
         "name": "Eleazar"
     },
@@ -418,6 +478,18 @@
     {
         "id": "eliab",
         "name": "Eliabe"
+    },
+    {
+        "id": "elijah",
+        "name": "Elias"
+    },
+    {
+        "id": "elijah_servant",
+        "name": "Criado de Elias"
+    },
+    {
+        "id": "elisha",
+        "name": "Eliseu"
     },
     {
         "id": "elkanah",
@@ -456,6 +528,10 @@
         "name": "Eva"
     },
     {
+        "id": "false_witnesses",
+        "name": "Falsas testemunhas"
+    },
+    {
         "id": "feast_crowd",
         "name": "Multidão da festa"
     },
@@ -466,6 +542,10 @@
     {
         "id": "field_man",
         "name": "Homem no campo"
+    },
+    {
+        "id": "first_mother",
+        "name": "Primeira mulher"
     },
     {
         "id": "gaal",
@@ -548,6 +628,10 @@
         "name": "Gregos"
     },
     {
+        "id": "hadad_edomite",
+        "name": "Hadade"
+    },
+    {
         "id": "hagar",
         "name": "Agar"
     },
@@ -580,6 +664,10 @@
         "name": "Hira"
     },
     {
+        "id": "hiram",
+        "name": "Hirão"
+    },
+    {
         "id": "hittites",
         "name": "Filhos de Hete"
     },
@@ -602,6 +690,10 @@
     {
         "id": "ish_bosheth",
         "name": "Is-Bosete"
+    },
+    {
+        "id": "israel_assembly",
+        "name": "Congregação de Israel"
     },
     {
         "id": "israel_elders_aphek",
@@ -688,6 +780,10 @@
         "name": "Jebuseus"
     },
     {
+        "id": "jehoshaphat",
+        "name": "Josafá"
+    },
+    {
         "id": "jephthah",
         "name": "Jefté"
     },
@@ -702,6 +798,10 @@
     {
         "id": "jericho_spies",
         "name": "Espias enviados a Jericó"
+    },
+    {
+        "id": "jeroboam",
+        "name": "Jeroboão"
     },
     {
         "id": "jerusalem_people",
@@ -730,6 +830,14 @@
     {
         "id": "jews",
         "name": "Judeus"
+    },
+    {
+        "id": "jezebel",
+        "name": "Jezabel"
+    },
+    {
+        "id": "jezreel_elders",
+        "name": "Anciãos de Jezreel"
     },
     {
         "id": "joab",
@@ -766,6 +874,10 @@
     {
         "id": "jonathan",
         "name": "Jônatas"
+    },
+    {
+        "id": "jonathan_abiathar",
+        "name": "Jônatas, filho de Abiatar"
     },
     {
         "id": "jonathan_armorbearer",
@@ -892,8 +1004,16 @@
         "name": "Sobi, Maquir e Barzilai"
     },
     {
+        "id": "man_of_god_ahab",
+        "name": "Homem de Deus"
+    },
+    {
         "id": "man_of_god_eli",
         "name": "Homem de Deus"
+    },
+    {
+        "id": "man_of_god_judah",
+        "name": "Homem de Deus de Judá"
     },
     {
         "id": "manoah",
@@ -946,6 +1066,14 @@
     {
         "id": "micah_mother",
         "name": "Mãe de Mica"
+    },
+    {
+        "id": "micaiah",
+        "name": "Micaías"
+    },
+    {
+        "id": "micaiah_messenger",
+        "name": "Mensageiro enviado a Micaías"
     },
     {
         "id": "michal",
@@ -1016,6 +1144,10 @@
         "name": "Criado de Nabal"
     },
     {
+        "id": "naboth",
+        "name": "Nabote"
+    },
+    {
         "id": "nahash",
         "name": "Naás"
     },
@@ -1064,6 +1196,10 @@
         "name": "Servos do nobre"
     },
     {
+        "id": "obadiah",
+        "name": "Obadias"
+    },
+    {
         "id": "officer",
         "name": "Oficial"
     },
@@ -1074,6 +1210,14 @@
     {
         "id": "old_man_gibeah",
         "name": "Velho de Gibeá"
+    },
+    {
+        "id": "old_prophet_bethel",
+        "name": "Velho profeta de Betel"
+    },
+    {
+        "id": "old_prophet_sons",
+        "name": "Velho profeta e seus filhos"
     },
     {
         "id": "onlookers",
@@ -1094,6 +1238,10 @@
     {
         "id": "people",
         "name": "Povo"
+    },
+    {
+        "id": "people_gihon",
+        "name": "Povo em Giom"
     },
     {
         "id": "people_gilgal",
@@ -1125,6 +1273,10 @@
     },
     {
         "id": "pharaoh_exodus",
+        "name": "Faraó"
+    },
+    {
+        "id": "pharaoh_hadad",
         "name": "Faraó"
     },
     {
@@ -1208,6 +1360,10 @@
         "name": "Proverbistas"
     },
     {
+        "id": "queen_sheba",
+        "name": "Rainha de Sabá"
+    },
+    {
         "id": "rachel",
         "name": "Raquel"
     },
@@ -1232,12 +1388,24 @@
         "name": "Recabe e Baaná"
     },
     {
+        "id": "rehoboam",
+        "name": "Roboão"
+    },
+    {
+        "id": "rehoboam_young_men",
+        "name": "Rapazes de Roboão"
+    },
+    {
         "id": "reuben",
         "name": "Rúben"
     },
     {
         "id": "ruth",
         "name": "Rute"
+    },
+    {
+        "id": "samaria_prophet",
+        "name": "Profeta em Samaria"
     },
     {
         "id": "samaritan_woman",
@@ -1316,6 +1484,10 @@
         "name": "Escribas e fariseus"
     },
     {
+        "id": "second_mother",
+        "name": "Outra mulher"
+    },
+    {
         "id": "serpent",
         "name": "Serpente"
     },
@@ -1368,6 +1540,14 @@
         "name": "Soldados"
     },
     {
+        "id": "solomon",
+        "name": "Salomão"
+    },
+    {
+        "id": "solomon_elders",
+        "name": "Anciãos de Salomão"
+    },
+    {
         "id": "spies",
         "name": "Espias"
     },
@@ -1378,6 +1558,10 @@
     {
         "id": "succoth_chiefs",
         "name": "Principais de Sucote"
+    },
+    {
+        "id": "syrian_scouts",
+        "name": "Vigias sírios"
     },
     {
         "id": "tamar",
@@ -1436,6 +1620,10 @@
         "name": "Moças que buscavam água"
     },
     {
+        "id": "widow_zarephath",
+        "name": "Viúva de Sarepta"
+    },
+    {
         "id": "worthless_men",
         "name": "Homens ímpios"
     },
@@ -1458,6 +1646,10 @@
     {
         "id": "zebul",
         "name": "Zebul"
+    },
+    {
+        "id": "zedekiah_chenaanah",
+        "name": "Zedequias, filho de Quenaaná"
     },
     {
         "id": "zelophehad_daughters",

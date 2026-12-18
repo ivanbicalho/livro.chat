@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Acabe falou a Nabote, dizendo: Dá-me tua vinha para uma horta de legumes, porque está próxima, junto a minha casa, e eu te darei por ela outra vinha melhor que esta; ou se melhor te parecer, te pagarei seu valor em dinheiro."
+                    "text": "E Acabe falou a Nabote, dizendo:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Dá-me tua vinha para uma horta de legumes, porque está próxima, junto a minha casa, e eu te darei por ela outra vinha melhor que esta; ou se melhor te parecer, te pagarei seu valor em dinheiro."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Nabote respondeu a Acabe: Guarde-me o SENHOR de que eu te dê a ti a propriedade de meus pais."
+                    "text": "E Nabote respondeu a Acabe:"
+                },
+                {
+                    "speaker": "naboth",
+                    "text": "Guarde-me o SENHOR de que eu te dê a ti a propriedade de meus pais."
                 }
             ]
         },
@@ -34,7 +42,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio Acabe à sua casa triste e irritado, pela palavra que Nabote de Jezreel havia lhe respondido, dizendo: Não te darei a propriedade de meus pais. E deitou-se em sua cama, e virou seu rosto, e não comeu pão."
+                    "text": "E veio Acabe à sua casa triste e irritado, pela palavra que Nabote de Jezreel havia lhe respondido, dizendo:"
+                },
+                {
+                    "speaker": "naboth",
+                    "text": "Não te darei a propriedade de meus pais."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E deitou-se em sua cama, e virou seu rosto, e não comeu pão."
                 }
             ]
         },
@@ -43,7 +59,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio a ele sua mulher Jezabel, e disse-lhe: Por que está tão triste teu espírito, e não comes pão?"
+                    "text": "E veio a ele sua mulher Jezabel, e disse-lhe:"
+                },
+                {
+                    "speaker": "jezebel",
+                    "text": "Por que está tão triste teu espírito, e não comes pão?"
                 }
             ]
         },
@@ -52,7 +72,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Porque falei com Nabote de Jezreel, e disse-lhe que me desse sua vinha por dinheiro, ou que, se mais quisesse, eu lhe daria outra vinha por ela; e ele respondeu: Eu não te darei minha vinha."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Porque falei com Nabote de Jezreel, e disse-lhe que me desse sua vinha por dinheiro, ou que, se mais quisesse, eu lhe daria outra vinha por ela; e ele respondeu: Eu não te darei minha vinha."
                 }
             ]
         },
@@ -61,7 +85,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sua mulher Jezabel lhe disse: És tu agora rei sobre Israel? Levanta-te, e come pão, e alegra-te: eu te darei a vinha de Nabote de Jezreel."
+                    "text": "E sua mulher Jezabel lhe disse:"
+                },
+                {
+                    "speaker": "jezebel",
+                    "text": "És tu agora rei sobre Israel? Levanta-te, e come pão, e alegra-te: eu te darei a vinha de Nabote de Jezreel."
                 }
             ]
         },
@@ -79,7 +107,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E as cartas que escreveu diziam assim: Proclamai jejum, e ponde a Nabote em posição de destaque do povo;"
+                    "text": "E as cartas que escreveu diziam assim:"
+                },
+                {
+                    "speaker": "jezebel",
+                    "text": "Proclamai jejum, e ponde a Nabote em posição de destaque do povo;"
                 }
             ]
         },
@@ -87,7 +119,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jezebel",
                     "text": "E ponde dois homens perversos diante dele, que testemunhem contra ele, e digam: Tu blasfemaste a Deus e ao rei. E então o tirai, e apedrejai-o, e morra."
                 }
             ]
@@ -115,7 +147,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Vieram então dois homens perversos, e sentaram-se diante dele: e aqueles homens de Belial testemunharam contra Nabote diante do povo, dizendo: Nabote blasfemou a Deus e ao rei. E tiraram-no fora da cidade, e apedrejaram-no com pedras, e morreu."
+                    "text": "Vieram então dois homens perversos, e sentaram-se diante dele: e aqueles homens de Belial testemunharam contra Nabote diante do povo, dizendo:"
+                },
+                {
+                    "speaker": "false_witnesses",
+                    "text": "Nabote blasfemou a Deus e ao rei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tiraram-no fora da cidade, e apedrejaram-no com pedras, e morreu."
                 }
             ]
         },
@@ -124,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois enviaram a dizer a Jezabel: Nabote foi apedrejado e morto."
+                    "text": "Depois enviaram a dizer a Jezabel:"
+                },
+                {
+                    "speaker": "jezreel_elders",
+                    "text": "Nabote foi apedrejado e morto."
                 }
             ]
         },
@@ -133,7 +177,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Jezabel ouviu que Nabote havia sido apedrejado e morto, disse a Acabe: Levanta-te e possui a vinha de Nabote de Jezreel, que não te a quis dar por dinheiro; porque Nabote não vive, mas sim que está morto."
+                    "text": "E quando Jezabel ouviu que Nabote havia sido apedrejado e morto, disse a Acabe:"
+                },
+                {
+                    "speaker": "jezebel",
+                    "text": "Levanta-te e possui a vinha de Nabote de Jezreel, que não te a quis dar por dinheiro; porque Nabote não vive, mas sim que está morto."
                 }
             ]
         },
@@ -159,7 +207,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Levanta-te, desce a encontrar-te com Acabe rei de Israel, que está em Samaria: eis que ele está na vinha de Nabote, à qual desceu para tomar possessão dela."
                 }
             ]
@@ -168,7 +216,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E falar-lhe hás, dizendo: Assim disse o SENHOR: Não mataste e também possuíste? E voltarás a falar-lhe, dizendo: Assim disse o SENHOR: No mesmo lugar de onde lamberam os cães o sangue de Nabote, os cães lamberão também teu sangue, o teu mesmo."
                 }
             ]
@@ -178,7 +226,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Acabe disse a Elias: Achaste-me, inimigo meu? E ele respondeu: Eu te encontrei, porque te vendeste a fazer o mal diante do SENHOR."
+                    "text": "E Acabe disse a Elias:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Achaste-me, inimigo meu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "Eu te encontrei, porque te vendeste a fazer o mal diante do SENHOR."
                 }
             ]
         },
@@ -186,7 +246,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eu trago mal sobre ti, e varrerei tua posteridade, e exterminarei de Acabe todo macho, ao escravo e ao livre em Israel:"
                 }
             ]
@@ -195,7 +255,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu porei tua casa como a casa de Jeroboão filho de Nebate, e como a casa de Baasa filho de Aías; pela provocação com que me provocaste à ira, e com que fizeste pecar a Israel."
                 }
             ]
@@ -204,8 +264,12 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "De Jezabel também falou o SENHOR, dizendo: Os cães comerão a Jezabel no muro de Jezreel."
+                    "speaker": "elijah",
+                    "text": "De Jezabel também falou o SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Os cães comerão a Jezabel no muro de Jezreel."
                 }
             ]
         },
@@ -213,7 +277,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "O que de Acabe for morto na cidade, cães lhe comerão: e o que for morto no campo, comê-lo-ão as aves do céu."
                 }
             ]
@@ -258,7 +322,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não viste como Acabe se humilhou diante de mim? Pois porquanto se humilhou diante de mim, não trarei o mal em seus dias: nos dias de seu filho trarei o mal sobre sua casa."
                 }
             ]

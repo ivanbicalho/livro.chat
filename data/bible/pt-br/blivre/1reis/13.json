@@ -16,7 +16,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele clamou contra o altar por palavra do SENHOR, e disse: Altar, altar, assim disse o SENHOR: Eis que à casa de Davi nascerá um filho, chamado Josias, o qual sacrificará sobre ti aos sacerdotes dos altos que queimam sobre ti incenso; e sobre ti queimarão ossos humanos."
+                    "text": "Ele clamou contra o altar por palavra do SENHOR, e disse:"
+                },
+                {
+                    "speaker": "man_of_god_judah",
+                    "text": "Altar, altar, assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que à casa de Davi nascerá um filho, chamado Josias, o qual sacrificará sobre ti aos sacerdotes dos altos que queimam sobre ti incenso; e sobre ti queimarão ossos humanos."
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aquele mesmo dia deu um sinal, dizendo: Esta é o sinal de que o SENHOR falou: eis que que o altar se quebrará, e a cinza que sobre ele está se derramará."
+                    "text": "E aquele mesmo dia deu um sinal, dizendo:"
+                },
+                {
+                    "speaker": "man_of_god_judah",
+                    "text": "Esta é o sinal de que o SENHOR falou: eis que que o altar se quebrará, e a cinza que sobre ele está se derramará."
                 }
             ]
         },
@@ -34,7 +46,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando o rei Jeroboão ouviu a palavra do homem de Deus, que havia clamado contra o altar de Betel, estendendo sua mão desde o altar, disse: Prendei-lhe! Mas a mão que havia estendido contra ele, se lhe secou, que não a pôde voltar a si."
+                    "text": "E quando o rei Jeroboão ouviu a palavra do homem de Deus, que havia clamado contra o altar de Betel, estendendo sua mão desde o altar, disse:"
+                },
+                {
+                    "speaker": "jeroboam",
+                    "text": "Prendei-lhe!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas a mão que havia estendido contra ele, se lhe secou, que não a pôde voltar a si."
                 }
             ]
         },
@@ -52,7 +72,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então respondendo o rei, disse ao homem de Deus: Peço-te que rogues à face do SENHOR teu Deus, e ora por mim, que minha mão me seja restituída. E o homem de Deus orou à face do SENHOR, e a mão do rei se lhe recuperou e tornou-se como antes."
+                    "text": "Então respondendo o rei, disse ao homem de Deus:"
+                },
+                {
+                    "speaker": "jeroboam",
+                    "text": "Peço-te que rogues à face do SENHOR teu Deus, e ora por mim, que minha mão me seja restituída."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o homem de Deus orou à face do SENHOR, e a mão do rei se lhe recuperou e tornou-se como antes."
                 }
             ]
         },
@@ -61,7 +89,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse ao homem de Deus: Vem comigo à casa, e comerás, e eu te darei um presente."
+                    "text": "E o rei disse ao homem de Deus:"
+                },
+                {
+                    "speaker": "jeroboam",
+                    "text": "Vem comigo à casa, e comerás, e eu te darei um presente."
                 }
             ]
         },
@@ -70,7 +102,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o homem de Deus disse ao rei: Se me desses a metade de tua casa, não iria contigo, nem comeria pão nem beberia água neste lugar;"
+                    "text": "Mas o homem de Deus disse ao rei:"
+                },
+                {
+                    "speaker": "man_of_god_judah",
+                    "text": "Se me desses a metade de tua casa, não iria contigo, nem comeria pão nem beberia água neste lugar;"
                 }
             ]
         },
@@ -78,7 +114,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "man_of_god_judah",
                     "text": "Porque assim me está mandado por palavra do SENHOR, dizendo: Não comas pão, nem bebas água, nem voltes pelo caminho que fordes."
                 }
             ]
@@ -106,7 +142,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seu pai lhes disse: Por que caminho foi? E seus filhos lhe mostraram o caminho por de onde se havia voltado o homem de Deus, que havia vindo de Judá."
+                    "text": "E seu pai lhes disse:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "Por que caminho foi?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E seus filhos lhe mostraram o caminho por de onde se havia voltado o homem de Deus, que havia vindo de Judá."
                 }
             ]
         },
@@ -115,7 +159,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse a seus filhos: Preparai-me o asno. E eles lhe prepararam o asno, e subiu nele."
+                    "text": "E ele disse a seus filhos:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "Preparai-me o asno."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles lhe prepararam o asno, e subiu nele."
                 }
             ]
         },
@@ -124,7 +176,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E indo atrás o homem de Deus, achou-lhe que estava sentado debaixo de um carvalho: e disse-lhe: És tu o homem de Deus que vieste de Judá? E ele disse: Eu sou."
+                    "text": "E indo atrás o homem de Deus, achou-lhe que estava sentado debaixo de um carvalho: e disse-lhe:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "És tu o homem de Deus que vieste de Judá?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "man_of_god_judah",
+                    "text": "Eu sou."
                 }
             ]
         },
@@ -133,7 +197,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe então: Vem comigo à casa, e come do pão."
+                    "text": "Disse-lhe então:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "Vem comigo à casa, e come do pão."
                 }
             ]
         },
@@ -142,7 +210,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele respondeu: Não poderei voltar contigo, nem irei contigo; nem tampouco comerei pão nem beberei água contigo neste lugar;"
+                    "text": "Mas ele respondeu:"
+                },
+                {
+                    "speaker": "man_of_god_judah",
+                    "text": "Não poderei voltar contigo, nem irei contigo; nem tampouco comerei pão nem beberei água contigo neste lugar;"
                 }
             ]
         },
@@ -150,7 +222,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "man_of_god_judah",
                     "text": "Porque por palavra de Deus me foi dito: Não comas pão nem bebas água ali, nem voltes pelo caminho que fores."
                 }
             ]
@@ -160,7 +232,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o outro lhe disse: Eu também sou profeta como tu, e um anjo me falou pela palavra do SENHOR, dizendo: Faze-o voltar contigo à tua casa, para que coma pão e beba água. Porém mentiu-lhe."
+                    "text": "E o outro lhe disse:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "Eu também sou profeta como tu, e um anjo me falou pela palavra do SENHOR, dizendo: Faze-o voltar contigo à tua casa, para que coma pão e beba água."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém mentiu-lhe."
                 }
             ]
         },
@@ -187,7 +267,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E clamou ao homem de Deus que havia vindo de Judá, dizendo: Assim disse o SENHOR: Porquanto foste rebelde ao dito do SENHOR, e não guardaste o mandamento que o SENHOR teu Deus te havia prescrito,"
+                    "text": "E clamou ao homem de Deus que havia vindo de Judá, dizendo:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Porquanto foste rebelde ao dito do SENHOR, e não guardaste o mandamento que o SENHOR teu Deus te havia prescrito,"
                 }
             ]
         },
@@ -195,7 +283,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Em vez disso voltaste, e comeste do pão e bebeste da água no lugar de onde o SENHOR te havia dito não comesses pão nem bebesses água, não entrará teu corpo no sepulcro de teus pais."
                 }
             ]
@@ -232,7 +320,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouvindo-o o profeta que lhe havia voltado do caminho, disse: O homem de Deus é, que foi rebelde ao dito do SENHOR: portanto o SENHOR lhe entregou ao leão, que lhe quebrantou e matou, conforme à palavra do SENHOR que ele lhe disse."
+                    "text": "E ouvindo-o o profeta que lhe havia voltado do caminho, disse:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "O homem de Deus é, que foi rebelde ao dito do SENHOR: portanto o SENHOR lhe entregou ao leão, que lhe quebrantou e matou, conforme à palavra do SENHOR que ele lhe disse."
                 }
             ]
         },
@@ -241,7 +333,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou a seus filhos, e disse-lhes: Preparai-me um asno. E eles se o prepararam."
+                    "text": "E falou a seus filhos, e disse-lhes:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "Preparai-me um asno."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles se o prepararam."
                 }
             ]
         },
@@ -268,7 +368,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E pôs seu corpo em seu sepulcro; e lamentaram-lhe, dizendo: Ai, irmão meu!"
+                    "text": "E pôs seu corpo em seu sepulcro; e lamentaram-lhe, dizendo:"
+                },
+                {
+                    "speaker": "old_prophet_sons",
+                    "text": "Ai, irmão meu!"
                 }
             ]
         },
@@ -277,7 +381,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois que lhe houveram enterrado, falou a seus filhos, dizendo: Quando eu morrer, enterrai-me no sepulcro em que está sepultado o homem de Deus; ponde meus ossos junto aos seus."
+                    "text": "E depois que lhe houveram enterrado, falou a seus filhos, dizendo:"
+                },
+                {
+                    "speaker": "old_prophet_bethel",
+                    "text": "Quando eu morrer, enterrai-me no sepulcro em que está sepultado o homem de Deus; ponde meus ossos junto aos seus."
                 }
             ]
         },
@@ -285,7 +393,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "old_prophet_bethel",
                     "text": "Porque sem dúvida virá o que ele disse a vozes por palavra do SENHOR contra o altar que está em Betel, e contra todas as casas dos altos que estão nas cidades de Samaria."
                 }
             ]
