@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehu",
                     "text": "Logo em chegando estas cartas a vós o que tendes os filhos de vosso senhor, e os que tendes carros e cavaleiros, a cidade fortificada, e as armas,"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehu",
                     "text": "Olhai qual é o melhor e ele mais reto dos filhos de vosso senhor, e ponde-o no trono de seu pai, e lutai pela casa de vosso senhor."
                 }
             ]
@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas eles tiveram grande temor, e disseram: Eis que dois reis não puderam resistir-lhe, como lhe resistiremos nós?"
+                    "text": "Mas eles tiveram grande temor, e disseram:"
+                },
+                {
+                    "speaker": "samaria_rulers",
+                    "text": "Eis que dois reis não puderam resistir-lhe, como lhe resistiremos nós?"
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o mordomo, e o governador da cidade, e os anciãos, e os tutores, enviaram a dizer a Jeú: Servos teus somos, e faremos tudo o que nos mandares: não elegeremos por rei a ninguém; tu farás o que bem te parecer."
+                    "text": "E o mordomo, e o governador da cidade, e os anciãos, e os tutores, enviaram a dizer a Jeú:"
+                },
+                {
+                    "speaker": "samaria_rulers",
+                    "text": "Servos teus somos, e faremos tudo o que nos mandares: não elegeremos por rei a ninguém; tu farás o que bem te parecer."
                 }
             ]
         },
@@ -52,7 +60,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele então lhes escreveu a segunda vez dizendo: Se sois meus, e quereis obedecer-me, tomai os chefes dos homens filhos de vosso senhor, e vinde amanhã a estas horas a mim a Jezreel. E os filhos do rei, setenta homens, estavam com os principais da cidade, que os criavam."
+                    "text": "Ele então lhes escreveu a segunda vez dizendo:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Se sois meus, e quereis obedecer-me, tomai os chefes dos homens filhos de vosso senhor, e vinde amanhã a estas horas a mim a Jezreel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os filhos do rei, setenta homens, estavam com os principais da cidade, que os criavam."
                 }
             ]
         },
@@ -70,7 +86,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio um mensageiro que lhe deu as novas, dizendo: Trouxeram as cabeças dos filhos do rei. E ele lhe disse: Ponde-as em dois amontoados à entrada da porta até a manhã."
+                    "text": "E veio um mensageiro que lhe deu as novas, dizendo:"
+                },
+                {
+                    "speaker": "jezreel_messenger",
+                    "text": "Trouxeram as cabeças dos filhos do rei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Ponde-as em dois amontoados à entrada da porta até a manhã."
                 }
             ]
         },
@@ -79,7 +107,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Vinda a manhã, saiu ele, e estando em pé disse a todo o povo: Vós sois justos: eis que eu conspirei contra meu senhor, e o mateis: mas quem matou a todos estes?"
+                    "text": "Vinda a manhã, saiu ele, e estando em pé disse a todo o povo:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Vós sois justos: eis que eu conspirei contra meu senhor, e o mateis: mas quem matou a todos estes?"
                 }
             ]
         },
@@ -87,7 +119,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehu",
                     "text": "Sabei agora que da palavra do SENHOR que falou sobre a casa de Acabe, nada cairá em terra: e que o SENHOR fez o que disse por seu servo Elias."
                 }
             ]
@@ -115,7 +147,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Achou ali aos irmãos de Acazias rei de Judá, e disse-lhes: Quem sois vós? E eles disseram: Somos irmãos de Acazias, e viemos a saudar aos filhos do rei, e aos filhos da rainha."
+                    "text": "Achou ali aos irmãos de Acazias rei de Judá, e disse-lhes:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Quem sois vós?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "ahaziah_brothers",
+                    "text": "Somos irmãos de Acazias, e viemos a saudar aos filhos do rei, e aos filhos da rainha."
                 }
             ]
         },
@@ -124,7 +168,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele disse: Prendei-os vivos. E depois que os tomaram vivos, eles os degolaram junto ao poço da casa de tosa, quarenta e dois homens, sem deixar ninguém deles."
+                    "text": "Então ele disse:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Prendei-os vivos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E depois que os tomaram vivos, eles os degolaram junto ao poço da casa de tosa, quarenta e dois homens, sem deixar ninguém deles."
                 }
             ]
         },
@@ -133,7 +185,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Partindo-se logo dali encontrou-se com Jonadabe filho de Recabe; e depois que o saudou, disse-lhe: É reto teu coração, como o meu é reto com o teu? E Jonadabe disse: O é. Pois que o é, dá-me a mão. E ele lhe deu sua mão. Fê-lo logo subir consigo no carro."
+                    "text": "Partindo-se logo dali encontrou-se com Jonadabe filho de Recabe; e depois que o saudou, disse-lhe:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "É reto teu coração, como o meu é reto com o teu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jonadabe disse:"
+                },
+                {
+                    "speaker": "jonadab_rechab",
+                    "text": "O é."
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Pois que o é, dá-me a mão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe deu sua mão. Fê-lo logo subir consigo no carro."
                 }
             ]
         },
@@ -142,7 +214,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Vem comigo, e verás meu zelo pelo SENHOR. Puseram-no pois em seu carro."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Vem comigo, e verás meu zelo pelo SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Puseram-no pois em seu carro."
                 }
             ]
         },
@@ -160,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E juntou Jeú todo o povo, e disse-lhes: Acabe serviu pouco a Baal; mas Jeú o servirá muito."
+                    "text": "E juntou Jeú todo o povo, e disse-lhes:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Acabe serviu pouco a Baal; mas Jeú o servirá muito."
                 }
             ]
         },
@@ -168,8 +252,12 @@
             "verse": 19,
             "segments": [
                 {
+                    "speaker": "jehu",
+                    "text": "Chamai-me, pois, logo a todos os profetas de Baal, a todos seus servos, e a todos seus sacerdotes; que não falte um, porque tenho um grande sacrifício para Baal; qualquer um que faltar, não viverá."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Chamai-me, pois, logo a todos os profetas de Baal, a todos seus servos, e a todos seus sacerdotes; que não falte um, porque tenho um grande sacrifício para Baal; qualquer um que faltar, não viverá. Isto fazia Jeú com astúcia, para destruir aos que honravam a Baal."
+                    "text": "Isto fazia Jeú com astúcia, para destruir aos que honravam a Baal."
                 }
             ]
         },
@@ -178,7 +266,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jeú: Santificai um dia solene a Baal. E eles convocaram."
+                    "text": "E disse Jeú:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Santificai um dia solene a Baal."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles convocaram."
                 }
             ]
         },
@@ -196,7 +292,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse ao que tinha o cargo das vestiduras: Tira vestiduras para todos os servos de Baal. E ele lhes tirou vestimentas."
+                    "text": "Então disse ao que tinha o cargo das vestiduras:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Tira vestiduras para todos os servos de Baal."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes tirou vestimentas."
                 }
             ]
         },
@@ -205,7 +309,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E entrou Jeú com Jonadabe filho de Recabe no templo de Baal, e disse aos servos de Baal: Olhai e vede que por dita não haja aqui entre vós algum dos servos do SENHOR, a não ser somente os servos de Baal."
+                    "text": "E entrou Jeú com Jonadabe filho de Recabe no templo de Baal, e disse aos servos de Baal:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Olhai e vede que por dita não haja aqui entre vós algum dos servos do SENHOR, a não ser somente os servos de Baal."
                 }
             ]
         },
@@ -214,7 +322,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando eles entraram para fazer sacrifícios e holocaustos, Jeú pôs fora oitenta homens, e disse-lhes: Qualquer um que deixar vivo algum daqueles homens que eu pus em vossas mãos, sua vida será pela do outro."
+                    "text": "E quando eles entraram para fazer sacrifícios e holocaustos, Jeú pôs fora oitenta homens, e disse-lhes:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Qualquer um que deixar vivo algum daqueles homens que eu pus em vossas mãos, sua vida será pela do outro."
                 }
             ]
         },
@@ -223,7 +335,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois que acabaram eles de fazer o holocausto, Jeú disse aos de seu guarda e aos capitães: Entrai, e matai-os; que não escape ninguém. E os feriram à espada: e os da guarda e os capitães os lançaram fora, e foram até a cidade do templo de Baal."
+                    "text": "E depois que acabaram eles de fazer o holocausto, Jeú disse aos de seu guarda e aos capitães:"
+                },
+                {
+                    "speaker": "jehu",
+                    "text": "Entrai, e matai-os; que não escape ninguém."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os feriram à espada: e os da guarda e os capitães os lançaram fora, e foram até a cidade do templo de Baal."
                 }
             ]
         },
@@ -268,7 +388,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Jeú: Porquanto fizeste bem executando o que era correto diante de meus olhos, e fizeste à casa de Acabe conforme a tudo o que estava em meu coração, teus filhos se sentarão no trono de Israel até a quarta geração."
+                    "text": "E o SENHOR disse a Jeú:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Porquanto fizeste bem executando o que era correto diante de meus olhos, e fizeste à casa de Acabe conforme a tudo o que estava em meu coração, teus filhos se sentarão no trono de Israel até a quarta geração."
                 }
             ]
         },

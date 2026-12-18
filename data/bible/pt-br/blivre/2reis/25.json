@@ -214,7 +214,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Gedalias lhes fez juramento, a eles e aos seus subordinados, e disse-lhes: Não temais de ser servos dos caldeus; habitai na terra, e servi ao rei da Babilônia, e vos irá bem."
+                    "text": "Então Gedalias lhes fez juramento, a eles e aos seus subordinados, e disse-lhes:"
+                },
+                {
+                    "speaker": "gedaliah",
+                    "text": "Não temais de ser servos dos caldeus; habitai na terra, e servi ao rei da Babilônia, e vos irá bem."
                 }
             ]
         },

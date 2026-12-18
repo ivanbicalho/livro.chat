@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naqueles dias caiu Ezequias enfermo de morte, e veio a ele Isaías profeta filho de Amoz, e disse-lhe: o SENHOR disse assim: Dá ordens à tua casa, porque hás de morrer, e não viverás."
+                    "text": "Naqueles dias caiu Ezequias enfermo de morte, e veio a ele Isaías profeta filho de Amoz, e disse-lhe:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "o SENHOR disse assim:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Dá ordens à tua casa, porque hás de morrer, e não viverás."
                 }
             ]
         },
@@ -24,8 +32,12 @@
             "verse": 3,
             "segments": [
                 {
+                    "speaker": "hezekiah",
+                    "text": "Rogo-te, ó SENHOR, rogo-te faças memória de que andei diante de ti em verdade e íntegro coração, e que fiz as coisas que te agradam."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Rogo-te, ó SENHOR, rogo-te faças memória de que andei diante de ti em verdade e íntegro coração, e que fiz as coisas que te agradam. E chorou Ezequias com grande choro."
+                    "text": "E chorou Ezequias com grande choro."
                 }
             ]
         },
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Volta, e dize a Ezequias, príncipe de meu povo: Assim diz o SENHOR, o Deus de Davi teu pai: Eu ouvi tua oração, e vi tuas lágrimas: eis que eu te saro; ao terceiro dia subirás à casa do SENHOR."
                 }
             ]
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E acrescentarei a teus dias quinze anos, e te livrarei a ti e a esta cidade da mão do rei da Assíria; e ampararei esta cidade por causa de mim, e por causa de Davi meu servo."
                 }
             ]
@@ -61,7 +73,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Isaías: Tomai uma pasta de figos. E tomando-a, puseram sobre a chaga, e sanou."
+                    "text": "E disse Isaías:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Tomai uma pasta de figos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tomando-a, puseram sobre a chaga, e sanou."
                 }
             ]
         },
@@ -70,7 +90,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ezequias havia dito a Isaías: Que sinal terei de que o SENHOR me sarará, e que subirei à casa do SENHOR ao terceiro dia?"
+                    "text": "E Ezequias havia dito a Isaías:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Que sinal terei de que o SENHOR me sarará, e que subirei à casa do SENHOR ao terceiro dia?"
                 }
             ]
         },
@@ -79,7 +103,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu Isaías: Esta sinal terás do SENHOR, de que fará o SENHOR isto que disse: Avançará a sombra dez degraus, ou retrocederá dez degraus?"
+                    "text": "E respondeu Isaías:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Esta sinal terás do SENHOR, de que fará o SENHOR isto que disse: Avançará a sombra dez degraus, ou retrocederá dez degraus?"
                 }
             ]
         },
@@ -88,7 +116,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ezequias respondeu: Fácil coisa é que a sombra decline dez degraus: mas, que a sombra volte atrás dez degraus."
+                    "text": "E Ezequias respondeu:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Fácil coisa é que a sombra decline dez degraus: mas, que a sombra volte atrás dez degraus."
                 }
             ]
         },
@@ -124,7 +156,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o profeta Isaías veio ao rei Ezequias, e disse-lhe: Que disseram aqueles homens, e de onde vieram a ti? E Ezequias lhe respondeu: De distantes terras vieram, de Babilônia."
+                    "text": "Então o profeta Isaías veio ao rei Ezequias, e disse-lhe:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Que disseram aqueles homens, e de onde vieram a ti?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Ezequias lhe respondeu:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "De distantes terras vieram, de Babilônia."
                 }
             ]
         },
@@ -133,7 +177,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe voltou a dizer: Que viram em tua casa? E Ezequias respondeu: Viram tudo o que havia em minha casa; nada restou em meus tesouros que não lhes mostrasse."
+                    "text": "E ele lhe voltou a dizer:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Que viram em tua casa?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Ezequias respondeu:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Viram tudo o que havia em minha casa; nada restou em meus tesouros que não lhes mostrasse."
                 }
             ]
         },
@@ -142,7 +198,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Isaías disse a Ezequias: Ouve a palavra do SENHOR:"
+                    "text": "Então Isaías disse a Ezequias:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Ouve a palavra do SENHOR:"
                 }
             ]
         },
@@ -150,7 +210,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que vêm dias, em que tudo o que está em tua casa, e tudo o que teus pais entesouraram até hoje, será levado a Babilônia, sem restar nada, disse o SENHOR."
                 }
             ]
@@ -159,7 +219,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E de teus filhos que sairão de ti, que haverás gerado, tomarão; e serão eunucos no palácio do rei da Babilônia."
                 }
             ]
@@ -169,7 +229,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Ezequias disse a Isaías: A palavra do SENHOR que falaste, é boa. Depois disse: Mas não haverá paz e verdade em meus dias?"
+                    "text": "Então Ezequias disse a Isaías:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "A palavra do SENHOR que falaste, é boa."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Depois disse:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Mas não haverá paz e verdade em meus dias?"
                 }
             ]
         },

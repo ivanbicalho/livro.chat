@@ -124,7 +124,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Ezequias, rei de Judá, mandou dizer ao rei da Assíria em Laquis: Eu pequei; afasta-te de mim, e suportarei tudo o que me impuseres. E o rei da Assíria impôs a Ezequias rei de Judá trezentos talentos de prata, e trinta talentos de ouro."
+                    "text": "Então Ezequias, rei de Judá, mandou dizer ao rei da Assíria em Laquis:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Eu pequei; afasta-te de mim, e suportarei tudo o que me impuseres."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o rei da Assíria impôs a Ezequias rei de Judá trezentos talentos de prata, e trinta talentos de ouro."
                 }
             ]
         },
@@ -169,7 +177,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes Rabsaqué: Dizei agora a Ezequias: Assim diz o grande rei da Assíria: Que confiança é esta em que tu estás?"
+                    "text": "E disse-lhes Rabsaqué:"
+                },
+                {
+                    "speaker": "rabshakeh",
+                    "text": "Dizei agora a Ezequias: Assim diz o grande rei da Assíria: Que confiança é esta em que tu estás?"
                 }
             ]
         },
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Dizes, (por certo palavras de lábios): Tenho conselho e esforço para a guerra. Mas em que confias, que te rebelaste contra mim?"
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Eis que tu confias agora neste bordão de cana quebrada, em Egito, no que se alguém se apoiar, lhe entrará pela mão, e se lhe passará. Assim é Faraó, rei do Egito, para todos os que nele confiam."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "E se me dizeis: Nós confiamos no SENHOR nosso Deus: não é aquele cujos altos e altares tirou Ezequias, e disse a Judá e a Jerusalém: Diante deste altar adorareis em Jerusalém?"
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Portanto, agora eu te rogo que dês reféns a meu senhor, o rei da Assíria, e eu te darei dois mil cavalos, se tu puderes dar cavaleiros para eles."
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Como, pois, farás virar o rosto de um capitão o menor dos servos de meu senhor, ainda que estais confiantes no Egito por seus carros e seus cavaleiros?"
                 }
             ]
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Além disso, acaso eu vim sem o SENHOR a este lugar, para destruí-lo? Foi o SENHOR que me disse: Sobe a esta terra, e destrói-a."
                 }
             ]
@@ -232,7 +244,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse Eliaquim filho de Hilquias, e Sebna e Joá, a Rabsaqué: Rogo-te que fales a teus servos em siríaco, porque nós o entendemos, e não fales conosco judaico a ouvidos do povo que está sobre o muro."
+                    "text": "Então disse Eliaquim filho de Hilquias, e Sebna e Joá, a Rabsaqué:"
+                },
+                {
+                    "speaker": "hezekiah_officials",
+                    "text": "Rogo-te que fales a teus servos em siríaco, porque nós o entendemos, e não fales conosco judaico a ouvidos do povo que está sobre o muro."
                 }
             ]
         },
@@ -241,7 +257,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Rabsaqué lhes disse: Enviou-me meu senhor a ti e a teu senhor para dizer estas palavras, e não antes aos homens que estão sobre o muro, para comerem o seu excremento, e beberem a sua própria urina convosco?"
+                    "text": "E Rabsaqué lhes disse:"
+                },
+                {
+                    "speaker": "rabshakeh",
+                    "text": "Enviou-me meu senhor a ti e a teu senhor para dizer estas palavras, e não antes aos homens que estão sobre o muro, para comerem o seu excremento, e beberem a sua própria urina convosco?"
                 }
             ]
         },
@@ -250,7 +270,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Logo Rabsaqué ficou de pé, e clamou em alta voz na língua judaica, e falou, dizendo: Ouvi a palavra do grande rei, o rei da Assíria."
+                    "text": "Logo Rabsaqué ficou de pé, e clamou em alta voz na língua judaica, e falou, dizendo:"
+                },
+                {
+                    "speaker": "rabshakeh",
+                    "text": "Ouvi a palavra do grande rei, o rei da Assíria."
                 }
             ]
         },
@@ -258,7 +282,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Assim disse o rei: Não vos engane Ezequias, porque não vos poderá livrar de minha mão."
                 }
             ]
@@ -267,7 +291,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "E não vos faça Ezequias confiar no SENHOR, dizendo: De certo nos livrará o SENHOR, e esta cidade não será entregue em mão do rei da Assíria."
                 }
             ]
@@ -276,7 +300,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Não ouçais a Ezequias, porque assim diz o rei da Assíria: Fazei comigo paz, e saí a mim, e cada um comerá de sua vide, e de sua figueira, e cada um beberá as águas de seu poço;"
                 }
             ]
@@ -285,7 +309,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Até que eu venha, e vos leve a uma terra como a vossa, terra de grão e de vinho, terra de pão e de vinhas, terra de olivas, de azeite, e de mel; e vivereis, e não morrereis. Não ouçais a Ezequias, porque vos engana quando disse: o SENHOR nos livrará."
                 }
             ]
@@ -294,7 +318,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Acaso algum dos deuses das nações livrou sua terra da mão do rei da Assíria?"
                 }
             ]
@@ -303,7 +327,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Onde está o deus de Hamate, e de Arpade? Onde está o deus de Sefarvaim, de Hena, e de Iva? Puderam estes livrar a Samaria de minha mão?"
                 }
             ]
@@ -312,7 +336,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Que deus de todos os deuses das províncias livrou a sua província de minha mão, para que livre o SENHOR de minha mão a Jerusalém?"
                 }
             ]
@@ -322,7 +346,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o povo se calou, de maneira que não lhe responderam palavra: porque havia mandamento do rei, o qual havia dito: Não lhe respondais."
+                    "text": "E o povo se calou, de maneira que não lhe responderam palavra: porque havia mandamento do rei, o qual havia dito:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Não lhe respondais."
                 }
             ]
         },

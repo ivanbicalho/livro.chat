@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Uma mulher, das mulheres dos filhos dos profetas, clamou a Eliseu, dizendo: Teu servo, meu marido, é morto; e tu sabes que teu servo era temeroso ao SENHOR; e veio o credor para tomar-se dois filhos meus por servos."
+                    "text": "Uma mulher, das mulheres dos filhos dos profetas, clamou a Eliseu, dizendo:"
+                },
+                {
+                    "speaker": "prophet_widow",
+                    "text": "Teu servo, meu marido, é morto; e tu sabes que teu servo era temeroso ao SENHOR; e veio o credor para tomar-se dois filhos meus por servos."
                 }
             ]
         },
@@ -16,7 +20,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Eliseu lhe disse: que te farei eu? Declara-me o que tens em casa. E ela disse: Tua serva nenhuma coisa tem em casa, a não ser uma botija de azeite."
+                    "text": "E Eliseu lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "que te farei eu? Declara-me o que tens em casa."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "prophet_widow",
+                    "text": "Tua serva nenhuma coisa tem em casa, a não ser uma botija de azeite."
                 }
             ]
         },
@@ -25,7 +41,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Vai, e pede para ti vasos emprestados de todos teus vizinhos, vasos vazios, não poucos."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vai, e pede para ti vasos emprestados de todos teus vizinhos, vasos vazios, não poucos."
                 }
             ]
         },
@@ -33,7 +53,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elisha",
                     "text": "Entra logo, e fecha a porta atrás de ti e atrás teus filhos; e deita em todos os vasos, e em estando um cheio, põe-o à parte."
                 }
             ]
@@ -52,7 +72,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando os vasos foram cheios, disse a um filho seu: Traze-me ainda outro vaso. E ele disse: Não há mais vasos. Então cessou o azeite."
+                    "text": "E quando os vasos foram cheios, disse a um filho seu:"
+                },
+                {
+                    "speaker": "prophet_widow",
+                    "text": "Traze-me ainda outro vaso."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "widow_son",
+                    "text": "Não há mais vasos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então cessou o azeite."
                 }
             ]
         },
@@ -61,7 +97,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Veio ela logo, e contou-o ao homem de Deus, o qual disse: Vai, e vende o azeite, e paga a teus credores; e tu e teus filhos vivei do que restar."
+                    "text": "Veio ela logo, e contou-o ao homem de Deus, o qual disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vai, e vende o azeite, e paga a teus credores; e tu e teus filhos vivei do que restar."
                 }
             ]
         },
@@ -79,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse a seu marido: Eis que agora, eu entendo que este que sempre passa por nossa casa, é homem de Deus santo."
+                    "text": "E ela disse a seu marido:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Eis que agora, eu entendo que este que sempre passa por nossa casa, é homem de Deus santo."
                 }
             ]
         },
@@ -87,7 +131,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shunammite",
                     "text": "Eu te rogo que faças uma pequena câmara de paredes, e ponhamos nela cama, e mesa, e cadeira, e candelabro, para que quando vier a nós, se recolha nela."
                 }
             ]
@@ -106,7 +150,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse a Geazi seu criado: Chama a esta sunamita. E quando ele a chamou, ela se apresentou diante dele."
+                    "text": "Então disse a Geazi seu criado:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Chama a esta sunamita."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E quando ele a chamou, ela se apresentou diante dele."
                 }
             ]
         },
@@ -115,7 +167,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse ele a Geazi: Dize-lhe: Eis que tu tens sido prestativa por nós com todo este esmero: que queres que eu faça por ti? Tens necessidade que fale por ti ao rei, ou ao general do exército? E ela respondeu: Eu habito em meio de meu povo."
+                    "text": "E disse ele a Geazi:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Dize-lhe: Eis que tu tens sido prestativa por nós com todo este esmero: que queres que eu faça por ti? Tens necessidade que fale por ti ao rei, ou ao general do exército?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Eu habito em meio de meu povo."
                 }
             ]
         },
@@ -124,7 +188,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Que, pois, faremos por ela? E Geazi respondeu: Eis que ela não tem filho, e seu marido é velho."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Que, pois, faremos por ela?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Geazi respondeu:"
+                },
+                {
+                    "speaker": "gehazi",
+                    "text": "Eis que ela não tem filho, e seu marido é velho."
                 }
             ]
         },
@@ -133,7 +209,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse então: Chama-a. E ele a chamou, e ela se parou à porta."
+                    "text": "Disse então:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Chama-a."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele a chamou, e ela se parou à porta."
                 }
             ]
         },
@@ -142,7 +226,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: A este tempo segundo o tempo da vida, abraçarás um filho. E ela disse: Não, senhor meu, homem de Deus, não mintas para tua serva."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "A este tempo segundo o tempo da vida, abraçarás um filho."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Não, senhor meu, homem de Deus, não mintas para tua serva."
                 }
             ]
         },
@@ -169,7 +265,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a seu pai: Minha cabeça, minha cabeça! E ele disse a um criado: Leva-o a sua mãe."
+                    "text": "E disse a seu pai:"
+                },
+                {
+                    "speaker": "shunammite_son",
+                    "text": "Minha cabeça, minha cabeça!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse a um criado:"
+                },
+                {
+                    "speaker": "shunammite_husband",
+                    "text": "Leva-o a sua mãe."
                 }
             ]
         },
@@ -196,7 +304,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Chamando logo a seu marido, disse-lhe: Rogo-te que envies comigo a algum dos criados e uma das asnas, para que eu vá correndo ao homem de Deus, e volte."
+                    "text": "Chamando logo a seu marido, disse-lhe:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Rogo-te que envies comigo a algum dos criados e uma das asnas, para que eu vá correndo ao homem de Deus, e volte."
                 }
             ]
         },
@@ -205,7 +317,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Para que hás de ir a ele hoje? Não é nova lua, nem sábado. E ela respondeu: Paz."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "shunammite_husband",
+                    "text": "Para que hás de ir a ele hoje? Não é nova lua, nem sábado."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Paz."
                 }
             ]
         },
@@ -214,7 +338,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois fez preparar uma jumenta, e disse ao jovem: Guia e anda; e não me faças deter para que suba, a não ser quando eu te disser."
+                    "text": "Depois fez preparar uma jumenta, e disse ao jovem:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Guia e anda; e não me faças deter para que suba, a não ser quando eu te disser."
                 }
             ]
         },
@@ -223,7 +351,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Partiu-se, pois, e veio ao homem de Deus ao monte do Carmelo. E quando o homem de Deus a viu de longe, disse a seu criado Geazi: Eis que a sunamita:"
+                    "text": "Partiu-se, pois, e veio ao homem de Deus ao monte do Carmelo. E quando o homem de Deus a viu de longe, disse a seu criado Geazi:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Eis que a sunamita:"
                 }
             ]
         },
@@ -231,8 +363,16 @@
             "verse": 26,
             "segments": [
                 {
+                    "speaker": "elisha",
+                    "text": "Rogo-te que vás agora correndo a recebê-la, e dize-lhe: Há paz contigo, com teu marido, e com teu filho?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Rogo-te que vás agora correndo a recebê-la, e dize-lhe: Há paz contigo, com teu marido, e com teu filho? E ela disse: Paz."
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Paz."
                 }
             ]
         },
@@ -241,7 +381,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo que chegou ao homem de Deus no monte, pegou seus pés. E chegou-se Geazi para tirá-la; mas o homem de Deus lhe disse: Deixa-a, porque sua alma está em amargura, e o SENHOR me encobriu o motivo, e não me revelou."
+                    "text": "E logo que chegou ao homem de Deus no monte, pegou seus pés. E chegou-se Geazi para tirá-la; mas o homem de Deus lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Deixa-a, porque sua alma está em amargura, e o SENHOR me encobriu o motivo, e não me revelou."
                 }
             ]
         },
@@ -250,7 +394,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela disse: Pedi eu filho a meu senhor? Não disse eu, que não me enganasses?"
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Pedi eu filho a meu senhor? Não disse eu, que não me enganasses?"
                 }
             ]
         },
@@ -259,7 +407,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse ele a Geazi: Cinge teus lombos, e toma meu bordão em tua mão, e vai; e se alguém te encontrar, não o saúdes; e se alguém te saudar, não lhe respondas: e porás meu bordão sobre o rosto do menino."
+                    "text": "Então disse ele a Geazi:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Cinge teus lombos, e toma meu bordão em tua mão, e vai; e se alguém te encontrar, não o saúdes; e se alguém te saudar, não lhe respondas: e porás meu bordão sobre o rosto do menino."
                 }
             ]
         },
@@ -268,7 +420,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a mãe do menino: Vive o SENHOR, e vive tua alma, que não te deixarei."
+                    "text": "E disse a mãe do menino:"
+                },
+                {
+                    "speaker": "shunammite",
+                    "text": "Vive o SENHOR, e vive tua alma, que não te deixarei."
                 }
             ]
         },
@@ -277,7 +433,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele então se levantou, e seguiu-a. E Geazi havia ido diante deles, e havia posto o bordão sobre o rosto do menino, mas nem tinha voz nem sentido; e assim se havia voltado para encontrar a Eliseu; e declarou-o a ele, dizendo: O jovem não desperta."
+                    "text": "Ele então se levantou, e seguiu-a. E Geazi havia ido diante deles, e havia posto o bordão sobre o rosto do menino, mas nem tinha voz nem sentido; e assim se havia voltado para encontrar a Eliseu; e declarou-o a ele, dizendo:"
+                },
+                {
+                    "speaker": "gehazi",
+                    "text": "O jovem não desperta."
                 }
             ]
         },
@@ -322,7 +482,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele chamou a Geazi, e disse-lhe: Chama a esta sunamita. E ele a chamou. E entrando ela, ele lhe disse: Toma teu filho."
+                    "text": "Então ele chamou a Geazi, e disse-lhe:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Chama a esta sunamita."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele a chamou. E entrando ela, ele lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Toma teu filho."
                 }
             ]
         },
@@ -340,7 +512,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Eliseu se voltou a Gilgal. Havia então grande fome na terra. E os filhos dos profetas estavam com ele, pelo que disse a seu criado: Põe uma grande caçarola, e faze sopa para os filhos dos profetas."
+                    "text": "E Eliseu se voltou a Gilgal. Havia então grande fome na terra. E os filhos dos profetas estavam com ele, pelo que disse a seu criado:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Põe uma grande caçarola, e faze sopa para os filhos dos profetas."
                 }
             ]
         },
@@ -358,7 +534,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Serviu depois para que comessem os homens; mas sucedeu que comendo eles daquele guisado, deram vozes, dizendo: Homem de Deus, há morte na caçarola! E não o puderam comer."
+                    "text": "Serviu depois para que comessem os homens; mas sucedeu que comendo eles daquele guisado, deram vozes, dizendo:"
+                },
+                {
+                    "speaker": "elisha_prophets",
+                    "text": "Homem de Deus, há morte na caçarola!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E não o puderam comer."
                 }
             ]
         },
@@ -367,7 +551,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele então disse: Trazei farinha. E espalhou-a na caçarola, e disse: Dá de comer à gente. E não houve mais mal na caçarola."
+                    "text": "Ele então disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Trazei farinha."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E espalhou-a na caçarola, e disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Dá de comer à gente."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E não houve mais mal na caçarola."
                 }
             ]
         },
@@ -376,7 +576,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Veio então um homem de Baal-Salisa, o qual trouxe ao homem de Deus pães de primícias, vinte pães de cevada, e trigo novo em sua espiga. E ele disse: Da ao povo, para que comam."
+                    "text": "Veio então um homem de Baal-Salisa, o qual trouxe ao homem de Deus pães de primícias, vinte pães de cevada, e trigo novo em sua espiga. E ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Da ao povo, para que comam."
                 }
             ]
         },
@@ -385,7 +589,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu seu servente: Como porei isto diante de cem homens? Mas ele voltou a dizer: Da ao povo para que comam, porque assim disse o SENHOR: Comerão, e sobrará."
+                    "text": "E respondeu seu servente:"
+                },
+                {
+                    "speaker": "elisha_attendant",
+                    "text": "Como porei isto diante de cem homens?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas ele voltou a dizer:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Da ao povo para que comam, porque assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Comerão, e sobrará."
                 }
             ]
         },

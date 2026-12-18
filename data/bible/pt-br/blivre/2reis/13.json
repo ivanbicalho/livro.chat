@@ -124,7 +124,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Estava Eliseu enfermo daquela sua enfermidade de que morreu. E desceu a ele Joás rei de Israel, e chorando diante dele, disse: Meu pai, meu pai, carro de Israel e seus cavaleiros!"
+                    "text": "Estava Eliseu enfermo daquela sua enfermidade de que morreu. E desceu a ele Joás rei de Israel, e chorando diante dele, disse:"
+                },
+                {
+                    "speaker": "joash_israel",
+                    "text": "Meu pai, meu pai, carro de Israel e seus cavaleiros!"
                 }
             ]
         },
@@ -133,7 +137,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe Eliseu: Toma um arco e umas flechas. Tomou ele então um arco e umas flechas."
+                    "text": "E disse-lhe Eliseu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Toma um arco e umas flechas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Tomou ele então um arco e umas flechas."
                 }
             ]
         },
@@ -142,7 +154,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Eliseu ao rei de Israel: Põe tua mão sobre o arco. E pôs ele sua mão sobre o arco. Então pôs Eliseu suas mãos sobre as mãos do rei,"
+                    "text": "E disse Eliseu ao rei de Israel:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Põe tua mão sobre o arco."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E pôs ele sua mão sobre o arco. Então pôs Eliseu suas mãos sobre as mãos do rei,"
                 }
             ]
         },
@@ -151,7 +171,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Abre a janela de até o oriente. E quando ele a abriu disse Eliseu: Atira. E atirando ele, disse Eliseu: Flecha de salvação do SENHOR, e flecha de salvação contra Síria: porque ferirás aos sírios em Afeque, até consumi-los."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Abre a janela de até o oriente."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E quando ele a abriu disse Eliseu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Atira."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E atirando ele, disse Eliseu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Flecha de salvação do SENHOR, e flecha de salvação contra Síria: porque ferirás aos sírios em Afeque, até consumi-los."
                 }
             ]
         },
@@ -160,7 +200,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E voltou-lhe a dizer: Toma as flechas. E logo que o rei de Israel as tomou, disse-lhe: Fere a terra. E ele feriu três vezes, e cessou."
+                    "text": "E voltou-lhe a dizer:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Toma as flechas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E logo que o rei de Israel as tomou, disse-lhe:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Fere a terra."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele feriu três vezes, e cessou."
                 }
             ]
         },
@@ -169,7 +225,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o homem de Deus, irou-se com ele, lhe disse: A ferir cinco ou seis vezes, feririas a Síria, até não restar ninguém: porém agora três vezes ferirás a Síria."
+                    "text": "Então o homem de Deus, irou-se com ele, lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "A ferir cinco ou seis vezes, feririas a Síria, até não restar ninguém: porém agora três vezes ferirás a Síria."
                 }
             ]
         },

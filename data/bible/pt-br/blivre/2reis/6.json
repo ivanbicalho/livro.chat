@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os filhos dos profetas disseram a Eliseu: Eis que o lugar em que moramos contigo nos é estreito."
+                    "text": "Os filhos dos profetas disseram a Eliseu:"
+                },
+                {
+                    "speaker": "elisha_prophets",
+                    "text": "Eis que o lugar em que moramos contigo nos é estreito."
                 }
             ]
         },
@@ -15,8 +19,16 @@
             "verse": 2,
             "segments": [
                 {
+                    "speaker": "elisha_prophets",
+                    "text": "Vamos agora ao Jordão, e tomemos dali cada um uma viga, e façamo-nos ali lugar em que habitemos."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Vamos agora ao Jordão, e tomemos dali cada um uma viga, e façamo-nos ali lugar em que habitemos. E ele disse: Andai."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Andai."
                 }
             ]
         },
@@ -25,7 +37,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse um: Rogamos-te que queiras vir com teus servos. E ele respondeu: Eu irei."
+                    "text": "E disse um:"
+                },
+                {
+                    "speaker": "elisha_disciple",
+                    "text": "Rogamos-te que queiras vir com teus servos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Eu irei."
                 }
             ]
         },
@@ -43,7 +67,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que derrubando uma árvore, caiu o machado na água; e deu vozes, dizendo: Ah, senhor meu, que era emprestada!"
+                    "text": "E aconteceu que derrubando uma árvore, caiu o machado na água; e deu vozes, dizendo:"
+                },
+                {
+                    "speaker": "axe_borrower",
+                    "text": "Ah, senhor meu, que era emprestada!"
                 }
             ]
         },
@@ -52,7 +80,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o homem de Deus disse: Onde caiu? E ele lhe mostrou o lugar. Então cortou ele um pau, e lançou-o ali; e fez flutuar o ferro."
+                    "text": "E o homem de Deus disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Onde caiu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe mostrou o lugar. Então cortou ele um pau, e lançou-o ali; e fez flutuar o ferro."
                 }
             ]
         },
@@ -61,7 +97,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Toma-o. E ele estendeu a mão, e tomou-o."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Toma-o."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele estendeu a mão, e tomou-o."
                 }
             ]
         },
@@ -70,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tinha o rei da Síria guerra contra Israel, e consultando com seus servos, disse: Em tal e tal lugar estará meu acampamento."
+                    "text": "Tinha o rei da Síria guerra contra Israel, e consultando com seus servos, disse:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Em tal e tal lugar estará meu acampamento."
                 }
             ]
         },
@@ -79,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o homem de Deus enviou a dizer ao rei de Israel: Olha que não passes por tal lugar, porque os sírios vão ali."
+                    "text": "E o homem de Deus enviou a dizer ao rei de Israel:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Olha que não passes por tal lugar, porque os sírios vão ali."
                 }
             ]
         },
@@ -97,7 +149,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o coração do rei da Síria foi perturbado disto; e chamando a seus servos, disse-lhes: Não me declarareis vós quem dos nossos é do rei de Israel?"
+                    "text": "E o coração do rei da Síria foi perturbado disto; e chamando a seus servos, disse-lhes:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Não me declarareis vós quem dos nossos é do rei de Israel?"
                 }
             ]
         },
@@ -106,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então um dos servos disse: Não, rei, senhor meu; mas sim que o profeta Eliseu está em Israel, o qual declara ao rei de Israel as palavras que tu falas em tua mais secreta câmara."
+                    "text": "Então um dos servos disse:"
+                },
+                {
+                    "speaker": "syrian_servant",
+                    "text": "Não, rei, senhor meu; mas sim que o profeta Eliseu está em Israel, o qual declara ao rei de Israel as palavras que tu falas em tua mais secreta câmara."
                 }
             ]
         },
@@ -115,7 +175,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Ide, e olhai onde está, para que eu envie a tomá-lo. E foi-lhe dito: Eis que ele está em Dotã."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Ide, e olhai onde está, para que eu envie a tomá-lo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E foi-lhe dito: Eis que ele está em Dotã."
                 }
             ]
         },
@@ -133,7 +201,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantando-se de manhã o que servia ao homem de Deus, para sair, eis que o exército que tinha cercado a cidade, com cavaleiros e carros. Então seu criado lhe disse: Ah, senhor meu! Que faremos?"
+                    "text": "E levantando-se de manhã o que servia ao homem de Deus, para sair, eis que o exército que tinha cercado a cidade, com cavaleiros e carros. Então seu criado lhe disse:"
+                },
+                {
+                    "speaker": "elisha_servant",
+                    "text": "Ah, senhor meu! Que faremos?"
                 }
             ]
         },
@@ -142,7 +214,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Não tenhas medo: porque mais são os que estão conosco do que os que estão com eles."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Não tenhas medo: porque mais são os que estão conosco do que os que estão com eles."
                 }
             ]
         },
@@ -151,7 +227,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E orou Eliseu, e disse: Rogo-te, ó SENHOR, que abras seus olhos para que veja. Então o SENHOR abriu os olhos do jovem, e olhou; e eis que o monte estava cheio de cavaleiros, e de carros de fogo ao redor de Eliseu."
+                    "text": "E orou Eliseu, e disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Rogo-te, ó SENHOR, que abras seus olhos para que veja."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então o SENHOR abriu os olhos do jovem, e olhou; e eis que o monte estava cheio de cavaleiros, e de carros de fogo ao redor de Eliseu."
                 }
             ]
         },
@@ -160,7 +244,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo que os sírios desceram a ele, orou Eliseu ao SENHOR, e disse: Rogo-te que firas a esta gente com cegueira. E feriu-os com cegueira, conforme ao dito de Eliseu."
+                    "text": "E logo que os sírios desceram a ele, orou Eliseu ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Rogo-te que firas a esta gente com cegueira."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E feriu-os com cegueira, conforme ao dito de Eliseu."
                 }
             ]
         },
@@ -169,7 +261,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois lhes disse Eliseu: Não é este o caminho, nem é esta a cidade; segui-me, que eu vos guiarei ao homem que buscais. E guiou-os a Samaria."
+                    "text": "Depois lhes disse Eliseu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Não é este o caminho, nem é esta a cidade; segui-me, que eu vos guiarei ao homem que buscais."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E guiou-os a Samaria."
                 }
             ]
         },
@@ -178,7 +278,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E assim que chegaram a Samaria, disse Eliseu: SENHOR, abre os olhos destes, para que vejam. E o SENHOR abriu seus olhos, e olharam, e acharam-se em meio de Samaria."
+                    "text": "E assim que chegaram a Samaria, disse Eliseu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "SENHOR, abre os olhos destes, para que vejam."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR abriu seus olhos, e olharam, e acharam-se em meio de Samaria."
                 }
             ]
         },
@@ -187,7 +295,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando o rei de Israel os havia visto, disse a Eliseu: Eu os ferirei, pai meu?"
+                    "text": "E quando o rei de Israel os havia visto, disse a Eliseu:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Eu os ferirei, pai meu?"
                 }
             ]
         },
@@ -196,7 +308,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe respondeu: Não os firas; feririas tu aos que tomaste cativos com tua espada e com teu arco? Põe diante deles pão e água, para que comam e bebam, e se voltem a seus senhores."
+                    "text": "E ele lhe respondeu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Não os firas; feririas tu aos que tomaste cativos com tua espada e com teu arco? Põe diante deles pão e água, para que comam e bebam, e se voltem a seus senhores."
                 }
             ]
         },
@@ -232,7 +348,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E passando o rei de Israel pelo muro, uma mulher gritou-lhe, e disse: Socorro, rei, senhor meu."
+                    "text": "E passando o rei de Israel pelo muro, uma mulher gritou-lhe, e disse:"
+                },
+                {
+                    "speaker": "starving_mother",
+                    "text": "Socorro, rei, senhor meu."
                 }
             ]
         },
@@ -241,7 +361,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Se o SENHOR não te salva, de onde eu tenho de te salvar? Do granário, ou da prensa de uvas?"
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Se o SENHOR não te salva, de onde eu tenho de te salvar? Do granário, ou da prensa de uvas?"
                 }
             ]
         },
@@ -250,7 +374,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe o rei: Que tens? E ela respondeu: Esta mulher me disse: Dá aqui o teu filho, e o comamos hoje, e amanhã comeremos o meu."
+                    "text": "E disse-lhe o rei:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Que tens?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "starving_mother",
+                    "text": "Esta mulher me disse: Dá aqui o teu filho, e o comamos hoje, e amanhã comeremos o meu."
                 }
             ]
         },
@@ -258,7 +394,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "starving_mother",
                     "text": "Cozinhamos, pois, meu filho, e o comemos. O dia seguinte eu lhe disse: Dá aqui o teu filho, e o comamos. Mas ela escondeu seu filho."
                 }
             ]
@@ -277,7 +413,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Assim me faça Deus, e assim me acrescente, se a cabeça de Eliseu filho de Safate restar sobre ele hoje."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Assim me faça Deus, e assim me acrescente, se a cabeça de Eliseu filho de Safate restar sobre ele hoje."
                 }
             ]
         },
@@ -286,7 +426,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Estava naquele tempo Eliseu sentado em sua casa, e com ele estavam sentados os anciãos: e o rei enviou a ele um homem. Mas antes que o mensageiro viesse a ele, disse ele aos anciãos: Não vistes como este homicida me envia a tirar a cabeça?"
+                    "text": "Estava naquele tempo Eliseu sentado em sua casa, e com ele estavam sentados os anciãos: e o rei enviou a ele um homem. Mas antes que o mensageiro viesse a ele, disse ele aos anciãos:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Não vistes como este homicida me envia a tirar a cabeça?"
                 }
             ]
         },
@@ -295,7 +439,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ainda estava ele falando com eles, e eis que o mensageiro que descia a ele; e disse: Certamente este mal vem do SENHOR. Para que tenho de esperar mais ao SENHOR?"
+                    "text": "Ainda estava ele falando com eles, e eis que o mensageiro que descia a ele; e disse:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Certamente este mal vem do SENHOR. Para que tenho de esperar mais ao SENHOR?"
                 }
             ]
         }

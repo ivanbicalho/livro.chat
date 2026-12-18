@@ -217,6 +217,39 @@ Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba pr
 1Rs 22:31: "o rei da Síria" foi identificado com `ben_hadad` (1Rs 20); alternativa: id próprio.
 1Rs 22:36: o clamor "Cada um à sua cidade" ficou com o narrador; alternativa: id para o exército de Israel.
 1Rs (imagens): `old_prophet_sons` e `false_witnesses` mostram a segunda pessoa pequena, ao lado; conferir se lê bem em 40px.
+2Rs 1:4, 1:16: depois de "assim disse o SENHOR:" o oráculo é de `god`; a introdução ficou com `angel` (1:4) e `elijah` (1:16).
+2Rs 1:9-14: os três capitães de cinquenta ganharam ids separados (`first_captain`, `second_captain`, `third_captain`); alternativa: um só id.
+2Rs 2:3, 2:5, 4:40, 6:1: "filhos dos profetas" têm três ids de grupo, por lugar: `bethel_prophets`, `jericho_prophets` e `elisha_prophets` (com Eliseu em Gilgal e no Jordão); alternativa: um id só.
+2Rs 3:8: o texto não diz quem pergunta "Por qual caminho iremos?"; ficou `jehoshaphat` perguntando e `jehoram_israel` respondendo; alternativa: o contrário, seguindo a alternância do v. 7.
+2Rs 3:18-19: ficaram com `elisha`, porque o v. 18 fala do SENHOR em terceira pessoa; alternativa: continuação do oráculo (`god`).
+2Rs 4:43, 6:15: o servente sem nome dos pães (`elisha_attendant`) e o criado de Dotã (`elisha_servant`) têm ids separados; alternativa: `gehazi` em 4:43.
+2Rs 5:5-6, 6:8-13: "o rei da Síria" sem nome foi identificado com `ben_hadad` (nomeado em 6:24 e 8:7); alternativa: id neutro `king_syria`. O avatar o mostra com uma taça (1Rs 20).
+2Rs 5:6: a carta do rei da Síria ("Logo em chegando a ti estas cartas...") virou fala de `ben_hadad`.
+2Rs 5:7, 6:21-33, 7:12-14, 8:4-6: "o rei de Israel" sem nome foi identificado com `jehoram_israel`; alguns intérpretes põem 2Rs 8:1-6 no tempo de Jeú.
+2Rs 6:13, 8:7: avisos impessoais ("foi-lhe dito", "deram aviso") ficaram com o narrador.
+2Rs 6:33: "Certamente este mal vem do SENHOR..." foi dado a `jehoram_israel` (7:2 mostra o rei presente), embora a introdução só cite o mensageiro; alternativa: id para o mensageiro.
+2Rs 7:12: a fala do rei termina com vírgula na fonte ("os tomaremos vivos,"); parece faltar o fim da frase; conferir com outra edição da Bíblia Livre.
+2Rs 7:18: a repetição do oráculo de 7:1 ficou com `elisha`, pela introdução "o homem de Deus havia falado"; alternativa: `god`.
+2Rs 8:10: a fonte diz "Vai, dize-lhe: Com certeza me mostrou que ele morrerá certamente", onde parecem faltar palavras ("certamente viverás; porém o SENHOR me mostrou"); mantido; conferir com outra edição da Bíblia Livre.
+2Rs 8:12: "ventredas" é erro da fonte (ventre das); mantido. Também "siguiu-o" em 9:27.
+2Rs 9:6-10: o oráculo dito pelo jovem profeta a Jeú foi dado a `god` após "Assim disse o SENHOR Deus de Israel:".
+2Rs 9:26, 9:36: oráculos que Jeú cita ficaram dentro da fala dele.
+2Rs 9:37: ficou com o narrador, porque a fonte usa o passado ("foi qual lixo"); em outras traduções é o fim da profecia citada por Jeú; alternativa: `jehu`.
+2Rs 10:2-3, 10:6: as cartas de Jeú viraram falas de `jehu`.
+2Rs 10:15: "Pois que o é, dá-me a mão" foi dado a Jeú sem introdução própria; alternativa: Jonadabe. O id `jonadab_rechab` é novo, pois `jonadab` é o de 2Sm 13.
+2Rs 12 e 13: os dois reis Joás ganharam os ids `joash_judah` e `joash_israel`, porque `joash` é o pai de Gideão.
+2Rs 14:6, 15:12, 17:12-13, 17:35-39, 21:4, 21:7-8: palavras de Deus citadas pelo narrador viraram bolhas de `god`; alternativa: narrador.
+2Rs 17:26: "disseram eles ao rei da Assíria" ganhou o novo id `assyrian_informants`, pois falam dos colonos em terceira pessoa; alternativas: id para os colonos ou narrador.
+2Rs 17:27: o rei da Assíria (Salmaneser V ou Sargão II) ficou como `king_assyria`, sem nome próprio.
+2Rs 18:19-35: "Assim diz o grande rei..." ficou todo com `rabshakeh`, que fala como porta-voz (como em 1Rs 20:3); alternativa: `sennacherib` nos trechos citados.
+2Rs 19:3-4: a mensagem levada pelos enviados foi dada a `hezekiah`, que a envia; alternativa: id para a delegação.
+2Rs 19:9: "Eis que saiu para fazer-te guerra" (notícia impessoal) ficou com o narrador.
+2Rs 19:10-13: a mensagem por embaixadores e cartas foi dada a `sennacherib`.
+2Rs 19:29-31: ficaram com `god`, como continuação do oráculo, apesar da terceira pessoa no v. 31; alternativa: `isaiah`.
+2Rs 21:11-15: o oráculo dito "por meio de seus servos os profetas" foi dado a `god`.
+2Rs 22:15-18: as instruções de Hulda aos enviados ("Dizei ao homem que vos enviou a mim", "direis assim") ficaram com `huldah`, e o oráculo com `god`; alternativa: tudo com `god` a partir do v. 15.
+2Rs (imagens): as faixas de rédeas de `jehu`, `first_rider` e `second_rider` são esquemáticas; conferir se leem bem em 40px.
+2Rs (imagens): `elisha` aparece jovem e calvo também em 2Rs 13, já idoso; alternativa: avatar para a velhice.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

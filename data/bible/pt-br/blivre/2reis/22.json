@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "Vai a Hilquias, sumo sacerdote: dize-lhe que recolha o dinheiro que se pôs na casa do SENHOR, que juntaram do povo os guardiões da porta,"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "E que o ponham em mãos dos que fazem a obra, que têm cargo da casa do SENHOR, e que o entreguem aos que fazem a obra da casa do SENHOR, para reparar as fendas da casa:"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "Aos carpinteiros, aos mestres e pedreiros, para comprar madeira e pedra lavrada para reparar a casa;"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "E que não se lhes conte o dinheiro cujo manejo se lhes confiar, porque eles procedem com fidelidade."
                 }
             ]
@@ -70,7 +70,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse o sumo sacerdote Hilquias a Safã escriba: Achei o livro da lei na casa do SENHOR. E Hilquias deu o livro a Safã, e leu-o."
+                    "text": "Então disse o sumo sacerdote Hilquias a Safã escriba:"
+                },
+                {
+                    "speaker": "hilkiah",
+                    "text": "Achei o livro da lei na casa do SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Hilquias deu o livro a Safã, e leu-o."
                 }
             ]
         },
@@ -79,7 +87,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Vindo logo Safã escriba ao rei, deu ao rei a resposta, e disse: Teus servos juntaram o dinheiro que se achou no templo, e o entregaram em poder dos que fazem a obra, que têm cargo da casa do SENHOR."
+                    "text": "Vindo logo Safã escriba ao rei, deu ao rei a resposta, e disse:"
+                },
+                {
+                    "speaker": "shaphan",
+                    "text": "Teus servos juntaram o dinheiro que se achou no templo, e o entregaram em poder dos que fazem a obra, que têm cargo da casa do SENHOR."
                 }
             ]
         },
@@ -88,7 +100,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Também Safã escriba declarou ao rei, dizendo: Hilquias o sacerdote me deu um livro. E leu-o Safã diante do rei."
+                    "text": "Também Safã escriba declarou ao rei, dizendo:"
+                },
+                {
+                    "speaker": "shaphan",
+                    "text": "Hilquias o sacerdote me deu um livro."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E leu-o Safã diante do rei."
                 }
             ]
         },
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "Ide, e perguntai ao SENHOR por mim, e pelo povo, e por todo Judá, acerca das palavras deste livro que se achou: porque grande ira do SENHOR é a que foi acesa contra nós, porquanto nossos pais não escutaram as palavras deste livro, para fazer conforme tudo o que nos foi escrito."
                 }
             ]
@@ -133,7 +153,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela lhes disse: Assim disse o SENHOR o Deus de Israel: Dizei ao homem que vos enviou a mim:"
+                    "text": "E ela lhes disse:"
+                },
+                {
+                    "speaker": "huldah",
+                    "text": "Assim disse o SENHOR o Deus de Israel: Dizei ao homem que vos enviou a mim:"
                 }
             ]
         },
@@ -141,8 +165,12 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim disse o SENHOR: Eis que eu trago mal sobre este lugar, e sobre os que nele moram, a saber, todas as palavras do livro que leu o rei de Judá:"
+                    "speaker": "huldah",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu trago mal sobre este lugar, e sobre os que nele moram, a saber, todas as palavras do livro que leu o rei de Judá:"
                 }
             ]
         },
@@ -150,7 +178,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porquanto me deixaram, e queimaram incenso a deuses alheios, provocando-me à ira em toda obra de suas mãos; e meu furor se acendeu contra este lugar, e não se apagará."
                 }
             ]
@@ -159,8 +187,12 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas ao rei de Judá que vos enviou para que perguntásseis ao SENHOR, direis assim: Assim disse o SENHOR o Deus de Israel: Porquanto ouviste as palavras do livro,"
+                    "speaker": "huldah",
+                    "text": "Mas ao rei de Judá que vos enviou para que perguntásseis ao SENHOR, direis assim: Assim disse o SENHOR o Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Porquanto ouviste as palavras do livro,"
                 }
             ]
         },
@@ -168,7 +200,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E teu coração se enterneceu, e te humilhaste diante do SENHOR, quando ouviste o que eu pronunciei contra este lugar e contra seus moradores, que viriam a ser assolados e malditos, e rasgaste tuas vestes, e choraste em minha presença, também eu te ouvi, diz o SENHOR."
                 }
             ]
@@ -177,8 +209,12 @@
             "verse": 20,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Portanto, eis que eu te recolherei com teus pais, e tu serás recolhido a teu sepulcro em paz, e não verão teus olhos todo o mal que eu trago sobre este lugar."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Portanto, eis que eu te recolherei com teus pais, e tu serás recolhido a teu sepulcro em paz, e não verão teus olhos todo o mal que eu trago sobre este lugar. E eles deram ao rei a resposta."
+                    "text": "E eles deram ao rei a resposta."
                 }
             ]
         }

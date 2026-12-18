@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Eliseu falou àquela mulher a cujo filho havia feito viver, dizendo: Levanta-te, vai tu e toda a tua casa a viver de onde puderes; porque o SENHOR chamou a fome, a qual virá também sobre a terra sete anos."
+                    "text": "E Eliseu falou àquela mulher a cujo filho havia feito viver, dizendo:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Levanta-te, vai tu e toda a tua casa a viver de onde puderes; porque o SENHOR chamou a fome, a qual virá também sobre a terra sete anos."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havia o rei falado com Geazi, criado do homem de Deus, dizendo-lhe: Rogo-te que me contes todas as maravilhas que Eliseu fez."
+                    "text": "E havia o rei falado com Geazi, criado do homem de Deus, dizendo-lhe:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Rogo-te que me contes todas as maravilhas que Eliseu fez."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E contando ele ao rei como havia feito viver a um morto, eis que a mulher, a cujo filho havia feito viver, veio clamar ao rei por sua casa e por suas terras. Então Geazi disse: Ó rei, meu senhor, esta é a mulher, e este é seu filho, ao qual Eliseu fez viver."
+                    "text": "E contando ele ao rei como havia feito viver a um morto, eis que a mulher, a cujo filho havia feito viver, veio clamar ao rei por sua casa e por suas terras. Então Geazi disse:"
+                },
+                {
+                    "speaker": "gehazi",
+                    "text": "Ó rei, meu senhor, esta é a mulher, e este é seu filho, ao qual Eliseu fez viver."
                 }
             ]
         },
@@ -52,7 +64,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntando o rei à mulher, ela lhe contou. Então o rei lhe deu um eunuco, dizendo-lhe: Faze-lhe restituir todas as coisas que eram suas, e todos os frutos das terras desde o dia que deixou esta terra até agora."
+                    "text": "E perguntando o rei à mulher, ela lhe contou. Então o rei lhe deu um eunuco, dizendo-lhe:"
+                },
+                {
+                    "speaker": "jehoram_israel",
+                    "text": "Faze-lhe restituir todas as coisas que eram suas, e todos os frutos das terras desde o dia que deixou esta terra até agora."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse a Hazael: Toma em tua mão um presente, e vai encontrar-te com o homem de Deus, e consulta por ele ao SENHOR, dizendo: Sararei desta doença?"
+                    "text": "E o rei disse a Hazael:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Toma em tua mão um presente, e vai encontrar-te com o homem de Deus, e consulta por ele ao SENHOR, dizendo: Sararei desta doença?"
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Tomou, pois, Hazael em sua mão um presente de todos os bens de Damasco, quarenta camelos carregados, e foi ao seu encontro; e chegou, pôs-se diante dele, e disse: Teu filho Ben-Hadade, rei da Síria, me enviou a ti, dizendo: Sararei desta doença?"
+                    "text": "Tomou, pois, Hazael em sua mão um presente de todos os bens de Damasco, quarenta camelos carregados, e foi ao seu encontro; e chegou, pôs-se diante dele, e disse:"
+                },
+                {
+                    "speaker": "hazael",
+                    "text": "Teu filho Ben-Hadade, rei da Síria, me enviou a ti, dizendo: Sararei desta doença?"
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Eliseu lhe disse: Vai, dize-lhe: Com certeza me mostrou que ele morrerá certamente."
+                    "text": "E Eliseu lhe disse:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Vai, dize-lhe: Com certeza me mostrou que ele morrerá certamente."
                 }
             ]
         },
@@ -106,7 +134,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse-lhe Hazael: Por que o meu senhor chora? E ele respondeu: Porque sei o mal que farás aos filhos de Israel; porás fogo às suas fortalezas, matarás à espada os seus rapazes, despedaçarás as suas crianças, e rasgarás o ventredas suas grávidas."
+                    "text": "Então disse-lhe Hazael:"
+                },
+                {
+                    "speaker": "hazael",
+                    "text": "Por que o meu senhor chora?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "Porque sei o mal que farás aos filhos de Israel; porás fogo às suas fortalezas, matarás à espada os seus rapazes, despedaçarás as suas crianças, e rasgarás o ventredas suas grávidas."
                 }
             ]
         },
@@ -115,7 +155,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Hazael disse: O que é o teu servo, um cão, para que ele faça esta grande coisa? E respondeu Eliseu: o SENHOR me mostrou que tu serás rei da Síria."
+                    "text": "E Hazael disse:"
+                },
+                {
+                    "speaker": "hazael",
+                    "text": "O que é o teu servo, um cão, para que ele faça esta grande coisa?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondeu Eliseu:"
+                },
+                {
+                    "speaker": "elisha",
+                    "text": "o SENHOR me mostrou que tu serás rei da Síria."
                 }
             ]
         },
@@ -124,7 +176,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele se partiu de Eliseu, e veio a seu senhor, o qual lhe disse: Que te disse Eliseu? E ele respondeu: Disse-me que seguramente viverás."
+                    "text": "E ele se partiu de Eliseu, e veio a seu senhor, o qual lhe disse:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Que te disse Eliseu?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "hazael",
+                    "text": "Disse-me que seguramente viverás."
                 }
             ]
         },

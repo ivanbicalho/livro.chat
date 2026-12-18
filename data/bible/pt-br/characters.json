@@ -96,8 +96,20 @@
         "name": "Profetas de Acabe"
     },
     {
+        "id": "ahaz",
+        "name": "Acaz"
+    },
+    {
+        "id": "ahaziah_brothers",
+        "name": "Irmãos de Acazias"
+    },
+    {
         "id": "ahaziah_israel",
         "name": "Acazias"
+    },
+    {
+        "id": "ahaziah_messengers",
+        "name": "Mensageiros de Acazias"
     },
     {
         "id": "ahijah",
@@ -130,6 +142,10 @@
     {
         "id": "amalekite_messenger",
         "name": "Mensageiro amalequita"
+    },
+    {
+        "id": "amaziah",
+        "name": "Amazias"
     },
     {
         "id": "ammonite_princes",
@@ -178,6 +194,18 @@
     {
         "id": "ashdod_men",
         "name": "Homens de Asdode"
+    },
+    {
+        "id": "assyrian_informants",
+        "name": "Informantes do rei da Assíria"
+    },
+    {
+        "id": "athaliah",
+        "name": "Atalia"
+    },
+    {
+        "id": "axe_borrower",
+        "name": "Homem do machado"
     },
     {
         "id": "baal_prophets",
@@ -254,6 +282,18 @@
     {
         "id": "beth_shemesh_men",
         "name": "Homens de Bete-Semes"
+    },
+    {
+        "id": "bethel_boys",
+        "name": "Meninos de Betel"
+    },
+    {
+        "id": "bethel_men",
+        "name": "Homens de Betel"
+    },
+    {
+        "id": "bethel_prophets",
+        "name": "Filhos dos profetas de Betel"
     },
     {
         "id": "bethel_spies",
@@ -492,6 +532,22 @@
         "name": "Eliseu"
     },
     {
+        "id": "elisha_attendant",
+        "name": "Servente de Eliseu"
+    },
+    {
+        "id": "elisha_disciple",
+        "name": "Um dos filhos dos profetas"
+    },
+    {
+        "id": "elisha_prophets",
+        "name": "Filhos dos profetas com Eliseu"
+    },
+    {
+        "id": "elisha_servant",
+        "name": "Criado de Eliseu"
+    },
+    {
         "id": "elkanah",
         "name": "Elcana"
     },
@@ -544,8 +600,16 @@
         "name": "Homem no campo"
     },
     {
+        "id": "first_captain",
+        "name": "Primeiro capitão de cinquenta"
+    },
+    {
         "id": "first_mother",
         "name": "Primeira mulher"
+    },
+    {
+        "id": "first_rider",
+        "name": "Primeiro cavaleiro"
     },
     {
         "id": "gaal",
@@ -570,6 +634,14 @@
     {
         "id": "gaza_men",
         "name": "Homens de Gaza"
+    },
+    {
+        "id": "gedaliah",
+        "name": "Gedalias"
+    },
+    {
+        "id": "gehazi",
+        "name": "Geazi"
     },
     {
         "id": "gerar_herdsmen",
@@ -652,12 +724,28 @@
         "name": "Pastores de Harã"
     },
     {
+        "id": "hazael",
+        "name": "Hazael"
+    },
+    {
         "id": "hebrew_man",
         "name": "Hebreu"
     },
     {
+        "id": "hezekiah",
+        "name": "Ezequias"
+    },
+    {
+        "id": "hezekiah_officials",
+        "name": "Oficiais de Ezequias"
+    },
+    {
         "id": "high_priest_servant",
         "name": "Servo do sumo sacerdote"
+    },
+    {
+        "id": "hilkiah",
+        "name": "Hilquias"
     },
     {
         "id": "hirah",
@@ -676,6 +764,10 @@
         "name": "Hobabe"
     },
     {
+        "id": "huldah",
+        "name": "Hulda"
+    },
+    {
         "id": "hushai",
         "name": "Husai"
     },
@@ -686,6 +778,10 @@
     {
         "id": "isaac_servants",
         "name": "Servos de Isaque"
+    },
+    {
+        "id": "isaiah",
+        "name": "Isaías"
     },
     {
         "id": "ish_bosheth",
@@ -780,8 +876,32 @@
         "name": "Jebuseus"
     },
     {
+        "id": "jehoiada",
+        "name": "Joiada"
+    },
+    {
+        "id": "jehoram_adviser",
+        "name": "Conselheiro do rei"
+    },
+    {
+        "id": "jehoram_israel",
+        "name": "Jorão"
+    },
+    {
+        "id": "jehoram_servant",
+        "name": "Servo do rei Jorão"
+    },
+    {
         "id": "jehoshaphat",
         "name": "Josafá"
+    },
+    {
+        "id": "jehu",
+        "name": "Jeú"
+    },
+    {
+        "id": "jehu_officers",
+        "name": "Capitães de Jeú"
     },
     {
         "id": "jephthah",
@@ -794,6 +914,14 @@
     {
         "id": "jephthah_daughter",
         "name": "Filha de Jefté"
+    },
+    {
+        "id": "jericho_men",
+        "name": "Homens de Jericó"
+    },
+    {
+        "id": "jericho_prophets",
+        "name": "Filhos dos profetas de Jericó"
     },
     {
         "id": "jericho_spies",
@@ -840,6 +968,14 @@
         "name": "Anciãos de Jezreel"
     },
     {
+        "id": "jezreel_messenger",
+        "name": "Mensageiro em Jezreel"
+    },
+    {
+        "id": "jezreel_watchman",
+        "name": "Atalaia de Jezreel"
+    },
+    {
         "id": "joab",
         "name": "Joabe"
     },
@@ -860,6 +996,18 @@
         "name": "Joás"
     },
     {
+        "id": "joash_crowd",
+        "name": "Povo de Judá"
+    },
+    {
+        "id": "joash_israel",
+        "name": "Joás, rei de Israel"
+    },
+    {
+        "id": "joash_judah",
+        "name": "Joás, rei de Judá"
+    },
+    {
         "id": "john_baptist",
         "name": "João Batista"
     },
@@ -870,6 +1018,10 @@
     {
         "id": "jonadab",
         "name": "Jonadabe"
+    },
+    {
+        "id": "jonadab_rechab",
+        "name": "Jonadabe, filho de Recabe"
     },
     {
         "id": "jonathan",
@@ -904,6 +1056,10 @@
         "name": "Josué e Calebe"
     },
     {
+        "id": "josiah",
+        "name": "Josias"
+    },
+    {
         "id": "jotham",
         "name": "Jotão"
     },
@@ -934,6 +1090,10 @@
     {
         "id": "king_ammon",
         "name": "Rei dos amonitas"
+    },
+    {
+        "id": "king_assyria",
+        "name": "Rei da Assíria"
     },
     {
         "id": "king_edom",
@@ -1108,6 +1268,10 @@
         "name": "Moabe"
     },
     {
+        "id": "moabite_army",
+        "name": "Exército de Moabe"
+    },
+    {
         "id": "moses",
         "name": "Moisés"
     },
@@ -1134,6 +1298,18 @@
     {
         "id": "mourners",
         "name": "Judeus que consolavam"
+    },
+    {
+        "id": "naaman",
+        "name": "Naamã"
+    },
+    {
+        "id": "naaman_maid",
+        "name": "Menina israelita"
+    },
+    {
+        "id": "naaman_servants",
+        "name": "Criados de Naamã"
     },
     {
         "id": "nabal",
@@ -1356,12 +1532,20 @@
         "name": "Sacerdotes e levitas"
     },
     {
+        "id": "prophet_widow",
+        "name": "Viúva"
+    },
+    {
         "id": "proverbists",
         "name": "Proverbistas"
     },
     {
         "id": "queen_sheba",
         "name": "Rainha de Sabá"
+    },
+    {
+        "id": "rabshakeh",
+        "name": "Rabsaqué"
     },
     {
         "id": "rachel",
@@ -1404,8 +1588,20 @@
         "name": "Rute"
     },
     {
+        "id": "samaria_lepers",
+        "name": "Leprosos de Samaria"
+    },
+    {
+        "id": "samaria_officer",
+        "name": "Príncipe do rei"
+    },
+    {
         "id": "samaria_prophet",
         "name": "Profeta em Samaria"
+    },
+    {
+        "id": "samaria_rulers",
+        "name": "Governantes de Samaria"
     },
     {
         "id": "samaritan_woman",
@@ -1484,8 +1680,20 @@
         "name": "Escribas e fariseus"
     },
     {
+        "id": "second_captain",
+        "name": "Segundo capitão de cinquenta"
+    },
+    {
         "id": "second_mother",
         "name": "Outra mulher"
+    },
+    {
+        "id": "second_rider",
+        "name": "Segundo cavaleiro"
+    },
+    {
+        "id": "sennacherib",
+        "name": "Senaqueribe"
     },
     {
         "id": "serpent",
@@ -1498,6 +1706,10 @@
     {
         "id": "servants_officers",
         "name": "Servos e oficiais"
+    },
+    {
+        "id": "shaphan",
+        "name": "Safã"
     },
     {
         "id": "sheba",
@@ -1518,6 +1730,18 @@
     {
         "id": "shimei",
         "name": "Simei"
+    },
+    {
+        "id": "shunammite",
+        "name": "Mulher sunamita"
+    },
+    {
+        "id": "shunammite_husband",
+        "name": "Marido da sunamita"
+    },
+    {
+        "id": "shunammite_son",
+        "name": "Filho da sunamita"
     },
     {
         "id": "sick_man",
@@ -1552,6 +1776,10 @@
         "name": "Espias"
     },
     {
+        "id": "starving_mother",
+        "name": "Mulher de Samaria"
+    },
+    {
         "id": "steward",
         "name": "Mordomo de José"
     },
@@ -1560,8 +1788,16 @@
         "name": "Principais de Sucote"
     },
     {
+        "id": "syrian_army",
+        "name": "Exército da Síria"
+    },
+    {
         "id": "syrian_scouts",
         "name": "Vigias sírios"
+    },
+    {
+        "id": "syrian_servant",
+        "name": "Servo do rei da Síria"
     },
     {
         "id": "tamar",
@@ -1582,6 +1818,10 @@
     {
         "id": "ten_spies",
         "name": "Dez espias"
+    },
+    {
+        "id": "third_captain",
+        "name": "Terceiro capitão de cinquenta"
     },
     {
         "id": "thomas",
@@ -1620,6 +1860,10 @@
         "name": "Moças que buscavam água"
     },
     {
+        "id": "widow_son",
+        "name": "Filho da viúva"
+    },
+    {
         "id": "widow_zarephath",
         "name": "Viúva de Sarepta"
     },
@@ -1634,6 +1878,10 @@
     {
         "id": "young_messenger",
         "name": "Jovem mensageiro"
+    },
+    {
+        "id": "young_prophet",
+        "name": "Jovem profeta"
     },
     {
         "id": "young_samuel",

@@ -106,7 +106,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pois serviam aos ídolos, dos quais o SENHOR lhes havia dito: Vós não haveis de fazer isto;"
+                    "text": "Pois serviam aos ídolos, dos quais o SENHOR lhes havia dito:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vós não haveis de fazer isto;"
                 }
             ]
         },
@@ -115,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O SENHOR advertia, então, contra Israel e contra Judá, por meio de todos os profetas, e de todos os videntes, dizendo: Convertei-vos de vossos maus caminhos, e guardai meus mandamentos e minhas ordenanças, conforme a todas as leis que eu prescrevi a vossos pais, e que os enviei por meio de meus servos, os profetas."
+                    "text": "O SENHOR advertia, então, contra Israel e contra Judá, por meio de todos os profetas, e de todos os videntes, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Convertei-vos de vossos maus caminhos, e guardai meus mandamentos e minhas ordenanças, conforme a todas as leis que eu prescrevi a vossos pais, e que os enviei por meio de meus servos, os profetas."
                 }
             ]
         },
@@ -232,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disseram eles ao rei da Assíria: As nações que tu transportaste e puseste nas cidades de Samaria, não sabem a costume do Deus daquela terra, e ele lançou leões neles, e eis que os matam, porque não sabem a costume do Deus da terra."
+                    "text": "Então disseram eles ao rei da Assíria:"
+                },
+                {
+                    "speaker": "assyrian_informants",
+                    "text": "As nações que tu transportaste e puseste nas cidades de Samaria, não sabem a costume do Deus daquela terra, e ele lançou leões neles, e eis que os matam, porque não sabem a costume do Deus da terra."
                 }
             ]
         },
@@ -241,7 +253,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei da Assíria mandou, dizendo: Levai ali a algum dos sacerdotes que trouxestes dali, e vão e habitem ali, e ensinem-lhes o costume do Deus daquela terra."
+                    "text": "E o rei da Assíria mandou, dizendo:"
+                },
+                {
+                    "speaker": "king_assyria",
+                    "text": "Levai ali a algum dos sacerdotes que trouxestes dali, e vão e habitem ali, e ensinem-lhes o costume do Deus daquela terra."
                 }
             ]
         },
@@ -313,7 +329,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Com os quais havia o SENHOR feito pacto, e lhes mandou, dizendo: Não temereis a outros deuses, nem os adorareis, nem lhes servireis, nem lhes sacrificareis:"
+                    "text": "Com os quais havia o SENHOR feito pacto, e lhes mandou, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não temereis a outros deuses, nem os adorareis, nem lhes servireis, nem lhes sacrificareis:"
                 }
             ]
         },
@@ -321,7 +341,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas ao SENHOR, que vos tirou da terra do Egito com grande poder e braço estendido, a este temereis, e a este adorareis, e a este fareis sacrifício."
                 }
             ]
@@ -330,7 +350,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Os estatutos e direitos e lei e mandamentos que vos deu por escrito, cuidareis sempre de praticá-los, e não temereis deuses alheios."
                 }
             ]
@@ -339,7 +359,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E não esquecereis o pacto que fiz convosco; nem temereis deuses alheios:"
                 }
             ]
@@ -348,7 +368,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas temei ao SENHOR vosso Deus, e ele vos livrará da mão de todos vossos inimigos."
                 }
             ]

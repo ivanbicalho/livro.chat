@@ -151,7 +151,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois disse: Que monumento é este que vejo? E os da cidade lhe responderam: Este é o sepulcro do homem de Deus que veio de Judá, e profetizou estas coisas que tu fizeste sobre o altar de Betel."
+                    "text": "E depois disse:"
+                },
+                {
+                    "speaker": "josiah",
+                    "text": "Que monumento é este que vejo?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os da cidade lhe responderam:"
+                },
+                {
+                    "speaker": "bethel_men",
+                    "text": "Este é o sepulcro do homem de Deus que veio de Judá, e profetizou estas coisas que tu fizeste sobre o altar de Betel."
                 }
             ]
         },
@@ -160,7 +172,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Deixai-o; ninguém mova seus ossos: e assim foram preservados seus ossos, e os ossos do profeta que havia vindo de Samaria."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "josiah",
+                    "text": "Deixai-o; ninguém mova seus ossos:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e assim foram preservados seus ossos, e os ossos do profeta que havia vindo de Samaria."
                 }
             ]
         },
@@ -187,7 +207,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então mandou o rei a todo o povo, dizendo: Fazei a páscoa ao SENHOR vosso Deus, conforme o que está escrito no livro desta aliança."
+                    "text": "Então mandou o rei a todo o povo, dizendo:"
+                },
+                {
+                    "speaker": "josiah",
+                    "text": "Fazei a páscoa ao SENHOR vosso Deus, conforme o que está escrito no livro desta aliança."
                 }
             ]
         },
@@ -241,7 +265,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o SENHOR: Também tirarei de minha presença a Judá, como tirei a Israel, e abominarei a esta cidade que havia escolhido, a Jerusalém, e à casa da qual havia eu dito: Meu nome será ali."
+                    "text": "E disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Também tirarei de minha presença a Judá, como tirei a Israel, e abominarei a esta cidade que havia escolhido, a Jerusalém, e à casa da qual havia eu dito: Meu nome será ali."
                 }
             ]
         },

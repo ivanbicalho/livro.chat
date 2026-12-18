@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Também edificou altares na casa do SENHOR, da qual o SENHOR havia dito: Eu porei meu nome em Jerusalém."
+                    "text": "Também edificou altares na casa do SENHOR, da qual o SENHOR havia dito:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu porei meu nome em Jerusalém."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E pôs uma imagem entalhada do bosque que ele havia feito, na casa da qual havia o SENHOR dito a Davi e a Salomão seu filho: Eu porei meu nome para sempre nesta casa, e em Jerusalém, à qual escolhi de todas as tribos de Israel:"
+                    "text": "E pôs uma imagem entalhada do bosque que ele havia feito, na casa da qual havia o SENHOR dito a Davi e a Salomão seu filho:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu porei meu nome para sempre nesta casa, e em Jerusalém, à qual escolhi de todas as tribos de Israel:"
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E não voltarei a fazer que o pé de Israel seja movido da terra que dei a seus pais, contanto que guardem e façam conforme a todas as coisas que eu lhes mandei, e conforme a toda a lei que meu servo Moisés lhes mandou."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porquanto Manassés rei de Judá fez estas abominações, e fez mais mal que tudo o que fizeram os amorreus que foram antes dele, e também fez pecar a Judá em seus ídolos;"
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto, assim disse o SENHOR o Deus de Israel: Eis que eu trago tal mal sobre Jerusalém e sobre Judá, que o que o ouvir, lhe retinirão ambos ouvidos."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E estenderei sobre Jerusalém o cordel de Samaria, e o prumo da casa de Acabe: e eu limparei a Jerusalém como se limpa um prato, que depois que o limpam, viram-no sobre sua face."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E desampararei os restantes de minha propriedade, e os entregarei em mãos de seus inimigos; e serão para saque e para roubo a todos seus adversários;"
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porquanto fizeram o mal aos meus olhos, e me provocaram à ira, desde o dia que seus pais saíram do Egito até hoje."
                 }
             ]
