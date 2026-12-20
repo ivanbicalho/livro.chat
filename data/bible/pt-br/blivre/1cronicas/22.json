@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi: Esta é a casa do SENHOR Deus, e este é o altar do holocausto para Israel."
+                    "text": "E disse Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Esta é a casa do SENHOR Deus, e este é o altar do holocausto para Israel."
                 }
             ]
         },
@@ -43,7 +47,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi: Salomão meu filho é jovem e tenro, e a casa que se há de edificar a o SENHOR há de ser magnífica por excelência, para nome e honra em todas as terras; agora pois eu lhe prepararei o necessário. E preparou Davi antes de sua morte em grande abundância."
+                    "text": "E disse Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Salomão meu filho é jovem e tenro, e a casa que se há de edificar a o SENHOR há de ser magnífica por excelência, para nome e honra em todas as terras; agora pois eu lhe prepararei o necessário."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E preparou Davi antes de sua morte em grande abundância."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi a Salomão: Filho meu, em meu coração tive o edificar templo ao nome do SENHOR meu Deus."
+                    "text": "E disse Davi a Salomão:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Filho meu, em meu coração tive o edificar templo ao nome do SENHOR meu Deus."
                 }
             ]
         },
@@ -69,7 +85,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas veio a mim palavra do SENHOR, dizendo: Tu derramaste muito sangue, e trouxeste grandes guerras: não edificarás casa a meu nome, porque derramaste muito sangue na terra diante de mim:"
                 }
             ]
@@ -78,7 +94,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eis aqui, um filho te nascerá, o qual será homem de repouso, porque eu lhe darei quietude de todos seus inimigos em derredor; por tanto seu nome será Salomão; e eu darei paz e repouso sobre Israel em seus dias:"
                 }
             ]
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ele edificará casa a meu nome, e ele me será a mim por filho, e eu lhe serei por pai; e afirmarei o trono de seu reino sobre Israel para sempre."
                 }
             ]
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Agora, pois, filho meu, seja contigo o SENHOR, e sejas próspero, e edifiques casa a o SENHOR teu Deus, como ele disse de ti."
                 }
             ]
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E o SENHOR te dê entendimento e prudência, e ele te dê mandamentos para Israel; e que tu guardes a lei do SENHOR teu Deus."
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Então serás próspero, se cuidares de pôr por obra os estatutos e direitos que o SENHOR mandou a Moisés para Israel. Esforça-te pois, e recobra ânimo; não temas, nem desmaies."
                 }
             ]
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eis aqui, eu em minha estreiteza preveni para a casa do SENHOR cem mil talentos de ouro, e um milhar de milhares de talentos de prata: não tem peso o metal nem o ferro, porque é muito. Assim aprontei madeira e pedra, a o qual tu acrescentarás."
                 }
             ]
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Tu tens contigo muitos oficiais, pedreiros, pedreiros, e carpinteiros, e todo homem especialista em toda obra."
                 }
             ]
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Do ouro, da prata, do metal, e do ferro, não há número. Levanta-te, pois, e à obra; que o SENHOR será contigo."
                 }
             ]
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Não é convosco o SENHOR vosso Deus, o qual vos há dado quietude de todas as partes? Porque ele entregou em minha mão os moradores da terra, e a terra há sido sujeitada diante do SENHOR, e diante de seu povo."
                 }
             ]
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ponde, pois, agora vossos corações e vossos ânimos em buscar a o SENHOR vosso Deus; e levantai-vos, e edificai o santuário do Deus o SENHOR, para trazer a arca do pacto do SENHOR, e o santos vasos de Deus, à casa edificada ao nome do SENHOR."
                 }
             ]

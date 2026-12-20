@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi disse a todo a congregação de Israel: Se bem vos parece, e se vem do SENHOR nosso Deus, enviemos depressa [mensageiros] aos nossos irmãos que restaram em todas as terras de Israel, aos sacerdotes e aos levitas que estão com eles em suas cidades e em seus arredores, para que se ajuntem conosco."
+                    "text": "E Davi disse a todo a congregação de Israel:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Se bem vos parece, e se vem do SENHOR nosso Deus, enviemos depressa [mensageiros] aos nossos irmãos que restaram em todas as terras de Israel, aos sacerdotes e aos levitas que estão com eles em suas cidades e em seus arredores, para que se ajuntem conosco."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E tragamos de volta a nós a arca de nosso Deus, porque não a buscamos desde o tempo de Saul."
                 }
             ]
@@ -106,7 +110,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi temeu a Deus naquele dia, dizendo: Como trarei a mim a arca de Deus?"
+                    "text": "E Davi temeu a Deus naquele dia, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Como trarei a mim a arca de Deus?"
                 }
             ]
         },

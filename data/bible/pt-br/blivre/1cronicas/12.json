@@ -151,7 +151,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Davi saiu ao encontro deles, e lhes falou, dizendo: Se viestes a mim para paz e para me ajudar, meu coração será unido convosco; mas se é para me entregar a meus inimigos, mesmo sendo meus mãos sem crime, o Deus de nossos pais o veja, e o repreenda."
+                    "text": "E Davi saiu ao encontro deles, e lhes falou, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Se viestes a mim para paz e para me ajudar, meu coração será unido convosco; mas se é para me entregar a meus inimigos, mesmo sendo meus mãos sem crime, o Deus de nossos pais o veja, e o repreenda."
                 }
             ]
         },
@@ -160,7 +164,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o Espírito revestiu a Amasai, chefe de trinta, e disse: Teus somos, ó Davi! E contigo estamos, ó filho de Jessé! Paz, paz seja contigo, e paz com os teus ajudadores; pois o teu Deus te ajuda.E Davi os recebeu, e os constituiu entre os capitães das tropas."
+                    "text": "Então o Espírito revestiu a Amasai, chefe de trinta, e disse:"
+                },
+                {
+                    "speaker": "amasai",
+                    "text": "Teus somos, ó Davi! E contigo estamos, ó filho de Jessé! Paz, paz seja contigo, e paz com os teus ajudadores; pois o teu Deus te ajuda."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Davi os recebeu, e os constituiu entre os capitães das tropas."
                 }
             ]
         },
@@ -169,7 +181,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Também alguns de Manassés passaram a Davi, quando ele veio com os filisteus à batalha contra Saul, ainda que não os ajudaram; porque os líderes dos filisteus, [depois de terem feito] conselho, o despediram, dizendo: Com nossas cabeças ele passará a seu senhor Saul."
+                    "text": "Também alguns de Manassés passaram a Davi, quando ele veio com os filisteus à batalha contra Saul, ainda que não os ajudaram; porque os líderes dos filisteus, [depois de terem feito] conselho, o despediram, dizendo:"
+                },
+                {
+                    "speaker": "philistine_commanders",
+                    "text": "Com nossas cabeças ele passará a seu senhor Saul."
                 }
             ]
         },

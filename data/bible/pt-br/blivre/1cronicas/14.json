@@ -88,7 +88,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Davi consultou a Deus, dizendo: Subirei contra os filisteus? E tu os entregarás em minhas mãos?E o SENHOR lhe disse: Sobe, porque eu os entregarei em teus mãos."
+                    "text": "Então Davi consultou a Deus, dizendo:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Subirei contra os filisteus? E tu os entregarás em minhas mãos?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o SENHOR lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Sobe, porque eu os entregarei em teus mãos."
                 }
             ]
         },
@@ -97,7 +109,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Davi subiu, pois, Baal-Perazim, e ali os derrotou. Então Davi disse: Por minha mão Deus rompeu meus inimigos, como se rompem as águas.Por isso chamaram o nome daquele lugar Baal-Perazim."
+                    "text": "Davi subiu, pois, Baal-Perazim, e ali os derrotou. Então Davi disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Por minha mão Deus rompeu meus inimigos, como se rompem as águas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Por isso chamaram o nome daquele lugar Baal-Perazim."
                 }
             ]
         },
@@ -124,7 +144,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Davi voltou a consultar a Deus, e Deus lhe disse: Não subas por trás deles; em vez disso rodeia-os, e vem contra eles em frente das amoreiras;"
+                    "text": "Então Davi voltou a consultar a Deus, e Deus lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não subas por trás deles; em vez disso rodeia-os, e vem contra eles em frente das amoreiras;"
                 }
             ]
         },
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que ouvires, quando tu ouvires o ruído do marchar [das tropas] pelas copas das amoreiras, então sai à batalha; porque Deus sairá adiante de ti para derrotar o acampamento dos filisteus."
                 }
             ]

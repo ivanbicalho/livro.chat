@@ -16,7 +16,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Davi: Farei misericórdia com Hanã filho de Naás, porque também seu pai fez comigo misericórdia. Assim Davi enviou embaixadores que o consolassem da morte de seu pai. Mas vindos os servos de Davi na terra dos filhos de Amom a Hanã,"
+                    "text": "E disse Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Farei misericórdia com Hanã filho de Naás, porque também seu pai fez comigo misericórdia."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Assim Davi enviou embaixadores que o consolassem da morte de seu pai. Mas vindos os servos de Davi na terra dos filhos de Amom a Hanã,"
                 }
             ]
         },
@@ -25,7 +33,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "os príncipes dos filhos de Amom disseram a Hanã: Pensas que Davi está honrando o teu pai, de maneira que te enviou consoladores? Acaso não é que os servos dele vêm a ti para espionar, e investigar, e reconhecer a terra?"
+                    "text": "os príncipes dos filhos de Amom disseram a Hanã:"
+                },
+                {
+                    "speaker": "ammonite_princes",
+                    "text": "Pensas que Davi está honrando o teu pai, de maneira que te enviou consoladores? Acaso não é que os servos dele vêm a ti para espionar, e investigar, e reconhecer a terra?"
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Foram-se, pois, e quando foi dada a Davi a notícia acerca daqueles homens, ele mandou que fossem ao encontro deles, porque estavam muito afrontados. E o rei mandou-lhes dizer: Ficai em Jericó até que vos cresça a barba, e então voltareis."
+                    "text": "Foram-se, pois, e quando foi dada a Davi a notícia acerca daqueles homens, ele mandou que fossem ao encontro deles, porque estavam muito afrontados. E o rei mandou-lhes dizer:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ficai em Jericó até que vos cresça a barba, e então voltareis."
                 }
             ]
         },
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Se os sírios forem mais fortes que eu, tu me socorrerás; e se os amonitas forem mais fortes que tu, eu te socorrerei."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "joab",
+                    "text": "Se os sírios forem mais fortes que eu, tu me socorrerás; e se os amonitas forem mais fortes que tu, eu te socorrerei."
                 }
             ]
         },
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joab",
                     "text": "Esforça-te, e sejamos corajosos por nosso povo, e pelas cidades de nosso Deus; e faça o SENHOR o que bem lhe parecer."
                 }
             ]

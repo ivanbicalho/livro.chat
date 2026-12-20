@@ -250,6 +250,23 @@ Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba pr
 2Rs 22:15-18: as instruções de Hulda aos enviados ("Dizei ao homem que vos enviou a mim", "direis assim") ficaram com `huldah`, e o oráculo com `god`; alternativa: tudo com `god` a partir do v. 15.
 2Rs (imagens): as faixas de rédeas de `jehu`, `first_rider` e `second_rider` são esquemáticas; conferir se leem bem em 40px.
 2Rs (imagens): `elisha` aparece jovem e calvo também em 2Rs 13, já idoso; alternativa: avatar para a velhice.
+1Cr 4:9-10: Jabez e sua mãe ganharam ids novos (`jabez`, `jabez_mother`).
+1Cr 10:4, 11:5-6, 11:19, 12:18, 14:10-11: na fonte falta o espaço entre o fim da fala e a narração ("mim.Porém"); o espaço foi acrescentado ao separar as bolhas.
+1Cr 11:1-2: "todo o Israel" em Hebrom reutiliza `israel_tribes` (mesma cena de 2Sm 5:1); alternativa: id novo.
+1Cr 12:18: Amasai, chefe dos trinta, ganhou o novo id `amasai`.
+1Cr 12:19: o motivo dos líderes filisteus ("Com nossas cabeças ele passará...") virou fala de `philistine_commanders` (mesma cena de 1Sm 29).
+1Cr 16:8-36: o salmo foi dado ao novo id de grupo `asaph_brothers` (Asafe e seus irmãos), que o cantam a mando de Davi (v. 7); alternativa: `david`.
+1Cr 16:36: a fonte não traz a resposta do povo ("e todo o povo disse: Amém"); conferir com outra edição da Bíblia Livre.
+1Cr 19:2: a decisão de Davi ("Farei misericórdia com Hanã...") virou bolha de `david`, como em 2 Samuel.
+1Cr 21:10-12: a mensagem dada a Gade e a lista dos três castigos são de `god`; "Assim disse o SENHOR:" (v. 11) e "Olha, pois, o que responderá..." (v. 12) ficaram com `gad`; alternativa: 21:11-12 todo com `gad`, como em 2Sm 24:13.
+1Cr 21:8, 29:3, 29:17: "eu ei feito", "ei dado", "te ei oferecido" são erros da fonte (hei); mantidos.
+1Cr 21:15: a fonte termina em "arrependeu-se daquele mal," sem as palavras de Deus ao anjo ("Basta agora..."); conferir com outra edição da Bíblia Livre.
+1Cr 21:23: Ornã é o mesmo Araúna de 2Sm 24 e reutiliza o id `araunah`, que aparece com o nome "Araúna"; alternativa: mudar o nome para "Araúna (Ornã)".
+1Cr 22:8-10, 28:3, 28:6-7: as palavras de Deus que Davi relata ficaram aninhadas na fala de `david`.
+1Cr 23:4-5: a repartição dos levitas foi dada a `david`, por causa de "disse Davi" e "que fiz" no v. 5, embora o v. 4 não tenha introdução; "disse Davi," ficou como bolha do narrador (o mesmo em 28:19); alternativa: remover "disse Davi" e juntar a fala.
+1Cr 23:26: ficou com `david`, como continuação do v. 25 (o futuro "não levarão mais"); alternativa: narrador.
+1Cr 22-29: Davi velho reutiliza o id `david`, cujo avatar o mostra jovem.
+1Cr 28:20-21: a fala final de Davi a Salomão inclui o v. 21 inteiro.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

@@ -144,6 +144,10 @@
         "name": "Mensageiro amalequita"
     },
     {
+        "id": "amasai",
+        "name": "Amasai"
+    },
+    {
         "id": "amaziah",
         "name": "Amazias"
     },
@@ -190,6 +194,10 @@
     {
         "id": "asahel",
         "name": "Asael"
+    },
+    {
+        "id": "asaph_brothers",
+        "name": "Asafe e seus irmãos"
     },
     {
         "id": "ashdod_men",
@@ -854,6 +862,14 @@
     {
         "id": "jabesh_men",
         "name": "Homens de Jabes"
+    },
+    {
+        "id": "jabez",
+        "name": "Jabez"
+    },
+    {
+        "id": "jabez_mother",
+        "name": "Mãe de Jabez"
     },
     {
         "id": "jacob",
