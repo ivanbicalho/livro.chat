@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviou a dizer Salomão a Hirão rei de Tiro: Faze comigo como fizeste com Davi meu pai, enviando-lhe cedros para que edificasse para si casa em que morasse."
+                    "text": "E enviou a dizer Salomão a Hirão rei de Tiro:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "Faze comigo como fizeste com Davi meu pai, enviando-lhe cedros para que edificasse para si casa em que morasse."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Eis aqui eu tenho que edificar casa ao nome do SENHOR meu Deus, para consagrá-la, para queimar perfumes aromáticos diante dele, e para a colocação contínua dos pães da proposição, e para holocaustos a manhã e tarde, e os sábados, e luas novas, e festividades do SENHOR nosso Deus; o qual será perpétuo em Israel."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "E a casa que tenho que edificar, há de ser grande: porque o Deus nosso é grande sobre todos os deuses."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Mas quem será tão poderoso que lhe edifique casa? Os céus e os céus dos céus não lhe podem compreender; quem, pois, sou eu, que lhe edifique casa, a não ser para queimar perfumes diante dele?"
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Envia-me, pois, agora um homem hábil, que saiba trabalhar em ouro, e em prata, e em bronze, e em ferro, em púrpura, e em carmesim, e em azul, e que saiba esculpir com os mestres que estão comigo em Judá e em Jerusalém, os quais preparou meu pai."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Envia-me também madeira de cedro, de faia, de pinho, do Líbano: porque eu sei que teus servos entendem de cortar madeira no Líbano; e eis que meus servos irão com os teus,"
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Para que me preparem muita madeira, porque a casa que tenho de edificar há de ser grande e imponente."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "E eis que para os operários teus servos, cortadores da madeira, ei dado vinte mil coros de trigo em grão, e vinte mil coros de cevada, e vinte mil batos de vinho, e vinte mil batos de azeite."
                 }
             ]
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Hirão rei de Tiro respondeu por carta, a qual enviou a Salomão: Porque o SENHOR amou a seu povo, te pôs por rei sobre eles."
+                    "text": "Então Hirão rei de Tiro respondeu por carta, a qual enviou a Salomão:"
+                },
+                {
+                    "speaker": "hiram",
+                    "text": "Porque o SENHOR amou a seu povo, te pôs por rei sobre eles."
                 }
             ]
         },
@@ -106,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ademais dizia Hirão: Bendito seja o SENHOR o Deus de Israel, que fez os céus e a terra, e que deu ao rei Davi filho sábio, entendido, de bom senso e prudente, que edifique casa ao SENHOR, e casa para seu reino."
+                    "text": "E ademais dizia Hirão:"
+                },
+                {
+                    "speaker": "hiram",
+                    "text": "Bendito seja o SENHOR o Deus de Israel, que fez os céus e a terra, e que deu ao rei Davi filho sábio, entendido, de bom senso e prudente, que edifique casa ao SENHOR, e casa para seu reino."
                 }
             ]
         },
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hiram",
                     "text": "Eu, pois, te enviei um homem hábil e entendido, que foi de Hirão meu pai,"
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hiram",
                     "text": "Filho de uma mulher das filhas de Dã, mas seu pai foi de Tiro; o qual sabe trabalhar em ouro, e prata, e bronze, e ferro, em pedra e em madeira, em púrpura, e em azul, em linho e em carmesim; assim para esculpir todas as figuras, e tirar toda sorte de desenho que lhe for proposto, e [estar] com teus homens peritos, e com os do meu senhor Davi, teu pai."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hiram",
                     "text": "Agora, pois, enviará meu senhor a seus servos o trigo e cevada, e azeite e vinho, que disse;"
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hiram",
                     "text": "E nós cortaremos no Líbano a madeira que houveres necessidade, e te a traremos em balsas pelo mar até Jope, e tu a farás levar até Jerusalém."
                 }
             ]

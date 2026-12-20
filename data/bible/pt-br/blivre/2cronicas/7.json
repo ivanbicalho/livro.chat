@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando viram todos os filhos de Israel descer o fogo e a glória do SENHOR sobre a casa, caíram em terra sobre seus rostos no pavimento, e adoraram, confessando ao SENHOR e dizendo: Que é bom, que sua misericórdia é para sempre."
+                    "text": "E quando viram todos os filhos de Israel descer o fogo e a glória do SENHOR sobre a casa, caíram em terra sobre seus rostos no pavimento, e adoraram, confessando ao SENHOR e dizendo:"
+                },
+                {
+                    "speaker": "israelites_temple",
+                    "text": "Que é bom, que sua misericórdia é para sempre."
                 }
             ]
         },
@@ -106,7 +110,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E apareceu o SENHOR a Salomão de noite, e disse-lhe: Eu ei ouvido tua oração, e escolhi para mim este lugar por casa de sacrifício."
+                    "text": "E apareceu o SENHOR a Salomão de noite, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu ei ouvido tua oração, e escolhi para mim este lugar por casa de sacrifício."
                 }
             ]
         },
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se eu fechar os céus, que não haja chuva, e se mandar à locusta que consuma a terra, ou se enviar pestilência a meu povo;"
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se se humilhar meu povo, sobre os quais nem nome é invocado, e orarem, e buscarem meu rosto, e se converterem de seus maus caminhos; então eu ouvirei desde os céus, e perdoarei seus pecados, e sararei sua terra."
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora estarão abertos meus olhos, e atentos meus ouvidos, à oração em este lugar:"
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois que agora escolhi e santifiquei esta casa, para que esteja nela meu nome para sempre; e meus olhos e meu coração estarão aí para sempre."
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tu, se andares diante de mim, como andou Davi teu pai, e fizeres todas as coisas que eu te ei mandado, e guardares meus estatutos e meus direitos,"
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu confirmarei o trono de teu reino, como estabeleci com Davi teu pai, dizendo: Não faltará homem de ti que domine em Israel."
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas se vós vos desviardes, e deixardes meus estatutos e meus preceitos que vos propus, e fordes e servirdes a deuses alheios, e os adorardes,"
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu os arrancarei de minha terra que lhes dei; e esta casa que ei santifiquei a meu nome, eu a lançarei de diante de mim, e a porei por provérbio e fábula em todos os povos."
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E esta casa que haverá sido ilustre, será espanto a todo o que passar, e dirá: Por que há feito assim o SENHOR a esta terra e a esta casa?"
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E se responderá: Por quanto deixaram ao SENHOR Deus de seus pais, o qual os tirou da terra do Egito, e abraçaram deuses alheios, e os adoraram e serviram: por isso ele trouxe todo este mal sobre eles."
                 }
             ]

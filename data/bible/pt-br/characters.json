@@ -12,6 +12,10 @@
         "name": "Abigail"
     },
     {
+        "id": "abijah",
+        "name": "Abias"
+    },
+    {
         "id": "abimelech",
         "name": "Abimeleque"
     },
@@ -216,6 +220,18 @@
         "name": "Homem do machado"
     },
     {
+        "id": "azariah_hezekiah",
+        "name": "Azarias, sumo sacerdote"
+    },
+    {
+        "id": "azariah_oded",
+        "name": "Azarias, filho de Obede"
+    },
+    {
+        "id": "azariah_priests",
+        "name": "Azarias e os sacerdotes"
+    },
+    {
         "id": "baal_prophets",
         "name": "Profetas de Baal"
     },
@@ -408,6 +424,10 @@
         "name": "Cuxita"
     },
     {
+        "id": "cyrus",
+        "name": "Ciro"
+    },
+    {
         "id": "dancing_women",
         "name": "Mulheres que dançavam"
     },
@@ -528,6 +548,10 @@
         "name": "Eliabe"
     },
     {
+        "id": "eliezer_dodavah",
+        "name": "Eliézer, filho de Dodava"
+    },
+    {
         "id": "elijah",
         "name": "Elias"
     },
@@ -562,6 +586,10 @@
     {
         "id": "endor_medium",
         "name": "Necromante de En-Dor"
+    },
+    {
+        "id": "ephraim_chiefs",
+        "name": "Chefes de Efraim"
     },
     {
         "id": "ephraim_fugitive",
@@ -724,6 +752,10 @@
         "name": "Hamor e Siquém"
     },
     {
+        "id": "hanani",
+        "name": "Hanani"
+    },
+    {
         "id": "hannah",
         "name": "Ana"
     },
@@ -742,6 +774,14 @@
     {
         "id": "hezekiah",
         "name": "Ezequias"
+    },
+    {
+        "id": "hezekiah_couriers",
+        "name": "Mensageiros de Ezequias"
+    },
+    {
+        "id": "hezekiah_levites",
+        "name": "Levitas e sacerdotes"
     },
     {
         "id": "hezekiah_officials",
@@ -852,6 +892,10 @@
         "name": "Israelitas em Mispá"
     },
     {
+        "id": "israelites_temple",
+        "name": "Israelitas no Templo"
+    },
+    {
         "id": "ittai",
         "name": "Itai"
     },
@@ -888,12 +932,20 @@
         "name": "Jael"
     },
     {
+        "id": "jahaziel",
+        "name": "Jaaziel"
+    },
+    {
         "id": "jebusites",
         "name": "Jebuseus"
     },
     {
         "id": "jehoiada",
         "name": "Joiada"
+    },
+    {
+        "id": "jehoiada_sons",
+        "name": "Joiada e seus filhos"
     },
     {
         "id": "jehoram_adviser",
@@ -912,8 +964,20 @@
         "name": "Josafá"
     },
     {
+        "id": "jehoshaphat_singers",
+        "name": "Cantores de Josafá"
+    },
+    {
         "id": "jehu",
         "name": "Jeú"
+    },
+    {
+        "id": "jehu_hanani",
+        "name": "Jeú, filho de Hanani"
+    },
+    {
+        "id": "jehu_men",
+        "name": "Homens de Jeú"
     },
     {
         "id": "jehu_officers",
@@ -1184,6 +1248,10 @@
         "name": "Homem de Deus"
     },
     {
+        "id": "man_of_god_amaziah",
+        "name": "Homem de Deus"
+    },
+    {
         "id": "man_of_god_eli",
         "name": "Homem de Deus"
     },
@@ -1368,6 +1436,10 @@
         "name": "Parente remidor"
     },
     {
+        "id": "neco",
+        "name": "Neco"
+    },
+    {
         "id": "neighbours",
         "name": "Vizinhos"
     },
@@ -1390,6 +1462,10 @@
     {
         "id": "obadiah",
         "name": "Obadias"
+    },
+    {
+        "id": "oded",
+        "name": "Obede"
     },
     {
         "id": "officer",
@@ -1548,6 +1624,10 @@
         "name": "Sacerdotes e levitas"
     },
     {
+        "id": "prophet_amaziah",
+        "name": "Profeta"
+    },
+    {
         "id": "prophet_widow",
         "name": "Viúva"
     },
@@ -1590,6 +1670,10 @@
     {
         "id": "rehoboam",
         "name": "Roboão"
+    },
+    {
+        "id": "rehoboam_princes",
+        "name": "Roboão e os príncipes"
     },
     {
         "id": "rehoboam_young_men",
@@ -1712,6 +1796,10 @@
         "name": "Senaqueribe"
     },
     {
+        "id": "sennacherib_servants",
+        "name": "Servos de Senaqueribe"
+    },
+    {
         "id": "serpent",
         "name": "Serpente"
     },
@@ -1738,6 +1826,10 @@
     {
         "id": "shechem_men",
         "name": "Homens de Siquém"
+    },
+    {
+        "id": "shemaiah",
+        "name": "Semaías"
     },
     {
         "id": "shiloh_worshipper",
@@ -1792,6 +1884,10 @@
         "name": "Espias"
     },
     {
+        "id": "spring_blockers",
+        "name": "Povo que fechou as fontes"
+    },
+    {
         "id": "starving_mother",
         "name": "Mulher de Samaria"
     },
@@ -1830,6 +1926,10 @@
     {
         "id": "tekoa_woman",
         "name": "Mulher de Tecoa"
+    },
+    {
+        "id": "temple_singers",
+        "name": "Cantores do Templo"
     },
     {
         "id": "ten_spies",
@@ -1910,6 +2010,10 @@
     {
         "id": "zebul",
         "name": "Zebul"
+    },
+    {
+        "id": "zechariah_jehoiada",
+        "name": "Zacarias, filho de Joiada"
     },
     {
         "id": "zedekiah_chenaanah",

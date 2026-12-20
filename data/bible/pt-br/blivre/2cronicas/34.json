@@ -133,7 +133,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dando conta Hilquias, disse a Safã escriba: Eu ei achado o livro da lei na casa do SENHOR. E deu Hilquias o livro a Safã."
+                    "text": "E dando conta Hilquias, disse a Safã escriba:"
+                },
+                {
+                    "speaker": "hilkiah",
+                    "text": "Eu ei achado o livro da lei na casa do SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E deu Hilquias o livro a Safã."
                 }
             ]
         },
@@ -142,7 +150,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Safã o levou ao rei, e contou-lhe o negócio, dizendo: Teus servos cumpriram tudo o que lhes foi encarregado."
+                    "text": "E Safã o levou ao rei, e contou-lhe o negócio, dizendo:"
+                },
+                {
+                    "speaker": "shaphan",
+                    "text": "Teus servos cumpriram tudo o que lhes foi encarregado."
                 }
             ]
         },
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shaphan",
                     "text": "Reuniram o dinheiro que se achou na casa do SENHOR, e o entregaram em mão dos comissionados, e em mão dos que fazem a obra."
                 }
             ]
@@ -160,7 +172,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A mais disto, declarou Safã escriba ao rei, dizendo: O sacerdote Hilquias me deu um livro. E leu Safã nele diante do rei."
+                    "text": "A mais disto, declarou Safã escriba ao rei, dizendo:"
+                },
+                {
+                    "speaker": "shaphan",
+                    "text": "O sacerdote Hilquias me deu um livro."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E leu Safã nele diante do rei."
                 }
             ]
         },
@@ -186,7 +206,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "Andai, e consultai ao SENHOR de mim, e dos restantes de Israel e de Judá, acerca das palavras do livro que se achou; porque grande é o furor do SENHOR que há caído sobre nós, porquanto nossos pais não guardaram a palavra do SENHOR, para fazer conforme tudo o que está escrito neste livro."
                 }
             ]
@@ -205,7 +225,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela respondeu: o SENHOR o Deus de Israel disse assim: Dizei ao homem que vos enviou a mim, que assim disse o SENHOR:"
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "huldah",
+                    "text": "o SENHOR o Deus de Israel disse assim: Dizei ao homem que vos enviou a mim, que assim disse o SENHOR:"
                 }
             ]
         },
@@ -213,7 +237,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eu trago mal sobre este lugar, e sobre os moradores dele, e todas as maldições que estão escritas no livro que leram diante do rei de Judá:"
                 }
             ]
@@ -222,7 +246,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por quanto me deixaram, e sacrificaram a deuses alheios, provocando-me à ira em todas as obras de suas mãos; portanto meu furor destilará sobre este lugar, e não se apagará."
                 }
             ]
@@ -231,8 +255,12 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas ao rei de Judá, que vos enviou a consultar ao SENHOR, assim lhe direis: o SENHOR o Deus de Israel disse assim: Porquanto ouviste as palavras do livro,"
+                    "speaker": "huldah",
+                    "text": "Mas ao rei de Judá, que vos enviou a consultar ao SENHOR, assim lhe direis: o SENHOR o Deus de Israel disse assim:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Porquanto ouviste as palavras do livro,"
                 }
             ]
         },
@@ -240,7 +268,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E teu coração se enterneceu, e te humilhaste diante de Deus ao ouvir suas palavras sobre este lugar, e sobre seus moradores, e te humilhaste diante de mim, e rasgaste tuas vestes, e choraste em minha presença, eu também te ei ouvido, diz o SENHOR."
                 }
             ]
@@ -249,8 +277,12 @@
             "verse": 28,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Eis que eu te recolherei com teus pais, e serás recolhido em teus sepulcros em paz, e teus olhos não verão todo o mal que eu trago sobre este lugar, e sobre os moradores dele."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Eis que eu te recolherei com teus pais, e serás recolhido em teus sepulcros em paz, e teus olhos não verão todo o mal que eu trago sobre este lugar, e sobre os moradores dele. E eles referiram ao rei a resposta."
+                    "text": "E eles referiram ao rei a resposta."
                 }
             ]
         },

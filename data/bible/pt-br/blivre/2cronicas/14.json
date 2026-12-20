@@ -61,7 +61,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse por tanto a Judá: Edifiquemos estas cidades, e as cerquemos de muros com torres, portas, e barras, já que a terra é nossa: porque buscamos ao SENHOR nosso Deus, temos o buscado, e ele nos deu repouso de todas as partes. Edificaram, pois, e foram prósperos."
+                    "text": "Disse por tanto a Judá:"
+                },
+                {
+                    "speaker": "asa",
+                    "text": "Edifiquemos estas cidades, e as cerquemos de muros com torres, portas, e barras, já que a terra é nossa: porque buscamos ao SENHOR nosso Deus, temos o buscado, e ele nos deu repouso de todas as partes."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Edificaram, pois, e foram prósperos."
                 }
             ]
         },
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E clamou Asa ao SENHOR seu Deus, e disse: SENHOR, ninguém há mais que a ti para dar ajuda entre o grande e o que nenhuma força tem. Ajuda-nos, ó SENHOR Deus nosso, porque em ti nos apoiamos, e em teu nome viemos contra este exército. Ó SENHOR, tu és nosso Deus; não prevaleça contra ti o homem."
+                    "text": "E clamou Asa ao SENHOR seu Deus, e disse:"
+                },
+                {
+                    "speaker": "asa",
+                    "text": "SENHOR, ninguém há mais que a ti para dar ajuda entre o grande e o que nenhuma força tem. Ajuda-nos, ó SENHOR Deus nosso, porque em ti nos apoiamos, e em teu nome viemos contra este exército. Ó SENHOR, tu és nosso Deus; não prevaleça contra ti o homem."
                 }
             ]
         },

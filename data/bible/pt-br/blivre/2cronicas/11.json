@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala a Roboão filho de Salomão, rei de Judá, e a todos os israelitas em Judá e Benjamim, dizendo-lhes:"
                 }
             ]
@@ -33,8 +33,12 @@
             "verse": 4,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Assim disse o SENHOR: Não subais nem luteis contra vossos irmãos; volte-se casa um a sua casa, porque eu fiz este negócio."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Assim disse o SENHOR: Não subais nem luteis contra vossos irmãos; volte-se casa um a sua casa, porque eu fiz este negócio. E eles ouviram a palavra do SENHOR, e voltaram-se, e não foram contra Jeroboão."
+                    "text": "E eles ouviram a palavra do SENHOR, e voltaram-se, e não foram contra Jeroboão."
                 }
             ]
         },

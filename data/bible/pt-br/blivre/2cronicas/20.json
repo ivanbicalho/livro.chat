@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: o SENHOR Deus de nossos pais, não és tu Deus nos céus, e te ensenhoreias em todos os reinos das nações? não está em tua mão tal força e potência, que não há quem te resista?"
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "jehoshaphat",
+                    "text": "o SENHOR Deus de nossos pais, não és tu Deus nos céus, e te ensenhoreias em todos os reinos das nações? não está em tua mão tal força e potência, que não há quem te resista?"
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoshaphat",
                     "text": "Deus nosso, não lançaste tu os moradores desta terra diante de teu povo Israel, e a deste à semente de Abraão tua amigo para sempre?"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoshaphat",
                     "text": "E eles habitaram nela, e te edificaram nela santuário a teu nome, dizendo:"
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoshaphat",
                     "text": "Se mal vier sobre nós, ou espada de castigo, ou pestilência, ou fome, nos apresentaremos diante desta casa, e diante de ti, (porque teu nome está em esta casa,) e de nossas tribulações clamaremos a ti, e tu nos ouvirás e salvarás."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoshaphat",
                     "text": "Agora, pois, eis que os filhos de Amom e de Moabe, e os do monte de Seir, à terra dos quais nem quiseste que passasse Israel quando vinham da terra do Egito, mas sim que se afastassem deles, e não os destruíssem;"
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoshaphat",
                     "text": "Eis que eles nos dão o pago, vindo a lançar-nos de tua herdade, que tu nos deste a possuir."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoshaphat",
                     "text": "Ó Deus nosso! Não os julgarás tu? Porque em nós não há força contra tão grande multidão que vem contra nós: não sabemos o que devemos fazer, mas a ti voltamos nossos olhos."
                 }
             ]
@@ -133,7 +137,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Ouvi, Judá todo, e vós moradores de Jerusalém, e tu, rei Josafá. o SENHOR vos diz assim: Não temais nem vos amedronteis diante desta tão grande multidão; porque não é vossa a guerra, mas sim de Deus."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "jahaziel",
+                    "text": "Ouvi, Judá todo, e vós moradores de Jerusalém, e tu, rei Josafá. o SENHOR vos diz assim:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não temais nem vos amedronteis diante desta tão grande multidão; porque não é vossa a guerra, mas sim de Deus."
                 }
             ]
         },
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Amanhã descereis contra eles: eis que eles subirão pela encosta de Ziz, e os achareis junto ao ribeiro, antes do deserto de Jeruel."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não haverá para que vós luteis em este caso: parai-vos, ficai parados, e vede a salvação do SENHOR convosco. Ó Judá e Jerusalém, não temais nem desmaieis; saí amanhã contra eles, que o SENHOR será convosco."
                 }
             ]
@@ -178,7 +190,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando se levantaram pela manhã, saíram pelo deserto de Tecoa. E enquanto eles saíam, Josafá estando em pé, disse: Ouvi-me, Judá e moradores de Jerusalém. Crede no SENHOR vosso Deus, e sereis seguros; crede em seus profetas, e sereis prosperados."
+                    "text": "E quando se levantaram pela manhã, saíram pelo deserto de Tecoa. E enquanto eles saíam, Josafá estando em pé, disse:"
+                },
+                {
+                    "speaker": "jehoshaphat",
+                    "text": "Ouvi-me, Judá e moradores de Jerusalém. Crede no SENHOR vosso Deus, e sereis seguros; crede em seus profetas, e sereis prosperados."
                 }
             ]
         },
@@ -187,7 +203,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havido conselho com o povo, pôs a alguns que cantassem ao SENHOR, e louvassem na formosura da santidade, enquanto que saía a gente armada, e dissessem: Glorificai ao SENHOR, porque sua misericórdia é para sempre."
+                    "text": "E havido conselho com o povo, pôs a alguns que cantassem ao SENHOR, e louvassem na formosura da santidade, enquanto que saía a gente armada, e dissessem:"
+                },
+                {
+                    "speaker": "jehoshaphat_singers",
+                    "text": "Glorificai ao SENHOR, porque sua misericórdia é para sempre."
                 }
             ]
         },
@@ -331,7 +351,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Eliézer filho de Dodava de Maressa, profetizou contra Josafá, dizendo: Por quanto fizeste companhia com Acazias, o SENHOR destruirá tuas obras. E os navios se romperam, e não puderam ir a Társis."
+                    "text": "Então Eliézer filho de Dodava de Maressa, profetizou contra Josafá, dizendo:"
+                },
+                {
+                    "speaker": "eliezer_dodavah",
+                    "text": "Por quanto fizeste companhia com Acazias, o SENHOR destruirá tuas obras."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os navios se romperam, e não puderam ir a Társis."
                 }
             ]
         }

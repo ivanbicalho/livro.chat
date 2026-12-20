@@ -25,7 +25,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Acabe rei de Israel a Josafá rei de Judá: Queres vir comigo a Ramote de Gileade? E ele respondeu: Como eu, assim também tu; e como teu povo, assim também meu povo: iremos contigo à guerra."
+                    "text": "E disse Acabe rei de Israel a Josafá rei de Judá:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Queres vir comigo a Ramote de Gileade?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jehoshaphat",
+                    "text": "Como eu, assim também tu; e como teu povo, assim também meu povo: iremos contigo à guerra."
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ademais disse Josafá ao rei de Israel: Rogo-te que consultes hoje a palavra do SENHOR."
+                    "text": "Ademais disse Josafá ao rei de Israel:"
+                },
+                {
+                    "speaker": "jehoshaphat",
+                    "text": "Rogo-te que consultes hoje a palavra do SENHOR."
                 }
             ]
         },
@@ -43,7 +59,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei de Israel juntou quatrocentos profetas, e disse-lhes: Iremos à guerra contra Ramote de Gileade, ou ficarei eu quieto? E eles disseram: Sobe, que Deus os entregará em mão do rei."
+                    "text": "Então o rei de Israel juntou quatrocentos profetas, e disse-lhes:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Iremos à guerra contra Ramote de Gileade, ou ficarei eu quieto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "ahab_prophets",
+                    "text": "Sobe, que Deus os entregará em mão do rei."
                 }
             ]
         },
@@ -52,7 +80,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Josafá disse: Há ainda aqui algum profeta do SENHOR, para que por ele perguntemos?"
+                    "text": "Mas Josafá disse:"
+                },
+                {
+                    "speaker": "jehoshaphat",
+                    "text": "Há ainda aqui algum profeta do SENHOR, para que por ele perguntemos?"
                 }
             ]
         },
@@ -61,7 +93,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei de Israel respondeu a Josafá: Ainda há aqui um homem pelo qual podemos preguntar ao SENHOR: mas eu lhe aborreço, porque nunca me profetiza coisa boa, a não ser sempre mal. Este é Micaías, filho de Inlá. E respondeu Josafá: Não fale assim o rei."
+                    "text": "E o rei de Israel respondeu a Josafá:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Ainda há aqui um homem pelo qual podemos preguntar ao SENHOR: mas eu lhe aborreço, porque nunca me profetiza coisa boa, a não ser sempre mal. Este é Micaías, filho de Inlá."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondeu Josafá:"
+                },
+                {
+                    "speaker": "jehoshaphat",
+                    "text": "Não fale assim o rei."
                 }
             ]
         },
@@ -70,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei de Israel chamou um eunuco, e disse-lhe: Faze vir logo a Micaías filho de Inlá."
+                    "text": "Então o rei de Israel chamou um eunuco, e disse-lhe:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Faze vir logo a Micaías filho de Inlá."
                 }
             ]
         },
@@ -88,7 +136,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Zedequias filho de Quenaaná se havia feito chifres de ferro, e dizia: Assim disse o SENHOR: Com estes chifrarás aos sírios até destruí-los de todo."
+                    "text": "E Zedequias filho de Quenaaná se havia feito chifres de ferro, e dizia:"
+                },
+                {
+                    "speaker": "zedekiah_chenaanah",
+                    "text": "Assim disse o SENHOR: Com estes chifrarás aos sírios até destruí-los de todo."
                 }
             ]
         },
@@ -97,7 +149,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "De esta maneira profetizavam também todos os profetas, dizendo: Sobe a Ramote de Gileade, e sei próspero; porque o SENHOR a entregará em mão do rei."
+                    "text": "De esta maneira profetizavam também todos os profetas, dizendo:"
+                },
+                {
+                    "speaker": "ahab_prophets",
+                    "text": "Sobe a Ramote de Gileade, e sei próspero; porque o SENHOR a entregará em mão do rei."
                 }
             ]
         },
@@ -106,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o mensageiro que havia ido a chamar a Micaías, lhe falou, dizendo: Eis aqui as palavras dos profetas a uma boca anunciam ao rei bens; eu, pois, te rogo que tua palavra seja como a de um deles, que fales bem."
+                    "text": "E o mensageiro que havia ido a chamar a Micaías, lhe falou, dizendo:"
+                },
+                {
+                    "speaker": "micaiah_messenger",
+                    "text": "Eis aqui as palavras dos profetas a uma boca anunciam ao rei bens; eu, pois, te rogo que tua palavra seja como a de um deles, que fales bem."
                 }
             ]
         },
@@ -115,7 +175,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Micaías: Vive o SENHOR, que o que meu Deus me disser, isso falarei. E veio ao rei."
+                    "text": "E disse Micaías:"
+                },
+                {
+                    "speaker": "micaiah",
+                    "text": "Vive o SENHOR, que o que meu Deus me disser, isso falarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E veio ao rei."
                 }
             ]
         },
@@ -124,7 +192,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei lhe disse: Micaías, iremos a lutar contra Ramote de Gileade, ou ficarei eu quieto? E ele respondeu: Subi, que sereis prosperados, que serão entregues em vossas mãos."
+                    "text": "E o rei lhe disse:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Micaías, iremos a lutar contra Ramote de Gileade, ou ficarei eu quieto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "micaiah",
+                    "text": "Subi, que sereis prosperados, que serão entregues em vossas mãos."
                 }
             ]
         },
@@ -133,7 +213,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei lhe disse: Até quantas vezes te conjurarei pelo nome do SENHOR que não me fales a não ser a verdade?"
+                    "text": "E o rei lhe disse:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Até quantas vezes te conjurarei pelo nome do SENHOR que não me fales a não ser a verdade?"
                 }
             ]
         },
@@ -142,7 +226,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele disse: Eis visto a todo Israel derramado pelos montes como ovelhas sem pastor: e disse o SENHOR: Estes não têm senhor; volte-se cada um em paz em sua casa."
+                    "text": "Então ele disse:"
+                },
+                {
+                    "speaker": "micaiah",
+                    "text": "Eis visto a todo Israel derramado pelos montes como ovelhas sem pastor: e disse o SENHOR: Estes não têm senhor; volte-se cada um em paz em sua casa."
                 }
             ]
         },
@@ -151,7 +239,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei de Israel disse a Josafá: Não te havia eu dito que não me profetizaria bem, mas sim mal?"
+                    "text": "E o rei de Israel disse a Josafá:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Não te havia eu dito que não me profetizaria bem, mas sim mal?"
                 }
             ]
         },
@@ -160,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele disse: Ouvi, pois, a palavra do SENHOR: Eu vi ao SENHOR sentado em seu trono, e todo o exército dos céus estava a sua mão direita e a sua esquerda."
+                    "text": "Então ele disse:"
+                },
+                {
+                    "speaker": "micaiah",
+                    "text": "Ouvi, pois, a palavra do SENHOR: Eu vi ao SENHOR sentado em seu trono, e todo o exército dos céus estava a sua mão direita e a sua esquerda."
                 }
             ]
         },
@@ -168,7 +264,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "micaiah",
                     "text": "E o SENHOR disse: Quem induzirá a Acabe rei de Israel, para que suba e caia em Ramote de Gileade? E um dizia assim, e outro dizia de outra maneira."
                 }
             ]
@@ -177,7 +273,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "micaiah",
                     "text": "Mas saiu um espírito, que se pôs diante do SENHOR, e disse: Eu lhe induzirei. E o SENHOR lhe disse: De que modo?"
                 }
             ]
@@ -186,7 +282,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "micaiah",
                     "text": "E ele disse: Sairei e serei espírito de mentira na boca de todos os profetas. E o SENHOR disse: Incita, e também prevalece: sai, e faze-o assim."
                 }
             ]
@@ -195,7 +291,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "micaiah",
                     "text": "E eis que agora pôs o SENHOR espírito de mentira na boca destes teus profetas; mas o SENHOR decretou o mal acerca de ti."
                 }
             ]
@@ -205,7 +301,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Zedequias filho de Quenaaná se chegou a ele, e feriu a Micaías na face, e disse: Por que caminho se separou de mim o espírito do SENHOR para falar a ti?"
+                    "text": "Então Zedequias filho de Quenaaná se chegou a ele, e feriu a Micaías na face, e disse:"
+                },
+                {
+                    "speaker": "zedekiah_chenaanah",
+                    "text": "Por que caminho se separou de mim o espírito do SENHOR para falar a ti?"
                 }
             ]
         },
@@ -214,7 +314,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Micaías respondeu: Eis aqui tu o verás aquele dia, quando te entrarás de câmara em câmara para esconder-te."
+                    "text": "E Micaías respondeu:"
+                },
+                {
+                    "speaker": "micaiah",
+                    "text": "Eis aqui tu o verás aquele dia, quando te entrarás de câmara em câmara para esconder-te."
                 }
             ]
         },
@@ -223,7 +327,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei de Israel disse: Tomai a Micaías, e voltai-o a Amom governador da cidade, e a Joás filho do rei."
+                    "text": "Então o rei de Israel disse:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Tomai a Micaías, e voltai-o a Amom governador da cidade, e a Joás filho do rei."
                 }
             ]
         },
@@ -231,7 +339,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ahab",
                     "text": "E direis: O rei disse assim: Ponde a este no cárcere, e sustentai-lhe com pão de aflição e água de angústia, até que eu volte em paz."
                 }
             ]
@@ -241,7 +349,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Micaías disse: Se tu voltares em paz, o SENHOR não falou por mim. Disse ademais: Ouvi o, povos todos."
+                    "text": "E Micaías disse:"
+                },
+                {
+                    "speaker": "micaiah",
+                    "text": "Se tu voltares em paz, o SENHOR não falou por mim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse ademais:"
+                },
+                {
+                    "speaker": "micaiah",
+                    "text": "Ouvi o, povos todos."
                 }
             ]
         },
@@ -259,7 +379,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o rei de Israel a Josafá: Eu me disfarçarei para entrar na batalha: mas tu veste-te tuas roupas. E disfarçou-se o rei de Israel, e entrou na batalha."
+                    "text": "E disse o rei de Israel a Josafá:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Eu me disfarçarei para entrar na batalha: mas tu veste-te tuas roupas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disfarçou-se o rei de Israel, e entrou na batalha."
                 }
             ]
         },
@@ -268,7 +396,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Havia o rei de Síria mandado aos capitães dos carros que tinha consigo, dizendo: Não luteis com pequeno nem com grande, a não ser somente com o rei de Israel."
+                    "text": "Havia o rei de Síria mandado aos capitães dos carros que tinha consigo, dizendo:"
+                },
+                {
+                    "speaker": "ben_hadad",
+                    "text": "Não luteis com pequeno nem com grande, a não ser somente com o rei de Israel."
                 }
             ]
         },
@@ -277,7 +409,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E como os capitães dos carros viram a Josafá, disseram: Este é o rei de Israel. E cercaram-no para lutar; mas Josafá clamou, e ajudou-o o SENHOR, e apartou-os Deus dele:"
+                    "text": "E como os capitães dos carros viram a Josafá, disseram:"
+                },
+                {
+                    "speaker": "chariot_captains",
+                    "text": "Este é o rei de Israel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E cercaram-no para lutar; mas Josafá clamou, e ajudou-o o SENHOR, e apartou-os Deus dele:"
                 }
             ]
         },
@@ -295,7 +435,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas disparando um o arco ao acaso, feriu ao rei de Israel entre as junturas e a armadura. Ele então disse ao condutor do carro: Volta tua mão, e tira-me do campo, porque estou gravemente ferido."
+                    "text": "Mas disparando um o arco ao acaso, feriu ao rei de Israel entre as junturas e a armadura. Ele então disse ao condutor do carro:"
+                },
+                {
+                    "speaker": "ahab",
+                    "text": "Volta tua mão, e tira-me do campo, porque estou gravemente ferido."
                 }
             ]
         },

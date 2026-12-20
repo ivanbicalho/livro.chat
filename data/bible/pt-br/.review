@@ -267,6 +267,35 @@ Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba pr
 1Cr 23:26: ficou com `david`, como continuação do v. 25 (o futuro "não levarão mais"); alternativa: narrador.
 1Cr 22-29: Davi velho reutiliza o id `david`, cujo avatar o mostra jovem.
 1Cr 28:20-21: a fala final de Davi a Salomão inclui o v. 21 inteiro.
+2Cr 5:13, 7:3, 20:21: os três cânticos ganharam ids próprios (`temple_singers`, `israelites_temple`, `jehoshaphat_singers`); alternativa: `temple_singers` também em 20:21.
+2Cr 8:11: o motivo de Salomão ("Minha mulher não morará...") virou fala de `solomon`; alternativa: narrador.
+2Cr 10:4 e 10:16: Jeroboão com o povo, e depois "todo Israel", reutilizam `israel_assembly`.
+2Cr 11:4: "Assim disse o SENHOR:" ficou com `god`, porque faz parte da mensagem que Deus dita a Semaías (v. 2-3).
+2Cr 12:5: a fórmula "Assim disse o SENHOR:" ficou com `shemaiah` e o oráculo com `god`.
+2Cr 12:6: "os príncipes de Israel e o rei" ganharam o id de grupo `rehoboam_princes`.
+2Cr 15:8: a fonte diz "profecia de Obede profeta", mas quem profetiza em 15:1-7 é Azarias, filho de Obede; texto mantido.
+2Cr 16:3: a mensagem levada a Ben-Hadade foi dada a `asa`.
+2Cr 18: mesmos ids de 1Rs 22; o falso oráculo (v. 10) ficou com `zedekiah_chenaanah`, a visão (v. 18-22) aninhada em `micaiah`, e "o rei de Síria" (v. 30) é `ben_hadad`.
+2Cr 20:2: "deram aviso a Josafá, dizendo: Contra ti vem..." ficou como narrador (aviso sem falante identificado); alternativa: id novo.
+2Cr 20:15-17: tudo depois de "o SENHOR vos diz assim:" é de `god`, embora fale do SENHOR em terceira pessoa; alternativa: v. 17 (ou só o final) com `jahaziel`.
+2Cr 21:12-15: na carta de Elias, a fórmula é de `elijah` e o resto é de `god`, inclusive os v. 14-15, em terceira pessoa; alternativa: v. 14-15 com `elijah`.
+2Cr 22:9: "É filho de Josafá..." virou fala do novo id `jehu_men` (os homens que prenderam e sepultaram Acazias); alternativa: narrador.
+2Cr 23:11: "Viva o rei!" ficou com o novo id `jehoiada_sons`, porque aqui quem fala é Joiada com seus filhos; em 2Rs 11:12 é a multidão.
+2Cr 24:7: ficou como narrador; alternativa: continuação da fala de Joás (`joash_judah`) no v. 6.
+2Cr 24:20: tudo depois de "Assim disse Deus:" é de `god`, embora termine em terceira pessoa; alternativa: "porque por haver deixado ao SENHOR..." com `zechariah_jehoiada`.
+2Cr 25:4, 33:4, 33:7-8: palavras de Deus citadas pelo narrador foram dadas a `god`.
+2Cr 25:7-9 e 25:15-16: o "homem de Deus" e o "profeta" ganharam ids separados (`man_of_god_amaziah`, `prophet_amaziah`); o texto não diz se são a mesma pessoa.
+2Cr 26:23: "porque disseram: Leproso é." ficou como narrador; alternativa: id novo para quem o sepultou.
+2Cr 28:9: a fonte termina cortada em "e vós os", e a bolha de Obede fica incompleta; conferir com outra edição da Bíblia Livre.
+2Cr 30:6-9: o convite da Páscoa ficou com `hezekiah_couriers` ("mensageiros... diziam"); alternativa: `hezekiah`, autor das cartas.
+2Cr 32:4: o povo que fecha as fontes ganhou o novo id `spring_blockers`.
+2Cr 32:10-15: a mensagem ficou com `sennacherib_servants`, que a entregam; a carta do v. 17 é de `sennacherib`; alternativa: tudo depois de "Assim disse Senaqueribe" com `sennacherib`.
+2Cr 34:23-28: mesma divisão de 2Rs 22: instruções com `huldah`, oráculo com `god`; "diz o SENHOR" (v. 27) ficou dentro da fala de `god`.
+2Cr 2:10, 7:12, 7:17, 7:20, 9:6, 33:8, 34:15, 34:27: "ei" em lugar de "hei" é erro da fonte; mantido.
+2Cr 6:37, 9:6, 11:4, 14:9, 18:16, 18:27, 22:9, 35:16: outros erros da fonte mantidos ("se se converterem", "que que", "casa um", "e vinho até Maressa", "Eis visto", "Ouvi o", "para para", "foi aprontei").
+2Cr 35:8-9: na fonte falta uma palavra antes da vírgula ("duas mil e seiscentos , e trezentos bois", "cinco mil , e quinhentos bois"); conferir com outra edição da Bíblia Livre.
+2Cr (imagens): vários avatares são parecidos (sacerdotes e levitas de turbante branco: `zechariah_jehoiada`, `azariah_priests`, `hezekiah_levites`, `azariah_hezekiah`, `jehoshaphat_singers`); mudam a barba, o fundo e os objetos.
+2Cr (imagens): em `jehoiada_sons` o filho aparece pequeno, ao lado; conferir se lê bem em 40px.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

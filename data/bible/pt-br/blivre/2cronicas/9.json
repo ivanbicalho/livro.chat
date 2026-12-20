@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse ao rei: Verdade é o que havia ouvido em minha terra de tuas coisas e de tua sabedoria;"
+                    "text": "E disse ao rei:"
+                },
+                {
+                    "speaker": "queen_sheba",
+                    "text": "Verdade é o que havia ouvido em minha terra de tuas coisas e de tua sabedoria;"
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "queen_sheba",
                     "text": "Mas eu não cria as palavras deles, até que ei vindo, e meus olhos viram: e eis que que nem ainda a metade da grandeza de tua sabedoria me havia sido dita; porque tu excedes a fama que eu havia ouvido."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "queen_sheba",
                     "text": "Bem-aventurados teus homens, e ditosos estes teus servos, que estão sempre diante de ti, e ouvem tua sabedoria."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "queen_sheba",
                     "text": "o SENHOR teu Deus seja bendito, o qual se agradou em ti para te pôr sobre seu trono por rei do SENHOR teu Deus: porquanto teu Deus amou a Israel para firmá-lo perpetuamente, por isso te pôs por rei sobre eles, para que faças juízo e justiça."
                 }
             ]

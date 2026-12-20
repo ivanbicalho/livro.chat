@@ -79,7 +79,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Havia então ali um profeta do SENHOR, que se chamava Obede, o qual saiu diante do exército quando entrava em Samaria, e disse-lhes: Eis que o SENHOR o Deus de vossos pais, pela ira contra Judá, os entregou em vossas mãos; e vós os"
+                    "text": "Havia então ali um profeta do SENHOR, que se chamava Obede, o qual saiu diante do exército quando entrava em Samaria, e disse-lhes:"
+                },
+                {
+                    "speaker": "oded",
+                    "text": "Eis que o SENHOR o Deus de vossos pais, pela ira contra Judá, os entregou em vossas mãos; e vós os"
                 }
             ]
         },
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "oded",
                     "text": "E agora haveis determinado sujeitar a vós a Judá e a Jerusalém por servos e servas: mas não haveis vós pecado contra o SENHOR vosso Deus?"
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "oded",
                     "text": "Ouvi-me, pois, agora, e voltai a enviar os cativos que haveis tomado de vossos irmãos: porque o SENHOR está irado contra vós."
                 }
             ]
@@ -115,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhes: Não metais aqui os cativos; porque o pecado contra o SENHOR será sobre nós. Vós tratais de acrescentar sobre nossos pecados e sobre nossas culpas, sendo suficientemente grande nosso delito, e a ira do furor sobre Israel."
+                    "text": "E disseram-lhes:"
+                },
+                {
+                    "speaker": "ephraim_chiefs",
+                    "text": "Não metais aqui os cativos; porque o pecado contra o SENHOR será sobre nós. Vós tratais de acrescentar sobre nossos pecados e sobre nossas culpas, sendo suficientemente grande nosso delito, e a ira do furor sobre Israel."
                 }
             ]
         },
@@ -205,7 +213,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque sacrificou aos deuses de Damasco que lhe haviam ferido, e disse: Pois que os deuses dos reis da Síria lhes ajudam, eu também sacrificarei a eles para que me ajudem; bem que foram estes sua ruína, e a de todo Israel."
+                    "text": "Porque sacrificou aos deuses de Damasco que lhe haviam ferido, e disse:"
+                },
+                {
+                    "speaker": "ahaz",
+                    "text": "Pois que os deuses dos reis da Síria lhes ajudam, eu também sacrificarei a eles para que me ajudem;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "bem que foram estes sua ruína, e a de todo Israel."
                 }
             ]
         },

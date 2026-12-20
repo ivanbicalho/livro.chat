@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E toda a multidão fez aliança com o rei na casa de Deus. E ele lhes disse: Eis que o filho do rei, o qual reinará, como o SENHOR o tem dito dos filhos de Davi."
+                    "text": "E toda a multidão fez aliança com o rei na casa de Deus. E ele lhes disse:"
+                },
+                {
+                    "speaker": "jehoiada",
+                    "text": "Eis que o filho do rei, o qual reinará, como o SENHOR o tem dito dos filhos de Davi."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoiada",
                     "text": "O que haveis de fazer é: a terceira parte de vós, os que entram de semana, estarão de porteiros com os sacerdotes e os levitas;"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoiada",
                     "text": "E a terceira parte, à casa do rei; e a terceira parte, à porta do fundamento: e todo o povo estará nos pátios da casa do SENHOR."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoiada",
                     "text": "E ninguém entre na casa do SENHOR, a não ser os sacerdotes e levitas que servem: estes entrarão, porque estão consagrados; e todo o povo fará a guarda do SENHOR."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jehoiada",
                     "text": "E os levitas rodearão ao rei por todas as partes, e cada um terá suas armas na mão; e qualquer um que entrar na casa, morra: e estareis com o rei quando entrar, e quando sair."
                 }
             ]
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então tiraram ao filho do rei, e puseram-lhe a coroa e o testemunho, e fizeram-lhe rei; e Joiada e seus filhos lhe ungiram, dizendo logo: Viva o rei!"
+                    "text": "Então tiraram ao filho do rei, e puseram-lhe a coroa e o testemunho, e fizeram-lhe rei; e Joiada e seus filhos lhe ungiram, dizendo logo:"
+                },
+                {
+                    "speaker": "jehoiada_sons",
+                    "text": "Viva o rei!"
                 }
             ]
         },
@@ -115,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E olhando, viu ao rei que estava junto a sua coluna à entrada, e os príncipes e os trombetas junto ao rei, e que todo o povo da terra fazia alegrias, e soavam buzinas, e cantavam com instrumentos de música os que sabiam louvar. Então Atalia rasgou seus vestidos, e disse: Traição! Traição!"
+                    "text": "E olhando, viu ao rei que estava junto a sua coluna à entrada, e os príncipes e os trombetas junto ao rei, e que todo o povo da terra fazia alegrias, e soavam buzinas, e cantavam com instrumentos de música os que sabiam louvar. Então Atalia rasgou seus vestidos, e disse:"
+                },
+                {
+                    "speaker": "athaliah",
+                    "text": "Traição! Traição!"
                 }
             ]
         },
@@ -124,7 +136,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tirando o sacerdote Joiada os comandantes de cem e capitães do exército, disse-lhes: Tirai-a fora do recinto; e o que a seguir, morra à espada: porque o sacerdote havia mandado que não a matassem na casa do SENHOR."
+                    "text": "E tirando o sacerdote Joiada os comandantes de cem e capitães do exército, disse-lhes:"
+                },
+                {
+                    "speaker": "jehoiada",
+                    "text": "Tirai-a fora do recinto; e o que a seguir, morra à espada:"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "porque o sacerdote havia mandado que não a matassem na casa do SENHOR."
                 }
             ]
         },

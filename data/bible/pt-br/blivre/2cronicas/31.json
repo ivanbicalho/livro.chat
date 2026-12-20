@@ -88,7 +88,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhe Azarias, sumo sacerdote, da casa de Zadoque, e disse: Desde que começaram a trazer a oferta à casa do SENHOR, comemos e nos saciamos, e nos sobrou muito: porque o SENHOR abençoou seu povo, e restou esta abundância."
+                    "text": "E respondeu-lhe Azarias, sumo sacerdote, da casa de Zadoque, e disse:"
+                },
+                {
+                    "speaker": "azariah_hezekiah",
+                    "text": "Desde que começaram a trazer a oferta à casa do SENHOR, comemos e nos saciamos, e nos sobrou muito: porque o SENHOR abençoou seu povo, e restou esta abundância."
                 }
             ]
         },
