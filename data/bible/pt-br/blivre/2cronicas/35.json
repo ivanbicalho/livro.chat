@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse aos levitas que ensinavam a todo Israel, e que estavam dedicados ao SENHOR: Ponde a arca do santuário na casa que edificou Salomão filho de Davi, rei de Israel, para que não a carregueis mais sobre os ombros. Agora servireis ao SENHOR vosso Deus, e a seu povo Israel."
+                    "text": "E disse aos levitas que ensinavam a todo Israel, e que estavam dedicados ao SENHOR:"
+                },
+                {
+                    "speaker": "josiah",
+                    "text": "Ponde a arca do santuário na casa que edificou Salomão filho de Davi, rei de Israel, para que não a carregueis mais sobre os ombros. Agora servireis ao SENHOR vosso Deus, e a seu povo Israel."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "Preparai-vos segundo as famílias de vossos pais, por vossas ordens, conforme à prescrição de Davi rei de Israel, e de Salomão seu filho."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "Ficai no santuário segundo a distribuição das famílias de vossos irmãos os filhos do povo, e segundo a divisão da família dos levitas."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "josiah",
                     "text": "Sacrificai logo a páscoa: e depois de santificar-vos, preparai a vossos irmãos, para que façam conforme à palavra do SENHOR dada por meio de Moisés."
                 }
             ]
@@ -187,7 +191,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe enviou embaixadores, dizendo: Que temos eu e tu, rei de Judá? Eu não venho contra ti hoje, mas sim contra a casa que me faz guerra: e Deus disse que me apressasse. Deixa-te de intrometer-te com Deus, que é comigo, não te destrua."
+                    "text": "E ele lhe enviou embaixadores, dizendo:"
+                },
+                {
+                    "speaker": "neco",
+                    "text": "Que temos eu e tu, rei de Judá? Eu não venho contra ti hoje, mas sim contra a casa que me faz guerra: e Deus disse que me apressasse. Deixa-te de intrometer-te com Deus, que é comigo, não te destrua."
                 }
             ]
         },
@@ -205,7 +213,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os arqueiros atiraram ao rei Josias flechas; e disse o rei a seus servos: Tirai-me daqui, porque estou ferido gravemente."
+                    "text": "E os arqueiros atiraram ao rei Josias flechas; e disse o rei a seus servos:"
+                },
+                {
+                    "speaker": "josiah",
+                    "text": "Tirai-me daqui, porque estou ferido gravemente."
                 }
             ]
         },

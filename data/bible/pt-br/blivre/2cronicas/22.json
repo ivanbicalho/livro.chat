@@ -79,7 +79,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E buscando a Acazias, o qual se havia escondido em Samaria, tomaram-no, e trouxeram-no a Jeú, e lhe mataram; e deram-lhe sepultura, porque disseram: É filho de Josafá, o qual buscou ao SENHOR de todo seu coração. E a casa de Acazias não tinha forças para para manter o reino."
+                    "text": "E buscando a Acazias, o qual se havia escondido em Samaria, tomaram-no, e trouxeram-no a Jeú, e lhe mataram; e deram-lhe sepultura, porque disseram:"
+                },
+                {
+                    "speaker": "jehu_men",
+                    "text": "É filho de Josafá, o qual buscou ao SENHOR de todo seu coração."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a casa de Acazias não tinha forças para para manter o reino."
                 }
             ]
         },

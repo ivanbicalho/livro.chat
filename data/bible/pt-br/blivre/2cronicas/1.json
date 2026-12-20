@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aquela noite apareceu Deus a Salomão, e disse-lhe: Pede o que queres que eu te dê."
+                    "text": "E aquela noite apareceu Deus a Salomão, e disse-lhe:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Pede o que queres que eu te dê."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Salomão disse a Deus: Tu fizeste com Davi meu pai grande misericórdia, e a mim me puseste por rei em seu lugar."
+                    "text": "E Salomão disse a Deus:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "Tu fizeste com Davi meu pai grande misericórdia, e a mim me puseste por rei em seu lugar."
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Confirme-se, pois, agora, ó SENHOR Deus, tua palavra dada a Davi meu pai; porque tu me puseste por rei sobre um povo em multidão como o pó da terra."
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "solomon",
                     "text": "Dá-me agora sabedoria e conhecimento, para sair e entrar diante deste povo: porque quem poderá julgar este teu povo tão grande?"
                 }
             ]
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Deus a Salomão: Porquanto isto foi em teu coração, que não pediste riquezas, riqueza, ou glória, nem a alma dos que te querem mal, nem pediste muitos dias, mas sim que pediste para ti sabedoria e conhecimento para julgar meu povo, sobre o qual te constituí por rei."
+                    "text": "E disse Deus a Salomão:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Porquanto isto foi em teu coração, que não pediste riquezas, riqueza, ou glória, nem a alma dos que te querem mal, nem pediste muitos dias, mas sim que pediste para ti sabedoria e conhecimento para julgar meu povo, sobre o qual te constituí por rei."
                 }
             ]
         },
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Sabedoria e conhecimento te são dados; e também te darei riquezas, bens, e glória, que nunca houve nos reis que foram antes de ti, nem depois de ti haverá tais."
                 }
             ]

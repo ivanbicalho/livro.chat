@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Foram, pois, mensageiros com cartas da mão do rei e de seus príncipes por todo Israel e Judá, como o rei o havia mandado, e diziam: Filhos de Israel, voltai-vos ao SENHOR o Deus de Abraão, de Isaque, e de Israel, e ele se voltará aos restantes que vos escaparam das mãos dos reis da Assíria."
+                    "text": "Foram, pois, mensageiros com cartas da mão do rei e de seus príncipes por todo Israel e Judá, como o rei o havia mandado, e diziam:"
+                },
+                {
+                    "speaker": "hezekiah_couriers",
+                    "text": "Filhos de Israel, voltai-vos ao SENHOR o Deus de Abraão, de Isaque, e de Israel, e ele se voltará aos restantes que vos escaparam das mãos dos reis da Assíria."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah_couriers",
                     "text": "Não sejais como vossos pais e como vossos irmãos, que se rebelaram contra o SENHOR o Deus de seus pais, e ele os entregou a desolação, como vós vedes."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah_couriers",
                     "text": "Não endureçais, pois, agora vossa cerviz como vossos pais: dai a mão ao SENHOR, e vinde a seu santuário, o qual ele santificou para sempre; e servi ao SENHOR vosso Deus, e a ira de seu furor se apartará de vós."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah_couriers",
                     "text": "Porque se vos virardes ao SENHOR, vossos irmãos e vossos filhos acharão misericórdia diante dos que os têm cativos, e voltarão a esta terra: porque o SENHOR vosso Deus é clemente e misericordioso, e não desviará de vós seu rosto, se vós vos converterdes a ele."
                 }
             ]
@@ -160,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque uma grande multidão do povo de Efraim e Manassés, e de Issacar e Zebulom, não se haviam purificado, e comeram a páscoa não conforme a o que está escrito. Mas Ezequias orou por eles, dizendo: SENHOR, que é bom, seja propício a todo aquele que preparou seu coração para buscar a Deus,"
+                    "text": "Porque uma grande multidão do povo de Efraim e Manassés, e de Issacar e Zebulom, não se haviam purificado, e comeram a páscoa não conforme a o que está escrito. Mas Ezequias orou por eles, dizendo:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "SENHOR, que é bom, seja propício a todo aquele que preparou seu coração para buscar a Deus,"
                 }
             ]
         },
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Ao SENHOR, o Deus de seus pais, ainda que não esteja purificado segundo a purificação do santuário."
                 }
             ]

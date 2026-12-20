@@ -115,7 +115,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Soavam, pois, as trombetas, e cantavam com a voz todos a uma, para louvar e confessar ao SENHOR: e quando levantavam a voz com trombetas e címbalos e instrumentos de música, quando louvavam ao SENHOR, dizendo: Porque é bom, porque sua misericórdia é para sempre; então a casa, [isto é] ,a casa do SENHOR, se encheu de uma nuvem."
+                    "text": "Soavam, pois, as trombetas, e cantavam com a voz todos a uma, para louvar e confessar ao SENHOR: e quando levantavam a voz com trombetas e címbalos e instrumentos de música, quando louvavam ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "temple_singers",
+                    "text": "Porque é bom, porque sua misericórdia é para sempre;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "então a casa, [isto é] ,a casa do SENHOR, se encheu de uma nuvem."
                 }
             ]
         },

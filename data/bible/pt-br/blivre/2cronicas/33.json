@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Edificou também altares na casa do SENHOR, da qual havia dito o SENHOR: Em Jerusalém será meu nome perpetuamente."
+                    "text": "Edificou também altares na casa do SENHOR, da qual havia dito o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Em Jerusalém será meu nome perpetuamente."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A mais disto pôs uma imagem de fundição, que fez, na casa de Deus, da qual havia dito Deus a Davi e a Salomão seu filho: Nesta casa e em Jerusalém, a qual eu escolhi sobre todas as tribos de Israel, porei meu nome para sempre:"
+                    "text": "A mais disto pôs uma imagem de fundição, que fez, na casa de Deus, da qual havia dito Deus a Davi e a Salomão seu filho:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Nesta casa e em Jerusalém, a qual eu escolhi sobre todas as tribos de Israel, porei meu nome para sempre:"
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E nunca mais tirarei o pé de Israel da terra que eu entreguei a vossos pais, a condição que guardem e façam todas as coisas que eu lhes ei mandado, toda a lei, estatutos, e ordenanças, por meio de Moisés."
                 }
             ]

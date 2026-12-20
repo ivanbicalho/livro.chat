@@ -160,7 +160,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E puseram-se contra o rei Uzias, e disseram-lhe: Não a ti, ó Uzias, o queimar incenso ao SENHOR, mas sim aos sacerdotes filhos de Arão, que são consagrados para queimá-lo: sai do santuário, por que pecaste, e não te será para glória diante do SENHOR Deus."
+                    "text": "E puseram-se contra o rei Uzias, e disseram-lhe:"
+                },
+                {
+                    "speaker": "azariah_priests",
+                    "text": "Não a ti, ó Uzias, o queimar incenso ao SENHOR, mas sim aos sacerdotes filhos de Arão, que são consagrados para queimá-lo: sai do santuário, por que pecaste, e não te será para glória diante do SENHOR Deus."
                 }
             ]
         },

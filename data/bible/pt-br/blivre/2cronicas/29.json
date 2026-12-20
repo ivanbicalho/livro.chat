@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Ouvi-me, levitas, e santificai-vos agora, e santificareis a casa do SENHOR o Deus de vossos pais, e tirareis do santuário a imundícia."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Ouvi-me, levitas, e santificai-vos agora, e santificareis a casa do SENHOR o Deus de vossos pais, e tirareis do santuário a imundícia."
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Porque nossos pais se rebelaram, e fizeram o que era mau aos olhos do SENHOR nosso Deus; que lhe deixaram, e apartaram seus olhos do tabernáculo do SENHOR, e lhe voltaram as costas."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "E ainda fecharam as portas do pórtico, e apagaram as lâmpadas; não queimaram incenso, nem sacrificaram holocausto no santuário ao Deus de Israel."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Portanto a ira do SENHOR veio sobre Judá e Jerusalém, e os entregou à aflição, ao espanto, e ao escárnio, como vedes vós com vossos olhos."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "E eis que nossos pais caíram à espada, nossos filhos e nossas filhas e nossas mulheres estão em cativeiro por isso."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Agora, pois, eu determinei fazer aliança com o SENHOR o Deus de Israel, para que afaste de nós a ira de seu furor."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Filhos meus, não vos enganeis agora, porque o SENHOR vos escolheu para que estejais diante dele, e lhe sirvais, e sejais seus ministros, e lhe queimeis incenso."
                 }
             ]
@@ -160,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Logo passaram ao rei Ezequias e disseram-lhe: Já limpamos toda a casa do SENHOR, o altar do holocausto, e todos seus instrumentos, e a mesa da proposição com todos seus utensílios."
+                    "text": "Logo passaram ao rei Ezequias e disseram-lhe:"
+                },
+                {
+                    "speaker": "hezekiah_levites",
+                    "text": "Já limpamos toda a casa do SENHOR, o altar do holocausto, e todos seus instrumentos, e a mesa da proposição com todos seus utensílios."
                 }
             ]
         },
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah_levites",
                     "text": "Assim preparamos e santificamos todos os vasos que em sua transgressão havia descartado o rei Acaz, quando reinava: e eis que estão diante do altar do SENHOR."
                 }
             ]
@@ -277,7 +285,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo Ezequias disse: Vós vos haveis consagrado agora ao SENHOR; achegai-vos pois, e apresentai sacrifícios e louvores na casa do SENHOR. E a multidão apresentou sacrifícios e louvores; e todo generoso de coração, holocaustos."
+                    "text": "E respondendo Ezequias disse:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Vós vos haveis consagrado agora ao SENHOR; achegai-vos pois, e apresentai sacrifícios e louvores na casa do SENHOR."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E a multidão apresentou sacrifícios e louvores; e todo generoso de coração, holocaustos."
                 }
             ]
         },

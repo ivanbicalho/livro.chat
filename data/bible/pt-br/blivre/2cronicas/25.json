@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas não matou aos filhos deles, segundo o que está escrito na lei no livro de Moisés, de onde o SENHOR mandou, dizendo: Não morrerão os pais pelos filhos, nem os filhos pelos pais; mas cada um morrerá por seu pecado."
+                    "text": "Mas não matou aos filhos deles, segundo o que está escrito na lei no livro de Moisés, de onde o SENHOR mandou, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não morrerão os pais pelos filhos, nem os filhos pelos pais; mas cada um morrerá por seu pecado."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas um homem de Deus veio a ele, dizendo-lhe: Rei, não vá contigo o exército de Israel; porque o SENHOR não é com Israel, nem com todos os filhos de Efraim."
+                    "text": "Mas um homem de Deus veio a ele, dizendo-lhe:"
+                },
+                {
+                    "speaker": "man_of_god_amaziah",
+                    "text": "Rei, não vá contigo o exército de Israel; porque o SENHOR não é com Israel, nem com todos os filhos de Efraim."
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "man_of_god_amaziah",
                     "text": "Porém se tu vais, se o fazes, e te esforças para lutar, Deus te fará cair diante dos inimigos; porque em Deus está a força, ou para ajudar, ou para derrubar."
                 }
             ]
@@ -79,7 +87,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Amazias disse ao homem de Deus: Que, pois, se fará de cem talentos que dei ao exército de Israel? E o homem de Deus respondeu: Do SENHOR é dar-te muito mais que isto."
+                    "text": "E Amazias disse ao homem de Deus:"
+                },
+                {
+                    "speaker": "amaziah",
+                    "text": "Que, pois, se fará de cem talentos que dei ao exército de Israel?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o homem de Deus respondeu:"
+                },
+                {
+                    "speaker": "man_of_god_amaziah",
+                    "text": "Do SENHOR é dar-te muito mais que isto."
                 }
             ]
         },
@@ -133,7 +153,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Acendeu-se, portanto, o furor do SENHOR contra Amasias, e enviou a ele um profeta, que lhe disse: Por que buscaste os deuses de gente estrangeira, que não livraram a seu povo de tuas mãos?"
+                    "text": "Acendeu-se, portanto, o furor do SENHOR contra Amasias, e enviou a ele um profeta, que lhe disse:"
+                },
+                {
+                    "speaker": "prophet_amaziah",
+                    "text": "Por que buscaste os deuses de gente estrangeira, que não livraram a seu povo de tuas mãos?"
                 }
             ]
         },
@@ -142,7 +166,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falando-lhe o profeta estas coisas, ele lhe respondeu: Puseram a ti por conselheiro do rei? Deixa-te disso: por que queres que te matem? E ao cessar, o profeta disse logo: Eu sei que Deus decidiu destruir-te, porque fizeste isto, e não obedeceste a meu conselho."
+                    "text": "E falando-lhe o profeta estas coisas, ele lhe respondeu:"
+                },
+                {
+                    "speaker": "amaziah",
+                    "text": "Puseram a ti por conselheiro do rei? Deixa-te disso: por que queres que te matem?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ao cessar, o profeta disse logo:"
+                },
+                {
+                    "speaker": "prophet_amaziah",
+                    "text": "Eu sei que Deus decidiu destruir-te, porque fizeste isto, e não obedeceste a meu conselho."
                 }
             ]
         },
@@ -151,7 +187,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Amazias rei de Judá, havido seu conselho, enviou a dizer a Joás, filho de Jeoacaz filho de Jeú, rei de Israel: Vem, e vejamo-nos face a face."
+                    "text": "E Amazias rei de Judá, havido seu conselho, enviou a dizer a Joás, filho de Jeoacaz filho de Jeú, rei de Israel:"
+                },
+                {
+                    "speaker": "amaziah",
+                    "text": "Vem, e vejamo-nos face a face."
                 }
             ]
         },
@@ -160,7 +200,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Joás rei de Israel enviou a dizer a Amazias rei de Judá: O cardo que estava no Líbano, enviou ao cedro que estava no Líbano, dizendo: Da tua filha a meu filho por mulher. E eis que os animais selvagens que estavam no Líbano, passaram, e pisotearam o cardo."
+                    "text": "Então Joás rei de Israel enviou a dizer a Amazias rei de Judá:"
+                },
+                {
+                    "speaker": "joash_israel",
+                    "text": "O cardo que estava no Líbano, enviou ao cedro que estava no Líbano, dizendo: Da tua filha a meu filho por mulher. E eis que os animais selvagens que estavam no Líbano, passaram, e pisotearam o cardo."
                 }
             ]
         },
@@ -168,7 +212,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "joash_israel",
                     "text": "Tu dizes: Eis que feri a Edom; e teu coração se enaltece para gloriar-te: agora fica-te em tua casa; para que te intrometes em mal, para cair tu e Judá contigo?"
                 }
             ]

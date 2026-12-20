@@ -106,7 +106,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vieram-lhe letras do profeta Elias, que diziam: o SENHOR, o Deus de Davi teu pai, disse assim: Por quanto não andaste nos caminhos de Josafá teu pai, nem nos caminhos de Asa, rei de Judá,"
+                    "text": "E vieram-lhe letras do profeta Elias, que diziam:"
+                },
+                {
+                    "speaker": "elijah",
+                    "text": "o SENHOR, o Deus de Davi teu pai, disse assim:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por quanto não andaste nos caminhos de Josafá teu pai, nem nos caminhos de Asa, rei de Judá,"
                 }
             ]
         },
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Antes andaste no caminho dos reis de Israel, e fizeste que fornicasse Judá, e os moradores de Jerusalém, como fornicou a casa de Acabe; e ademais mataste a teus irmãos, à família de teu pai, os quais eram melhores que tu:"
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que o SENHOR ferirá teu povo de uma grande praga, e a teus filhos e a tuas mulheres, e a toda tua riqueza;"
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a ti com muitas enfermidades, com enfermidade de tuas entranhas, até que as entranhas saiam de ti por causa da enfermidade de cada dia."
                 }
             ]

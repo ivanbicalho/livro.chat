@@ -43,7 +43,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E juntou os sacerdotes e os levitas, e disse-lhes: Saí pelas cidades de Judá, e juntai dinheiro de todo Israel, para que cada ano seja reparada a casa de vosso Deus; e vós ponde diligência no negócio. Mas os levitas não puseram diligência."
+                    "text": "E juntou os sacerdotes e os levitas, e disse-lhes:"
+                },
+                {
+                    "speaker": "joash_judah",
+                    "text": "Saí pelas cidades de Judá, e juntai dinheiro de todo Israel, para que cada ano seja reparada a casa de vosso Deus; e vós ponde diligência no negócio."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas os levitas não puseram diligência."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Por isso o rei chamou a Joiada o principal, e disse-lhe: Por que não procuraste que os levitas tragam de Judá e de Jerusalém ao tabernáculo do testemunho, a oferta que impôs Moisés servo do SENHOR, e da congregação de Israel?"
+                    "text": "Por isso o rei chamou a Joiada o principal, e disse-lhe:"
+                },
+                {
+                    "speaker": "joash_judah",
+                    "text": "Por que não procuraste que os levitas tragam de Judá e de Jerusalém ao tabernáculo do testemunho, a oferta que impôs Moisés servo do SENHOR, e da congregação de Israel?"
                 }
             ]
         },
@@ -178,7 +190,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o espírito de Deus investiu a Zacarias, filho de Joiada o sacerdote, o qual estando sobre o povo, lhes disse: Assim disse Deus: Por que quebrantais os mandamentos do SENHOR? Não vos virá bem disso; porque por haver deixado ao SENHOR, ele também vos deixará."
+                    "text": "E o espírito de Deus investiu a Zacarias, filho de Joiada o sacerdote, o qual estando sobre o povo, lhes disse:"
+                },
+                {
+                    "speaker": "zechariah_jehoiada",
+                    "text": "Assim disse Deus:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por que quebrantais os mandamentos do SENHOR? Não vos virá bem disso; porque por haver deixado ao SENHOR, ele também vos deixará."
                 }
             ]
         },
@@ -196,7 +216,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Não teve, pois, memória o rei Joás da misericórdia que seu pai Joiada havia feito com ele, antes matou-lhe seu filho; o qual disse ao morrer: o SENHOR o veja, e o exija."
+                    "text": "Não teve, pois, memória o rei Joás da misericórdia que seu pai Joiada havia feito com ele, antes matou-lhe seu filho; o qual disse ao morrer:"
+                },
+                {
+                    "speaker": "zechariah_jehoiada",
+                    "text": "o SENHOR o veja, e o exija."
                 }
             ]
         },

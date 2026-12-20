@@ -43,7 +43,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então veio Semaías profeta a Roboão e aos príncipes de Judá, que estavam reunidos em Jerusalém por causa de Sisaque, e disse-lhes: Assim disse o SENHOR: Vós me deixastes, e eu também vos deixei em mãos de Sisaque."
+                    "text": "Então veio Semaías profeta a Roboão e aos príncipes de Judá, que estavam reunidos em Jerusalém por causa de Sisaque, e disse-lhes:"
+                },
+                {
+                    "speaker": "shemaiah",
+                    "text": "Assim disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vós me deixastes, e eu também vos deixei em mãos de Sisaque."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os príncipes de Israel e o rei se humilharam, e disseram: Justo é o SENHOR."
+                    "text": "E os príncipes de Israel e o rei se humilharam, e disseram:"
+                },
+                {
+                    "speaker": "rehoboam_princes",
+                    "text": "Justo é o SENHOR."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando viu o SENHOR que se haviam humilhado, foi palavra do SENHOR a Semaías, dizendo: Humilharam-se; não os destruirei; antes os salvarei em breve, e não se derramará minha ira contra Jerusalém por mão de Sisaque."
+                    "text": "E quando viu o SENHOR que se haviam humilhado, foi palavra do SENHOR a Semaías, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Humilharam-se; não os destruirei; antes os salvarei em breve, e não se derramará minha ira contra Jerusalém por mão de Sisaque."
                 }
             ]
         },
@@ -69,7 +85,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém serão seus servos; para que saibam que é servir a mim, e servir aos reinos das nações."
                 }
             ]

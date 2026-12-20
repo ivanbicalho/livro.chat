@@ -97,7 +97,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E passou Salomão à filha de Faraó, da cidade de Davi à casa que ele lhe havia edificado; porque disse: Minha mulher não morará na casa de Davi rei de Israel, porque aquelas habitações de onde entrou a arca do SENHOR, são sagradas."
+                    "text": "E passou Salomão à filha de Faraó, da cidade de Davi à casa que ele lhe havia edificado; porque disse:"
+                },
+                {
+                    "speaker": "solomon",
+                    "text": "Minha mulher não morará na casa de Davi rei de Israel, porque aquelas habitações de onde entrou a arca do SENHOR, são sagradas."
                 }
             ]
         },
