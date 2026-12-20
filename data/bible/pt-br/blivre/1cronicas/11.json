@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então todo o Israel se ajuntou a Davi em Hebrom, dizendo: Eis que nós somos teu osso e tua carne."
+                    "text": "Então todo o Israel se ajuntou a Davi em Hebrom, dizendo:"
+                },
+                {
+                    "speaker": "israel_tribes",
+                    "text": "Eis que nós somos teu osso e tua carne."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "israel_tribes",
                     "text": "E mesmo antes, quando Saul ainda era rei, tu conduzias as tropas de Israel. Também o SENHOR teu Deus te disse: Tu apascentarás o meu povo Israel, e tu serás líder do meu povo Israel."
                 }
             ]
@@ -43,7 +47,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os moradores de Jebus disseram a Davi: Tu não entrarás aqui.Porém Davi conquistou a fortaleza de Sião, que é a cidade de Davi."
+                    "text": "E os moradores de Jebus disseram a Davi:"
+                },
+                {
+                    "speaker": "jebusites",
+                    "text": "Tu não entrarás aqui."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém Davi conquistou a fortaleza de Sião, que é a cidade de Davi."
                 }
             ]
         },
@@ -52,7 +64,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "(Pois Davi havia dito: O primeiro a derrotar aos jebuseus será chefe e comandante.Então Joabe, filho de Zeruia, subiu primeiro, e foi feito comandante.)"
+                    "text": "(Pois Davi havia dito:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "O primeiro a derrotar aos jebuseus será chefe e comandante."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Joabe, filho de Zeruia, subiu primeiro, e foi feito comandante.)"
                 }
             ]
         },
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Davi teve um desejo, e disse: Quem me dera beber da água do poço de Belém, que está junto à porta!"
+                    "text": "Davi teve um desejo, e disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Quem me dera beber da água do poço de Belém, que está junto à porta!"
                 }
             ]
         },
@@ -169,7 +193,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Deus me proíba de fazer isto! Beberia eu o sangue destes homens com suas vidas? Pois eles arriscaram suas vidas para a trazerem.Por isso ele não a quis beber. Isto fizeram aqueles três guerreiros."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Deus me proíba de fazer isto! Beberia eu o sangue destes homens com suas vidas? Pois eles arriscaram suas vidas para a trazerem."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Por isso ele não a quis beber. Isto fizeram aqueles três guerreiros."
                 }
             ]
         },

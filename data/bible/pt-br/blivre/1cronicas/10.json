@@ -34,7 +34,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Saul disse a seu escudeiro: Tira a tua espada, e atravessa-me com ela, para que não aconteça que estes incircuncisos venham, e escarneçam de mim.Porém seu escudeiro não quis, porque tinha muito medo. Então Saul tomou a espada, e se lançou sobre ela."
+                    "text": "Então Saul disse a seu escudeiro:"
+                },
+                {
+                    "speaker": "saul",
+                    "text": "Tira a tua espada, e atravessa-me com ela, para que não aconteça que estes incircuncisos venham, e escarneçam de mim."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém seu escudeiro não quis, porque tinha muito medo. Então Saul tomou a espada, e se lançou sobre ela."
                 }
             ]
         },

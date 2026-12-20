@@ -79,7 +79,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jabez foi mais honrado que seus irmãos; sua mãe o chamara de Jabez, dizendo: Pois com dores eu o dei à luz."
+                    "text": "E Jabez foi mais honrado que seus irmãos; sua mãe o chamara de Jabez, dizendo:"
+                },
+                {
+                    "speaker": "jabez_mother",
+                    "text": "Pois com dores eu o dei à luz."
                 }
             ]
         },
@@ -88,7 +92,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jabez invocou ao Deus de Israel, dizendo: Ah, se tu me abençoares muito, e ampliares os meus limites, e se tua mão for comigo, e me protegeres do mal, para que eu não sofra! E Deus fez suceder o que ele havia pedido."
+                    "text": "Mas Jabez invocou ao Deus de Israel, dizendo:"
+                },
+                {
+                    "speaker": "jabez",
+                    "text": "Ah, se tu me abençoares muito, e ampliares os meus limites, e se tua mão for comigo, e me protegeres do mal, para que eu não sofra!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Deus fez suceder o que ele havia pedido."
                 }
             ]
         },

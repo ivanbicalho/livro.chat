@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levantando-se o rei Davi, posto em pé disse: Ouvi-me, irmãos meus, e povo meu. Eu tinha em propósito edificar uma casa, para que nela repousasse a arca do pacto do SENHOR, e para o estrado dos pés de nosso Deus; e havia já aprontei tudo para edificar."
+                    "text": "E levantando-se o rei Davi, posto em pé disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ouvi-me, irmãos meus, e povo meu. Eu tinha em propósito edificar uma casa, para que nela repousasse a arca do pacto do SENHOR, e para o estrado dos pés de nosso Deus; e havia já aprontei tudo para edificar."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas Deus me disse: Tu não edificarás casa a meu nome: porque és homem de guerra, e derramaste muito sangue."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porém o SENHOR o Deus de Israel me elegeu de toda a casa de meu pai, para que perpetuamente fosse rei sobre Israel: porque a Judá escolheu por chefe, e da casa de Judá a família de meu pai; e de entre os filhos de meu pai agradou-se de mim para me constituir rei sobre todo Israel;"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E de todos meus filhos (porque o SENHOR me deu muitos filhos,) elegeu a meu filho Salomão para que se sente no trono do reino do SENHOR sobre Israel."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E me disse: Salomão teu filho, ele edificará minha casa e meus átrios: porque a este me escolhi por filho, e eu lhe serei a ele por pai."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Assim eu confirmarei seu reino para sempre, se ele se esforçar a executar meus mandamentos e meus juízos, como este dia."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Agora, pois, diante dos olhos de todo Israel, congregação do SENHOR, e em ouvidos de nosso Deus, guardai e inquiri todos os preceitos do SENHOR vosso Deus, para que possuais a boa terra, e a deixeis por herdade a vossos filhos depois de vós perpetuamente."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E tu, Salomão, meu filho, conhece o Deus de teu pai, e serve-o com coração completo e ânimo voluntário; porque o SENHOR examina os corações de todos, e entende todas as intenções dos pensamentos. Se tu o buscares, o acharás; mas se o deixares, ele te rejeitará para sempre."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Olha, pois, agora que o SENHOR te escolheu para que edifiques casa para santuário: esforça-te, e faze-a."
                 }
             ]
@@ -168,8 +172,16 @@
             "verse": 19,
             "segments": [
                 {
+                    "speaker": "david",
+                    "text": "Todas estas coisas,"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Todas estas coisas, disse Davi, se me representaram pela mão do SENHOR que me fez entender todas as obras do desenho."
+                    "text": "disse Davi,"
+                },
+                {
+                    "speaker": "david",
+                    "text": "se me representaram pela mão do SENHOR que me fez entender todas as obras do desenho."
                 }
             ]
         },
@@ -178,7 +190,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais Davi a Salomão seu filho: Anima-te e esforça-te, e efetua-o; não temas, nem desmaies, porque o Deus o SENHOR, meu Deus, será contigo: ele não te deixará, nem te desamparará, até que acabes toda a obra para o serviço da casa do SENHOR."
+                    "text": "Disse mais Davi a Salomão seu filho:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Anima-te e esforça-te, e efetua-o; não temas, nem desmaies, porque o Deus o SENHOR, meu Deus, será contigo: ele não te deixará, nem te desamparará, até que acabes toda a obra para o serviço da casa do SENHOR."
                 }
             ]
         },
@@ -186,7 +202,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eis aqui as ordens dos sacerdotes e dos levitas, para todo o ministério da casa de Deus, serão contigo em toda a obra: assim todos os voluntários e inteligentes para qualquer espécie de artifício; e os príncipes, e todo o povo para executar todas as tuas ordens."
                 }
             ]

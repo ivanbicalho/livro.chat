@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Destes, vinte e quatro mil para dar pressa à obra da casa do SENHOR; e governadores e juízes, seis mil;"
                 }
             ]
@@ -42,8 +42,16 @@
             "verse": 5,
             "segments": [
                 {
+                    "speaker": "david",
+                    "text": "Ademais quatro mil porteiros; e quatro mil para louvar a o SENHOR,"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Ademais quatro mil porteiros; e quatro mil para louvar a o SENHOR, disse Davi, com os instrumentos que fiz para render louvores."
+                    "text": "disse Davi,"
+                },
+                {
+                    "speaker": "david",
+                    "text": "com os instrumentos que fiz para render louvores."
                 }
             ]
         },
@@ -223,7 +231,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque Davi disse: o SENHOR Deus de Israel há dado repouso a seu povo Israel, e o habitar em Jerusalém para sempre."
+                    "text": "Porque Davi disse:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "o SENHOR Deus de Israel há dado repouso a seu povo Israel, e o habitar em Jerusalém para sempre."
                 }
             ]
         },
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E também os levitas não levarão mais o tabernáculo, e todos seus vasos para seu ministério."
                 }
             ]
