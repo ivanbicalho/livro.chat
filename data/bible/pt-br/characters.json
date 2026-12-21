@@ -192,6 +192,10 @@
         "name": "Tropa e oficiais"
     },
     {
+        "id": "artaxerxes",
+        "name": "Artaxerxes"
+    },
+    {
         "id": "asa",
         "name": "Asa"
     },
@@ -202,6 +206,10 @@
     {
         "id": "asaph_brothers",
         "name": "Asafe e seus irmãos"
+    },
+    {
+        "id": "asaph_levites",
+        "name": "Levitas, filhos de Asafe"
     },
     {
         "id": "ashdod_men",
@@ -440,6 +448,10 @@
         "name": "Filhos de Dã"
     },
     {
+        "id": "darius",
+        "name": "Dario"
+    },
+    {
         "id": "dathan_abiram",
         "name": "Datã e Abirão"
     },
@@ -618,6 +630,18 @@
     {
         "id": "eve",
         "name": "Eva"
+    },
+    {
+        "id": "ezra",
+        "name": "Esdras"
+    },
+    {
+        "id": "ezra_congregation",
+        "name": "Congregação dos exilados"
+    },
+    {
+        "id": "ezra_princes",
+        "name": "Príncipes de Israel"
     },
     {
         "id": "false_witnesses",
@@ -1146,6 +1170,10 @@
     {
         "id": "judah",
         "name": "Judá"
+    },
+    {
+        "id": "judah_adversaries",
+        "name": "Adversários de Judá"
     },
     {
         "id": "judah_men",
@@ -1680,6 +1708,10 @@
         "name": "Rapazes de Roboão"
     },
     {
+        "id": "rehum_shimshai",
+        "name": "Reum, Sinsai e companheiros"
+    },
+    {
         "id": "reuben",
         "name": "Rúben"
     },
@@ -1820,6 +1852,10 @@
         "name": "Seba"
     },
     {
+        "id": "shecaniah",
+        "name": "Secanias"
+    },
+    {
         "id": "shechem",
         "name": "Siquém"
     },
@@ -1924,6 +1960,10 @@
         "name": "Capatazes egípcios"
     },
     {
+        "id": "tattenai_party",
+        "name": "Tatenai e companheiros"
+    },
+    {
         "id": "tekoa_woman",
         "name": "Mulher de Tecoa"
     },
@@ -2022,6 +2062,10 @@
     {
         "id": "zelophehad_daughters",
         "name": "Filhas de Zelofeade"
+    },
+    {
+        "id": "zerubbabel_leaders",
+        "name": "Zorobabel e os chefes de Israel"
     },
     {
         "id": "ziba",

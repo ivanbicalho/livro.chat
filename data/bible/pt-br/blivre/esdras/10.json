@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Secanias, filho de Jeiel, dos filhos de Elão, respondeu a Esdras, dizendo: Nós temos transgredido contra nosso Deus, pois nos casamos com mulheres estrangeiras dos povos da terra; mas quanto a isto, ainda há esperança para Israel."
+                    "text": "Então Secanias, filho de Jeiel, dos filhos de Elão, respondeu a Esdras, dizendo:"
+                },
+                {
+                    "speaker": "shecaniah",
+                    "text": "Nós temos transgredido contra nosso Deus, pois nos casamos com mulheres estrangeiras dos povos da terra; mas quanto a isto, ainda há esperança para Israel."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shecaniah",
                     "text": "Agora, pois, façamos um pacto com o nosso Deus, de que despediremos todas as mulheres e os todos os nascidos delas, conforme o conselho do Senhor, e dos que tremem ao mandamento de nosso Deus; e faça-se conforme à lei."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shecaniah",
                     "text": "Levanta-te, porque cabe a ti este negócio, e nós seremos contigo; esforça-te, e age."
                 }
             ]
@@ -88,7 +92,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Assim o sacerdote Esdras se levantou, e lhes disse: Vós transgredistes, por terdes se casado com mulheres estrangeiras, aumentando assim a culpa de Israel."
+                    "text": "Assim o sacerdote Esdras se levantou, e lhes disse:"
+                },
+                {
+                    "speaker": "ezra",
+                    "text": "Vós transgredistes, por terdes se casado com mulheres estrangeiras, aumentando assim a culpa de Israel."
                 }
             ]
         },
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezra",
                     "text": "Agora, pois, confessai ao SENHOR, Deus de vossos pais, e fazei a sua vontade, e separai-vos dos povos das terras, e das mulheres estrangeiras."
                 }
             ]
@@ -106,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E toda a congregação respondeu, dizendo em alta voz: Assim se faça, conforme a tua palavra."
+                    "text": "E toda a congregação respondeu, dizendo em alta voz:"
+                },
+                {
+                    "speaker": "ezra_congregation",
+                    "text": "Assim se faça, conforme a tua palavra."
                 }
             ]
         },
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezra_congregation",
                     "text": "Porém o povo é muito, e o tempo chuvoso, e não há condições de ficar fora das casas; nem esta obra é de um dia ou de dois, porque somos muitos os que transgredimos neste negócio."
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezra_congregation",
                     "text": "Portanto fiquem encarregados nossos príncipes por toda a congregação; e todos os que em nossas cidades que houverem se casado com mulheres estrangeiras, venham a tempos determinados, e com eles os anciãos de cada cidade, e seus juízes, até que desviemos de nós o ardor da ira de nosso Deus por esta causa."
                 }
             ]

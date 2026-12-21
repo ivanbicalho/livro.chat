@@ -296,6 +296,19 @@ Rt (imagens): `boaz` e `boaz_foreman` são parecidos (pano de cabeça e barba pr
 2Cr 35:8-9: na fonte falta uma palavra antes da vírgula ("duas mil e seiscentos , e trezentos bois", "cinco mil , e quinhentos bois"); conferir com outra edição da Bíblia Livre.
 2Cr (imagens): vários avatares são parecidos (sacerdotes e levitas de turbante branco: `zechariah_jehoiada`, `azariah_priests`, `hezekiah_levites`, `azariah_hezekiah`, `jehoshaphat_singers`); mudam a barba, o fundo e os objetos.
 2Cr (imagens): em `jehoiada_sons` o filho aparece pequeno, ao lado; conferir se lê bem em 40px.
+Ed (geral): as partes em primeira pessoa das memórias de Esdras (Ed 7:27-9:15) ficaram com `ezra`, autor do relato, inclusive a narração ("os que subiram comigo"), como nas cartas; talvez mereça virar regra. Alternativa: narrador, com `ezra` só na oração.
+Ed 1:2-4 e Ed 6:3-5: o decreto e o memorando de Ciro ficaram com `cyrus` (mesmo id de 2Cr 36); alternativa em 6:3-5: narrador, porque o texto fala de Ciro em terceira pessoa.
+Ed 3:11: o louvor ganhou o novo id `asaph_levites`; alternativa: `temple_singers`.
+Ed 4:2-3: os adversários e a resposta conjunta de Zorobabel, Jesua e os chefes ganharam ids de grupo (`judah_adversaries`, `zerubbabel_leaders`).
+Ed 4:9-11: a lista dos remetentes ficou como narrador e a carta começa em "Ao rei Artaxerxes"; alternativa: os v. 9-10 também como carta, com `rehum_shimshai`.
+Ed 4 e Ed 7: o mesmo id `artaxerxes` para o rei dos dois capítulos; alguns estudiosos veem reis diferentes.
+Ed 5:4: "Então assim lhes dissemos quais eram os nomes" ficou como narrador; o "nós" é ambíguo no texto.
+Ed 5:11-16: a resposta dos anciãos ficou dentro da carta de `tattenai_party`, como citação; alternativa: id próprio para os anciãos.
+Ed 6:2: "Memórial:" (título do documento) ficou com o narrador; alternativa: abrir a fala de `cyrus`.
+Ed 6:6: Dario passa a falar sem frase de introdução; a mudança de `cyrus` para `darius` segue o sentido do texto.
+Ed 8:35-36: a narração passa para a terceira pessoa, mas ficou com `ezra`; alternativa: narrador.
+Ed 10:12-14: a resposta longa da congregação ficou toda com `ezra_congregation`.
+Ed 3:5, 5:8, 6:2, 6:10, 7:14, 7:17, 8:1, 8:15, 8:25, 9:11, 10:3, 10:21: erros da fonte mantidos ("os as das luas novas", "próspera a em suas mãos", "Memórial", "ao ao Deus", "a respeito da de Judá", "com seus suas ofertas", "o reinando do rei", "procurem", "todo os israelitas", "um terra", "os todos os nascidos", "E do filhos").
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
