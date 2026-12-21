@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Então houve um grande clamor do povo e de suas mulheres contra seus irmãos, os judeus."
                 }
             ]
@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois havia quem dizia: Nós, nossos filhos e nossas filhas, somos muitos; por isso tomamos trigo, para que comamos e vivamos."
+                    "speaker": "nehemiah",
+                    "text": "Pois havia quem dizia:"
+                },
+                {
+                    "speaker": "indebted_jews",
+                    "text": "Nós, nossos filhos e nossas filhas, somos muitos; por isso tomamos trigo, para que comamos e vivamos."
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Também havia quem dizia: Colocamos em penhor nossas terras, nossas vinhas, e nossas casas, para comprarmos trigo durante a fome."
+                    "speaker": "nehemiah",
+                    "text": "Também havia quem dizia:"
+                },
+                {
+                    "speaker": "indebted_jews",
+                    "text": "Colocamos em penhor nossas terras, nossas vinhas, e nossas casas, para comprarmos trigo durante a fome."
                 }
             ]
         },
@@ -33,8 +41,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E havia quem dizia: Pedimos emprestado até para o tributo do rei [sobre] nossas terras e nossas vinhas."
+                    "speaker": "nehemiah",
+                    "text": "E havia quem dizia:"
+                },
+                {
+                    "speaker": "indebted_jews",
+                    "text": "Pedimos emprestado até para o tributo do rei [sobre] nossas terras e nossas vinhas."
                 }
             ]
         },
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "indebted_jews",
                     "text": "Agora, pois, nossa carne é como a carne de nossos irmãos, [e] nossos filhos como seus filhos; porém eis que nós sujeitamos nossos filhos e nossas filhas por servos, e até [algumas] de nossas filhas estão subjugadas, que não estão em poder de nossas mãos, e outros têm para si nossas terras e nossas vinhas."
                 }
             ]
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Quando eu ouvi seu clamor, fiquei muito irado."
                 }
             ]
@@ -60,7 +72,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Então eu meditei em meu coração, e depois briguei com os nobres e com os oficiais, dizendo-lhes: Emprestais com juros cada um a seu irmão?E convoquei contra eles uma grande reunião."
                 }
             ]
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "E disse-lhes: Nós resgatamos nossos irmãos judeus que haviam sido vendidos às nações, conforme o que nos era possível, e vós novamente venderíeis a vossos irmãos, ou seriam eles vendidos a nós? E ficaram calados, e não acharam o que responder."
                 }
             ]
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "E eu disse mais: Não é bom o que fazeis. Por acaso não andareis no temor a nosso Deus, para que não haja humilhação da parte das nações [que são] nossas inimigas?"
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Também eu, meus irmãos, e meus servos, temos lhes emprestado a juros dinheiro e grão. Abandonemos esta cobrança de juros."
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Devolvei a eles hoje mesmo suas terras, suas vinhas, seus olivais, e suas casas; e a centésima parte do dinheiro e do trigo, do vinho e do azeite que exigis deles."
                 }
             ]
@@ -105,8 +117,16 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então disseram: Devolveremos, e nada lhes exigiremos; faremos assim como tu dizes. Então chamei aos sacerdotes, e lhes fiz jurar que fariam conforme esta promessa."
+                    "speaker": "nehemiah",
+                    "text": "Então disseram:"
+                },
+                {
+                    "speaker": "jewish_nobles",
+                    "text": "Devolveremos, e nada lhes exigiremos; faremos assim como tu dizes."
+                },
+                {
+                    "speaker": "nehemiah",
+                    "text": "Então chamei aos sacerdotes, e lhes fiz jurar que fariam conforme esta promessa."
                 }
             ]
         },
@@ -114,8 +134,16 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Também sacudi minha roupa, e disse: Assim sacuda Deus de sua casa e de seu trabalho a todo homem que não cumprir esta promessa; e assim seja sacudido e esvaziado. E toda a congregação: Amém! E louvaram ao SENHOR. E o povo fez conforme esta promessa."
+                    "speaker": "nehemiah",
+                    "text": "Também sacudi minha roupa, e disse: Assim sacuda Deus de sua casa e de seu trabalho a todo homem que não cumprir esta promessa; e assim seja sacudido e esvaziado. E toda a congregação:"
+                },
+                {
+                    "speaker": "nehemiah_assembly",
+                    "text": "Amém!"
+                },
+                {
+                    "speaker": "nehemiah",
+                    "text": "E louvaram ao SENHOR. E o povo fez conforme esta promessa."
                 }
             ]
         },
@@ -123,7 +151,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Também desde o dia que fui nomeado governador deles na terra de Judá, desde o ano vinte até o ano trinta e dois do rei Artaxerxes, doze anos, nem eu nem meus irmãos comemos o pão do governador."
                 }
             ]
@@ -132,7 +160,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Mas os primeiros governadores que foram antes de mim, oprimiram ao povo, e tomaram deles pão e pelo vinho, além de quarenta siclos de prata; ainda mais, seus servos dominavam opressivamente sobre o povo; porém eu não fiz assim, por causa do temor a Deus."
                 }
             ]
@@ -141,7 +169,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Além disso, concentrei meus esforços na obra deste muro, e não compramos terra alguma; e todos meus servos se ajuntaram ali para a obra."
                 }
             ]
@@ -150,7 +178,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Também cento e cinquenta homens dos judeus, dos oficiais, e dos que vinha até nós dentre as ns nações que estão ao nosso redor, se punham à minha mesa."
                 }
             ]
@@ -159,7 +187,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "E o que se preparava para cada dia era um boi, [e] seis ovelhas escolhidas; também preparavam aves para mim, e cada dez dias todas as variedades de muito vinho; e nem por isso exigi o pão do governador, porque a servidão deste povo era grave."
                 }
             ]
@@ -168,7 +196,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nehemiah",
                     "text": "Lembra-te de mim para o bem, ó meu Deus; [e de] tudo o que fiz a este povo."
                 }
             ]
