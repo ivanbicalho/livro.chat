@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os servos do rei, que lhe serviam, disseram: Busquem-se ao rei moças virgens de boa aparência;"
+                    "text": "Então os servos do rei, que lhe serviam, disseram:"
+                },
+                {
+                    "speaker": "ahasuerus_servants",
+                    "text": "Busquem-se ao rei moças virgens de boa aparência;"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ahasuerus_servants",
                     "text": "E o rei ponha comissários em todas as províncias de seu reino, para que juntem todas as moças virgens de boa aparência na fortaleza de Susã, na casa das mulheres, ao cuidado de Hegai, eunuco do rei, vigilante das mulheres; e sejam lhes dado seus enfeites;"
                 }
             ]
@@ -33,8 +37,12 @@
             "verse": 4,
             "segments": [
                 {
+                    "speaker": "ahasuerus_servants",
+                    "text": "E a moça que agradar aos olhos do rei, reine em lugar de Vasti."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E a moça que agradar aos olhos do rei, reine em lugar de Vasti.E isto foi do agrado dos olhos do rei, e ele assim fez."
+                    "text": "E isto foi do agrado dos olhos do rei, e ele assim fez."
                 }
             ]
         },

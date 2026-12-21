@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Se for do agrado do rei, e se tenho achado favor diante dele, e se for correto perante o rei, e se eu lhe agrado em seus olhos, escreva-se que sejam revogadas as cartas do plano de Hamã, filho de Hamedata, agagita, que ele escreveu para destruir os judeus que estão em todas as províncias do rei."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "esther",
+                    "text": "Se for do agrado do rei, e se tenho achado favor diante dele, e se for correto perante o rei, e se eu lhe agrado em seus olhos, escreva-se que sejam revogadas as cartas do plano de Hamã, filho de Hamedata, agagita, que ele escreveu para destruir os judeus que estão em todas as províncias do rei."
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "esther",
                     "text": "Pois como poderei eu ver o mal que sobrevirá a meu povo? Como poderei eu ver a destruição dos meus parentes?"
                 }
             ]
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei Assuero respondeu à rainha Ester e ao judeu Mardoqueu: Eis que dei a Ester a casa de Hamã, e a ele enforcaram na forca, por ter tentado matar os judeus."
+                    "text": "Então o rei Assuero respondeu à rainha Ester e ao judeu Mardoqueu:"
+                },
+                {
+                    "speaker": "ahasuerus",
+                    "text": "Eis que dei a Ester a casa de Hamã, e a ele enforcaram na forca, por ter tentado matar os judeus."
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ahasuerus",
                     "text": "Escrevei, pois, vós aos judeus como bem vos parecer em nome do rei, e selai o com o anel do rei; porque a escritura que é selada com o anel do rei, não pode ser revogada."
                 }
             ]

@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei disse: O que tens, rainha Ester? E qual é a tua petição? Até a metade do reino será dada a ti."
+                    "text": "Então o rei disse:"
+                },
+                {
+                    "speaker": "ahasuerus",
+                    "text": "O que tens, rainha Ester? E qual é a tua petição? Até a metade do reino será dada a ti."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ester respondeu: Se for do agrado do rei, venha o rei hoje com Hamã ao banquete que lhe tenho preparado."
+                    "text": "E Ester respondeu:"
+                },
+                {
+                    "speaker": "esther",
+                    "text": "Se for do agrado do rei, venha o rei hoje com Hamã ao banquete que lhe tenho preparado."
                 }
             ]
         },
@@ -43,7 +51,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei disse: Fazei Hamã se apressar a fazer o que Ester disse. Assim o rei veio com Hamã ao banquete que Ester havia preparado."
+                    "text": "Então o rei disse:"
+                },
+                {
+                    "speaker": "ahasuerus",
+                    "text": "Fazei Hamã se apressar a fazer o que Ester disse."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Assim o rei veio com Hamã ao banquete que Ester havia preparado."
                 }
             ]
         },
@@ -52,7 +68,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O rei perguntou a Ester no banquete do vinho: Qual é a tua petição, para que te seja concedida? Qual é o teu pedido? Ainda que seja a metade do reino, será feito."
+                    "text": "O rei perguntou a Ester no banquete do vinho:"
+                },
+                {
+                    "speaker": "ahasuerus",
+                    "text": "Qual é a tua petição, para que te seja concedida? Qual é o teu pedido? Ainda que seja a metade do reino, será feito."
                 }
             ]
         },
@@ -61,7 +81,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Ester respondeu, dizendo: Minha petição e minha demanda é:"
+                    "text": "Então Ester respondeu, dizendo:"
+                },
+                {
+                    "speaker": "esther",
+                    "text": "Minha petição e minha demanda é:"
                 }
             ]
         },
@@ -69,7 +93,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "esther",
                     "text": "Se tenho achado favor aos olhos do rei, e se agrada ao rei conceder minha petição e fazer cumprir o meu pedido, que o rei venha com Hamã ao banquete que lhes prepararei; e amanhã farei conforme o que o rei tem dito."
                 }
             ]
@@ -106,7 +130,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Hamã também disse: Até a rainha Ester a ninguém fez vir com o rei ao banquete que ela preparou, a não ser a mim; e ainda amanhã sou convidado dela juntamente com o rei."
+                    "text": "Hamã também disse:"
+                },
+                {
+                    "speaker": "haman",
+                    "text": "Até a rainha Ester a ninguém fez vir com o rei ao banquete que ela preparou, a não ser a mim; e ainda amanhã sou convidado dela juntamente com o rei."
                 }
             ]
         },
@@ -114,7 +142,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "haman",
                     "text": "Porém tudo isto não me satisfaz, enquanto eu ver o judeu Mardoqueu sentado à porta do rei."
                 }
             ]
@@ -124,7 +152,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então sua mulher Zeres e todos os seus amigos lhe disseram: Seja feita uma forca de cinquenta côvados de altura, e amanhã dize ao rei para que nela enforquem a Mardoqueu; e então vai alegre com o rei ao banquete. E este conselho foi do agrado de Hamã, e ele mandou fazer a forca."
+                    "text": "Então sua mulher Zeres e todos os seus amigos lhe disseram:"
+                },
+                {
+                    "speaker": "zeresh_friends",
+                    "text": "Seja feita uma forca de cinquenta côvados de altura, e amanhã dize ao rei para que nela enforquem a Mardoqueu; e então vai alegre com o rei ao banquete."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E este conselho foi do agrado de Hamã, e ele mandou fazer a forca."
                 }
             ]
         }
