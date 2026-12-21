@@ -52,7 +52,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Esdras louvou ao SENHOR, o grande Deus. E todo o povo respondeu: Amém! Amém! levantando suas mãos; e inclinaram-se, e adoraram ao SENHOR com os rostos em terra."
+                    "text": "Então Esdras louvou ao SENHOR, o grande Deus. E todo o povo respondeu:"
+                },
+                {
+                    "speaker": "law_listeners",
+                    "text": "Amém! Amém!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "levantando suas mãos; e inclinaram-se, e adoraram ao SENHOR com os rostos em terra."
                 }
             ]
         },
@@ -79,7 +87,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Neemias (que era o governador), e o sacerdote Esdras, escriba, e os levitas que ensinavam ao povo, disseram a todo o povo: Este dia é consagrado ao SENHOR nosso Deus; não vos entristeçais, nem choreis. Porque todo o povo chorava enquanto ouvia as palavras da lei."
+                    "text": "E Neemias (que era o governador), e o sacerdote Esdras, escriba, e os levitas que ensinavam ao povo, disseram a todo o povo:"
+                },
+                {
+                    "speaker": "nehemiah_ezra_levites",
+                    "text": "Este dia é consagrado ao SENHOR nosso Deus; não vos entristeçais, nem choreis."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porque todo o povo chorava enquanto ouvia as palavras da lei."
                 }
             ]
         },
@@ -88,7 +104,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes mais: Ide, comei gorduras, e bebei doçuras, e enviai porções aos que não têm preparado; porque este é um dia consagrado ao nosso Senhor; portanto não vos entristeçais, porque a alegria do SENHOR é vossa força."
+                    "text": "E disse-lhes mais:"
+                },
+                {
+                    "speaker": "nehemiah",
+                    "text": "Ide, comei gorduras, e bebei doçuras, e enviai porções aos que não têm preparado; porque este é um dia consagrado ao nosso Senhor; portanto não vos entristeçais, porque a alegria do SENHOR é vossa força."
                 }
             ]
         },
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os levitas faziam todo o povo ficar calado, dizendo: Calai-vos, que é dia santo, e não vos entristeçais."
+                    "text": "E os levitas faziam todo o povo ficar calado, dizendo:"
+                },
+                {
+                    "speaker": "levites_comforting",
+                    "text": "Calai-vos, que é dia santo, e não vos entristeçais."
                 }
             ]
         },
@@ -133,7 +157,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Por isso eles anunciaram publicamente, e proclamaram por todas as suas cidades e por Jerusalém, dizendo: Saí ao monte, trazei ramos de oliveiras, e ramos de oliveiras silvestres, e ramos de murta, ramos de palmeiras, e ramos de toda árvore espessa, para fazer tendas como está escrito."
+                    "text": "Por isso eles anunciaram publicamente, e proclamaram por todas as suas cidades e por Jerusalém, dizendo:"
+                },
+                {
+                    "speaker": "heads_priests_levites",
+                    "text": "Saí ao monte, trazei ramos de oliveiras, e ramos de oliveiras silvestres, e ramos de murta, ramos de palmeiras, e ramos de toda árvore espessa, para fazer tendas como está escrito."
                 }
             ]
         },

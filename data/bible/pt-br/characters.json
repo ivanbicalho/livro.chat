@@ -416,6 +416,10 @@
         "name": "Sacerdotes e fariseus"
     },
     {
+        "id": "covenant_signers",
+        "name": "Os que selaram o pacto"
+    },
+    {
         "id": "craftsmen",
         "name": "Artesãos do santuário"
     },
@@ -780,6 +784,10 @@
         "name": "Hanani"
     },
     {
+        "id": "hanani_judah_men",
+        "name": "Hanani e homens de Judá"
+    },
+    {
         "id": "hannah",
         "name": "Ana"
     },
@@ -790,6 +798,10 @@
     {
         "id": "hazael",
         "name": "Hazael"
+    },
+    {
+        "id": "heads_priests_levites",
+        "name": "Chefes, sacerdotes e levitas"
     },
     {
         "id": "hebrew_man",
@@ -842,6 +854,10 @@
     {
         "id": "hushai",
         "name": "Husai"
+    },
+    {
+        "id": "indebted_jews",
+        "name": "Judeus endividados"
     },
     {
         "id": "isaac",
@@ -1060,6 +1076,10 @@
         "name": "Filhas de Jetro"
     },
     {
+        "id": "jewish_nobles",
+        "name": "Nobres e oficiais"
+    },
+    {
         "id": "jews",
         "name": "Judeus"
     },
@@ -1240,6 +1260,10 @@
         "name": "Lameque (descendente de Caim)"
     },
     {
+        "id": "law_listeners",
+        "name": "Povo na praça das Águas"
+    },
+    {
         "id": "leah",
         "name": "Lia"
     },
@@ -1250,6 +1274,14 @@
     {
         "id": "levite_servant",
         "name": "Criado do levita"
+    },
+    {
+        "id": "levites_comforting",
+        "name": "Levitas"
+    },
+    {
+        "id": "levites_confession",
+        "name": "Levitas na escadaria"
     },
     {
         "id": "litigant",
@@ -1466,6 +1498,22 @@
     {
         "id": "neco",
         "name": "Neco"
+    },
+    {
+        "id": "nehemiah",
+        "name": "Neemias"
+    },
+    {
+        "id": "nehemiah_assembly",
+        "name": "Congregação"
+    },
+    {
+        "id": "nehemiah_ezra_levites",
+        "name": "Neemias, Esdras e os levitas"
+    },
+    {
+        "id": "neighboring_jews",
+        "name": "Judeus da vizinhança"
     },
     {
         "id": "neighbours",
@@ -1764,6 +1812,18 @@
         "name": "Samuel"
     },
     {
+        "id": "sanballat",
+        "name": "Sambalate"
+    },
+    {
+        "id": "sanballat_allies",
+        "name": "Sambalate, Tobias e Gesém"
+    },
+    {
+        "id": "sanballat_geshem",
+        "name": "Sambalate e Gesém"
+    },
+    {
         "id": "sarah",
         "name": "Sara"
     },
@@ -1866,6 +1926,10 @@
     {
         "id": "shemaiah",
         "name": "Semaías"
+    },
+    {
+        "id": "shemaiah_delaiah",
+        "name": "Semaías, filho de Delaías"
     },
     {
         "id": "shiloh_worshipper",
@@ -1992,6 +2056,10 @@
         "name": "Homens do lugar"
     },
     {
+        "id": "tobiah",
+        "name": "Tobias, o amonita"
+    },
+    {
         "id": "tomb_angels",
         "name": "Anjos do sepulcro"
     },
@@ -2006,6 +2074,14 @@
     {
         "id": "uriah",
         "name": "Urias"
+    },
+    {
+        "id": "wall_builders",
+        "name": "Construtores do muro"
+    },
+    {
+        "id": "wall_enemies",
+        "name": "Inimigos da obra"
     },
     {
         "id": "watchman_mahanaim",
