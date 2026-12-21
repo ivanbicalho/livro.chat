@@ -124,7 +124,7 @@ def bed(x, y, s=1.0, cloth="#b8a888"):
 
 random.seed(757)
 HZ = 1290
-body = interior("#5e6478", "#50505e", HZ, "#30303c") + window(720, 260, 250, 340, ("#2c3a5e", "#7a86a4")) + cloud(838, 420, 0.38, "#c8d0dc", 0.5) + beam(820, 420, HZ+420, 140, 520, "#c8d8f4", 0.25)
+body = interior("#5e6478", "#50505e", HZ, "#30303c") + window(720, 260, 250, 340, ("#2c3a5e", "#7a86a4")) + cloud(700, 420, 0.34, "#c8d0dc", 0.5) + beam(820, 420, HZ+420, 140, 520, "#c8d8f4", 0.25)
 body += f'<path d="M150 {HZ+520} V{HZ-60} M500 {HZ+520} V{HZ-60}" stroke="#6e5240" stroke-width="26"/><path d="M120 {HZ-40} H530 M130 {HZ+430} H520" stroke="#7e6048" stroke-width="24"/>' + "".join(f'<path d="M{x} {HZ-28} V{HZ+420}" stroke="#d8d0bc" stroke-width="3" opacity="0.8"/>' for x in range(176, 486, 11)) + f'<path d="M172 {HZ+210} H482 V{HZ+418} H172 Z" fill="#8a7a86"/><path d="M172 {HZ+250} H482 M172 {HZ+330} H482" stroke="#c8b48e" stroke-width="11"/><path d="M240 {HZ+190} L280 {HZ+176} H370 L410 {HZ+190} L370 {HZ+204} H280 Z" fill="#b08450"/>'
 body += bed(820, HZ+430, 1.05, "#9a9690")
 svg = scene(7, [(0, "#1e2644"), (0.45, "#3e4668"), (0.7, "#7a7288")], [(0, "#50505e"), (1, "#30303c")], HZ, body, seed=757, far=None, near=None)
