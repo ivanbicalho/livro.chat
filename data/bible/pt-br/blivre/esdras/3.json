@@ -97,7 +97,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E cantavam em revezamento, louvando e celebrando ao SENHOR:Porque ele é bom, porque sua bondade sobre Israel dura para sempre!E todo o povo gritava com grande júbilo, louvando ao SENHOR, por causa da fundação da casa do SENHOR."
+                    "text": "E cantavam em revezamento, louvando e celebrando ao SENHOR:"
+                },
+                {
+                    "speaker": "asaph_levites",
+                    "text": "Porque ele é bom, porque sua bondade sobre Israel dura para sempre!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E todo o povo gritava com grande júbilo, louvando ao SENHOR, por causa da fundação da casa do SENHOR."
                 }
             ]
         },
