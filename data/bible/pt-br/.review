@@ -335,6 +335,21 @@ Et 5:14 e 6:13: `zeresh_friends` (Zeres e amigos) e `haman_wise_men` (sábios e 
 Et 6:6: o pensamento de Hamã ("A quem o rei desejará mais dar honra que a mim?") virou fala de `haman`, como as falas interiores.
 Et 8:11-12: o conteúdo do decreto ficou com o narrador, por ser resumo indireto; alternativa: `mordecai`.
 Et 1:22, 2:8, 2:11, 2:15, 3:9, 4:1, 4:11, 5:11, 5:13, 6:2, 6:6, 8:8, 8:10, 8:11, 8:13, 9:1, 9:16, 9:19: erros da fonte mantidos ("todas a províncias", "seu lei", "e que estava acontecendo", "que e havia tinha tomado", "nas mãos dos executarem", "Mordecai" em lugar de Mardoqueu, "na presença rei", "seus riquezas", "enquanto eu ver", "e de Teres", "a quem rei deseja", "selai o com", "cartas foram enviados", "até a crianças como a mulheres", "a todos os povo", "do rei se seu decreto", "se ajuntaram e para", "cidades se muros").
+Jó (geral): a mesma conversa segue por capítulos inteiros; cada versículo é uma bolha do mesmo personagem, e só as frases de abertura ("Então Elifaz respondeu, dizendo:") são do narrador.
+Jó 1 e 2: Satanás ganhou o id `satan` ("Satanás"), separado de `serpent` (Gn 3); a usar também no Novo Testamento, se for o mesmo personagem.
+Jó 1:14-19: os quatro mensageiros são pessoas diferentes ("veio outro") e ganharam um id cada (`oxen_messenger`, `sheep_messenger`, `camels_messenger`, `house_messenger`); alternativa: um só id.
+Jó 1:5: "Talvez meus filhos tenham pecado..." virou fala de `job`, embora descreva o que ele costumava dizer.
+Jó (imagem de `job`): o retrato mostra Jó já ferido, de cabeça raspada e cinza, embora ele fale antes disso em Jó 1:5 e seja restaurado no cap. 42.
+Jó 3:3, 6:22-23, 7:4, 9:12, 19:28, 21:14-15, 21:28, 22:13-20, 28:14, 28:22, 28:28, 33:9-11, 33:24-28, 34:5-9, 35:2-3, 38:11, 38:35, 39:25: citações dentro de discursos ficaram com quem está falando.
+Jó 4:17-21: as palavras da voz ouvida na visão ficaram com `eliphaz`, que as conta; o fim da citação é incerto.
+Jó 24:18-24, 26 e 27:13-23: alguns estudiosos atribuem estas falas a Bildade ou a Zofar; seguimos o texto, que as dá a Jó.
+Jó 28: o poema da sabedoria ficou com `job`, porque continua o discurso do cap. 27 sem nova introdução; alternativa: narrador.
+Jó 31:40: "[Aqui] terminam as palavras de Jó." ficou com o narrador.
+Jó 38-41: Deus fala do redemoinho; reutilizado `god`.
+Jó 40-41 (imagens): o beemote aparece como hipopótamo e o leviatã como criatura marinha com escamas, parecida com um crocodilo; a identificação dos dois é discutida.
+Jó 42:3-4: as frases em que Jó repete as palavras de Deus ("Quem é esse que obscurece..." e "eu te perguntarei, e tu me ensina") ficaram com `job`.
+Jó 1:5, 1:16, 2:1, 2:7, 3:22, 3:25, 7:5, 7:13, 7:20, 9:9, 9:11, 13:11, 15:13, 15:28, 15:30, 15:34, 16:13, 17:1, 17:2, 18:5, 19:22, 20:2, 20:18, 20:23, 21:18, 21:21, 21:27, 21:28, 21:34: possíveis erros da fonte mantidos ("holocaustos[conforme]", "para te trazer-te", "e e Satanás", "até a topo", "saltam de alegram", "aquilo eu temia tanto", "minhas queixa", "o eu que te fiz", "a Usra", "sem que eu não o veja", "cairá sobre sobre vós", "[tais] tais palavras", "em cidades desoladas cidades", "desparecerá", "a ajuntamento", "me cercaram-me", "etá pronta", "dos perverso", "minhas carne", "meus meus pensamentos", "comério", "vendre", "o restos", "quando o número for cortado o número", "os mais intentos", "Onde está tenda", "já que vossas em vossas respostas").
+Jó 24:10, 24:20, 26:12, 28:22, 31:9, 34:10, 34:25, 35:4, 36:18, 37:6, 37:13, 39:24, 39:27, 40:15, 42:11: possíveis erros da fonte mantidos ("Ao nus", "um árvore", "fere abate a Raabe", "O perdição", "Se foi meu coração", "estive espreitei", "Todo- Poderoso", "trastorna", "reposta", "Por causa da furor", "Cai sobre à terra", "Seja que ou por vara", "Sacudido-se", "a água voa alto" em lugar de "a águia", "come erva come", "vieram e ele").
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
