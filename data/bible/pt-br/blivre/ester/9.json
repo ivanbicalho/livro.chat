@@ -106,7 +106,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse à rainha Ester: Na fortaleza de Susã, os judeus mataram e destruíram a quinhentos homens, e aos dez filhos de Hamã; nas demais províncias do rei, o que teriam feito? Qual pois é tua petição, para que te seja concedida? Ou qual mais é teu pedido, para que te seja feito?"
+                    "text": "E o rei disse à rainha Ester:"
+                },
+                {
+                    "speaker": "ahasuerus",
+                    "text": "Na fortaleza de Susã, os judeus mataram e destruíram a quinhentos homens, e aos dez filhos de Hamã; nas demais províncias do rei, o que teriam feito? Qual pois é tua petição, para que te seja concedida? Ou qual mais é teu pedido, para que te seja feito?"
                 }
             ]
         },
@@ -115,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Ester disse: Se for do agrado do rei, conceda-se também amanhã aos judeus em Susã, que façam conforme a lei de hoje; e que enforquem na forca os dez filhos de Hamã."
+                    "text": "Então Ester disse:"
+                },
+                {
+                    "speaker": "esther",
+                    "text": "Se for do agrado do rei, conceda-se também amanhã aos judeus em Susã, que façam conforme a lei de hoje; e que enforquem na forca os dez filhos de Hamã."
                 }
             ]
         },

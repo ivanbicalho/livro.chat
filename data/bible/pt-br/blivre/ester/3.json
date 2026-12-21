@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os servos do rei que estavam à porta do rei disseram a Mardoqueu: Por que transgrides o mandamento do rei?"
+                    "text": "Então os servos do rei que estavam à porta do rei disseram a Mardoqueu:"
+                },
+                {
+                    "speaker": "gate_servants",
+                    "text": "Por que transgrides o mandamento do rei?"
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Hamã disse ao rei Assuero: Há um povo disperso e dividido entre os povos em todas as províncias de teu reino, cujas leis são diferentes das de todo o povo, e não obedecem às leis do rei; por isso não convém ao rei tolerá-los."
+                    "text": "Então Hamã disse ao rei Assuero:"
+                },
+                {
+                    "speaker": "haman",
+                    "text": "Há um povo disperso e dividido entre os povos em todas as províncias de teu reino, cujas leis são diferentes das de todo o povo, e não obedecem às leis do rei; por isso não convém ao rei tolerá-los."
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "haman",
                     "text": "Se for do agrado do rei, escreva-se que sejam destruídos; e eu porei dez mil talentos de prata nas mãos dos executarem a ação, para que sejam postos na tesouraria do rei."
                 }
             ]
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei disse a Hamã: Essa prata te seja dada; e também esse povo, para fazeres dele o que quiseres."
+                    "text": "E o rei disse a Hamã:"
+                },
+                {
+                    "speaker": "ahasuerus",
+                    "text": "Essa prata te seja dada; e também esse povo, para fazeres dele o que quiseres."
                 }
             ]
         },

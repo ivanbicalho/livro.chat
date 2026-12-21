@@ -100,6 +100,14 @@
         "name": "Profetas de Acabe"
     },
     {
+        "id": "ahasuerus",
+        "name": "Assuero"
+    },
+    {
+        "id": "ahasuerus_servants",
+        "name": "Servos de Assuero"
+    },
+    {
         "id": "ahaz",
         "name": "Acaz"
     },
@@ -632,6 +640,10 @@
         "name": "Esaú"
     },
     {
+        "id": "esther",
+        "name": "Ester"
+    },
+    {
         "id": "eve",
         "name": "Eva"
     },
@@ -694,6 +706,10 @@
     {
         "id": "gate_people_elders",
         "name": "Povo e anciãos da porta"
+    },
+    {
+        "id": "gate_servants",
+        "name": "Servos à porta do rei"
     },
     {
         "id": "gaza_men",
@@ -772,6 +788,14 @@
         "name": "Agar"
     },
     {
+        "id": "haman",
+        "name": "Hamã"
+    },
+    {
+        "id": "haman_wise_men",
+        "name": "Zeres e os sábios de Hamã"
+    },
+    {
         "id": "hamor",
         "name": "Hamor"
     },
@@ -794,6 +818,10 @@
     {
         "id": "haran_shepherds",
         "name": "Pastores de Harã"
+    },
+    {
+        "id": "harbona",
+        "name": "Harbona"
     },
     {
         "id": "hazael",
@@ -1356,6 +1384,10 @@
         "name": "Melquisedeque"
     },
     {
+        "id": "memucan",
+        "name": "Memucã"
+    },
+    {
         "id": "mephibosheth",
         "name": "Mefibosete"
     },
@@ -1414,6 +1446,10 @@
     {
         "id": "moabite_army",
         "name": "Exército de Moabe"
+    },
+    {
+        "id": "mordecai",
+        "name": "Mardoqueu"
     },
     {
         "id": "moses",
@@ -2138,6 +2174,10 @@
     {
         "id": "zelophehad_daughters",
         "name": "Filhas de Zelofeade"
+    },
+    {
+        "id": "zeresh_friends",
+        "name": "Zeres e os amigos de Hamã"
     },
     {
         "id": "zerubbabel_leaders",

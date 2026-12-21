@@ -327,6 +327,14 @@ Ne 12:43: ficou com `nehemiah`, junto da cena da dedicação, mesmo sem primeira
 Ne 13:1-3: ficou como narrador, embora diga "nosso Deus".
 Ne 13:6: a fonte chama Artaxerxes de "rei da Babilônia"; mantido.
 Ne 1:7, 2:5, 2:8, 2:12, 3:15, 5:15, 5:17, 6:7, 6:17, 8:13, 8:16, 9:6, 9:29, 9:36, 10:8, 10:28, 10:36, 11:36, 12:43, 13:15, 13:19, 13:21: erros da fonte mantidos ("nem o estatutos", "respondei", "um carta", "o o em que", "as degraus", "e pelo vinho", "dentre as ns nações", "para proclamem", "muitas foram escritas", "o e o escriba", "Saiu, pois, povo", "toda o seu exército", "ouvidos teus mandamentos", "seus fruto", "o sacerdotes", "se haviam se separado", "nossas animais", "nos repartições", "a mulheres", "presnas", "disse que eu mandei", "Por que vos passais").
+Et (geral): Assuero ganhou o id `ahasuerus`; o perfil o identifica com Xerxes I (alguns o identificam com Artaxerxes).
+Et 2:2-4 e 6:3-5: o mesmo id `ahasuerus_servants` nas duas cenas; os servos da porta (Et 3:3) ganharam `gate_servants`.
+Et 4:7-10: as palavras levadas por Hatá sem citação ficaram com o narrador; só Et 4:11, 4:13-14 e 4:16 viraram falas de `esther` e `mordecai`, embora ditas por mensageiros.
+Et 4 (imagem): `mordecai` aparece de saco e cinza, porque só fala no cap. 4; as roupas reais (Et 8:15) não aparecem.
+Et 5:14 e 6:13: `zeresh_friends` (Zeres e amigos) e `haman_wise_men` (sábios e Zeres) são ids separados; alternativa: um só, para a casa de Hamã.
+Et 6:6: o pensamento de Hamã ("A quem o rei desejará mais dar honra que a mim?") virou fala de `haman`, como as falas interiores.
+Et 8:11-12: o conteúdo do decreto ficou com o narrador, por ser resumo indireto; alternativa: `mordecai`.
+Et 1:22, 2:8, 2:11, 2:15, 3:9, 4:1, 4:11, 5:11, 5:13, 6:2, 6:6, 8:8, 8:10, 8:11, 8:13, 9:1, 9:16, 9:19: erros da fonte mantidos ("todas a províncias", "seu lei", "e que estava acontecendo", "que e havia tinha tomado", "nas mãos dos executarem", "Mordecai" em lugar de Mardoqueu, "na presença rei", "seus riquezas", "enquanto eu ver", "e de Teres", "a quem rei deseja", "selai o com", "cartas foram enviados", "até a crianças como a mulheres", "a todos os povo", "do rei se seu decreto", "se ajuntaram e para", "cidades se muros").
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
