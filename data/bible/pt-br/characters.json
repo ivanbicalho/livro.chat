@@ -348,6 +348,10 @@
         "name": "Mulheres de Belém"
     },
     {
+        "id": "bildad",
+        "name": "Bildade"
+    },
+    {
         "id": "birth_attendants",
         "name": "Mulheres do parto"
     },
@@ -386,6 +390,10 @@
     {
         "id": "calf_worshippers",
         "name": "Povo diante do bezerro"
+    },
+    {
+        "id": "camels_messenger",
+        "name": "Mensageiro dos camelos"
     },
     {
         "id": "canaanites",
@@ -576,12 +584,20 @@
         "name": "Eliézer, filho de Dodava"
     },
     {
+        "id": "elihu",
+        "name": "Eliú"
+    },
+    {
         "id": "elijah",
         "name": "Elias"
     },
     {
         "id": "elijah_servant",
         "name": "Criado de Elias"
+    },
+    {
+        "id": "eliphaz",
+        "name": "Elifaz"
     },
     {
         "id": "elisha",
@@ -876,6 +892,10 @@
         "name": "Hobabe"
     },
     {
+        "id": "house_messenger",
+        "name": "Mensageiro da casa dos filhos"
+    },
+    {
         "id": "huldah",
         "name": "Hulda"
     },
@@ -1158,6 +1178,14 @@
     {
         "id": "joash_judah",
         "name": "Joás, rei de Judá"
+    },
+    {
+        "id": "job",
+        "name": "Jó"
+    },
+    {
+        "id": "job_wife",
+        "name": "Mulher de Jó"
     },
     {
         "id": "john_baptist",
@@ -1608,6 +1636,10 @@
         "name": "Homens de Ofra"
     },
     {
+        "id": "oxen_messenger",
+        "name": "Mensageiro dos bois"
+    },
+    {
         "id": "passover_crowd",
         "name": "Multidão da Páscoa"
     },
@@ -1864,6 +1896,10 @@
         "name": "Sara"
     },
     {
+        "id": "satan",
+        "name": "Satanás"
+    },
+    {
         "id": "saul",
         "name": "Saul"
     },
@@ -1958,6 +1994,10 @@
     {
         "id": "shechem_men",
         "name": "Homens de Siquém"
+    },
+    {
+        "id": "sheep_messenger",
+        "name": "Mensageiro das ovelhas"
     },
     {
         "id": "shemaiah",
@@ -2194,5 +2234,9 @@
     {
         "id": "zipporah",
         "name": "Zípora"
+    },
+    {
+        "id": "zophar",
+        "name": "Zofar"
     }
 ]

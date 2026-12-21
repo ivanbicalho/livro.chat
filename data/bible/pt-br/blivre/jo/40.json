@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso quem briga contra o Todo-Poderoso pode ensiná-lo? Quem quer repreender a Deus, responda a isto."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "job",
                     "text": "Eis que eu sou insignificante; o que eu te responderia? Ponho minha mão sobre minha boca."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "job",
                     "text": "Uma vez falei, porém não responderei; até duas vezes, porém não prosseguirei."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Cinge-te agora os teus lombos como homem; eu te perguntarei, e tu me explica."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso tu anularias o meu juízo? Tu me condenarias, para te justificares?"
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tens tu braço como Deus? Ou podes tu trovejar com [tua] voz como ele?"
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Orna-te, pois, de excelência e alteza; e veste-te de majestade e glória."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Espalha os furores de tua ira; olha a todo soberbo, e abate-o."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Olha a todo soberbo, e humilha-o; e esmaga aos perversos em seu lugar."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Esconde-os juntamente no pó; ata seus rostos no oculto."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu também te reconhecerei; pois tua mão direita te terá livrado."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Observa o beemote, ao qual eu fiz contigo; ele come erva come como o boi."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que sua força está em seus lombos, e seu poder na musculatura de seu ventre."
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ele torna sua cauda dura como o cedro, e os nervos de suas coxas são entretecidos."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Seus ossos são [como] tubos de bronze; seus membros, como barras de ferro."
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ele é a obra-prima dos caminhos de Deus; aquele que o fez o proveu de sua espada."
                 }
             ]
@@ -177,7 +177,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois os montes lhe produzem pasto; por isso todos os animais do campo ali se alegram."
                 }
             ]
@@ -186,7 +186,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ele se deita debaixo das árvores sombrias; no esconderijo das canas e da lama."
                 }
             ]
@@ -195,7 +195,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "As árvores sombrias o cobrem, cada uma com sua sombra; os salgueiros do ribeiro o cercam."
                 }
             ]
@@ -204,7 +204,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ainda que o rio se torne violento, ele não se apressa; confia ainda que o Jordão transborde até sua boca."
                 }
             ]
@@ -213,7 +213,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Poderiam, por acaso, capturá-lo à vista de seus olhos, [ou] com laços furar suas narinas?"
                 }
             ]

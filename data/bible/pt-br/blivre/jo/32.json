@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Por isso Eliú, filho de Baraquel, buzita, respondeu, dizendo: Eu sou jovem e vós sois idosos; por isso fiquei receoso e tive medo de vos declarar minha opinião."
+                    "text": "Por isso Eliú, filho de Baraquel, buzita, respondeu, dizendo:"
+                },
+                {
+                    "speaker": "elihu",
+                    "text": "Eu sou jovem e vós sois idosos; por isso fiquei receoso e tive medo de vos declarar minha opinião."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Eu dizia: Os dias falem, e a multidão de anos ensine sabedoria."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Certamente há espírito no ser humano, e a inspiração do Todo-Poderoso os faz entendedores."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Não são [somente] os grandes que são sábios, nem [somente] os velhos entendem o juízo."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Por isso eu digo: escutai-me; também eu declararei minha opinião."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Eis que eu aguardei vossas palavras, [e] dei ouvidos a vossas considerações, enquanto vós buscáveis argumentos."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Eu prestei atenção a vós, porém eis que ninguém há de vós que possa convencer a Jó, [nem] que responda a suas palavras."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Portanto não digais: Encontramos a sabedoria; que Deus o derrote, [e] não o homem."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Jó não dirigiu suas palavras a mim, nem eu lhe responderei com vossos dizeres."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Estão pasmos, não respondem mais; faltam-lhes palavras."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Esperei, pois, porém [agora] não falam; porque já pararam, [e] não respondem mais."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Também eu responderei minha parte; também eu declararei minha opinião."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Porque estou cheio de palavras, e o espírito em meu ventre me obriga."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Eis que meu ventre é como o vinho que não tem abertura; e que está a ponto de arrebentar como odres novos."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Falarei, para que eu me alivie; abrirei meus lábios, e responderei."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Não farei eu acepção de pessoas, nem usarei de títulos lisonjeiros para com o homem."
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elihu",
                     "text": "Pois não sei lisonjear; [caso contrário] ,meu Criador logo me removeria."
                 }
             ]

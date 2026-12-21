@@ -43,7 +43,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E acontecia que, acabando-se o revezamento dos dias de banquetes, Jó enviava e os santificava, e se levantava de madrugada para apresentar holocaustos[conforme] o número de todos eles. Pois Jó dizia: Talvez meus filhos tenham pecado, e tenham amaldiçoado a Deus em seus corações. Assim Jó fazia todos aqueles dias."
+                    "text": "E acontecia que, acabando-se o revezamento dos dias de banquetes, Jó enviava e os santificava, e se levantava de madrugada para apresentar holocaustos[conforme] o número de todos eles. Pois Jó dizia:"
+                },
+                {
+                    "speaker": "job",
+                    "text": "Talvez meus filhos tenham pecado, e tenham amaldiçoado a Deus em seus corações."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Assim Jó fazia todos aqueles dias."
                 }
             ]
         },
@@ -61,7 +69,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o SENHOR disse a Satanás: De onde vens? E Satanás respondeu ao SENHOR, dizendo: De rodear a terra, e de passear por ela."
+                    "text": "Então o SENHOR disse a Satanás:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "De onde vens?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Satanás respondeu ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "satan",
+                    "text": "De rodear a terra, e de passear por ela."
                 }
             ]
         },
@@ -70,7 +90,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Satanás: Tendes visto meu servo Jó? Pois ninguém há na terra semelhante a ele, homem íntegro e correto, temente a Deus, e que se afasta de mal."
+                    "text": "E o SENHOR disse a Satanás:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tendes visto meu servo Jó? Pois ninguém há na terra semelhante a ele, homem íntegro e correto, temente a Deus, e que se afasta de mal."
                 }
             ]
         },
@@ -79,7 +103,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Satanás respondeu ao SENHOR, dizendo: Por acaso Jó teme a Deus em troca de nada?"
+                    "text": "Então Satanás respondeu ao SENHOR, dizendo:"
+                },
+                {
+                    "speaker": "satan",
+                    "text": "Por acaso Jó teme a Deus em troca de nada?"
                 }
             ]
         },
@@ -87,7 +115,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "satan",
                     "text": "Por acaso tu não puseste uma cerca ao redor dele, de sua casa, e de tudo quanto ele tem? Tu abençoaste o trabalho de suas mãos, e seu patrimônio tem crescido sobre a terra."
                 }
             ]
@@ -96,7 +124,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "satan",
                     "text": "Mas estende agora tua mão, e toca em tudo quanto ele tem; e [verás] se ele não te amaldiçoa em tua face."
                 }
             ]
@@ -106,7 +134,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse a Satanás: Eis que tudo quanto ele tem está em tua mão; somente não estendas tua mão contra ele. E Satanás saiu de diante do SENHOR."
+                    "text": "E o SENHOR disse a Satanás:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que tudo quanto ele tem está em tua mão; somente não estendas tua mão contra ele."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Satanás saiu de diante do SENHOR."
                 }
             ]
         },
@@ -124,7 +160,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Que veio um mensageiro a Jó, que disse: Enquanto os bois estavam arando, e as jumentas se alimentando perto deles,"
+                    "text": "Que veio um mensageiro a Jó, que disse:"
+                },
+                {
+                    "speaker": "oxen_messenger",
+                    "text": "Enquanto os bois estavam arando, e as jumentas se alimentando perto deles,"
                 }
             ]
         },
@@ -132,7 +172,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "oxen_messenger",
                     "text": "Eis que os sabeus atacaram, e os tomaram, e feriram os servos a fio de espada; somente eu escapei para te trazer a notícia."
                 }
             ]
@@ -142,7 +182,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Enquanto este ainda estava falando, veio outro que disse: Fogo de Deus caiu do céu, que incendiou as ovelhas entre os servos, e os consumiu; somente eu escapei para te trazer-te a notícia."
+                    "text": "Enquanto este ainda estava falando, veio outro que disse:"
+                },
+                {
+                    "speaker": "sheep_messenger",
+                    "text": "Fogo de Deus caiu do céu, que incendiou as ovelhas entre os servos, e os consumiu; somente eu escapei para te trazer-te a notícia."
                 }
             ]
         },
@@ -151,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Enquanto este ainda estava falando, veio outro que disse: Os caldeus formaram três tropas, e atacaram os camelos, e os tomaram, e feriram os servos a fio de espada; somente eu escapei para te trazer a notícia."
+                    "text": "Enquanto este ainda estava falando, veio outro que disse:"
+                },
+                {
+                    "speaker": "camels_messenger",
+                    "text": "Os caldeus formaram três tropas, e atacaram os camelos, e os tomaram, e feriram os servos a fio de espada; somente eu escapei para te trazer a notícia."
                 }
             ]
         },
@@ -160,7 +208,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Enquanto este ainda estava falando, veio outro que disse: Teus filhos e tuas filhas estavam comendo e bebendo vinho em casa de seu irmão primogênito,"
+                    "text": "Enquanto este ainda estava falando, veio outro que disse:"
+                },
+                {
+                    "speaker": "house_messenger",
+                    "text": "Teus filhos e tuas filhas estavam comendo e bebendo vinho em casa de seu irmão primogênito,"
                 }
             ]
         },
@@ -168,7 +220,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "house_messenger",
                     "text": "E eis que veio um grande vento do deserto, e atingiu os quatro cantos da casa, que caiu sobre os jovens, e morreram; somente eu escapei para te trazer a notícia."
                 }
             ]
@@ -187,7 +239,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Nu saí do ventre de minha mãe, e nu para lá voltarei. O SENHOR deu, e o SENHOR tomou; bendito seja o nome do SENHOR."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "job",
+                    "text": "Nu saí do ventre de minha mãe, e nu para lá voltarei. O SENHOR deu, e o SENHOR tomou; bendito seja o nome do SENHOR."
                 }
             ]
         },
