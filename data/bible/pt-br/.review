@@ -630,6 +630,15 @@ Zc 11:7-14: a narração do pastor ficou com `zechariah_prophet`, embora "meu pa
 Zc 12:7-8, 12:11-14, 13:1: ficaram com `god`, dentro da fala aberta em 12:1, embora citem o SENHOR na terceira pessoa ou não tenham marca. Alternativa: `zechariah_prophet`, como em 14:3-21.
 Zc 14:2: único versículo do capítulo na primeira pessoa de Deus; ficou com `god`, entre falas de `zechariah_prophet`. Alternativa: o capítulo inteiro com `zechariah_prophet`.
 Zc 1:6, 2:6, 3:4, 7:13, 8:19, 10:2, 10:11, 11:8, 12:12, 13:2, 14:6, 14:20: possíveis erros da fonte mantidos (ex.: "nossos antos", "diante de dele", "tamb em", "pela mar", "a almas deles", "a terra prateará", "as sinos"). A lista pode não estar completa.
+Ml (perfis): o texto não descreve Malaquias; `malachi` foi retratado como homem de meia-idade por escolha, sem seguir o Targum, que o identifica com Esdras.
+Ml 1:4: "assim diz o SENHOR dos exércitos:" ficou dentro da fala de `god`, que já vinha em primeira pessoa. Alternativa: balão próprio com `malachi`, como em Ag 1:5.
+Ml 1:5: ficou com `god`, continuando 1:4, embora só cite o SENHOR na terceira pessoa. Alternativa: `malachi`.
+Ml 1:6-13, 2:17, 3:7-15: as respostas do povo ("Mas vós dizeis: Em que...") ficaram dentro da fala de quem as cita, pela regra das citações aninhadas.
+Ml 1:9: o versículo foi cortado: `malachi` até "compaixão de nós;" e `god` no resto, por "diz o SENHOR dos exércitos". Alternativa: tudo com `malachi`.
+Ml 2:10-17: ficaram com `malachi` ("Não temos todos um mesmo Pai?"); em 2:16 as palavras de Deus vêm em discurso indireto. Alternativa: `god` na primeira frase de 2:16.
+Ml 3:2-4: ficaram com `god`, entre 3:1 e 3:5, embora citem o SENHOR na terceira pessoa. Alternativa: `malachi`.
+Ml 3:16: ficou com o narrador, porque conta o que aconteceu sem citar palavras. Alternativa: `malachi`.
+Ml 1:2, 2:15, 3:10, 3:11, 3:16: possíveis erros da fonte mantidos ("mas vos dizeis", "ainda que lhe sobre o espírito", "janelas dos céu", "para não corrompa", "os que se honraram o seu nome"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
