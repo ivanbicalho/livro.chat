@@ -538,6 +538,19 @@ Jl 2:21-27: 2:21-24 ficaram com `joel` e 2:25-32 com `god`, embora 2:26 e 2:32 c
 Jl 3:9-13: a convocação das nações ficou com `god`; só "(Ó SENHOR, faze vir ali os teus fortes!)" em 3:11 é `joel`. Alternativa: 3:9-11 com `joel`.
 Jl 3:14-21: 3:14-16 ficaram com `joel` e 3:17-21 com `god`, embora 3:18 e 3:21 citem o SENHOR em terceira pessoa.
 Jl 1:11, 1:18, 2:5, 2:14, 3:17: possíveis erros da fonte mantidos (ex.: "pela a cevada", "dos vacas", "as topos", "de de bebida", "não mais passarão mais"). A lista pode não estar completa.
+Am (geral): as introduções ("Assim diz o SENHOR:", "Então o Senhor disse:") e a narração em primeira pessoa ficaram com `amos`; o oráculo que segue ficou com `god`, com os "diz o SENHOR" do meio e do fim. Exceções: "disse o SENHOR" em 7:3 e 7:6 voltou para `amos`.
+Am (geral): 23 versículos tiveram correções só de espaço em volta de pontuação e colchetes. Nenhuma palavra mudou.
+Am (perfis): o texto não descreve ninguém; as aparências de `amos` e `amaziah_bethel` são escolhas plausíveis.
+Am 3:1: ficou inteiro com `amos`, embora "que eu fiz subir da terra do Egito" só possa ser Deus. Alternativa: cortar a frase e dar o fim a `god`.
+Am 3:9: "Anunciai nos palácios de Asdode" ficou com `god`, porque 3:10 continua a fala com "diz o SENHOR". Alternativa: `amos`.
+Am 4:1: a fala às "vacas de Basã" ficou com `amos`. Alternativa: `god`.
+Am 4:12: "prepara-te para te encontrares com teu Deus" ficou com `god`, na mesma frase. Alternativa: `amos`.
+Am 5:6-15: ficaram com `amos`, inclusive 5:12 ("Pois sei que vossas transgressões são muitas"). Alternativa: 5:11-12 com `god`.
+Am 6:9-10: a cena da casa com dez homens ficou com `amos`, e as falas citadas não viram balão próprio. Alternativa: `god`, continuando 6:8.
+Am 7:10-17: novo id `amaziah_bethel` para o sacerdote de Betel, separado de `amaziah` (o rei).
+Am 8:4-6: a fala dos comerciantes ("Quando passará a lua nova...") ficou dentro da fala de `amos`, que os acusa.
+Am 8:8: ficou com `god`, continuando o juramento de 8:7. Alternativa: `amos`, como a imagem parecida em 9:5.
+Am 1:5, 1:13, 2:12, 3:5, 5:7, 5:11, 5:26, 6:1, 6:4, 6:10, 8:5, 9:1, 9:3, 9:7, 9:11, 9:14: possíveis erros da fonte mantidos (ex.: "de de Bete-Éden", "pelo quarta", "da da casa", "para abriremos", "mandia", "Isarael"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

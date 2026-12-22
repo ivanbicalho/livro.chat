@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Assim o SENHOR me fez ver: eis um cesto com frutos de verão."
                 }
             ]
@@ -15,8 +15,20 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E ele disse: O que vês, Amós? E eu disse: Um cesto com frutos de verão. Então o SENHOR me disse: Chegou o fim sobre meu povo Israel; não mais o tolerarei."
+                    "speaker": "amos",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O que vês, Amós?"
+                },
+                {
+                    "speaker": "amos",
+                    "text": "E eu disse: Um cesto com frutos de verão. Então o SENHOR me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Chegou o fim sobre meu povo Israel; não mais o tolerarei."
                 }
             ]
         },
@@ -24,8 +36,8 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E os cânticos do templo serão gemidos naquele dia,diz o Senhor DEUS; os cadáveres serão muitos, em todo lugar serão lançados. Silêncio!"
+                    "speaker": "god",
+                    "text": "E os cânticos do templo serão gemidos naquele dia, diz o Senhor DEUS; os cadáveres serão muitos, em todo lugar serão lançados. Silêncio!"
                 }
             ]
         },
@@ -33,7 +45,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Ouvi isto, vós que tragais os necessitados, e arruinais os pobres da terra,"
                 }
             ]
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Dizendo: Quando passará a lua nova, para vendermos o alimento? E o sábado, para abriremos os depósitos de trigo, e diminuirmos a medida, aumentarmos o preço, e fraudarmos com balanças enganosas,"
                 }
             ]
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Para comprarmos os pobres por dinheiro, e os necessitados por um par de sapatos, e venderemos os refugos do trigo?"
                 }
             ]
@@ -60,8 +72,12 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O SENHOR jurou pela glória de Jacó: Eu nunca me esquecerei das obras deles."
+                    "speaker": "amos",
+                    "text": "O SENHOR jurou pela glória de Jacó:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu nunca me esquecerei das obras deles."
                 }
             ]
         },
@@ -69,7 +85,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A terra não se abalará por causa disto, e todo habitante dela não chorará? Certamente ela se levantará como um rio, se agitará, e se afundará como o rio do Egito."
                 }
             ]
@@ -78,8 +94,8 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E será naquele dia,diz o Senhor DEUS, que farei o sol se pôr ao meio-dia, e escurecerei a terra no dia claro."
+                    "speaker": "god",
+                    "text": "E será naquele dia, diz o Senhor DEUS, que farei o sol se pôr ao meio-dia, e escurecerei a terra no dia claro."
                 }
             ]
         },
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tornarei vossas festas em luto, e todas as vossas canções em pranto; e farei com que todos se vistam de saco, e se façam calvas sobre todas as cabeças; e farei com que haja luto como de um filho único, e seu fim será como um dia amargo."
                 }
             ]
@@ -96,8 +112,8 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eis que vêm dias,diz o Senhor DEUS, nos quais enviarei fome à terra; fome não de pão, nem sede de água, mas sim de ouvir as palavras do SENHOR."
+                    "speaker": "god",
+                    "text": "Eis que vêm dias, diz o Senhor DEUS, nos quais enviarei fome à terra; fome não de pão, nem sede de água, mas sim de ouvir as palavras do SENHOR."
                 }
             ]
         },
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E irão sem rumo de mar a mar, do norte até o oriente; correrão de um lado para o outro em busca da palavra do SENHOR, mas não a encontrarão."
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Naquele tempo as belas virgens e os rapazes desmaiarão de sede."
                 }
             ]
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Quanto aos que juram pelo pecado de Samaria, e dizem: Vive o teu deus de Dã; e: Vive o caminho de Berseba; esses cairão, e nunca mais se levantarão."
                 }
             ]

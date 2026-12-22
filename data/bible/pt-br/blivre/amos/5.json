@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Ouvi esta palavra que eu levanto sobre vós, uma lamentação, ó casa de Israel."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "A virgem Israel caiu, não poderá mais se levantar; abandonada está sobre sua terra, ninguém há que a levante."
                 }
             ]
@@ -24,8 +24,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim diz o Senhor DEUS: A cidade que enviou mil [soldados] sobrará com cem; e a que enviou cem sobrará com dez, na casa de Israel."
+                    "speaker": "amos",
+                    "text": "Porque assim diz o Senhor DEUS:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "A cidade que enviou mil [soldados] sobrará com cem; e a que enviou cem sobrará com dez, na casa de Israel."
                 }
             ]
         },
@@ -33,8 +37,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim diz o SENHOR à casa de Israel: Buscai-me, e vivereis;"
+                    "speaker": "amos",
+                    "text": "Porque assim diz o SENHOR à casa de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Buscai-me, e vivereis;"
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém não busqueis a Betel nem venhais a Gilgal, nem passeis a Berseba; porque Gilgal será levada em cativeiro, e Betel será reduzida a nada."
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Buscai ao SENHOR, e vivereis; para que não aconteça que surja como fogo à casa de José, e a consuma, sem haver em Betel quem o apague."
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Vós perverteis o juízo em absinto, e abandonam a justiça no chão."
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Ele é o que fez as Plêiades e o Órion, e torna as trevas em manhã, e faz escurecer o dia em noite; ele chama as águas do mar, e as derrama sobre a face da terra; EU-SOU é o seu nome."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Ele causa súbita destruição sobre o forte, e torna em ruínas a fortaleza."
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Na porta da cidade eles odeiam ao que repreende, e abominam ao que fala com justiça."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Portanto, visto que pisoteais ao pobre e tomais dele um carga de trigo; assim edificastes casas de pedras lavradas, mas não habitareis nelas; plantastes belas vinhas, mas não bebereis o vinho delas."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Pois sei que vossas transgressões são muitas e vossos pecados são grandes; afligis o justo, e recebeis suborno, e negam o direito dos necessitados na porta da cidade."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Por isso o prudente em tal tempo fica calado, porque é um tempo mau."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Buscai o bem, e não o mal, para que vivais; e assim o SENHOR Deus dos exércitos estará convosco, como dizeis."
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Odiai o mal, amai o bem, e praticai justiça na porta da cidade; talvez o SENHOR Deus dos exércitos tenha piedade do restante [do povo] de José."
                 }
             ]
@@ -141,8 +149,12 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto assim diz o SENHOR Deus dos exércitos, o Senhor: Em todas as praças haverá pranto, e em todas as ruas dirão: Ai! ai! E chamarão o lavrador ao choro, e os que sabem prantear ao lamento."
+                    "speaker": "amos",
+                    "text": "Portanto assim diz o SENHOR Deus dos exércitos, o Senhor:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Em todas as praças haverá pranto, e em todas as ruas dirão: Ai! ai! E chamarão o lavrador ao choro, e os que sabem prantear ao lamento."
                 }
             ]
         },
@@ -150,8 +162,8 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E em todas as vinhas haverá pranto, porque passarei por meio de ti,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "E em todas as vinhas haverá pranto, porque passarei por meio de ti, diz o SENHOR."
                 }
             ]
         },
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Ai dos que desejam o dia do SENHOR! Para que quereis este dia do SENHOR? Será trevas, e não luz."
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Será como se alguém fugisse do leão, e o urso se encontrasse com ele; ou como se entrasse em alguma casa e apoiasse sua mão à parede, e fosse picado por uma cobra."
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Por acaso não será o dia do SENHOR trevas e não luz, uma escuridão sem claridade alguma?"
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu odeio, desprezo vossas solenidades, e não aguento vossas reuniões religiosas."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ainda que me ofereçais holocaustos e vossas ofertas de alimentos, não os aceitarei; nem darei atenção a vossas ofertas de gratidão de vossos animais cevados."
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Afasta de mim os teus muitos cânticos; também não ouvirei as melodias de teus instrumentos."
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Em vez disso, corra o juízo como as águas, e a justiça como um ribeiro impetuoso."
                 }
             ]
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso vós oferecestes a mim sacrifícios e ofertas de alimento no deserto durante os quarenta anos, ó casa de Israel?"
                 }
             ]
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Em vez disso, levastes as imagens de vosso rei Sicute, e de Quium, a estrela de vossos deus, que fizestes para vós mesmos."
                 }
             ]
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto eu vos levarei cativos, para além de Damasco, diz o SENHOR, cujo nome é Deus dos exércitos."
                 }
             ]
