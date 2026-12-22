@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vós bem sabeis que daqui a dois dias é a Páscoa, e o Filho do homem será entregue para ser crucificado."
                 }
             ]
@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém diziam: Não na festa, para que não haja tumulto entre o povo."
+                    "text": "Porém diziam:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Não na festa, para que não haja tumulto entre o povo."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando os discípulos viram, ficaram indignados, dizendo: Para que este desperdício?"
+                    "text": "E quando os discípulos viram, ficaram indignados, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Para que este desperdício?"
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "disciples",
                     "text": "Poisisso podia ter sido vendido por muito, e o dinheiro dado aos pobres."
                 }
             ]
@@ -88,7 +96,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus, sabendo [disso] ,disse-lhes: Por que perturbais a esta mulher? Ora, ela me fez uma boa obra!"
+                    "text": "Porém Jesus, sabendo [disso] ,disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que perturbais a esta mulher? Ora, ela me fez uma boa obra!"
                 }
             ]
         },
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois vós sempre tendes os pobres convosco, porém nem sempre me tereis."
                 }
             ]
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois ela, ao derramar este óleo perfumado sobre o meu corpo, ela o fez para [preparar] o meu sepultamento."
                 }
             ]
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo que, onde quer que este Evangelho em todo o mundo for pregado, também se dirá o que ela fez, para que seja lembrada."
                 }
             ]
@@ -133,7 +145,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "e disse: O que quereis me dar, para que eu o entregue a vós? E eles lhe determinaram trinta [moedas] de prata."
+                    "text": "e disse:"
+                },
+                {
+                    "speaker": "judas",
+                    "text": "O que quereis me dar, para que eu o entregue a vós?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles lhe determinaram trinta [moedas] de prata."
                 }
             ]
         },
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E no primeiro [dia da festa] dos pães sem fermento, os discípulos vieram a Jesus perguntar: Onde queres que te preparemos para comer a Páscoa?"
+                    "text": "E no primeiro [dia da festa] dos pães sem fermento, os discípulos vieram a Jesus perguntar:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Onde queres que te preparemos para comer a Páscoa?"
                 }
             ]
         },
@@ -160,7 +184,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Ide à cidade a um tal, e dizei-lhe: “O Mestre diz: ‘Meu tempo está perto. Contigo celebrarei a Páscoa com os meus discípulos’”."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide à cidade a um tal, e dizei-lhe: “O Mestre diz: ‘Meu tempo está perto. Contigo celebrarei a Páscoa com os meus discípulos’”."
                 }
             ]
         },
@@ -187,7 +215,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enquanto comiam, disse: Em verdade vos digo que um de vós me trairá."
+                    "text": "E enquanto comiam, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade vos digo que um de vós me trairá."
                 }
             ]
         },
@@ -196,7 +228,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles ficaram muito tristes, e cada um começou a lhe perguntar: Por acaso sou eu, Senhor?"
+                    "text": "Eles ficaram muito tristes, e cada um começou a lhe perguntar:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Por acaso sou eu, Senhor?"
                 }
             ]
         },
@@ -205,7 +241,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: O que mete comigo a mão no prato, esse me trairá."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que mete comigo a mão no prato, esse me trairá."
                 }
             ]
         },
@@ -213,7 +253,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "De fato, o Filho do homem vai assim como dele está escrito; mas ai daquele homem por quem o Filho do homem é traído! Bom seria a tal homem se não houvesse nascido."
                 }
             ]
@@ -223,7 +263,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Judas, o que o traía, perguntou: Por acaso sou eu, Rabi? [Jesus] lhe disse: Tu o disseste."
+                    "text": "E Judas, o que o traía, perguntou:"
+                },
+                {
+                    "speaker": "judas",
+                    "text": "Por acaso sou eu, Rabi?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "[Jesus] lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu o disseste."
                 }
             ]
         },
@@ -232,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enquanto comiam, Jesus tomou o pão, abençoou-o, e o partiu. Então o deu aos discípulos, e disse: Tomai, comei; isto é o meu corpo."
+                    "text": "E enquanto comiam, Jesus tomou o pão, abençoou-o, e o partiu. Então o deu aos discípulos, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tomai, comei; isto é o meu corpo."
                 }
             ]
         },
@@ -241,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Em seguida tomou um cálice, deu graças, e o deu a eles, dizendo: Bebei dele todos,"
+                    "text": "Em seguida tomou um cálice, deu graças, e o deu a eles, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Bebei dele todos,"
                 }
             ]
         },
@@ -249,7 +309,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "porque este é o meu sangue, o [sangue] do testamento, o qual é derramado por muitos, para o perdão de pecados."
                 }
             ]
@@ -258,7 +318,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eu vos digo que desde agora não beberei deste fruto da vide, até aquele dia, quando convosco o beber, novo, no reino do meu Pai."
                 }
             ]
@@ -277,7 +337,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus lhes disse: Todos vós falhareis comigo esta noite; porque está escrito: “Ferirei o pastor, e as ovelhas do rebanho serão dispersas”."
+                    "text": "Então Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Todos vós falhareis comigo esta noite; porque está escrito: “Ferirei o pastor, e as ovelhas do rebanho serão dispersas”."
                 }
             ]
         },
@@ -285,7 +349,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas, depois que eu for ressuscitado, irei adiante de vós para a Galileia."
                 }
             ]
@@ -295,7 +359,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pedro, porém, respondeu-lhe: Ainda que todos falhem contigo, eu nunca falharei."
+                    "text": "Pedro, porém, respondeu-lhe:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Ainda que todos falhem contigo, eu nunca falharei."
                 }
             ]
         },
@@ -304,7 +372,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhe disse: Em verdade te digo que, nesta mesma noite, antes do galo cantar, tu me negarás três vezes."
+                    "text": "Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade te digo que, nesta mesma noite, antes do galo cantar, tu me negarás três vezes."
                 }
             ]
         },
@@ -313,7 +385,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pedro lhe respondeu: Ainda que eu tenha de morrer contigo, em nenhuma maneira te negarei. E todos os discípulos disseram o mesmo."
+                    "text": "Pedro lhe respondeu:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Ainda que eu tenha de morrer contigo, em nenhuma maneira te negarei."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E todos os discípulos disseram o mesmo."
                 }
             ]
         },
@@ -322,7 +402,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus veio com eles a um lugar chamado Getsêmani, e disse aos discípulos: Ficai sentados aqui, enquanto eu vou ali orar."
+                    "text": "Então Jesus veio com eles a um lugar chamado Getsêmani, e disse aos discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ficai sentados aqui, enquanto eu vou ali orar."
                 }
             ]
         },
@@ -340,7 +424,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhes disse: Minha alma está completamente triste até a morte. Ficai aqui, e vigiai comigo."
+                    "text": "Então lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Minha alma está completamente triste até a morte. Ficai aqui, e vigiai comigo."
                 }
             ]
         },
@@ -349,7 +437,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E indo um pouco mais adiante, prostrou-se sobre o seu rosto, orando, e dizendo: Meu Pai, se é possível, passe de mim este cálice; porém, não [seja] como eu quero, mas sim como tu [queres] ."
+                    "text": "E indo um pouco mais adiante, prostrou-se sobre o seu rosto, orando, e dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Meu Pai, se é possível, passe de mim este cálice; porém, não [seja] como eu quero, mas sim como tu [queres] ."
                 }
             ]
         },
@@ -358,7 +450,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então voltou aos seus discípulos, e os encontrou dormindo; e disse a Pedro: Então, nem sequer uma hora pudestes vigiar comigo?"
+                    "text": "Então voltou aos seus discípulos, e os encontrou dormindo; e disse a Pedro:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Então, nem sequer uma hora pudestes vigiar comigo?"
                 }
             ]
         },
@@ -366,7 +462,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vigiai e orai, para que não entreis em tentação. De fato, o espírito [está] pronto, mas a carne [é] fraca."
                 }
             ]
@@ -376,7 +472,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele foi orar pela segunda vez, dizendo: Meu Pai, se este [cálice] não pode passar de mim sem que eu o beba, faça-se a tua vontade."
+                    "text": "Ele foi orar pela segunda vez, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Meu Pai, se este [cálice] não pode passar de mim sem que eu o beba, faça-se a tua vontade."
                 }
             ]
         },
@@ -403,7 +503,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois veio aos discípulos, e disse-lhes: Agora dormi e descansai. Eis que chegou a hora em que o Filho do homem é entregue em mãos de pecadores."
+                    "text": "Depois veio aos discípulos, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Agora dormi e descansai. Eis que chegou a hora em que o Filho do homem é entregue em mãos de pecadores."
                 }
             ]
         },
@@ -411,7 +515,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Levantai-vos, vamos! Eis que chegou o que me trai."
                 }
             ]
@@ -430,7 +534,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O seu traidor havia lhes dado sinal, dizendo: Aquele a quem eu beijar, é esse. Prendei-o."
+                    "text": "O seu traidor havia lhes dado sinal, dizendo:"
+                },
+                {
+                    "speaker": "judas",
+                    "text": "Aquele a quem eu beijar, é esse. Prendei-o."
                 }
             ]
         },
@@ -439,7 +547,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Logo ele se aproximou de Jesus, e disse: Felicitações, Rabi! e o beijou."
+                    "text": "Logo ele se aproximou de Jesus, e disse:"
+                },
+                {
+                    "speaker": "judas",
+                    "text": "Felicitações, Rabi!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e o beijou."
                 }
             ]
         },
@@ -448,7 +564,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, porém, lhe perguntou: Amigo, para que vieste? Então chegaram, agarraram Jesus, e o prenderam."
+                    "text": "Jesus, porém, lhe perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Amigo, para que vieste?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então chegaram, agarraram Jesus, e o prenderam."
                 }
             ]
         },
@@ -466,7 +590,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, então, lhe disse: Põe de volta tua espada ao seu lugar, pois todos os que pegarem espada, pela espada perecerão."
+                    "text": "Jesus, então, lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Põe de volta tua espada ao seu lugar, pois todos os que pegarem espada, pela espada perecerão."
                 }
             ]
         },
@@ -474,7 +602,7 @@
             "verse": 53,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ou, por acaso, pensas tu que eu não posso orar ao meu Pai, e ele me daria agora mais de doze legiões de anjos?"
                 }
             ]
@@ -483,7 +611,7 @@
             "verse": 54,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Como, pois, se cumpririam as Escrituras [que dizem] que assim tem que ser feito?"
                 }
             ]
@@ -493,7 +621,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naquela hora Jesus disse às multidões: Como a um ladrão saístes com espadas e bastões para me prender? Todo dia eu me sentava, ensinando no templo, e não me prendestes."
+                    "text": "Naquela hora Jesus disse às multidões:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Como a um ladrão saístes com espadas e bastões para me prender? Todo dia eu me sentava, ensinando no templo, e não me prendestes."
                 }
             ]
         },
@@ -501,8 +633,12 @@
             "verse": 56,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Porém tudo isto aconteceu para que as Escrituras dos profetas se cumpram."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Porém tudo isto aconteceu para que as Escrituras dos profetas se cumpram.Então todos os discípulos o abandonaram, e fugiram."
+                    "text": "Então todos os discípulos o abandonaram, e fugiram."
                 }
             ]
         },
@@ -547,7 +683,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas, por fim, vieram duas [falsas testemunhas] , que disseram: Este disse: “Posso derrubar o Templo de Deus e reconstruí-lo em três dias”."
+                    "text": "Mas, por fim, vieram duas [falsas testemunhas] , que disseram:"
+                },
+                {
+                    "speaker": "temple_witnesses",
+                    "text": "Este disse: “Posso derrubar o Templo de Deus e reconstruí-lo em três dias”."
                 }
             ]
         },
@@ -556,7 +696,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o sumo sacerdote se levantou, e lhe perguntou: Não respondes nada ao que eles testemunham contra ti?"
+                    "text": "Então o sumo sacerdote se levantou, e lhe perguntou:"
+                },
+                {
+                    "speaker": "caiaphas",
+                    "text": "Não respondes nada ao que eles testemunham contra ti?"
                 }
             ]
         },
@@ -565,7 +709,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus ficava calado. Então o sumo sacerdote lhe disse: Ordeno-te pelo Deus vivo que nos digas se tu és o Cristo, o Filho de Deus."
+                    "text": "Porém Jesus ficava calado. Então o sumo sacerdote lhe disse:"
+                },
+                {
+                    "speaker": "caiaphas",
+                    "text": "Ordeno-te pelo Deus vivo que nos digas se tu és o Cristo, o Filho de Deus."
                 }
             ]
         },
@@ -574,7 +722,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhe disse: Tu o disseste. Porém eu vos digo que, desde agora, vereis o Filho do homem, sentado à direita do Poderoso, e vindo sobre as nuvens do céu."
+                    "text": "Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu o disseste. Porém eu vos digo que, desde agora, vereis o Filho do homem, sentado à direita do Poderoso, e vindo sobre as nuvens do céu."
                 }
             ]
         },
@@ -583,7 +735,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o sumo sacerdote rasgou suas roupas, e disse: Ele blasfemou! Para que necessitamos mais de testemunhas? Eis que agora ouvistes a blasfêmia."
+                    "text": "Então o sumo sacerdote rasgou suas roupas, e disse:"
+                },
+                {
+                    "speaker": "caiaphas",
+                    "text": "Ele blasfemou! Para que necessitamos mais de testemunhas? Eis que agora ouvistes a blasfêmia."
                 }
             ]
         },
@@ -591,8 +747,16 @@
             "verse": 66,
             "segments": [
                 {
+                    "speaker": "caiaphas",
+                    "text": "Que vos parece?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Que vos parece?E eles responderam: Culpado de morte ele é."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Culpado de morte ele é."
                 }
             ]
         },
@@ -610,7 +774,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Outros lhe deram bofetadas, e diziam: Profetiza-nos, ó Cristo, quem é o que te feriu?"
+                    "text": "Outros lhe deram bofetadas, e diziam:"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Profetiza-nos, ó Cristo, quem é o que te feriu?"
                 }
             ]
         },
@@ -619,7 +787,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pedro estava sentado fora no pátio. Uma serva aproximou-se dele, e disse: Também tu estavas com Jesus, o galileu."
+                    "text": "Pedro estava sentado fora no pátio. Uma serva aproximou-se dele, e disse:"
+                },
+                {
+                    "speaker": "courtyard_maid",
+                    "text": "Também tu estavas com Jesus, o galileu."
                 }
             ]
         },
@@ -628,7 +800,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele o negou diante de todos, dizendo: Não sei o que dizes."
+                    "text": "Mas ele o negou diante de todos, dizendo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Não sei o que dizes."
                 }
             ]
         },
@@ -637,7 +813,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ele saiu em direção à entrada, outra o viu, e disse aos que ali [estavam] : Também este estava com Jesus, o nazareno."
+                    "text": "E quando ele saiu em direção à entrada, outra o viu, e disse aos que ali [estavam] :"
+                },
+                {
+                    "speaker": "gateway_maid",
+                    "text": "Também este estava com Jesus, o nazareno."
                 }
             ]
         },
@@ -646,7 +826,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele o negou outra vez com um juramento: Não conheço [esse] homem."
+                    "text": "E ele o negou outra vez com um juramento:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Não conheço [esse] homem."
                 }
             ]
         },
@@ -655,7 +839,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pouco depois, os que ali estavam se aproximaram, e disseram a Pedro: Verdadeiramente também tu és um deles, pois a tua fala te denuncia."
+                    "text": "Pouco depois, os que ali estavam se aproximaram, e disseram a Pedro:"
+                },
+                {
+                    "speaker": "courtyard_bystanders",
+                    "text": "Verdadeiramente também tu és um deles, pois a tua fala te denuncia."
                 }
             ]
         },
@@ -664,7 +852,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele começou a amaldiçoar e a jurar: Não conheço [esse] homem!E imediatamente o galo cantou."
+                    "text": "Então ele começou a amaldiçoar e a jurar:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Não conheço [esse] homem!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E imediatamente o galo cantou."
                 }
             ]
         },

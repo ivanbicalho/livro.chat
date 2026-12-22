@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o tentador se aproximou, e disse-lhe: Se tu és o Filho de Deus, dize que estas pedras se tornem pães."
+                    "text": "E o tentador se aproximou, e disse-lhe:"
+                },
+                {
+                    "speaker": "satan",
+                    "text": "Se tu és o Filho de Deus, dize que estas pedras se tornem pães."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas [Jesus] respondeu: Está escrito: Não só de pão viverá o ser humano, mas de toda palavra que sai da boca de Deus."
+                    "text": "Mas [Jesus] respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Está escrito: Não só de pão viverá o ser humano, mas de toda palavra que sai da boca de Deus."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Se tu és o Filho de Deus, lança-te abaixo, porque está escrito que: Mandará a seus anjos acerca de ti, e te tomarão pelas mãos, para que nunca com teu pé tropeces em pedra alguma."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "satan",
+                    "text": "Se tu és o Filho de Deus, lança-te abaixo, porque está escrito que: Mandará a seus anjos acerca de ti, e te tomarão pelas mãos, para que nunca com teu pé tropeces em pedra alguma."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhe disse: Também está escrito: Não tentarás o Senhor teu Deus."
+                    "text": "Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Também está escrito: Não tentarás o Senhor teu Deus."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Tudo isto te darei se, prostrado, me adorares."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "satan",
+                    "text": "Tudo isto te darei se, prostrado, me adorares."
                 }
             ]
         },
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus disse: Vai embora, Satanás! Porque está escrito: Ao Senhor teu Deus adorarás, e só a ele cultuarás."
+                    "text": "Então Jesus disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai embora, Satanás! Porque está escrito: Ao Senhor teu Deus adorarás, e só a ele cultuarás."
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Desde então Jesus começou a pregar e a dizer: Arrependei-vos, porque perto está o Reino dos céus."
+                    "text": "Desde então Jesus começou a pregar e a dizer:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Arrependei-vos, porque perto está o Reino dos céus."
                 }
             ]
         },
@@ -169,7 +197,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Vinde após mim, e eu vos farei pescadores de gente."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vinde após mim, e eu vos farei pescadores de gente."
                 }
             ]
         },

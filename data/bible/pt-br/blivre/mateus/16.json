@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele lhes respondeu: Quando chega a tarde, dizeis: “ [Haverá] tempo bom, pois o céu está vermelho”."
+                    "text": "Mas ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quando chega a tarde, dizeis: “ [Haverá] tempo bom, pois o céu está vermelho”."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E pela manhã: “Hoje [haverá] tempestade, pois o céu está de um vermelho sombrio”. Vós bem sabeis distinguir a aparência do céu, mas os sinais dos tempos não podeis?"
                 }
             ]
@@ -33,8 +37,12 @@
             "verse": 4,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Uma geração má e adúltera pede um sinal; mas nenhum sinal lhe será dado, a não ser o sinal de Jonas."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Uma geração má e adúltera pede um sinal; mas nenhum sinal lhe será dado, a não ser o sinal de Jonas. Então os deixou, e foi embora."
+                    "text": "Então os deixou, e foi embora."
                 }
             ]
         },
@@ -52,7 +60,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes disse: Ficai atentos, e tende cuidado com o fermento dos fariseus e saduceus."
+                    "text": "E Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ficai atentos, e tende cuidado com o fermento dos fariseus e saduceus."
                 }
             ]
         },
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles argumentaram entre si, dizendo: É porque não tomamos pão."
+                    "text": "E eles argumentaram entre si, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "É porque não tomamos pão."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus percebeu, e disse: Por que estais argumentando entre vós mesmos, ó [homens] de pouca fé, que não tendes pão?"
+                    "text": "Jesus percebeu, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que estais argumentando entre vós mesmos, ó [homens] de pouca fé, que não tendes pão?"
                 }
             ]
         },
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ainda não entendeis, nem vos lembrais dos cinco pães dos cinco mil, e quantos cestos levantastes?"
                 }
             ]
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Nem dos sete pães dos quatro mil, e quantos cestos levantastes?"
                 }
             ]
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Como não entendeis que não foi pelo pão que eu vos disse? Mas tomai cuidado com o fermento dos fariseus e saduceus."
                 }
             ]
@@ -115,7 +135,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tendo Jesus vindo às partes da Cesareia de Filipe, perguntou aos seus discípulos: Quem as pessoas dizem que o Filho do homem é?"
+                    "text": "E tendo Jesus vindo às partes da Cesareia de Filipe, perguntou aos seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem as pessoas dizem que o Filho do homem é?"
                 }
             ]
         },
@@ -124,7 +148,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: Alguns João Batista, outros Elias, e outros Jeremias ou algum dos profetas."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Alguns João Batista, outros Elias, e outros Jeremias ou algum dos profetas."
                 }
             ]
         },
@@ -133,7 +161,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele lhes disse: E vós, quem dizeis que eu sou?"
+                    "text": "Ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "E vós, quem dizeis que eu sou?"
                 }
             ]
         },
@@ -142,7 +174,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Simão Pedro respondeu: Tu és o Cristo, o Filho do Deus vivo!"
+                    "text": "E Simão Pedro respondeu:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Tu és o Cristo, o Filho do Deus vivo!"
                 }
             ]
         },
@@ -151,7 +187,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe replicou: Bendito és tu, Simão, filho de Jonas; pois não foi carne e sangue que o revelou a ti, mas sim meu Pai, que [está] nos céus."
+                    "text": "E Jesus lhe replicou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Bendito és tu, Simão, filho de Jonas; pois não foi carne e sangue que o revelou a ti, mas sim meu Pai, que [está] nos céus."
                 }
             ]
         },
@@ -159,7 +199,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eu também te digo que tu és Pedro, e sobre esta pedra edificarei a minha igreja; e as portas do Xeol não prevalecerão contra ela."
                 }
             ]
@@ -168,7 +208,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A ti darei as chaves do Reino dos céus; e tudo o que ligares na terra terá sido ligado nos céus; e tudo o que desligares na terra terá sido desligado nos céus."
                 }
             ]
@@ -196,7 +236,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro o tomou à parte, e começou a repreendê-lo, dizendo: Misericórdia de ti, Senhor! De maneira nenhuma isso te aconteça."
+                    "text": "E Pedro o tomou à parte, e começou a repreendê-lo, dizendo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Misericórdia de ti, Senhor! De maneira nenhuma isso te aconteça."
                 }
             ]
         },
@@ -205,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele se virou, e disse a Pedro: Para trás de mim, Satanás! Tu és um meio de tropeço, porque não compreendes as coisas de Deus, mas sim as humanas."
+                    "text": "Mas ele se virou, e disse a Pedro:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Para trás de mim, Satanás! Tu és um meio de tropeço, porque não compreendes as coisas de Deus, mas sim as humanas."
                 }
             ]
         },
@@ -214,7 +262,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus disse a seus discípulos: Se alguém quiser vir após mim, negue-se a si mesmo, tome sobre si a sua cruz, e siga-me."
+                    "text": "Então Jesus disse a seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se alguém quiser vir após mim, negue-se a si mesmo, tome sobre si a sua cruz, e siga-me."
                 }
             ]
         },
@@ -222,7 +274,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois qualquer um que quiser salvar a sua vida a perderá; porém qualquer um que por causa de mim perder a sua vida, [este] a achará."
                 }
             ]
@@ -231,7 +283,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois que proveito haverá para alguém, se ganhar o mundo todo, mas perder a sua alma? Ou que dará alguém em resgate da sua alma?"
                 }
             ]
@@ -240,7 +292,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois o Filho do homem virá na glória do seu Pai com os seus anjos, e então recompensará a cada um segundo as suas obras."
                 }
             ]
@@ -249,7 +301,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo, que há alguns, dos que aqui estão, que não experimentarão a morte, até que vejam o Filho do homem vir em seu Reino."
                 }
             ]

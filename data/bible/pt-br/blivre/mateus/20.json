@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois o reino dos céus é semelhante a um homem, dono de propriedade, que saiu de madrugada para empregar trabalhadores para a sua vinha."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ele entrou em acordo com os trabalhadores por um denário ao dia, e os mandou à sua vinha."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando saiu perto da hora terceira, viu outros que estavam desocupados na praça."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então disse-lhes: “Ide vós também à vinha, e vos darei o que for justo”. E eles foram."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Saindo novamente perto da hora sexta e nona, fez o mesmo."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando saiu perto da décima primeira [hora] , achou outros que [ali] estavam, e lhes perguntou: “Por que estais aqui o dia todo desocupados?”"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eles lhe disseram: “Porque ninguém nos empregou”. Ele lhes respondeu: “Ide vós também à vinha”."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E chegando o anoitecer, o senhor da vinha disse ao seu mordomo: “Chama aos trabalhadores, e paga-lhes o salário, começando dos últimos, até os primeiros”."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então vieram os de cerca da hora décima primeira, e receberam um denário cada um."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quando os primeiros vieram, pensavam que receberiam mais; porém eles também receberam um denário cada um."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim, ao receberem, murmuraram contra o chefe de casa,"
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "dizendo: “Estes últimos trabalharam uma única hora, e tu os igualaste conosco, que suportamos a carga e o calor do dia”."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ele, porém, respondeu a um deles: “Amigo, nada de errado estou fazendo contigo. Não concordaste tu comigo por um denário?"
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Toma o que é teu, e vai embora; e quero dar a este último tanto quanto a ti."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Acaso não me é lícito fazer do que é meu o que eu quiser? Ou o teu olho é mau, porque eu sou bom?”"
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim os últimos serão primeiros; e os primeiros, últimos."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eis que estamos subindo a Jerusalém, e o Filho do homem será entregue aos chefes dos sacerdotes e aos escribas, e o condenarão à morte."
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o entregarão aos gentios, para que dele escarneçam, e o açoitem, e crucifiquem; mas ao terceiro dia será ressuscitado."
                 }
             ]
@@ -187,7 +187,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe perguntou: O que queres? Ela lhe disse: Dá ordem para que estes meus dois filhos se sentem, um à direita e outro à esquerda, no teu Reino."
+                    "text": "E ele lhe perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que queres?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ela lhe disse:"
+                },
+                {
+                    "speaker": "zebedee_sons_mother",
+                    "text": "Dá ordem para que estes meus dois filhos se sentem, um à direita e outro à esquerda, no teu Reino."
                 }
             ]
         },
@@ -196,7 +208,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus respondeu: Não sabeis o que pedis. Podeis vós beber o cálice que eu beberei? Eles lhe disseram: Podemos."
+                    "text": "Porém Jesus respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não sabeis o que pedis. Podeis vós beber o cálice que eu beberei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Eles lhe disseram:"
+                },
+                {
+                    "speaker": "james_john",
+                    "text": "Podemos."
                 }
             ]
         },
@@ -205,7 +229,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: De fato meu cálice bebereis; mas sentar-se à minha direita, e à minha esquerda, não me cabe concedê-lo, mas [será] para os que por meu Pai está preparado."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "De fato meu cálice bebereis; mas sentar-se à minha direita, e à minha esquerda, não me cabe concedê-lo, mas [será] para os que por meu Pai está preparado."
                 }
             ]
         },
@@ -223,7 +251,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus os chamou a si, e disse: Vós bem sabeis que os chefes dos gentios os dominam, e os grandes usam de autoridade sobre eles."
+                    "text": "Então Jesus os chamou a si, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vós bem sabeis que os chefes dos gentios os dominam, e os grandes usam de autoridade sobre eles."
                 }
             ]
         },
@@ -231,7 +263,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas não é assim entre vós. Ao contrário, quem quiser se tornar grande entre vós será o vosso assistente;"
                 }
             ]
@@ -240,7 +272,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e quem quiser ser o primeiro entre vós será o vosso servo;"
                 }
             ]
@@ -249,7 +281,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "assim como o Filho do homem não veio para ser servido, mas sim para servir, e para dar a sua vida em resgate por muitos."
                 }
             ]
@@ -268,7 +300,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que dois cegos assentados junto ao caminho, ao ouvirem que Jesus passava, clamaram: Senhor, Filho de Davi, tem misericórdia de nós!"
+                    "text": "E eis que dois cegos assentados junto ao caminho, ao ouvirem que Jesus passava, clamaram:"
+                },
+                {
+                    "speaker": "jericho_blind_men",
+                    "text": "Senhor, Filho de Davi, tem misericórdia de nós!"
                 }
             ]
         },
@@ -277,7 +313,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a multidão os repreendia, para que se calassem, mas eles clamavam ainda mais: Senhor, Filho de Davi, tem misericórdia de nós!"
+                    "text": "E a multidão os repreendia, para que se calassem, mas eles clamavam ainda mais:"
+                },
+                {
+                    "speaker": "jericho_blind_men",
+                    "text": "Senhor, Filho de Davi, tem misericórdia de nós!"
                 }
             ]
         },
@@ -286,7 +326,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus parou, chamou-os, e perguntou: Que quereis que eu vos faça?"
+                    "text": "Então Jesus parou, chamou-os, e perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que quereis que eu vos faça?"
                 }
             ]
         },
@@ -295,7 +339,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles lhe responderam: Senhor, que nossos olhos sejam abertos."
+                    "text": "Eles lhe responderam:"
+                },
+                {
+                    "speaker": "jericho_blind_men",
+                    "text": "Senhor, que nossos olhos sejam abertos."
                 }
             ]
         },

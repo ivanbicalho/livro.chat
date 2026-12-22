@@ -420,12 +420,20 @@
         "name": "Mulheres do parto"
     },
     {
+        "id": "bleeding_woman",
+        "name": "Mulher com fluxo de sangue"
+    },
+    {
         "id": "blind_man",
         "name": "Cego de nascença"
     },
     {
         "id": "blind_man_parents",
         "name": "Pais do cego"
+    },
+    {
+        "id": "blind_men",
+        "name": "Dois cegos"
     },
     {
         "id": "boaz",
@@ -460,6 +468,10 @@
         "name": "Mensageiro dos camelos"
     },
     {
+        "id": "canaanite_woman",
+        "name": "Mulher cananeia"
+    },
+    {
         "id": "canaanites",
         "name": "Cananeus"
     },
@@ -470,6 +482,14 @@
     {
         "id": "carmel_people",
         "name": "Povo no Carmelo"
+    },
+    {
+        "id": "centurion_capernaum",
+        "name": "Centurião de Cafarnaum"
+    },
+    {
+        "id": "centurion_guards",
+        "name": "Centurião e guardas"
     },
     {
         "id": "chaldean_accusers",
@@ -488,8 +508,16 @@
         "name": "Chefes dos sacerdotes"
     },
     {
+        "id": "chief_priests_elders",
+        "name": "Sacerdotes e anciãos"
+    },
+    {
         "id": "chief_priests_officers",
         "name": "Chefes dos sacerdotes e oficiais"
+    },
+    {
+        "id": "chief_priests_scribes",
+        "name": "Sacerdotes e escribas"
     },
     {
         "id": "concubine_father",
@@ -504,12 +532,32 @@
         "name": "Sacerdotes e fariseus"
     },
     {
+        "id": "courtyard_bystanders",
+        "name": "Os que estavam no pátio"
+    },
+    {
+        "id": "courtyard_maid",
+        "name": "Serva do pátio"
+    },
+    {
         "id": "covenant_signers",
         "name": "Os que selaram o pacto"
     },
     {
         "id": "craftsmen",
         "name": "Artesãos do santuário"
+    },
+    {
+        "id": "cross_bystanders",
+        "name": "Os que estavam junto à cruz"
+    },
+    {
+        "id": "cross_passersby",
+        "name": "Os que passavam"
+    },
+    {
+        "id": "crowd_voice",
+        "name": "Alguém na multidão"
     },
     {
         "id": "crying_voice",
@@ -602,6 +650,10 @@
     {
         "id": "delilah",
         "name": "Dalila"
+    },
+    {
+        "id": "disciple_burying",
+        "name": "Um dos discípulos"
     },
     {
         "id": "disciples",
@@ -748,6 +800,10 @@
         "name": "Efrom"
     },
     {
+        "id": "epileptic_father",
+        "name": "Pai do menino epilético"
+    },
+    {
         "id": "esau",
         "name": "Esaú"
     },
@@ -832,6 +888,10 @@
         "name": "Filhos de Gade e de Rúben"
     },
     {
+        "id": "gadarene_demoniacs",
+        "name": "Endemoninhados gadarenos"
+    },
+    {
         "id": "galilee_crowd",
         "name": "Multidão da Galileia"
     },
@@ -842,6 +902,10 @@
     {
         "id": "gate_servants",
         "name": "Servos à porta do rei"
+    },
+    {
+        "id": "gateway_maid",
+        "name": "Outra serva"
     },
     {
         "id": "gaza_men",
@@ -994,6 +1058,18 @@
     {
         "id": "heman",
         "name": "Hemã"
+    },
+    {
+        "id": "herod_antipas",
+        "name": "Herodes Antipas"
+    },
+    {
+        "id": "herod_great",
+        "name": "Herodes, o Grande"
+    },
+    {
+        "id": "herodias_daughter",
+        "name": "Filha de Herodias"
     },
     {
         "id": "hezekiah",
@@ -1192,6 +1268,14 @@
         "name": "Jaaziel"
     },
     {
+        "id": "jairus",
+        "name": "Jairo"
+    },
+    {
+        "id": "james_john",
+        "name": "Tiago e João"
+    },
+    {
         "id": "jebusites",
         "name": "Jebuseus"
     },
@@ -1272,6 +1356,10 @@
         "name": "Conspiradores contra Jeremias"
     },
     {
+        "id": "jericho_blind_men",
+        "name": "Dois cegos de Jericó"
+    },
+    {
         "id": "jericho_men",
         "name": "Homens de Jericó"
     },
@@ -1286,6 +1374,10 @@
     {
         "id": "jeroboam",
         "name": "Jeroboão"
+    },
+    {
+        "id": "jerusalem_city",
+        "name": "Povo da cidade"
     },
     {
         "id": "jerusalem_fugitive",
@@ -1552,6 +1644,10 @@
         "name": "Anciãos da terra"
     },
     {
+        "id": "law_expert",
+        "name": "Especialista da Lei"
+    },
+    {
         "id": "law_listeners",
         "name": "Povo na praça das Águas"
     },
@@ -1562,6 +1658,10 @@
     {
         "id": "lemuel_mother",
         "name": "Mãe de Lemuel"
+    },
+    {
+        "id": "leper",
+        "name": "Leproso"
     },
     {
         "id": "levite_heads",
@@ -1594,6 +1694,10 @@
     {
         "id": "lot_daughter",
         "name": "Filha mais velha de Ló"
+    },
+    {
+        "id": "magi",
+        "name": "Magos do oriente"
     },
     {
         "id": "magicians",
@@ -1762,6 +1866,10 @@
     {
         "id": "mourners",
         "name": "Judeus que consolavam"
+    },
+    {
+        "id": "multitudes",
+        "name": "Multidão"
     },
     {
         "id": "naaman",
@@ -1952,6 +2060,10 @@
         "name": "Povo que pede rei"
     },
     {
+        "id": "people_nazareth",
+        "name": "Povo de Nazaré"
+    },
+    {
         "id": "people_shechem",
         "name": "Povo em Siquém"
     },
@@ -1990,6 +2102,14 @@
     {
         "id": "pharisees",
         "name": "Fariseus"
+    },
+    {
+        "id": "pharisees_herodians",
+        "name": "Fariseus e herodianos"
+    },
+    {
+        "id": "pharisees_scribes",
+        "name": "Fariseus e escribas"
     },
     {
         "id": "philip",
@@ -2042,6 +2162,14 @@
     {
         "id": "pilate",
         "name": "Pilatos"
+    },
+    {
+        "id": "pilate_crowd",
+        "name": "Multidão diante de Pilatos"
+    },
+    {
+        "id": "pilate_wife",
+        "name": "Mulher de Pilatos"
     },
     {
         "id": "potiphar_wife",
@@ -2152,12 +2280,20 @@
         "name": "Rúben"
     },
     {
+        "id": "rich_young_man",
+        "name": "Jovem rico"
+    },
+    {
         "id": "rumbling_voice",
         "name": "Voz de grande estrondo"
     },
     {
         "id": "ruth",
         "name": "Rute"
+    },
+    {
+        "id": "sadducees",
+        "name": "Saduceus"
     },
     {
         "id": "samaria_lepers",
@@ -2216,6 +2352,10 @@
         "name": "Sambalate e Gesém"
     },
     {
+        "id": "sanhedrin",
+        "name": "Supremo conselho"
+    },
+    {
         "id": "sarah",
         "name": "Sara"
     },
@@ -2262,6 +2402,14 @@
     {
         "id": "saul_uncle",
         "name": "Tio de Saul"
+    },
+    {
+        "id": "scribe_follower",
+        "name": "Escriba"
+    },
+    {
+        "id": "scribes",
+        "name": "Escribas"
     },
     {
         "id": "scribes_pharisees",
@@ -2472,8 +2620,20 @@
         "name": "Mulher de Tecoa"
     },
     {
+        "id": "temple_children",
+        "name": "Crianças no Templo"
+    },
+    {
         "id": "temple_singers",
         "name": "Cantores do Templo"
+    },
+    {
+        "id": "temple_tax_collectors",
+        "name": "Cobradores das duas dracmas"
+    },
+    {
+        "id": "temple_witnesses",
+        "name": "Falsas testemunhas"
     },
     {
         "id": "ten_men_mizpah",
@@ -2510,6 +2670,10 @@
     {
         "id": "tobiah",
         "name": "Tobias, o amonita"
+    },
+    {
+        "id": "tomb_angel",
+        "name": "Anjo do sepulcro"
     },
     {
         "id": "tomb_angels",
@@ -2590,6 +2754,10 @@
     {
         "id": "zebah_zalmunna",
         "name": "Zeba e Zalmuna"
+    },
+    {
+        "id": "zebedee_sons_mother",
+        "name": "Mãe dos filhos de Zebedeu"
     },
     {
         "id": "zebul",

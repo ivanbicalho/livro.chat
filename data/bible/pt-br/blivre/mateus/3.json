@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizendo: Arrependei-vos, porque perto está o Reino dos céus."
+                    "text": "E dizendo:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Arrependei-vos, porque perto está o Reino dos céus."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas quando ele viu muitos dos fariseus e dos saduceus que vinham ao batismo, disse-lhes: Ninhada de víboras! Quem vos ensinou a fugir da ira futura?"
+                    "text": "Mas quando ele viu muitos dos fariseus e dos saduceus que vinham ao batismo, disse-lhes:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Ninhada de víboras! Quem vos ensinou a fugir da ira futura?"
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Dai, pois, fruto condizente com o arrependimento."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "E não imagineis, dizendo em vós mesmos: “Temos por pai a Abraão”, porque eu vos digo que até destas pedras Deus pode fazer surgir filhos a Abraão."
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "E agora o machado está posto à raiz das árvores; portanto toda árvore que não dá bom fruto é cortada e lançada ao fogo."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Realmente eu vos batizo com água para arrependimento, mas aquele que vem após mim é mais poderoso do que eu; suas sandálias não sou digno de levar. Ele vos batizará com o Espírito Santo e com fogo."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Ele tem sua pá na mão; limpará sua eira, e recolherá seu trigo no celeiro; mas queimará a palha com fogo que nunca se apaga."
                 }
             ]
@@ -124,7 +132,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas [João] lhe impedia, dizendo: Eu preciso ser batizado por ti, e tu vens a mim?"
+                    "text": "Mas [João] lhe impedia, dizendo:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Eu preciso ser batizado por ti, e tu vens a mim?"
                 }
             ]
         },
@@ -133,7 +145,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus lhe respondeu: Permite por agora, porque assim nos convém cumprir toda a justiça. Então ele o permitiu."
+                    "text": "Porém Jesus lhe respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Permite por agora, porque assim nos convém cumprir toda a justiça."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então ele o permitiu."
                 }
             ]
         },
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis uma voz dos céus, dizendo: Este é o meu Filho amado, em quem me agrado."
+                    "text": "E eis uma voz dos céus, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Este é o meu Filho amado, em quem me agrado."
                 }
             ]
         }

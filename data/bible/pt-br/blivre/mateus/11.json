@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Perguntando-lhe: És tu aquele que havia de vir, ou esperamos outro?"
+                    "text": "Perguntando-lhe:"
+                },
+                {
+                    "speaker": "john_disciples",
+                    "text": "És tu aquele que havia de vir, ou esperamos outro?"
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhes respondeu: Ide anunciar a João as coisas que ouvis e vedes:"
+                    "text": "Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide anunciar a João as coisas que ouvis e vedes:"
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Os cegos veem, e os mancos andam; os leprosos são limpos, e os surdos ouvem; os mortos são ressuscitados, e aos pobres é anunciado o Evangelho;"
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E bendito é aquele que não se ofender em mim."
                 }
             ]
@@ -61,7 +69,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois que eles se foram, Jesus começou a dizer às multidões acerca de João: Que saístes ao deserto para ver? Uma cana que se move pelo vento?"
+                    "text": "Depois que eles se foram, Jesus começou a dizer às multidões acerca de João:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que saístes ao deserto para ver? Uma cana que se move pelo vento?"
                 }
             ]
         },
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas que saístes para ver? Um homem vestido com [roupas] delicadas? Eis que os que usam roupas delicadas estão nas casas dos reis."
                 }
             ]
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas que saístes para ver? Um profeta? Sim, eu vos digo, e muito mais que um profeta;"
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Este é aquele sobre o qual está escrito: ‘Eis que diante de tua face envio o meu mensageiro, que preparará o teu caminho diante de ti.’"
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo que, dentre os nascidos de mulheres, não se levantou [outro] maior que João Batista; porém o menor no Reino dos céus é maior que ele."
                 }
             ]
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E desde os dias de João Batista até agora, o Reino dos céus está sujeito à violência, e os que usam de violência se apoderam dele."
                 }
             ]
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque todos os profetas e a Lei profetizaram até João."
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se estais dispostos a aceitar, este é o Elias que havia de vir."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem tem ouvidos, ouça."
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas com quem compararei esta geração? Semelhante é às crianças que se sentam nas praças, que chamam aos outros,"
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E dizem: ‘Tocamos flauta para vós, mas não dançastes; cantamos lamentações, mas não chorastes.’"
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque veio João, sem comer nem beber, e dizem: ‘Ele tem demônio.’"
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Veio o Filho do homem, que come e bebe, e dizem: ‘Eis aqui um homem comilão e beberrão, amigo de publicanos e pecadores!’ Mas a sabedoria prova-se justa por meio de suas obras."
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ai de ti Corazim! Ai de ti Betsaida! Porque se em Tiro e em Sidom tivessem sido feitos os milagres que em vós foram feitos, há muito tempo teriam se arrependido com saco e com cinza!"
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém eu vos digo que mais tolerável será para Tiro e Sidom, no dia do juízo, que para vós."
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E tu, Cafarnaum, estarás tu exaltada até o céu? Ao Xeol serás derrubada! Pois se em Sodoma tivessem sido feitos os milagres que foram feitos em ti, ela teria permanecido até hoje."
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém eu vos digo que mais tolerável será para os da região de Sodoma, no dia de juízo, que para ti."
                 }
             ]
@@ -223,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naquele tempo Jesus pronunciou: Graças te dou, Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos, e as revelaste às crianças."
+                    "text": "Naquele tempo Jesus pronunciou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Graças te dou, Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos, e as revelaste às crianças."
                 }
             ]
         },
@@ -231,7 +247,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Sim, Pai, porque assim foi agradável a ti."
                 }
             ]
@@ -240,7 +256,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Todas as coisas me foram entregues pelo meu Pai; e ninguém conhece o Filho, a não ser o Pai; nem ninguém conhece o Pai, a não ser o Filho, e a quem o Filho [o] quiser revelar."
                 }
             ]
@@ -249,7 +265,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar."
                 }
             ]
@@ -258,7 +274,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração; e encontrareis descanso para as vossas almas."
                 }
             ]
@@ -267,7 +283,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois o meu jugo é suave, e minha carga é leve."
                 }
             ]

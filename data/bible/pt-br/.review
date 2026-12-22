@@ -639,6 +639,33 @@ Ml 2:10-17: ficaram com `malachi` ("Não temos todos um mesmo Pai?"); em 2:16 as
 Ml 3:2-4: ficaram com `god`, entre 3:1 e 3:5, embora citem o SENHOR na terceira pessoa. Alternativa: `malachi`.
 Ml 3:16: ficou com o narrador, porque conta o que aconteceu sem citar palavras. Alternativa: `malachi`.
 Ml 1:2, 2:15, 3:10, 3:11, 3:16: possíveis erros da fonte mantidos ("mas vos dizeis", "ainda que lhe sobre o espírito", "janelas dos céu", "para não corrompa", "os que se honraram o seu nome"). A lista pode não estar completa.
+Mt (perfis): o texto quase não descreve ninguém; idades, rostos e cores são escolhas. O gorro frígio dos magos vem da arte antiga (Ravena); nenhuma fonte descreve a roupa dos saduceus nem a de Antipas.
+Mt (citações): as profecias citadas pelo evangelista ("para que se cumprisse o que foi dito...", 1:23, 2:15, 2:18, 3:3, 4:15-16, 8:17, 12:18-21, 13:35, 21:5, 27:9-10) ficaram com o narrador, mesmo quando a citação é fala de Deus. Alternativa: `god` ou o profeta citado.
+Mt (parábolas): as falas dos personagens dentro das parábolas de Jesus ficaram na fala de `jesus`, pela regra das citações aninhadas.
+Mt (versículos omitidos): 17:21, 18:11 e 23:14 têm só "—" na fonte e ficaram como narrador, o que interrompe a fala de Jesus em 18 e 23. Alternativa: tratar esses versículos na exibição do site.
+Mt 1:20, 2:13, 2:20: "um anjo do Senhor" nos sonhos de José usa o id `angel`. Alternativa: id próprio.
+Mt 8:5, 8:9: novo id `centurion_capernaum`, separado do centurião da cruz.
+Mt 8:27: "aqueles homens" ficou com `disciples`. Alternativa: id próprio para os homens do barco.
+Mt 8:29-31: os dois endemoninhados e os demônios que falam por eles usam o mesmo id `gadarene_demoniacs`.
+Mt 9:18: o chefe que Mateus não nomeia ganhou o id `jairus`, pelo nome em Mc 5:22 e Lc 8:41. Alternativa: id sem nome próprio.
+Mt 9:33, 12:23: novo id `multitudes` para as multidões da Galileia, separado de `galilee_crowd` (Jo 6, com pão e cesto).
+Mt 11:3: a pergunta de João Batista ficou com `john_disciples`, que a levam. Alternativa: `john_baptist`.
+Mt 12:10: "eles" na sinagoga ficou com `pharisees`, por 12:2 e 12:14. Alternativa: pessoas da sinagoga.
+Mt 12:38, 15:1-2: novo id `pharisees_scribes`, separado de `scribes_pharisees` (Jo 8, com pedras no avatar).
+Mt 14:33: "os que estavam no barco" ficou com `disciples`.
+Mt 17:5: a voz da nuvem ficou com `god`, como em 3:17. Mt 17:10: Pedro, Tiago e João descendo o monte usam `disciples`, como o texto diz.
+Mt 19:16-25, 9:4-6, 21:15: foram retiradas as aspas que envolviam falas inteiras (e, em 21:15, a vírgula que sobrava depois da fala).
+Mt 21:9, 21:11: a multidão da entrada usa `passover_crowd` (Jo 12). Mt 21:10: novo id `jerusalem_city`, em vez de `jerusalem_people` (Jo 7), que já conhece Jesus.
+Mt 22:16: o id `pharisees_herodians` aparece como "Fariseus e herodianos", embora sejam os discípulos dos fariseus.
+Mt 24:15: "(quem lê, entenda)" ficou dentro da fala de `jesus`. Alternativa: narrador.
+Mt 26:56: "Porém tudo isto aconteceu para que as Escrituras..." ficou com `jesus`, como em Mc 14:49. Alternativa: narrador.
+Mt 26:68, 27:42-43: "outros" que batem em Jesus, e os sacerdotes, escribas e anciãos junto à cruz, ficaram com `sanhedrin`. Alternativa: ids próprios.
+Mt 26:75: a frase de Jesus que Pedro lembra ficou com o narrador, por repetir 26:34. Alternativa: `jesus`.
+Mt 27:46: a tradução "Isto é: Deus meu, Deus meu..." ficou com o narrador, como nota de tradução.
+Mt 27:47, 27:49: "alguns" e "os outros" junto à cruz usam o mesmo id `cross_bystanders`.
+Mt 27:63: "chefes dos sacerdotes e fariseus" usa o id `council` (Jo 7 e 11), o mesmo grupo.
+Mt 28:5: novo id `tomb_angel`, separado de `tomb_angels` (Jo 20, dois anjos).
+Mt 1:19, 5:31, 6:19, 14:4, 18:33, 19:16, 22:8, 23:5, 23:13, 24:17, 25:34, 26:9, 27:12, 27:27: possíveis erros da fonte mantidos (ex.: "Não te lícito", "sevo colega", "alguém se aproximou-se", "Então o Rei dirá o rei", "Poisisso", "miltar", aspas não fechadas, parêntese solto). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

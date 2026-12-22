@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "e disse aos seus servos: Este é João Batista; ele ressuscitou dos mortos, e por isso os milagres operam nele."
+                    "text": "e disse aos seus servos:"
+                },
+                {
+                    "speaker": "herod_antipas",
+                    "text": "Este é João Batista; ele ressuscitou dos mortos, e por isso os milagres operam nele."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "pois João lhe dizia: Não te lícito que a tenhas."
+                    "text": "pois João lhe dizia:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Não te lícito que a tenhas."
                 }
             ]
         },
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela, tendo sido induzida por sua mãe, disse: Dá-me aqui num prato a cabeça de João Batista."
+                    "text": "E ela, tendo sido induzida por sua mãe, disse:"
+                },
+                {
+                    "speaker": "herodias_daughter",
+                    "text": "Dá-me aqui num prato a cabeça de João Batista."
                 }
             ]
         },
@@ -133,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chegando o entardecer, os discípulos se aproximaram dele, e disseram: O lugar é deserto, e já é tarde. Despede as multidões, para irem às aldeias, e comprarem para si de comer."
+                    "text": "E chegando o entardecer, os discípulos se aproximaram dele, e disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "O lugar é deserto, e já é tarde. Despede as multidões, para irem às aldeias, e comprarem para si de comer."
                 }
             ]
         },
@@ -142,7 +158,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus lhes respondeu: Eles não precisam ir. Vós mesmos, dai-lhes de comer."
+                    "text": "Mas Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eles não precisam ir. Vós mesmos, dai-lhes de comer."
                 }
             ]
         },
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Nada temos aqui além de cinco pães e dois peixes."
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Nada temos aqui além de cinco pães e dois peixes."
                 }
             ]
         },
@@ -160,7 +184,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse: Trazei-os aqui a mim."
+                    "text": "Então disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Trazei-os aqui a mim."
                 }
             ]
         },
@@ -232,7 +260,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando os discípulos o viram andar sobre o mar, apavoraram-se, dizendo: É um fantasma! E gritaram de medo."
+                    "text": "Quando os discípulos o viram andar sobre o mar, apavoraram-se, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "É um fantasma!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E gritaram de medo."
                 }
             ]
         },
@@ -241,7 +277,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus logo lhes falou, dizendo: Tende coragem! Sou eu, não tenhais medo."
+                    "text": "Mas Jesus logo lhes falou, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tende coragem! Sou eu, não tenhais medo."
                 }
             ]
         },
@@ -250,7 +290,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro lhe respondeu, dizendo: Senhor, se és tu, manda-me vir a ti sobre as águas."
+                    "text": "E Pedro lhe respondeu, dizendo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, se és tu, manda-me vir a ti sobre as águas."
                 }
             ]
         },
@@ -259,7 +303,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Vem. Então Pedro desceu do barco e andou sobre as águas, e foi em direção a Jesus."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vem."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Pedro desceu do barco e andou sobre as águas, e foi em direção a Jesus."
                 }
             ]
         },
@@ -268,7 +320,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas quando viu o vento, teve medo; e começando a afundar, gritou: Senhor, salva-me!"
+                    "text": "Mas quando viu o vento, teve medo; e começando a afundar, gritou:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, salva-me!"
                 }
             ]
         },
@@ -277,7 +333,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Imediatamente Jesus estendeu a mão, segurou-o, e disse-lhe: [Homem] de pouca fé, por que duvidaste?"
+                    "text": "Imediatamente Jesus estendeu a mão, segurou-o, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "[Homem] de pouca fé, por que duvidaste?"
                 }
             ]
         },
@@ -295,7 +355,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os que estavam no barco vieram e o adoraram, dizendo: Verdadeiramente tu és o Filho de Deus."
+                    "text": "Então os que estavam no barco vieram e o adoraram, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Verdadeiramente tu és o Filho de Deus."
                 }
             ]
         },

@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o anjo disse às mulheres: Não vos atemorizeis, pois eu sei que buscais Jesus, o que foi crucificado."
+                    "text": "Mas o anjo disse às mulheres:"
+                },
+                {
+                    "speaker": "tomb_angel",
+                    "text": "Não vos atemorizeis, pois eu sei que buscais Jesus, o que foi crucificado."
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tomb_angel",
                     "text": "Ele não está aqui, pois já ressuscitou, como ele disse. Vinde ver o lugar onde ele jazia."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tomb_angel",
                     "text": "Ide depressa dizer aos seus discípulos que ele ressuscitou dos mortos; e eis que vai adiante de vós para a Galileia; ali o vereis. Eis que eu tenho vos dito."
                 }
             ]
@@ -79,7 +83,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que Jesus veio ao encontro delas, e disse: Saudações. Elas se aproximaram, pegaram os pés dele, e o adoraram."
+                    "text": "E eis que Jesus veio ao encontro delas, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Saudações."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Elas se aproximaram, pegaram os pés dele, e o adoraram."
                 }
             ]
         },
@@ -88,7 +100,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, então, lhes disse: Não temais. Ide anunciar aos meus irmãos para eles irem à Galileia, e ali me verão."
+                    "text": "Jesus, então, lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não temais. Ide anunciar aos meus irmãos para eles irem à Galileia, e ali me verão."
                 }
             ]
         },
@@ -115,7 +131,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo: Falai: “Os discípulos dele vieram de noite, e o furtaram enquanto estávamos dormindo”."
+                    "text": "dizendo:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Falai: “Os discípulos dele vieram de noite, e o furtaram enquanto estávamos dormindo”."
                 }
             ]
         },
@@ -123,7 +143,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "chief_priests_elders",
                     "text": "E, se isto for ouvido pelo governador, nós [o] persuadiremos, e vos manteremos seguros."
                 }
             ]
@@ -160,7 +180,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus se aproximou deles, e lhes falou: Todo o poder me é dado no céu e na terra."
+                    "text": "Jesus se aproximou deles, e lhes falou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Todo o poder me é dado no céu e na terra."
                 }
             ]
         },
@@ -168,7 +192,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto ide, fazei discípulos a todas as nações, batizando-os em nome do Pai, do Filho, e do Espírito Santo,"
                 }
             ]
@@ -177,7 +201,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "ensinando-lhes a guardar todas as coisas que eu vos tenho mandado. E eis que eu estou convosco todos os dias, até o fim dos tempos."
                 }
             ]

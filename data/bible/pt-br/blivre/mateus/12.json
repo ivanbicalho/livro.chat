@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando os fariseus viram, disseram-lhe: Eis que os teus discípulos fazem o que não é lícito fazer no sábado."
+                    "text": "Quando os fariseus viram, disseram-lhe:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Eis que os teus discípulos fazem o que não é lícito fazer no sábado."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele, porém, lhes disse: Não lestes o que Davi fez quando teve fome, ele e os que com ele estavam,"
+                    "text": "Ele, porém, lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não lestes o que Davi fez quando teve fome, ele e os que com ele estavam,"
                 }
             ]
         },
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Como ele entrou na casa de Deus, e comeram os pães da proposição, que a ele não era lícito comer, nem também aos que com ele estavam, a não ser somente aos sacerdotes?"
                 }
             ]
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ou não lestes na Lei que, nos sábados, os sacerdotes no Templo profanam o sábado, sem se tornarem culpados?"
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu, porém, vos digo que o maior que o Templo está aqui."
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas se vós soubésseis o que significa: ‘Quero misericórdia, e não sacrifício’, não condenaríeis os inocentes."
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque o Filho do homem é Senhor do sábado."
                 }
             ]
@@ -88,7 +96,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que havia ali um homem que tinha uma mão definhada; e eles, a fim de o acusarem, perguntaram-lhe: É lícito curar nos sábados?"
+                    "text": "E eis que havia ali um homem que tinha uma mão definhada; e eles, a fim de o acusarem, perguntaram-lhe:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "É lícito curar nos sábados?"
                 }
             ]
         },
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes respondeu: Qual de vós será a pessoa que, caso tenha uma ovelha, e se a tal cair em uma cova no sábado, não usará de sua força para a levantar?"
+                    "text": "E ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Qual de vós será a pessoa que, caso tenha uma ovelha, e se a tal cair em uma cova no sábado, não usará de sua força para a levantar?"
                 }
             ]
         },
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ora, quanto mais vale um ser humano que uma ovelha! Assim, pois, é lícito fazer o bem nos sábados."
                 }
             ]
@@ -115,7 +131,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse para aquele homem: Estende a tua mão. Ele a estendeu, e foi-lhe restaurada, sã como a outra."
+                    "text": "Então disse para aquele homem:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Estende a tua mão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Ele a estendeu, e foi-lhe restaurada, sã como a outra."
                 }
             ]
         },
@@ -205,7 +229,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todas as multidões se admiravam e diziam: Não é este o Filho de Davi?"
+                    "text": "E todas as multidões se admiravam e diziam:"
+                },
+                {
+                    "speaker": "multitudes",
+                    "text": "Não é este o Filho de Davi?"
                 }
             ]
         },
@@ -214,7 +242,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas quando os fariseus ouviam isso, diziam: Ele não expulsa os demônios, a não ser por Belzebu, o chefe dos demônios."
+                    "text": "Mas quando os fariseus ouviam isso, diziam:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Ele não expulsa os demônios, a não ser por Belzebu, o chefe dos demônios."
                 }
             ]
         },
@@ -223,7 +255,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém [Jesus] , entendendo os pensamentos deles, disse-lhes: Todo reino dividido contra si mesmo é destruído; e toda cidade ou casa dividida contra si mesma não permanecerá."
+                    "text": "Porém [Jesus] , entendendo os pensamentos deles, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Todo reino dividido contra si mesmo é destruído; e toda cidade ou casa dividida contra si mesma não permanecerá."
                 }
             ]
         },
@@ -231,7 +267,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ora, se Satanás expulsa a Satanás, contra si mesmo está dividido; como, pois, permanecerá o seu reino?"
                 }
             ]
@@ -240,7 +276,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se eu expulso os demônios por Belzebu, então por quem vossos filhos os expulsam? Portanto, eles mesmos serão vossos juízes."
                 }
             ]
@@ -249,7 +285,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas se eu pelo Espírito de Deus expulso os demônios, logo o Reino de Deus já chegou sobre vos."
                 }
             ]
@@ -258,7 +294,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ou como pode alguém entrar na casa do valente, e saquear seus bens, sem primeiro amarrar ao valente? Depois disso saqueará sua casa."
                 }
             ]
@@ -267,7 +303,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem não é comigo é contra mim; e quem não ajunta comigo, espalha."
                 }
             ]
@@ -276,7 +312,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por isso eu vos digo: todo pecado e blasfêmia serão perdoados aos seres humanos; mas a blasfêmia contra o Espírito não será perdoada."
                 }
             ]
@@ -285,7 +321,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E qualquer um que falar palavra contra o Filho do homem lhe será perdoado; mas qualquer um que falar contra o Espírito Santo, não lhe será perdoado, nem na era presente, nem na futura."
                 }
             ]
@@ -294,7 +330,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ou fazei a árvore boa, e seu fruto bom; ou fazei a árvore má, e seu fruto mau; pois pelo fruto se conhece a árvore."
                 }
             ]
@@ -303,7 +339,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ninhada de víboras, como podeis vós falar boas coisas, sendo maus? Pois a boca fala do que o coração tem em abundância."
                 }
             ]
@@ -312,7 +348,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A pessoa boa tira coisas boas do bom tesouro, e a pessoa má tira coisas más do tesouro mau."
                 }
             ]
@@ -321,7 +357,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu, porém, vos digo que de toda palavra imprudente que as pessoas falarem, dela prestarão contas no dia do juízo."
                 }
             ]
@@ -330,7 +366,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque por tuas palavras serás justificado, e por tuas palavras serás condenado."
                 }
             ]
@@ -340,7 +376,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então responderam-lhe uns dos escribas e dos fariseus, dizendo: Mestre, queremos ver de ti algum sinal."
+                    "text": "Então responderam-lhe uns dos escribas e dos fariseus, dizendo:"
+                },
+                {
+                    "speaker": "pharisees_scribes",
+                    "text": "Mestre, queremos ver de ti algum sinal."
                 }
             ]
         },
@@ -349,7 +389,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele lhes deu a seguinte resposta: Uma geração má e adúltera pede sinal; mas não lhe será dado, exceto o sinal do profeta Jonas."
+                    "text": "Mas ele lhes deu a seguinte resposta:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Uma geração má e adúltera pede sinal; mas não lhe será dado, exceto o sinal do profeta Jonas."
                 }
             ]
         },
@@ -357,7 +401,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque assim como Jonas esteve três dias e três noites no ventre da baleia, assim também o Filho do homem estará três dias e três noites no coração da terra."
                 }
             ]
@@ -366,7 +410,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Os de Nínive se levantarão no Juízo com esta geração, e a condenarão; porque se arrependeram com a pregação de Jonas. E eis aqui quem é maior que Jonas."
                 }
             ]
@@ -375,7 +419,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A rainha do sul se levantará no Juízo com esta geração, e a condenará; porque veio dos confins da terra para ouvir a sabedoria de Salomão. E eis aqui quem é maior que Salomão."
                 }
             ]
@@ -384,7 +428,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quando o espírito imundo sai de alguém, anda por lugares secos buscando repouso, e não o acha."
                 }
             ]
@@ -393,7 +437,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então diz: ‘Voltarei para a minha casa, de onde saí.’ E quando chega, a encontra desocupada, varrida, e arrumada."
                 }
             ]
@@ -402,7 +446,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então vai, e toma consigo outros sete espíritos piores que ele; eles entram, e moram ali; e a última [condição] de tal pessoa se torna pior que a primeira. Assim também acontecerá com esta geração má."
                 }
             ]
@@ -421,7 +465,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguém lhe disse: Eis que tua mãe e teus irmãos estão fora, querendo falar contigo."
+                    "text": "E alguém lhe disse:"
+                },
+                {
+                    "speaker": "crowd_voice",
+                    "text": "Eis que tua mãe e teus irmãos estão fora, querendo falar contigo."
                 }
             ]
         },
@@ -430,7 +478,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém ele disse em resposta ao que o avisou: Quem é minha mãe? E quem são meus irmãos?"
+                    "text": "Porém ele disse em resposta ao que o avisou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem é minha mãe? E quem são meus irmãos?"
                 }
             ]
         },
@@ -439,7 +491,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então estendeu sua mão para os seus discípulos, e disse: Eis aqui minha mãe e meus irmãos;"
+                    "text": "Então estendeu sua mão para os seus discípulos, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eis aqui minha mãe e meus irmãos;"
                 }
             ]
         },
@@ -447,7 +503,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois qualquer um que fizer a vontade do meu Pai, que está nos céus, esse é meu irmão, e irmã, e mãe."
                 }
             ]

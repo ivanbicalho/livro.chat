@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus lhes disse: Não vedes tudo isto? Em verdade vos digo, que não será deixada aqui pedra sobre pedra, que não seja derrubada."
+                    "text": "Mas Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não vedes tudo isto? Em verdade vos digo, que não será deixada aqui pedra sobre pedra, que não seja derrubada."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E, depois de se assentar no monte das Oliveiras, os discípulos se aproximaram dele reservadamente, perguntando: Dize-nos, quando serão estas coisas, e que sinal haverá da tua vinda, e do fim da era?"
+                    "text": "E, depois de se assentar no monte das Oliveiras, os discípulos se aproximaram dele reservadamente, perguntando:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Dize-nos, quando serão estas coisas, e que sinal haverá da tua vinda, e do fim da era?"
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes respondeu: Permanecei atentos, para que ninguém vos engane."
+                    "text": "E Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Permanecei atentos, para que ninguém vos engane."
                 }
             ]
         },
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque muitos virão em meu nome, dizendo: “Eu sou o Cristo”, e enganarão a muitos."
                 }
             ]
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ouvireis de guerras, e de rumores de guerras. Olhai que não vos espanteis; porque é necessário, que [isto] aconteça, mas ainda não é o fim."
                 }
             ]
@@ -60,7 +72,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois se levantará nação contra nação, e reino contra reino; e haverá fomes, e terremotos em diversos lugares."
                 }
             ]
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas todas estas coisas são o começo das dores."
                 }
             ]
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então vos entregarão para serdes afligidos, e vos matarão; e sereis odiados por todas as nações, por causa do meu nome."
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E muitos tropeçarão na fé; e trairão uns aos outros, e uns aos outros se odiarão."
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E muitos falsos profetas se levantarão, e enganarão a muitos."
                 }
             ]
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E, por se multiplicar a injustiça, o amor de muitos se esfriará."
                 }
             ]
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas o que perseverar até o fim, esse será salvo."
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E este Evangelho do Reino será pregado em todo o mundo, como testemunho a todas as nações, e então virá o fim."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, quando virdes que a abominação da desolação, dita pelo profeta Daniel, está no lugar santo, (quem lê, entenda),"
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "então os que estiveram na Judeia fujam para os montes;"
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "o que estiver no sobre o telhado não desça para tirar as coisas de sua casa;"
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e o que estiver no campo não volte atrás para tomar a sua capa."
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas ai das grávidas e das que amamentarem naqueles dias!"
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Orai, porém, para que a vossa fuga não aconteça no inverno, nem no sábado."
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois haverá então grande aflição, como nunca houve desde o princípio do mundo até agora, nem jamais haverá."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se aqueles dias não fossem encurtados, ninguém se salvaria; mas por causa dos escolhidos, aqueles dias serão encurtados."
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então, se alguém vos disser: “Olha o Cristo aqui”, ou “ [Olha ele] ali”, não creiais,"
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "pois se levantarão falsos cristos e falsos profetas; e farão tão grandes sinais e prodígios que, se fosse possível, enganariam até os escolhidos."
                 }
             ]
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eis que eu tenho vos dito com antecedência."
                 }
             ]
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, se vos disserem: “Eis que ele está no deserto”, não saiais; “Eis que ele está em um recinto”, não creiais."
                 }
             ]
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque, assim como o relâmpago, que sai do oriente, e aparece até o ocidente, assim também será a vinda do Filho do homem."
                 }
             ]
@@ -249,7 +261,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Onde estiver o cadáver, ali se ajuntarão os abutres."
                 }
             ]
@@ -258,7 +270,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E logo depois da aflição daqueles dias, o sol se escurecerá, a lua não dará o seu brilho, as estrelas cairão do céu, e as forças dos céus se estremecerão."
                 }
             ]
@@ -267,7 +279,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então aparecerá no céu o sinal do Filho do homem. Naquela hora todas as tribos da terra lamentarão, e verão ao Filho do homem, que vem sobre as nuvens do céu, com poder e grande glória."
                 }
             ]
@@ -276,7 +288,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E enviará os seus anjos com grande trombeta, e ajuntarão os seus escolhidos desde os quatro ventos, de uma extremidade à outra dos céus."
                 }
             ]
@@ -285,7 +297,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Aprendei a parábola da figueira: “Quando os seus ramos já ficam verdes, e as folhas brotam, sabeis que o verão [está] perto”."
                 }
             ]
@@ -294,7 +306,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim também vós, quando virdes todas estas coisas, sabei que já está perto, às portas."
                 }
             ]
@@ -303,7 +315,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo que esta geração não passará, até que todas estas coisas aconteçam."
                 }
             ]
@@ -312,7 +324,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O céu e a terra passarão, mas minhas palavras de maneira nenhuma passarão."
                 }
             ]
@@ -321,7 +333,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém daquele dia e hora, ninguém sabe, nem os anjos do céu, nem o Filho, a não ser meu Pai somente."
                 }
             ]
@@ -330,7 +342,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim como foram os dias de Noé, assim também será a vinda do Filho do homem."
                 }
             ]
@@ -339,7 +351,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois, assim como naqueles dias antes do dilúvio comiam, bebiam, casavam, e davam-se em casamento, até o dia em que Noé entrou na arca;"
                 }
             ]
@@ -348,7 +360,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e não sabiam, até que veio o dilúvio, e levou todos, assim também será a vinda do Filho do homem."
                 }
             ]
@@ -357,7 +369,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Naquela hora dois estarão no campo; um será tomado, e o outro será deixado."
                 }
             ]
@@ -366,7 +378,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Duas estarão moendo em um moinho; uma será tomada, e a outra será deixada."
                 }
             ]
@@ -375,7 +387,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vigiai, pois, porque não sabeis em que dia o vosso Senhor virá."
                 }
             ]
@@ -384,7 +396,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém sabei isto: se o dono de casa soubesse a que hora da noite o ladrão viria, vigiaria, e não deixaria invadir a sua casa."
                 }
             ]
@@ -393,7 +405,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto também vós estai prontos, porque o Filho do homem virá na hora que não esperais."
                 }
             ]
@@ -402,7 +414,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois quem é o servo fiel e prudente, ao qual o [seu] senhor pôs sobre os seus trabalhadores, para [lhes] dar alimento no tempo devido?"
                 }
             ]
@@ -411,7 +423,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Feliz será aquele servo a quem, quando o seu senhor vier, achar fazendo assim."
                 }
             ]
@@ -420,7 +432,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo que ele o porá sobre todos os seus bens."
                 }
             ]
@@ -429,7 +441,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém se aquele servo mau disser em seu coração: “Meu senhor está demorando”,"
                 }
             ]
@@ -438,7 +450,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e começar a espancar os seus companheiros de serviço, e a comer, e a beber com os beberrões,"
                 }
             ]
@@ -447,7 +459,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "o senhor daquele servo chegará num dia que ele não espera, e numa hora que ele não sabe,"
                 }
             ]
@@ -456,7 +468,7 @@
             "verse": 51,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e o despedaçará, e porá sua parte com os hipócritas; ali haverá pranto e ranger de dentes."
                 }
             ]

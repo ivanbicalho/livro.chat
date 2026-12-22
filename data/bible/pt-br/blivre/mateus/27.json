@@ -34,7 +34,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "e disse: Pequei, traindo sangue inocente. Porém eles disseram: Que nos interessa? Isso é problema teu!"
+                    "text": "e disse:"
+                },
+                {
+                    "speaker": "judas",
+                    "text": "Pequei, traindo sangue inocente."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém eles disseram:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Que nos interessa? Isso é problema teu!"
                 }
             ]
         },
@@ -52,7 +64,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os chefes dos sacerdotes tomaram as [moedas] de prata, e disseram: Não é lícito pô-las no tesouro das ofertas, pois isto é preço de sangue."
+                    "text": "Os chefes dos sacerdotes tomaram as [moedas] de prata, e disseram:"
+                },
+                {
+                    "speaker": "chief_priests",
+                    "text": "Não é lícito pô-las no tesouro das ofertas, pois isto é preço de sangue."
                 }
             ]
         },
@@ -97,7 +113,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus esteve diante do governador, e o governador lhe perguntou: És tu o Rei dos Judeus? E Jesus respondeu: Tu [o] dizes."
+                    "text": "Jesus esteve diante do governador, e o governador lhe perguntou:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "És tu o Rei dos Judeus?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jesus respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu [o] dizes."
                 }
             ]
         },
@@ -115,7 +143,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pilatos, então, lhe disse: Não ouves quantas coisas estão testemunhando contra ti?"
+                    "text": "Pilatos, então, lhe disse:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Não ouves quantas coisas estão testemunhando contra ti?"
                 }
             ]
         },
@@ -151,7 +183,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando, pois, se ajuntaram, Pilatos lhes perguntou: Qual quereis que vos solte? Barrabás, ou Jesus, que é chamado Cristo?"
+                    "text": "Quando, pois, se ajuntaram, Pilatos lhes perguntou:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Qual quereis que vos solte? Barrabás, ou Jesus, que é chamado Cristo?"
                 }
             ]
         },
@@ -169,7 +205,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E, enquanto ele estava sentado no assento de juiz, sua mulher lhe enviou a seguinte mensagem: Nada [faças] com aquele justo, pois hoje sofri muito em sonhos por causa dele."
+                    "text": "E, enquanto ele estava sentado no assento de juiz, sua mulher lhe enviou a seguinte mensagem:"
+                },
+                {
+                    "speaker": "pilate_wife",
+                    "text": "Nada [faças] com aquele justo, pois hoje sofri muito em sonhos por causa dele."
                 }
             ]
         },
@@ -187,7 +227,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O governador lhes perguntou: Qual destes dois quereis que vos solte? E responderam: Barrabás!"
+                    "text": "O governador lhes perguntou:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Qual destes dois quereis que vos solte?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E responderam:"
+                },
+                {
+                    "speaker": "pilate_crowd",
+                    "text": "Barrabás!"
                 }
             ]
         },
@@ -196,7 +248,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pilatos lhes disse: Que, pois, farei de Jesus, que é chamado Cristo? Todos disseram: Seja crucificado!"
+                    "text": "Pilatos lhes disse:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Que, pois, farei de Jesus, que é chamado Cristo?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Todos disseram:"
+                },
+                {
+                    "speaker": "pilate_crowd",
+                    "text": "Seja crucificado!"
                 }
             ]
         },
@@ -205,7 +269,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o governador perguntou: Ora, que mal ele fez? Porém gritavam mais: Seja crucificado!"
+                    "text": "E o governador perguntou:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Ora, que mal ele fez?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém gritavam mais:"
+                },
+                {
+                    "speaker": "pilate_crowd",
+                    "text": "Seja crucificado!"
                 }
             ]
         },
@@ -214,7 +290,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando, pois, Pilatos viu que nada adiantava, em vez disso se fazia mais tumulto, ele pegou água, lavou as mãos diante da multidão, e disse: Estou inocente do sangue dele. A responsabilidade é vossa."
+                    "text": "Quando, pois, Pilatos viu que nada adiantava, em vez disso se fazia mais tumulto, ele pegou água, lavou as mãos diante da multidão, e disse:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Estou inocente do sangue dele. A responsabilidade é vossa."
                 }
             ]
         },
@@ -223,7 +303,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todo o povo respondeu: O sangue dele [venha] sobre nós, e sobre os nossos filhos."
+                    "text": "E todo o povo respondeu:"
+                },
+                {
+                    "speaker": "pilate_crowd",
+                    "text": "O sangue dele [venha] sobre nós, e sobre os nossos filhos."
                 }
             ]
         },
@@ -259,7 +343,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E, depois de tecerem uma coroa de espinhos, puseram-na sobre a sua cabeça, e uma cana em sua mão direita. Em seguida, puseram-se de joelhos diante dele, zombando-o, e diziam: Felicitações, Rei dos Judeus!"
+                    "text": "E, depois de tecerem uma coroa de espinhos, puseram-na sobre a sua cabeça, e uma cana em sua mão direita. Em seguida, puseram-se de joelhos diante dele, zombando-o, e diziam:"
+                },
+                {
+                    "speaker": "soldiers",
+                    "text": "Felicitações, Rei dos Judeus!"
                 }
             ]
         },
@@ -358,7 +446,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "e dizendo: Tu, que derrubas o Templo, e em três dias o reconstróis, salva a ti mesmo! Se és Filho de Deus, desce da cruz."
+                    "text": "e dizendo:"
+                },
+                {
+                    "speaker": "cross_passersby",
+                    "text": "Tu, que derrubas o Templo, e em três dias o reconstróis, salva a ti mesmo! Se és Filho de Deus, desce da cruz."
                 }
             ]
         },
@@ -375,7 +467,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sanhedrin",
                     "text": "Salvou outros, a si mesmo não pode salvar. Ele é Rei de Israel, desça agora da cruz, e creremos nele."
                 }
             ]
@@ -384,7 +476,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sanhedrin",
                     "text": "Confiou em Deus, livre-o agora, se lhe quer bem; pois disse: “Sou Filho de Deus”."
                 }
             ]
@@ -412,7 +504,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perto da hora nona, Jesus gritou em alta voz: Eli, Eli, lemá sabactâni?, Isto é: Deus meu, Deus meu, porque me desamparaste?"
+                    "text": "E perto da hora nona, Jesus gritou em alta voz:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eli, Eli, lemá sabactâni?,"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Isto é: Deus meu, Deus meu, porque me desamparaste?"
                 }
             ]
         },
@@ -421,7 +521,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguns dos que ali estavam, quando ouviram, disseram: Ele está chamando Elias."
+                    "text": "E alguns dos que ali estavam, quando ouviram, disseram:"
+                },
+                {
+                    "speaker": "cross_bystanders",
+                    "text": "Ele está chamando Elias."
                 }
             ]
         },
@@ -439,7 +543,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém os outros disseram: Deixa, vejamos se Elias vem livrá-lo."
+                    "text": "Porém os outros disseram:"
+                },
+                {
+                    "speaker": "cross_bystanders",
+                    "text": "Deixa, vejamos se Elias vem livrá-lo."
                 }
             ]
         },
@@ -484,7 +592,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o centurião, e os que com ele vigiavam Jesus, ao verem o terremoto e as coisas que haviam sucedido, tiveram muito medo, e disseram: Verdadeiramente ele era Filho de Deus."
+                    "text": "E o centurião, e os que com ele vigiavam Jesus, ao verem o terremoto e as coisas que haviam sucedido, tiveram muito medo, e disseram:"
+                },
+                {
+                    "speaker": "centurion_guards",
+                    "text": "Verdadeiramente ele era Filho de Deus."
                 }
             ]
         },
@@ -565,7 +677,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "e disseram: Senhor, nos lembramos que aquele enganador, enquanto ainda vivia, disse: “Depois de três dias serei ressuscitado”."
+                    "text": "e disseram:"
+                },
+                {
+                    "speaker": "council",
+                    "text": "Senhor, nos lembramos que aquele enganador, enquanto ainda vivia, disse: “Depois de três dias serei ressuscitado”."
                 }
             ]
         },
@@ -573,7 +689,7 @@
             "verse": 64,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "council",
                     "text": "Portanto, manda que o sepulcro esteja em segurança até o terceiro dia, para que não aconteça dos os discípulos virem, e o furtem, e digam ao povo que ele ressuscitou dos mortos; e [assim] o último engano será pior que o primeiro."
                 }
             ]
@@ -583,7 +699,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pilatos lhes disse: Vós tendes uma guarda. Ide fazer segurança como o entendeis."
+                    "text": "Pilatos lhes disse:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Vós tendes uma guarda. Ide fazer segurança como o entendeis."
                 }
             ]
         },

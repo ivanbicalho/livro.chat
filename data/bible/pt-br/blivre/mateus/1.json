@@ -178,7 +178,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele, pretendendo isto, eis que um anjo do Senhor lhe apareceu em sonho, dizendo: José, filho de Davi, não temas receber Maria, tua mulher, porque o que nela está concebido é do Espírito Santo."
+                    "text": "E ele, pretendendo isto, eis que um anjo do Senhor lhe apareceu em sonho, dizendo:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "José, filho de Davi, não temas receber Maria, tua mulher, porque o que nela está concebido é do Espírito Santo."
                 }
             ]
         },
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "E ela dará à luz um filho, e tu chamarás seu nome Jesus; porque ele salvará seu povo de seus pecados."
                 }
             ]
