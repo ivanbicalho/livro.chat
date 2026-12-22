@@ -562,6 +562,22 @@ Jn 1:8, 1:9, 3:8: possíveis erros da fonte mantidos ("por que nos este mal nos 
 Jn 1:11, 4:9: a fonte junta duas frases sem espaço ("aquiete?Porque", "planta?E"); a divisão em bolhas as separou, sem mudar palavras.
 Jn 3:7-9: o decreto "por mandado do rei e de seus maiorais" ficou com o novo id coletivo `nineveh_king_nobles`, com o rei vestido de saco no avatar. Alternativa: um id só para o rei, ou narrador (arauto).
 Jn 4 (imagem): a planta foi desenhada como mamoneira; outros a identificam com uma cabaceira.
+Mq 1:1: novo id `micah_prophet` para o profeta, separado de `micah` (Mica, Jz 17).
+Mq 1:6-7, 1:15: primeira pessoa divina sem introdução; ficaram com `god`. Alternativa: `micah_prophet`, sobretudo em 1:15, no meio do lamento.
+Mq 2:4-5: ficaram com `god`, continuando 2:3, embora 2:5 fale da "congregação do SENHOR". Alternativa: `micah_prophet` em 2:5.
+Mq 2:6: "Não profetizeis!" ficou dentro da fala de `micah_prophet`, que cita os adversários.
+Mq 2:7: dividido: `micah_prophet` até "São estas as suas obras?" e `god` em "Por acaso minhas palavras...", que segue em 2:8-10. Alternativa: versículo inteiro como `micah_prophet`.
+Mq 2:11, 2:13: ficaram com `micah_prophet`, entre falas de `god` (2:8-10, 2:12). Alternativa: `god` em 2:8-12.
+Mq 3:5: versículo inteiro com `micah_prophet`, como introdução longa; `god` só em 3:6-7. Alternativa: `god` a partir de "que fazem o meu povo errar".
+Mq 3:12: ficou com `micah_prophet`. Alternativa: `god`, porque Jr 26:18 cita estas palavras depois de "Assim diz o SENHOR".
+Mq 4:7-8: 4:7 inteiro com `god`, apesar de "o SENHOR reinará"; 4:8 com `micah_prophet`. Alternativa: `god` também em 4:8.
+Mq 4:13, 5:2: primeira pessoa divina sem introdução; ficaram com `god`. Alternativa: `micah_prophet`.
+Mq 5:7-9: ficaram com `micah_prophet`, até o "diz o SENHOR" de 5:10. Alternativa: `god`.
+Mq 6:6-7: novo id `asking_worshipper` para quem pergunta com que se apresentar a Deus, pois 6:8 lhe responde. Alternativa: `micah_prophet`, em pergunta retórica.
+Mq 6:9: "Ouvi a vara..." ficou com `god`, depois de "A voz do SENHOR clama à cidade". Alternativa: versículo inteiro com `micah_prophet`.
+Mq 7:8-10: a voz que caiu e responde à inimiga ficou com `micah_prophet`. Alternativa: `zion`, pois 7:11 fala dos muros dela.
+Mq 7:15: "Eu lhes farei ver maravilhas" ficou com `god`, respondendo à oração de 7:14.
+Mq 1:3, 1:12, 4:6, 5:4, 5:6, 5:10, 6:5, 6:6, 7:5: possíveis erros da fonte mantidos (ex.: "eis que SENHOR", "E eles se levantará", "do assírios", "diante ele", "guardas as portas"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
