@@ -204,6 +204,10 @@
         "name": "Alguns à mesa"
     },
     {
+        "id": "approving_scribes",
+        "name": "Alguns escribas"
+    },
+    {
         "id": "araunah",
         "name": "Araúna"
     },
@@ -332,6 +336,10 @@
         "name": "Príncipes de Balaque"
     },
     {
+        "id": "baptism_crowd",
+        "name": "Povo no Jordão"
+    },
+    {
         "id": "barak",
         "name": "Baraque"
     },
@@ -350,6 +358,10 @@
     {
         "id": "bathsheba",
         "name": "Bate-Seba"
+    },
+    {
+        "id": "beelzebul_accusers",
+        "name": "Acusadores na multidão"
     },
     {
         "id": "beloved",
@@ -460,6 +472,10 @@
         "name": "Ceifeiros de Boaz"
     },
     {
+        "id": "burying_man",
+        "name": "Homem de luto"
+    },
+    {
         "id": "caiaphas",
         "name": "Caifás"
     },
@@ -536,6 +552,18 @@
         "name": "Sacerdotes e escribas"
     },
     {
+        "id": "cleopas",
+        "name": "Cleofas"
+    },
+    {
+        "id": "colt_disciples",
+        "name": "Dois discípulos"
+    },
+    {
+        "id": "colt_owners",
+        "name": "Donos do potro"
+    },
+    {
         "id": "colt_villagers",
         "name": "Moradores da aldeia"
     },
@@ -552,12 +580,20 @@
         "name": "Sacerdotes e fariseus"
     },
     {
+        "id": "courtyard_accuser",
+        "name": "Outro homem no pátio"
+    },
+    {
         "id": "courtyard_bystanders",
         "name": "Os que estavam no pátio"
     },
     {
         "id": "courtyard_maid",
         "name": "Serva do pátio"
+    },
+    {
+        "id": "courtyard_man",
+        "name": "Homem no pátio"
     },
     {
         "id": "covenant_signers",
@@ -578,6 +614,10 @@
     {
         "id": "crowd_voice",
         "name": "Alguém na multidão"
+    },
+    {
+        "id": "crowd_woman",
+        "name": "Mulher na multidão"
     },
     {
         "id": "crying_voice",
@@ -748,6 +788,10 @@
         "name": "Eleazar"
     },
     {
+        "id": "eleven_companions",
+        "name": "Os onze e companheiros"
+    },
+    {
         "id": "eli",
         "name": "Eli"
     },
@@ -796,8 +840,20 @@
         "name": "Criado de Eliseu"
     },
     {
+        "id": "elizabeth",
+        "name": "Isabel"
+    },
+    {
+        "id": "elizabeth_relatives",
+        "name": "Vizinhos e parentes"
+    },
+    {
         "id": "elkanah",
         "name": "Elcana"
+    },
+    {
+        "id": "emmaus_disciples",
+        "name": "Discípulos de Emaús"
     },
     {
         "id": "endor_medium",
@@ -870,6 +926,10 @@
     {
         "id": "false_witnesses",
         "name": "Falsas testemunhas"
+    },
+    {
+        "id": "farewell_man",
+        "name": "Outro homem"
     },
     {
         "id": "fasting_questioners",
@@ -1088,6 +1148,10 @@
         "name": "Voz do céu"
     },
     {
+        "id": "heavenly_host",
+        "name": "Exército celestial"
+    },
+    {
         "id": "hebrew_man",
         "name": "Hebreu"
     },
@@ -1174,6 +1238,10 @@
     {
         "id": "indebted_jews",
         "name": "Judeus endividados"
+    },
+    {
+        "id": "inheritance_man",
+        "name": "Homem da herança"
     },
     {
         "id": "interpreting_angel",
@@ -1316,6 +1384,10 @@
         "name": "Gente da casa de Jairo"
     },
     {
+        "id": "jairus_messenger",
+        "name": "Mensageiro de Jairo"
+    },
+    {
         "id": "james_john",
         "name": "Tiago e João"
     },
@@ -1400,6 +1472,10 @@
         "name": "Conspiradores contra Jeremias"
     },
     {
+        "id": "jericho_beggar",
+        "name": "Cego de Jericó"
+    },
+    {
         "id": "jericho_blind_men",
         "name": "Dois cegos de Jericó"
     },
@@ -1410,6 +1486,10 @@
     {
         "id": "jericho_men",
         "name": "Homens de Jericó"
+    },
+    {
+        "id": "jericho_murmurers",
+        "name": "Murmuradores"
     },
     {
         "id": "jericho_prophets",
@@ -1466,6 +1546,10 @@
     {
         "id": "jethro_daughters",
         "name": "Filhas de Jetro"
+    },
+    {
+        "id": "jewish_elders",
+        "name": "Anciãos dos judeus"
     },
     {
         "id": "jewish_nobles",
@@ -1592,6 +1676,10 @@
         "name": "Multidão no Jordão"
     },
     {
+        "id": "jordan_soldiers",
+        "name": "Soldados no Jordão"
+    },
+    {
         "id": "joseph",
         "name": "José"
     },
@@ -1642,6 +1730,10 @@
     {
         "id": "judas_james",
         "name": "Judas (não o Iscariotes)"
+    },
+    {
+        "id": "judea_neighbors",
+        "name": "Povo das montanhas"
     },
     {
         "id": "judeans_egypt",
@@ -1710,6 +1802,10 @@
     {
         "id": "law_listeners",
         "name": "Povo na praça das Águas"
+    },
+    {
+        "id": "law_scholar",
+        "name": "Estudioso da Lei"
     },
     {
         "id": "leah",
@@ -1900,6 +1996,18 @@
         "name": "Exército de Moabe"
     },
     {
+        "id": "mocking_criminal",
+        "name": "Malfeitor zombador"
+    },
+    {
+        "id": "mocking_guards",
+        "name": "Guardas"
+    },
+    {
+        "id": "mocking_rulers",
+        "name": "Líderes do povo"
+    },
+    {
         "id": "mordecai",
         "name": "Mardoqueu"
     },
@@ -1966,6 +2074,10 @@
     {
         "id": "nahum",
         "name": "Naum"
+    },
+    {
+        "id": "naim_crowd",
+        "name": "Povo de Naim"
     },
     {
         "id": "naomi",
@@ -2060,6 +2172,10 @@
         "name": "Obede"
     },
     {
+        "id": "offended_scholar",
+        "name": "Outro estudioso da Lei"
+    },
+    {
         "id": "officer",
         "name": "Oficial"
     },
@@ -2134,6 +2250,10 @@
     {
         "id": "peter",
         "name": "Pedro"
+    },
+    {
+        "id": "peter_john",
+        "name": "Pedro e João"
     },
     {
         "id": "pharaoh",
@@ -2240,6 +2360,14 @@
         "name": "Mulher de Potifar"
     },
     {
+        "id": "praising_disciples",
+        "name": "Discípulos em festa"
+    },
+    {
+        "id": "praying_disciple",
+        "name": "Um dos discípulos"
+    },
+    {
         "id": "preacher",
         "name": "Pregador"
     },
@@ -2258,6 +2386,10 @@
     {
         "id": "priests_prophets_people",
         "name": "Sacerdotes, profetas e povo"
+    },
+    {
+        "id": "priests_spies",
+        "name": "Espiões"
     },
     {
         "id": "princes_people_judah",
@@ -2336,8 +2468,16 @@
         "name": "Restante de Judá"
     },
     {
+        "id": "repentant_criminal",
+        "name": "Malfeitor arrependido"
+    },
+    {
         "id": "repentant_israel",
         "name": "Israel arrependido"
+    },
+    {
+        "id": "repentant_tax_collectors",
+        "name": "Publicanos"
     },
     {
         "id": "reuben",
@@ -2346,6 +2486,10 @@
     {
         "id": "rich_young_man",
         "name": "Jovem rico"
+    },
+    {
+        "id": "road_follower",
+        "name": "Alguém no caminho"
     },
     {
         "id": "rumbling_voice",
@@ -2472,6 +2616,10 @@
         "name": "Tio de Saul"
     },
     {
+        "id": "saved_questioner",
+        "name": "Alguém que pergunta"
+    },
+    {
         "id": "scribe_follower",
         "name": "Escriba"
     },
@@ -2540,6 +2688,10 @@
         "name": "Servos e oficiais"
     },
     {
+        "id": "seventy_disciples",
+        "name": "Os setenta"
+    },
+    {
         "id": "shadrach_companions",
         "name": "Sadraque, Mesaque e Abednego"
     },
@@ -2576,6 +2728,10 @@
         "name": "Semaías, filho de Delaías"
     },
     {
+        "id": "shepherds",
+        "name": "Pastores"
+    },
+    {
         "id": "shiloh_worshipper",
         "name": "Homem que sacrificava"
     },
@@ -2608,12 +2764,24 @@
         "name": "Enfermo de Betesda"
     },
     {
+        "id": "simeon",
+        "name": "Simeão"
+    },
+    {
         "id": "simeon_levi",
         "name": "Simeão e Levi"
     },
     {
         "id": "simon_companions",
         "name": "Simão e companheiros"
+    },
+    {
+        "id": "simon_guests",
+        "name": "Convidados de Simão"
+    },
+    {
+        "id": "simon_pharisee",
+        "name": "Simão, o fariseu"
     },
     {
         "id": "sisera",
@@ -2672,6 +2840,10 @@
         "name": "Povo da sinagoga"
     },
     {
+        "id": "synagogue_ruler",
+        "name": "Chefe da sinagoga"
+    },
+    {
         "id": "syrian_army",
         "name": "Exército da Síria"
     },
@@ -2682,6 +2854,10 @@
     {
         "id": "syrian_servant",
         "name": "Servo do rei da Síria"
+    },
+    {
+        "id": "table_guest",
+        "name": "Convidado à mesa"
     },
     {
         "id": "tamar",
@@ -2704,8 +2880,16 @@
         "name": "Mulher de Tecoa"
     },
     {
+        "id": "temple_admirers",
+        "name": "Alguns no Templo"
+    },
+    {
         "id": "temple_children",
         "name": "Crianças no Templo"
+    },
+    {
+        "id": "temple_people",
+        "name": "Povo no Templo"
     },
     {
         "id": "temple_singers",
@@ -2718,6 +2902,10 @@
     {
         "id": "temple_witnesses",
         "name": "Falsas testemunhas"
+    },
+    {
+        "id": "ten_lepers",
+        "name": "Dez leprosos"
     },
     {
         "id": "ten_men_mizpah",
@@ -2832,12 +3020,20 @@
         "name": "Escriba sábio"
     },
     {
+        "id": "wondering_hearers",
+        "name": "Os que ouviam"
+    },
+    {
         "id": "worthless_men",
         "name": "Homens ímpios"
     },
     {
         "id": "wrestler",
         "name": "O homem que lutou com Jacó"
+    },
+    {
+        "id": "young_jesus",
+        "name": "Jesus menino"
     },
     {
         "id": "young_messenger",
@@ -2850,6 +3046,10 @@
     {
         "id": "young_samuel",
         "name": "Samuel menino"
+    },
+    {
+        "id": "zacchaeus",
+        "name": "Zaqueu"
     },
     {
         "id": "zebah_zalmunna",
@@ -2866,6 +3066,10 @@
     {
         "id": "zechariah_jehoiada",
         "name": "Zacarias, filho de Joiada"
+    },
+    {
+        "id": "zechariah_priest",
+        "name": "Zacarias"
     },
     {
         "id": "zechariah_prophet",

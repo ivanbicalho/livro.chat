@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[João] dizia às multidões que vinham ser batizadas por ele: “Raça de víboras, quem vos ensinou a fugir da ira que está para chegar?"
+                    "text": "[João] dizia às multidões que vinham ser batizadas por ele:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Raça de víboras, quem vos ensinou a fugir da ira que está para chegar?"
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Dai, pois, frutos condizentes com o arrependimento, e não comeceis a dizer em vós mesmos: ‘Temos Abraão por pai’; pois eu vos digo que até destas pedras Deus pode produzir filhos a Abraão."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "E também o machado já está posto à raiz das árvores; portanto, toda árvore que não dá bom fruto é cortada e lançada ao fogo."
                 }
             ]
@@ -88,7 +92,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E as multidões lhe perguntavam: Então o que devemos fazer?"
+                    "text": "E as multidões lhe perguntavam:"
+                },
+                {
+                    "speaker": "baptism_crowd",
+                    "text": "Então o que devemos fazer?"
                 }
             ]
         },
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes respondeu: Quem tiver duas túnicas, reparta com o não tem; e quem tiver comida, faça da mesma maneira."
+                    "text": "E ele lhes respondeu:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Quem tiver duas túnicas, reparta com o não tem; e quem tiver comida, faça da mesma maneira."
                 }
             ]
         },
@@ -106,7 +118,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chegaram também uns publicanos, para serem batizados; e disseram-lhe: Mestre, que devemos fazer?"
+                    "text": "E chegaram também uns publicanos, para serem batizados; e disseram-lhe:"
+                },
+                {
+                    "speaker": "repentant_tax_collectors",
+                    "text": "Mestre, que devemos fazer?"
                 }
             ]
         },
@@ -115,7 +131,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Não exijais mais do que vos está ordenado."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Não exijais mais do que vos está ordenado."
                 }
             ]
         },
@@ -124,7 +144,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E uns soldados também lhe perguntaram: E nós, que devemos fazer? E ele lhes disse: Não maltrateis nem defraudeis a ninguém; e contentai-vos com vossos salários."
+                    "text": "E uns soldados também lhe perguntaram:"
+                },
+                {
+                    "speaker": "jordan_soldiers",
+                    "text": "E nós, que devemos fazer?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Não maltrateis nem defraudeis a ninguém; e contentai-vos com vossos salários."
                 }
             ]
         },
@@ -142,7 +174,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "João respondeu a todos: De fato, eu vos batizo com água, mas vem um que é mais poderoso do que eu, de quem eu não sou digno de desatar a tira das sandálias; ele vos batizará com o Espírito Santo e com fogo."
+                    "text": "João respondeu a todos:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "De fato, eu vos batizo com água, mas vem um que é mais poderoso do que eu, de quem eu não sou digno de desatar a tira das sandálias; ele vos batizará com o Espírito Santo e com fogo."
                 }
             ]
         },
@@ -150,7 +186,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Sua pá está na sua mão para limpar sua eira, e para juntar o trigo no seu celeiro; porém queimará a palha com fogo que nunca se apaga."
                 }
             ]
@@ -196,7 +232,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "e o Espírito Santo desceu sobre ele em forma corpórea, como pomba; e veio do céu uma voz: Tu és o meu Filho amado, em ti me agrado."
+                    "text": "e o Espírito Santo desceu sobre ele em forma corpórea, como pomba; e veio do céu uma voz:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tu és o meu Filho amado, em ti me agrado."
                 }
             ]
         },

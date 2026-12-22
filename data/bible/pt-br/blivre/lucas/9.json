@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: “Não tomeis nada convosco para o caminho: nem vara, nem bolsa, nem pão, nem dinheiro, nem tenhais duas túnicas cada um."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não tomeis nada convosco para o caminho: nem vara, nem bolsa, nem pão, nem dinheiro, nem tenhais duas túnicas cada um."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E em qualquer casa que entrardes, ficai ali, e dali saí."
                 }
             ]
@@ -42,8 +46,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E a todo os que não vos receberem, quando sairdes daquela cidade, sacudi até o pó dos vossos pés, em testemunho contra eles”."
+                    "speaker": "jesus",
+                    "text": "E a todo os que não vos receberem, quando sairdes daquela cidade, sacudi até o pó dos vossos pés, em testemunho contra eles."
                 }
             ]
         },
@@ -79,7 +83,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Herodes disse: “A João mandei degolar; quem, pois, é este, de quem tais coisas ouço?” E procurava vê-lo."
+                    "text": "E Herodes disse:"
+                },
+                {
+                    "speaker": "herod_antipas",
+                    "text": "A João mandei degolar; quem, pois, é este, de quem tais coisas ouço?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E procurava vê-lo."
                 }
             ]
         },
@@ -106,7 +118,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o dia já começava a declinar. Então os doze se aproximaram dele, e lhe disseram: “Despede a multidão, para irem aos lugares e aldeias ao redor, se agasalhem, e achem o que comer; porque aqui estamos em lugar deserto”."
+                    "text": "E o dia já começava a declinar. Então os doze se aproximaram dele, e lhe disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Despede a multidão, para irem aos lugares e aldeias ao redor, se agasalhem, e achem o que comer; porque aqui estamos em lugar deserto."
                 }
             ]
         },
@@ -115,7 +131,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele lhes disse: “Dai-lhes vós de comer”. E eles disseram: “Não temos mais que cinco pães e dois peixes; a não ser se formos nós mesmos comprar de comer para todo este povo”."
+                    "text": "Mas ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Dai-lhes vós de comer."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Não temos mais que cinco pães e dois peixes; a não ser se formos nós mesmos comprar de comer para todo este povo."
                 }
             ]
         },
@@ -124,7 +152,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque havia ali quase cinco mil homens. Então disse aos seus discípulos: “Fazei-os se sentarem em grupos de cinquenta em cinquenta”."
+                    "text": "Porque havia ali quase cinco mil homens. Então disse aos seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Fazei-os se sentarem em grupos de cinquenta em cinquenta."
                 }
             ]
         },
@@ -160,7 +192,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, quando ele estava orando só, e seus discípulos estavam com ele, que ele lhes perguntou: “Quem as multidões dizem que eu sou?”"
+                    "text": "E aconteceu que, quando ele estava orando só, e seus discípulos estavam com ele, que ele lhes perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem as multidões dizem que eu sou?"
                 }
             ]
         },
@@ -169,7 +205,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles responderam: “[Uns] , João Batista; outros, Elias; e outros, que algum dos profetas antigos ressuscitou”."
+                    "text": "E eles responderam:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "[Uns] , João Batista; outros, Elias; e outros, que algum dos profetas antigos ressuscitou."
                 }
             ]
         },
@@ -178,7 +218,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: “E vós, quem dizeis que eu sou?” E Pedro respondeu: “O Cristo de Deus”."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "E vós, quem dizeis que eu sou?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Pedro respondeu:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "O Cristo de Deus."
                 }
             ]
         },
@@ -196,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo: “É necessário que o Filho do homem sofra muitas coisas; que seja rejeitado pelos anciãos, pelos chefes dos sacerdotes, e pelos escribas; que seja morto, e que seja ressuscitado ao terceiro dia”."
+                    "text": "dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "É necessário que o Filho do homem sofra muitas coisas; que seja rejeitado pelos anciãos, pelos chefes dos sacerdotes, e pelos escribas; que seja morto, e que seja ressuscitado ao terceiro dia."
                 }
             ]
         },
@@ -205,7 +261,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia a todos: “Se alguém quer vir após mim, negue-se a si mesmo, tome cada dia sua cruz, e siga- me."
+                    "text": "E dizia a todos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se alguém quer vir após mim, negue-se a si mesmo, tome cada dia sua cruz, e siga- me."
                 }
             ]
         },
@@ -213,7 +273,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois quem quiser salvar sua vida a perderá; porém quem, por minha causa, perder a sua vida, esse a salvará."
                 }
             ]
@@ -222,7 +282,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque, que aproveita para alguém ganhar o mundo todo, e perder ou prejudicar a si mesmo?"
                 }
             ]
@@ -231,7 +291,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois quem se envergonhar de mim e das minhas palavras, dele o Filho do homem se envergonhará, quando vier na sua glória, e na do Pai, e dos santos anjos."
                 }
             ]
@@ -240,8 +300,8 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E em verdade vos digo que, dentre os que aqui estão, há alguns que não experimentarão a morte, até que vejam o Reino de Deus”."
+                    "speaker": "jesus",
+                    "text": "E em verdade vos digo que, dentre os que aqui estão, há alguns que não experimentarão a morte, até que vejam o Reino de Deus."
                 }
             ]
         },
@@ -295,7 +355,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, quando eles estavam saíndo da presença dele, Pedro disse a Jesus: “Mestre, é bom estarmos nós aqui. Façamos três tendas, uma para ti, uma para Moisés, e uma para Elias”, não sabendo o que dizia."
+                    "text": "E aconteceu que, quando eles estavam saíndo da presença dele, Pedro disse a Jesus:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Mestre, é bom estarmos nós aqui. Façamos três tendas, uma para ti, uma para Moisés, e uma para Elias,"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "não sabendo o que dizia."
                 }
             ]
         },
@@ -313,7 +381,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio uma voz da nuvem, que dizia: “Este é o meu Filho amado; a ele ouvi”."
+                    "text": "E veio uma voz da nuvem, que dizia:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Este é o meu Filho amado; a ele ouvi."
                 }
             ]
         },
@@ -340,7 +412,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que um homem da multidão clamou: “Mestre, rogo-te que vejas a meu filho, que é o único que tenho,"
+                    "text": "E eis que um homem da multidão clamou:"
+                },
+                {
+                    "speaker": "epileptic_father",
+                    "text": "Mestre, rogo-te que vejas a meu filho, que é o único que tenho,"
                 }
             ]
         },
@@ -348,7 +424,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "epileptic_father",
                     "text": "e eis que um espírito o toma, e de repente grita, e o convulsiona até espumar, e somente sai dele quando o maltrata severamente."
                 }
             ]
@@ -357,8 +433,8 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E roguei aos teus discípulos que o exupulsassem, mas não conseguiram”."
+                    "speaker": "epileptic_father",
+                    "text": "E roguei aos teus discípulos que o exupulsassem, mas não conseguiram."
                 }
             ]
         },
@@ -367,7 +443,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus respondeu: “Ó geração incrédula e perversa! Até quando estarei ainda convosco, e vos suportarei? Traze aqui teu filho”."
+                    "text": "E Jesus respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ó geração incrédula e perversa! Até quando estarei ainda convosco, e vos suportarei? Traze aqui teu filho."
                 }
             ]
         },
@@ -393,8 +473,8 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "“Ponde vós em vossos ouvidos estas palavras: que o Filho do homem será entregue nas mãos dos homens”."
+                    "speaker": "jesus",
+                    "text": "Ponde vós em vossos ouvidos estas palavras: que o Filho do homem será entregue nas mãos dos homens."
                 }
             ]
         },
@@ -430,7 +510,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse-lhes: “Quem receber esta criança em meu nome, a mim me recebe; e quem receber a mim, recebe o que me enviou; porque aquele que entre todos vós for o menor, esse será grande”."
+                    "text": "Então disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem receber esta criança em meu nome, a mim me recebe; e quem receber a mim, recebe o que me enviou; porque aquele que entre todos vós for o menor, esse será grande."
                 }
             ]
         },
@@ -439,7 +523,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "João respondeu: “Mestre, vimos um que em teu nome expulsava os demônios, e nós o proibimos, porque não segue conosco”."
+                    "text": "João respondeu:"
+                },
+                {
+                    "speaker": "john_apostle",
+                    "text": "Mestre, vimos um que em teu nome expulsava os demônios, e nós o proibimos, porque não segue conosco."
                 }
             ]
         },
@@ -448,7 +536,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: “Não o proibais, porque quem não é contra nós, é por nós”."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não o proibais, porque quem não é contra nós, é por nós."
                 }
             ]
         },
@@ -484,7 +576,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando seus discípulos, Tiago e João, viram [isso] , disseram: “Senhor, queres que digamos que desça fogo do céu e os consuma, como Elias também fez?”"
+                    "text": "Quando seus discípulos, Tiago e João, viram [isso] , disseram:"
+                },
+                {
+                    "speaker": "james_john",
+                    "text": "Senhor, queres que digamos que desça fogo do céu e os consuma, como Elias também fez?"
                 }
             ]
         },
@@ -511,7 +607,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, enquanto eles iam pelo caminho, alguém lhe disse: “Senhor, eu te seguirei para onde quer que fores”."
+                    "text": "E aconteceu que, enquanto eles iam pelo caminho, alguém lhe disse:"
+                },
+                {
+                    "speaker": "road_follower",
+                    "text": "Senhor, eu te seguirei para onde quer que fores."
                 }
             ]
         },
@@ -520,7 +620,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: “As raposas têm tocas, e as aves do céu, ninhos; mas o Filho do homem não tem onde deitar a cabeça”."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "As raposas têm tocas, e as aves do céu, ninhos; mas o Filho do homem não tem onde deitar a cabeça."
                 }
             ]
         },
@@ -529,7 +633,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a outro: “Segue-me”. Porém ele disse: “Senhor, deixa-me que primeiro eu vá, e eu enterre meu pai”."
+                    "text": "E disse a outro:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Segue-me."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém ele disse:"
+                },
+                {
+                    "speaker": "burying_man",
+                    "text": "Senhor, deixa-me que primeiro eu vá, e eu enterre meu pai."
                 }
             ]
         },
@@ -538,7 +654,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus lhe disse: “Deixa os mortos enterrarem os seus próprios mortos; tu, porém, vai, e anuncia o reino de Deus”."
+                    "text": "Mas Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Deixa os mortos enterrarem os seus próprios mortos; tu, porém, vai, e anuncia o reino de Deus."
                 }
             ]
         },
@@ -547,7 +667,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E outro também disse: “Senhor, eu te seguirei; mas deixa-me primeiro despedir dos que estão em minha casa”."
+                    "text": "E outro também disse:"
+                },
+                {
+                    "speaker": "farewell_man",
+                    "text": "Senhor, eu te seguirei; mas deixa-me primeiro despedir dos que estão em minha casa."
                 }
             ]
         },
@@ -556,7 +680,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: “Ninguém que colocar a sua mão no arado e olhar para trás é apto para o reino de Deus”."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ninguém que colocar a sua mão no arado e olhar para trás é apto para o reino de Deus."
                 }
             ]
         }

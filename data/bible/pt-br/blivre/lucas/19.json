@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando Jesus chegou a aquele lugar, olhando para cima, o viu, e disse-lhe: Zaqueu, apressa-te, e desce; porque hoje é necessário que eu fique em tua casa."
+                    "text": "E quando Jesus chegou a aquele lugar, olhando para cima, o viu, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Zaqueu, apressa-te, e desce; porque hoje é necessário que eu fique em tua casa."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos, vendo [isto] , murmuravam, dizendo: Ele entrou para se hospedar com um homem pecador."
+                    "text": "E todos, vendo [isto] , murmuravam, dizendo:"
+                },
+                {
+                    "speaker": "jericho_murmurers",
+                    "text": "Ele entrou para se hospedar com um homem pecador."
                 }
             ]
         },
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Zaqueu, levantando-se, disse ao Senhor: Senhor, eis que dou a metade de meus bens aos pobres; e se eu consegui algo enganando a alguém, eu [o] devolvo quatro vezes mais."
+                    "text": "E Zaqueu, levantando-se, disse ao Senhor:"
+                },
+                {
+                    "speaker": "zacchaeus",
+                    "text": "Senhor, eis que dou a metade de meus bens aos pobres; e se eu consegui algo enganando a alguém, eu [o] devolvo quatro vezes mais."
                 }
             ]
         },
@@ -79,7 +91,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: Hoje houve salvação nesta casa, porque ele também é filho de Abraão."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Hoje houve salvação nesta casa, porque ele também é filho de Abraão."
                 }
             ]
         },
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque o Filho do homem veio para buscar, e para salvar o que tinha se perdido."
                 }
             ]
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois: Um certo homem nobre partiu para uma terra distante."
+                    "text": "Disse, pois:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Um certo homem nobre partiu para uma terra distante."
                 }
             ]
         },
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E chamando dez servos seus, deu-lhes dez minas, e disse-lhes: Investi até que eu venha;"
                 }
             ]
@@ -123,7 +143,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E seus cidadãos o odiavam; e mandaram representantes depois dele, dizendo: Não queremos que este reine sobre nós."
                 }
             ]
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E aconteceu que, quando ele voltou, tendo tomado o reino, disse que lhe chamassem a aqueles servos, a quem tinha dado o dinheiro, para saber o que cada um tinha ganho fazendo investimentos."
                 }
             ]
@@ -141,7 +161,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E veio o primeiro, dizendo: Senhor, tua mina rendeu outras dez minas."
                 }
             ]
@@ -150,7 +170,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ele lhe disse: Ótimo, bom servo! Por teres sido fiel no pouco, terás autoridade sobre dez cidades."
                 }
             ]
@@ -159,7 +179,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E veio o segundo, dizendo: Senhor, tua mina rendeu cinco minas."
                 }
             ]
@@ -168,7 +188,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E disse também a este: E tu [governarás] cinco cidades."
                 }
             ]
@@ -177,7 +197,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E veio outro, dizendo: Eis aqui tua mina, que guardei em um lenço."
                 }
             ]
@@ -186,7 +206,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque tive medo de ti, que és um homem rigoroso, que tomas o que não puseste, e colhes o que não semeaste."
                 }
             ]
@@ -195,7 +215,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém ele lhe disse: Servo mau, por tua boca eu te julgarei; tu sabias que eu era um homem rigoroso, que tomo o que não pus, e que colho o que não semeei;"
                 }
             ]
@@ -204,7 +224,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por que, então, não puseste meu dinheiro no banco; e quando eu viesse, o receberia de volta com juros?"
                 }
             ]
@@ -213,7 +233,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E disse aos que estavam com ele: Tirai-lhe a mina, e dai-a ao que tem as dez minas."
                 }
             ]
@@ -222,7 +242,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eles lhe disseram: Senhor, ele [já] tem dez minas."
                 }
             ]
@@ -231,7 +251,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "[O senhor respondeu:] Porque eu vos digo, que todo aquele que tiver, lhe será dado; mas ao que não tiver, até o que tem, lhe será tirado."
                 }
             ]
@@ -240,7 +260,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém a aqueles meus inimigos, que não quiseram que eu reinasse sobre eles, trazei [- os] aqui, e matai [-os] diante de mim."
                 }
             ]
@@ -268,7 +288,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Ide à aldeia que está em frente; onde, ao entrardes, achareis um potro atado, em que ninguém jamais se sentou; soltai-o, e trazei [-o] ."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide à aldeia que está em frente; onde, ao entrardes, achareis um potro atado, em que ninguém jamais se sentou; soltai-o, e trazei [-o] ."
                 }
             ]
         },
@@ -276,7 +300,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se alguém vos perguntar: Por que [o] soltais? Direis assim a ele: Porque o Senhor precisa dele."
                 }
             ]
@@ -295,7 +319,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E soltando o potro, seus donos lhe disseram: Por que soltais o potro?"
+                    "text": "E soltando o potro, seus donos lhe disseram:"
+                },
+                {
+                    "speaker": "colt_owners",
+                    "text": "Por que soltais o potro?"
                 }
             ]
         },
@@ -304,7 +332,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: O Senhor precisa dele."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "colt_disciples",
+                    "text": "O Senhor precisa dele."
                 }
             ]
         },
@@ -340,7 +372,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Bendito o Rei que vem em nome do Senhor; paz no céu, e glória nas alturas."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "praising_disciples",
+                    "text": "Bendito o Rei que vem em nome do Senhor; paz no céu, e glória nas alturas."
                 }
             ]
         },
@@ -349,7 +385,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguns dos fariseus da multidão lhe disseram: Mestre, repreende a teus discípulos."
+                    "text": "E alguns dos fariseus da multidão lhe disseram:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Mestre, repreende a teus discípulos."
                 }
             ]
         },
@@ -358,7 +398,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo ele, disse-lhes: Digo-vos, que se estes se calarem, as pedras clamariam."
+                    "text": "E respondendo ele, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Digo-vos, que se estes se calarem, as pedras clamariam."
                 }
             ]
         },
@@ -376,7 +420,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Ah, se tu também conhecesses, pelo menos neste teu dia, aquilo que lhe traria paz! Mas agora [isto] está escondido de teus olhos."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ah, se tu também conhecesses, pelo menos neste teu dia, aquilo que lhe traria paz! Mas agora [isto] está escondido de teus olhos."
                 }
             ]
         },
@@ -384,7 +432,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque dias virão sobre ti, em que teus inimigos lhe cercarão com barricadas, e ao redor te sitiarão, e lhe pressionarão por todos os lados."
                 }
             ]
@@ -393,7 +441,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E derrubarão a ti, e a teus filhos; e não deixarão em ti pedra sobre pedra, porque não conheceste o tempo em que foste visitada."
                 }
             ]
@@ -412,7 +460,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo-lhes: Está escrito: Minha casa é casa de oração; Mas vós a tendes feito um esconderijo de ladrões."
+                    "text": "Dizendo-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Está escrito: Minha casa é casa de oração; Mas vós a tendes feito um esconderijo de ladrões."
                 }
             ]
         },

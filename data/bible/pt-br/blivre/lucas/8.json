@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Saiu um semeador a semear sua semente; e quando semeava, caiu uma [parte] junto ao caminho, e foi pisada, e as aves do céu a comeram."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outra [parte] caiu sobre a pedra; e nascida, secou-se, porque não tinha umidade."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outra [parte] caiu entre espinhos, e nascendo com ela, os espinhos a sufocaram."
                 }
             ]
@@ -69,8 +69,16 @@
             "verse": 8,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "E outra [parte] caiu em boa terra, e nascida, produziu fruto a cem por um."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E outra [parte] caiu em boa terra, e nascida, produziu fruto a cem por um. Depois que disse coisas, exclamava: Quem tem ouvidos para ouvir, ouça."
+                    "text": "Depois que disse coisas, exclamava:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem tem ouvidos para ouvir, ouça."
                 }
             ]
         },
@@ -79,7 +87,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os seus discípulos lhe perguntaram: Que parábola é esta?"
+                    "text": "E os seus discípulos lhe perguntaram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Que parábola é esta?"
                 }
             ]
         },
@@ -88,7 +100,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele disse: A vós é dado conhecer os mistérios do reino de Deus; mas aos outros por parábolas, para que vendo, não vejam; e ouvindo, não entendam."
+                    "text": "Ele disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A vós é dado conhecer os mistérios do reino de Deus; mas aos outros por parábolas, para que vendo, não vejam; e ouvindo, não entendam."
                 }
             ]
         },
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Esta é, pois, a parábola: a semente é a palavra de Deus."
                 }
             ]
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Os que estão junto ao caminho são os que ouviram; depois vem o diabo, e tira-lhes do coração a palavra, para que não creiam nem se salvem."
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E os que estão sobre a pedra são os que, quando ouvem, recebem a palavra com alegria, mas esses não têm raiz, pois creem por algum tempo, mas no tempo da tentação se desviam."
                 }
             ]
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o que caiu entre espinhos são os que ouviram, e indo, sufocam-se com as preocupações, e riquezas, e prazeres da vida, e não produzem bom fruto."
                 }
             ]
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o que caiu em boa terra, estes são os que, ouvindo a palavra, conservam-na num coração honesto e bom, e dão fruto que permanece."
                 }
             ]
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ninguém, quando acende uma lâmpada, cobre-a com algum vaso, ou a põe debaixo da cama; em vez disso põe na luminária, para que os que entram vejam a luz."
                 }
             ]
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque não há coisa oculta que não venha a se manifestar; nem coisa escondida que não venha a ser conhecida, e chegada à luz."
                 }
             ]
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, prestai atenção a como ouvis; pois àquele que tiver lhe será dado; e àquele que não tiver, até o que lhe parece ter, dele será tirado."
                 }
             ]
@@ -187,7 +203,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém, ele lhes respondeu: “Minha mãe e meus irmãos são aqueles que ouvem a palavra de Deus e a praticam”."
+                    "text": "Porém, ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Minha mãe e meus irmãos são aqueles que ouvem a palavra de Deus e a praticam."
                 }
             ]
         },
@@ -196,7 +216,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu, num daqueles dias, que [Jesus] entrou em um barco com seus discípulos, e disse-lhes: “Passemos para o outro lado do lago”. E partiram."
+                    "text": "E aconteceu, num daqueles dias, que [Jesus] entrou em um barco com seus discípulos, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Passemos para o outro lado do lago."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E partiram."
                 }
             ]
         },
@@ -214,7 +242,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então se aproximaram dele e o despertaram, dizendo: “Mestre, Mestre, estamos perecendo!” E ele se levantou, repreendeu o vento e as ondas da água; e pararam, e fez-se bonança."
+                    "text": "Então se aproximaram dele e o despertaram, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Mestre, Mestre, estamos perecendo!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele se levantou, repreendeu o vento e as ondas da água; e pararam, e fez-se bonança."
                 }
             ]
         },
@@ -223,7 +259,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: “Onde está a vossa fé?” Mas eles, temendo, admiravam-se, e diziam uns aos outros: “Quem é este, que manda até aos ventos, e à água, e lhe obedecem?”"
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Onde está a vossa fé?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas eles, temendo, admiravam-se, e diziam uns aos outros:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Quem é este, que manda até aos ventos, e à água, e lhe obedecem?"
                 }
             ]
         },
@@ -250,7 +298,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele viu Jesus, então exclamou, prostrou-se diante dele, e disse com grande voz: “O que eu tenho contigo, Jesus, Filho do Deus Altíssimo? Rogo-te que não me atormentes.”"
+                    "text": "Ele viu Jesus, então exclamou, prostrou-se diante dele, e disse com grande voz:"
+                },
+                {
+                    "speaker": "legion",
+                    "text": "O que eu tenho contigo, Jesus, Filho do Deus Altíssimo? Rogo-te que não me atormentes."
                 }
             ]
         },
@@ -268,7 +320,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe perguntou: “Qual é teu nome?” E ele disse: “Legião” (porque muitos demônios tinham entrado nele)."
+                    "text": "E Jesus lhe perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Qual é teu nome?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "legion",
+                    "text": "Legião"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(porque muitos demônios tinham entrado nele)."
                 }
             ]
         },
@@ -348,8 +416,12 @@
             "verse": 39,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Volta para tua casa, e conta como foram grandes as coisas que Deus te fez."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "“Volta para tua casa, e conta como foram grandes as coisas que Deus te fez”. Ele se foi, e pregou por toda a cidade, como foram grandes as coisas que Jesus lhe tinha feito."
+                    "text": "Ele se foi, e pregou por toda a cidade, como foram grandes as coisas que Jesus lhe tinha feito."
                 }
             ]
         },
@@ -403,7 +475,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus disse: “Quem me tocou?” Enquanto todos negavam, disse Pedro: Mestre, as multidões te apertam e empurram!"
+                    "text": "E Jesus disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem me tocou?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Enquanto todos negavam, disse Pedro:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Mestre, as multidões te apertam e empurram!"
                 }
             ]
         },
@@ -412,7 +496,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus disse: “Alguém me tocou, pois sei que poder saiu de mim”."
+                    "text": "Jesus disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Alguém me tocou, pois sei que poder saiu de mim."
                 }
             ]
         },
@@ -430,7 +518,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Filha, a tua fé te sarou; vai em paz”."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Filha, a tua fé te sarou; vai em paz."
                 }
             ]
         },
@@ -439,7 +531,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Estando ele ainda falando, veio um da [casa] do chefe da sinagoga, que lhe disse: “Tua filha já está morta, não incomodes o Mestre.”"
+                    "text": "Estando ele ainda falando, veio um da [casa] do chefe da sinagoga, que lhe disse:"
+                },
+                {
+                    "speaker": "jairus_messenger",
+                    "text": "Tua filha já está morta, não incomodes o Mestre."
                 }
             ]
         },
@@ -448,7 +544,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém quando Jesus o ouviu, respondeu-lhe: “Não temas; crê somente, e ela será curada”."
+                    "text": "Porém quando Jesus o ouviu, respondeu-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não temas; crê somente, e ela será curada."
                 }
             ]
         },
@@ -466,7 +566,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos choravam e lamentavam por ela; mas ele disse: “Não choreis; ela não está morta, mas dorme”."
+                    "text": "E todos choravam e lamentavam por ela; mas ele disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não choreis; ela não está morta, mas dorme."
                 }
             ]
         },
@@ -484,7 +588,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém ele, depois de expulsá-los todos, segurou a mão dela e clamou: “Levanta-te, menina”."
+                    "text": "Porém ele, depois de expulsá-los todos, segurou a mão dela e clamou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Levanta-te, menina."
                 }
             ]
         },

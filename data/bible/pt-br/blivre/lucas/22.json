@@ -70,7 +70,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [Jesus] mandou a Pedro, e a João, dizendo: Ide, preparai-nos a páscoa, para que [a] comamos."
+                    "text": "E [Jesus] mandou a Pedro, e a João, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide, preparai-nos a páscoa, para que [a] comamos."
                 }
             ]
         },
@@ -79,7 +83,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Onde queres que [a] preparemos?"
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "peter_john",
+                    "text": "Onde queres que [a] preparemos?"
                 }
             ]
         },
@@ -88,7 +96,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Eis que, quando entrardes na cidade, um homem com um vaso de água vos encontrará; segui-o até a casa onde ele entrar."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eis que, quando entrardes na cidade, um homem com um vaso de água vos encontrará; segui-o até a casa onde ele entrar."
                 }
             ]
         },
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E direis ao dono da casa: O Mestre te diz: Onde está o salão onde comerei a páscoa com meus discípulos?"
                 }
             ]
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então ele vos mostrará um grande salão já arrumado; preparai-a ali."
                 }
             ]
@@ -133,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Muito desejei comer convosco esta páscoa, antes que eu sofra."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Muito desejei comer convosco esta páscoa, antes que eu sofra."
                 }
             ]
         },
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque eu vos digo, que dela não mais comerei, até que [isto] se cumpra no Reino de Deus."
                 }
             ]
@@ -151,7 +167,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando o copo, e tendo agradecido [a Deus] ,disse: Tomai-o, e reparti [-o] entre vós."
+                    "text": "E tomando o copo, e tendo agradecido [a Deus] ,disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tomai-o, e reparti [-o] entre vós."
                 }
             ]
         },
@@ -159,7 +179,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque vos digo, que do fruto da videira eu não beberei, até que o Reino de Deus venha."
                 }
             ]
@@ -169,7 +189,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando o pão, e tendo agradecido [a Deus] ,partiu-o, e o deu a eles, dizendo: Isto é o meu corpo, que é dado por vós; fazei isto em memória de mim."
+                    "text": "E tomando o pão, e tendo agradecido [a Deus] ,partiu-o, e o deu a eles, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Isto é o meu corpo, que é dado por vós; fazei isto em memória de mim."
                 }
             ]
         },
@@ -178,7 +202,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "De modo semelhante também com o copo, depois da ceia, disse: Este copo [é] o Novo Testamento em meu sangue, que é derramado por vós."
+                    "text": "De modo semelhante também com o copo, depois da ceia, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Este copo [é] o Novo Testamento em meu sangue, que é derramado por vós."
                 }
             ]
         },
@@ -186,7 +214,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém eis que a mão do que me trai [está] comigo à mesa."
                 }
             ]
@@ -195,7 +223,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E realmente o Filho do homem vai conforme o que está determinado; mas ai daquele homem por quem é traído!"
                 }
             ]
@@ -223,7 +251,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [Jesus] lhes disse: Os reis dos gentios os dominam, e os que exercem autoridade sobre eles são chamados de benfeitores;"
+                    "text": "E [Jesus] lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Os reis dos gentios os dominam, e os que exercem autoridade sobre eles são chamados de benfeitores;"
                 }
             ]
         },
@@ -231,7 +263,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas não [seja] assim entre vós; antes o maior de vós seja como o menor; e o que lidera, como o que serve."
                 }
             ]
@@ -240,7 +272,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque qual é maior? O que se senta [à mesa] ,ou o que serve? Por acaso não é o que se senta [à mesa] ? Porém eu estou entre vós como aquele que serve."
                 }
             ]
@@ -249,7 +281,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E vós sois os que tendes permanecido comigo em minhas tentações."
                 }
             ]
@@ -258,7 +290,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eu vos determino um Reino, assim como meu pai o determinou a mim."
                 }
             ]
@@ -267,7 +299,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Para que em meu Reino, comais e bebais à minha mesa; e vos senteis sobre tronos, julgando as doze tribos de Israel."
                 }
             ]
@@ -277,7 +309,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse também o Senhor: Simão, Simão; eis que Satanás vos pediu, para [vos] peneirar como trigo;"
+                    "text": "Disse também o Senhor:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Simão, Simão; eis que Satanás vos pediu, para [vos] peneirar como trigo;"
                 }
             ]
         },
@@ -285,7 +321,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas eu roguei por ti, que tua fé não se acabe; e quando tu te converteres, fortaleça teus irmãos."
                 }
             ]
@@ -295,7 +331,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Senhor, estou preparado para ir contigo até à prisão, e à morte."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, estou preparado para ir contigo até à prisão, e à morte."
                 }
             ]
         },
@@ -304,7 +344,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele disse: Pedro, eu te digo que hoje o galo não cantará, antes que me negues três vezes que me conheces."
+                    "text": "Mas ele disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Pedro, eu te digo que hoje o galo não cantará, antes que me negues três vezes que me conheces."
                 }
             ]
         },
@@ -313,7 +357,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a eles: Quando vos mandei sem bolsa, e sem sacola, e sem sandálias, por acaso algo vos faltou?E disseram: Nada."
+                    "text": "E disse a eles:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quando vos mandei sem bolsa, e sem sacola, e sem sandálias, por acaso algo vos faltou?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Nada."
                 }
             ]
         },
@@ -322,7 +378,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então, ele lhes disse: Mas agora, quem tem bolsa, tome-a, como também a sacola; e o que não tem espada, venda sua roupa, e compre uma."
+                    "text": "Então, ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Mas agora, quem tem bolsa, tome-a, como também a sacola; e o que não tem espada, venda sua roupa, e compre uma."
                 }
             ]
         },
@@ -330,7 +390,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque eu vos digo, que ainda é necessário que se cumpra em mim aquilo que está escrito: E ele foi contado com os malfeitores. Porque aquilo que é sobre mim tem que se cumprir."
                 }
             ]
@@ -340,7 +400,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: Senhor, eis aqui duas espadas.E ele lhes disse: É o suficiente."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Senhor, eis aqui duas espadas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "É o suficiente."
                 }
             ]
         },
@@ -358,7 +430,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando chegou a aquele lugar, disse-lhes: Orai para que não entreis em tentação."
+                    "text": "E quando chegou a aquele lugar, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Orai para que não entreis em tentação."
                 }
             ]
         },
@@ -376,7 +452,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Pai, se tu quiseres, passa este copo de mim; porém não se faça minha vontade, mas a tua."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Pai, se tu quiseres, passa este copo de mim; porém não se faça minha vontade, mas a tua."
                 }
             ]
         },
@@ -412,7 +492,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Por que estais dormindo? Levantai-vos, e orai, para que não entreis em tentação."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que estais dormindo? Levantai-vos, e orai, para que não entreis em tentação."
                 }
             ]
         },
@@ -430,7 +514,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: Judas, com um beijo trais ao Filho do homem?"
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Judas, com um beijo trais ao Filho do homem?"
                 }
             ]
         },
@@ -439,7 +527,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os que estavam com ele, vendo o que iria acontecer, disseram-lhe: Senhor, feriremos com a espada?"
+                    "text": "E os que estavam com ele, vendo o que iria acontecer, disseram-lhe:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Senhor, feriremos com a espada?"
                 }
             ]
         },
@@ -457,7 +549,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo Jesus, disse: Para com isto! E tocando-lhe a orelha, o curou."
+                    "text": "E respondendo Jesus, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Para com isto!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tocando-lhe a orelha, o curou."
                 }
             ]
         },
@@ -466,7 +566,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jesus aos chefes dos sacerdotes, e aos oficiais do Templo, e aos anciãos, que tinham vindo contra ele: Como [se eu fosse] ladrão, saístes com espadas e bastões?"
+                    "text": "E disse Jesus aos chefes dos sacerdotes, e aos oficiais do Templo, e aos anciãos, que tinham vindo contra ele:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Como [se eu fosse] ladrão, saístes com espadas e bastões?"
                 }
             ]
         },
@@ -474,7 +578,7 @@
             "verse": 53,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Estando eu convosco todo dia no Templo, contra mim não me prendestes; mas esta é a vossa hora, e [sob] a autoridade das trevas."
                 }
             ]
@@ -502,7 +606,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E uma serva, vendo-o sentado junto ao fogo, fixando o olhos nele, disse: Este também estava com ele."
+                    "text": "E uma serva, vendo-o sentado junto ao fogo, fixando o olhos nele, disse:"
+                },
+                {
+                    "speaker": "courtyard_maid",
+                    "text": "Este também estava com ele."
                 }
             ]
         },
@@ -511,7 +619,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém ele o negou, dizendo: Mulher, eu não o conheço."
+                    "text": "Porém ele o negou, dizendo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Mulher, eu não o conheço."
                 }
             ]
         },
@@ -520,7 +632,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E pouco depois, outro o viu, e disse: Também tu és um deles."
+                    "text": "E pouco depois, outro o viu, e disse:"
+                },
+                {
+                    "speaker": "courtyard_man",
+                    "text": "Também tu és um deles."
                 }
             ]
         },
@@ -529,7 +645,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando já tinha passado quase uma hora, outro afirmava, dizendo: Verdadeiramente também este estava com ele, porque também é galileu."
+                    "text": "E quando já tinha passado quase uma hora, outro afirmava, dizendo:"
+                },
+                {
+                    "speaker": "courtyard_accuser",
+                    "text": "Verdadeiramente também este estava com ele, porque também é galileu."
                 }
             ]
         },
@@ -538,7 +658,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro disse: Homem, não sei o que dizes.E logo, estando ele ainda falando, cantou o galo."
+                    "text": "E Pedro disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Homem, não sei o que dizes."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E logo, estando ele ainda falando, cantou o galo."
                 }
             ]
         },
@@ -574,7 +702,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E cobrindo-o, perguntavam, dizendo: Profetiza, quem é o que te feriu?"
+                    "text": "E cobrindo-o, perguntavam, dizendo:"
+                },
+                {
+                    "speaker": "mocking_guards",
+                    "text": "Profetiza, quem é o que te feriu?"
                 }
             ]
         },
@@ -601,7 +733,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo, Tu és o Cristo? Dize-nos. E ele lhes disse: Se eu vos disser, não o crereis."
+                    "text": "dizendo,"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Tu és o Cristo? Dize-nos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se eu vos disser, não o crereis."
                 }
             ]
         },
@@ -609,7 +753,7 @@
             "verse": 68,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E também se eu perguntar, não me respondereis, nem [me] soltareis."
                 }
             ]
@@ -618,7 +762,7 @@
             "verse": 69,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A partir de agora o Filho do homem se sentará à direita do poder de Deus."
                 }
             ]
@@ -628,7 +772,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos disseram: Então tu és o Filho de Deus?E ele lhes disse: Vós dizeis que eu sou."
+                    "text": "E todos disseram:"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Então tu és o Filho de Deus?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vós dizeis que eu sou."
                 }
             ]
         },
@@ -637,7 +793,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: Para que precisamos de mais testemunho? Pois nós mesmos o ouvimos de sua boca."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Para que precisamos de mais testemunho? Pois nós mesmos o ouvimos de sua boca."
                 }
             ]
         }

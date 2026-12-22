@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E começaram a acusá-lo, dizendo: Encontramos este [homem] ,que perverte a nação, e proíbe dar tributo a César, dizendo que ele mesmo é Cristo, o Rei."
+                    "text": "E começaram a acusá-lo, dizendo:"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Encontramos este [homem] ,que perverte a nação, e proíbe dar tributo a César, dizendo que ele mesmo é Cristo, o Rei."
                 }
             ]
         },
@@ -25,7 +29,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pilatos lhe perguntou, dizendo: Tu és o Rei dos judeus?E respondendo, ele lhe disse: Tu o dizes."
+                    "text": "E Pilatos lhe perguntou, dizendo:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Tu és o Rei dos judeus?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondendo, ele lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu o dizes."
                 }
             ]
         },
@@ -34,7 +50,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pilatos disse aos chefes dos sacerdotes, e às multidões: Não acho culpa nenhuma neste homem."
+                    "text": "E Pilatos disse aos chefes dos sacerdotes, e às multidões:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Não acho culpa nenhuma neste homem."
                 }
             ]
         },
@@ -43,7 +63,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas eles insistiam, dizendo: Ele incita ao povo, ensinando por toda a Judeia, começando desde a Galileia até aqui."
+                    "text": "Mas eles insistiam, dizendo:"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Ele incita ao povo, ensinando por toda a Judeia, começando desde a Galileia até aqui."
                 }
             ]
         },
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pilate",
                     "text": "Vós me trouxestes a este homem, como que perverte o povo; e eis que eu, examinando-o em vossa presença, nenhuma culpa eu acho neste homem, das de que o acusais."
                 }
             ]
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pilate",
                     "text": "E nem também Herodes; porque a ele eu vos remeti; e eis que ele nada fez para que seja digno de morte."
                 }
             ]
@@ -141,7 +165,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pilate",
                     "text": "Então eu o castigarei, e [depois] o soltarei."
                 }
             ]
@@ -160,7 +184,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém todos clamavam juntos, dizendo: Tirai-o daqui! E soltai Barrabás para nós!"
+                    "text": "Porém todos clamavam juntos, dizendo:"
+                },
+                {
+                    "speaker": "pilate_crowd",
+                    "text": "Tirai-o daqui! E soltai Barrabás para nós!"
                 }
             ]
         },
@@ -187,7 +215,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas eles clamavam, dizendo: Crucifica [-o] ! crucifica-o!"
+                    "text": "Mas eles clamavam, dizendo:"
+                },
+                {
+                    "speaker": "pilate_crowd",
+                    "text": "Crucifica [-o] ! crucifica-o!"
                 }
             ]
         },
@@ -196,7 +228,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse a terceira vez: Pois que mal este fez? Nenhuma culpa de morte nele eu achei. Então eu o castigarei, e [depois] o soltarei."
+                    "text": "E ele lhes disse a terceira vez:"
+                },
+                {
+                    "speaker": "pilate",
+                    "text": "Pois que mal este fez? Nenhuma culpa de morte nele eu achei. Então eu o castigarei, e [depois] o soltarei."
                 }
             ]
         },
@@ -250,7 +286,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus, virando-se para elas, disse: Filhas de Jerusalém, não choreis por mim, mas chorai por vós mesmas, e por vossos filhos."
+                    "text": "E Jesus, virando-se para elas, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Filhas de Jerusalém, não choreis por mim, mas chorai por vós mesmas, e por vossos filhos."
                 }
             ]
         },
@@ -258,7 +298,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque eis que vêm dias em que dirão: Bem-aventuradas as estéreis, e os ventres que não deram a luz, e os peitos que não amamentaram."
                 }
             ]
@@ -267,7 +307,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então começarão a dizer aos montes: Cai sobre nós; E aos morros: Cobri-nos!"
                 }
             ]
@@ -276,7 +316,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque, se fazem isto à árvore verde, o que se fará com a [árvore] seca?"
                 }
             ]
@@ -304,7 +344,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus dizia: Pai, perdoa-lhes, porque não sabem o que fazem. E, repartindo suas roupas, lançaram sortes."
+                    "text": "E Jesus dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Pai, perdoa-lhes, porque não sabem o que fazem."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E, repartindo suas roupas, lançaram sortes."
                 }
             ]
         },
@@ -313,7 +361,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o povo estava olhando; e os líderes também zombavam com eles, dizendo: Salvou a outros, salve agora a si mesmo, se é o Cristo, o escolhido de Deus."
+                    "text": "E o povo estava olhando; e os líderes também zombavam com eles, dizendo:"
+                },
+                {
+                    "speaker": "mocking_rulers",
+                    "text": "Salvou a outros, salve agora a si mesmo, se é o Cristo, o escolhido de Deus."
                 }
             ]
         },
@@ -331,7 +383,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizendo: Se tu és o Rei dos judeus, salva a ti mesmo."
+                    "text": "E dizendo:"
+                },
+                {
+                    "speaker": "soldiers",
+                    "text": "Se tu és o Rei dos judeus, salva a ti mesmo."
                 }
             ]
         },
@@ -349,7 +405,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um dos malfeitores que estavam pendurados o insultava, dizendo: Se tu és o Cristo, salva a ti mesmo, e a nós."
+                    "text": "E um dos malfeitores que estavam pendurados o insultava, dizendo:"
+                },
+                {
+                    "speaker": "mocking_criminal",
+                    "text": "Se tu és o Cristo, salva a ti mesmo, e a nós."
                 }
             ]
         },
@@ -358,7 +418,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém o outro, respondendo, repreendia-o, dizendo: Tu ainda não temes a Deus, [mesmo] estando na mesma condenação?"
+                    "text": "Porém o outro, respondendo, repreendia-o, dizendo:"
+                },
+                {
+                    "speaker": "repentant_criminal",
+                    "text": "Tu ainda não temes a Deus, [mesmo] estando na mesma condenação?"
                 }
             ]
         },
@@ -366,7 +430,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "repentant_criminal",
                     "text": "E nós realmente [estamos sendo punidos] justamente, porque estamos recebendo de volta merecidamente por aquilo que praticamos; mas este nada fez de errado."
                 }
             ]
@@ -376,7 +440,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a Jesus: Senhor, lembra-te de mim, quando chegares em teu Reino."
+                    "text": "E disse a Jesus:"
+                },
+                {
+                    "speaker": "repentant_criminal",
+                    "text": "Senhor, lembra-te de mim, quando chegares em teu Reino."
                 }
             ]
         },
@@ -385,7 +453,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: Em verdade te digo, hoje estarás comigo no paraíso."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade te digo, hoje estarás comigo no paraíso."
                 }
             ]
         },
@@ -412,7 +484,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus, clamando em alta voz, disse: Pai, em tuas mãos eu entrego meu espírito.E tendo dito isto, parou de respirar."
+                    "text": "E Jesus, clamando em alta voz, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Pai, em tuas mãos eu entrego meu espírito."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tendo dito isto, parou de respirar."
                 }
             ]
         },
@@ -421,7 +501,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o centurião, vendo o o que tinha acontecido, deu glória a Deus, dizendo: Verdadeiramente este homem era justo."
+                    "text": "E o centurião, vendo o o que tinha acontecido, deu glória a Deus, dizendo:"
+                },
+                {
+                    "speaker": "centurion_cross",
+                    "text": "Verdadeiramente este homem era justo."
                 }
             ]
         },

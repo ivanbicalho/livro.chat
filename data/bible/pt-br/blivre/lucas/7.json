@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles vieram a Jesus, e rogaram-lhe com urgência, dizendo: Ele é digno de lhe concederes isto,"
+                    "text": "Eles vieram a Jesus, e rogaram-lhe com urgência, dizendo:"
+                },
+                {
+                    "speaker": "jewish_elders",
+                    "text": "Ele é digno de lhe concederes isto,"
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jewish_elders",
                     "text": "porque ele ama a nossa nação, e ele mesmo construiu a nossa sinagoga."
                 }
             ]
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus foi com eles; mas quando já não estava longe da casa, o centurião enviou uns amigos, dizendo-lhe: “Senhor, não te incomodes, porque não sou digno que entres abaixo do meu telhado."
+                    "text": "Jesus foi com eles; mas quando já não estava longe da casa, o centurião enviou uns amigos, dizendo-lhe:"
+                },
+                {
+                    "speaker": "centurion_capernaum",
+                    "text": "Senhor, não te incomodes, porque não sou digno que entres abaixo do meu telhado."
                 }
             ]
         },
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "centurion_capernaum",
                     "text": "Por isso que nem mesmo me considerei digno de vir a ti; mas diz uma palavra, e seja o meu servo sarado."
                 }
             ]
@@ -69,8 +77,8 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque também eu sou homem subordinado à autoridade, e tenho soldados sob o meu comando, e digo a este: 'Vai', e ele vai; e a outro: 'Vem', e ele vem; e a meu servo: 'Faz isto', e ele faz”."
+                    "speaker": "centurion_capernaum",
+                    "text": "Porque também eu sou homem subordinado à autoridade, e tenho soldados sob o meu comando, e digo a este: 'Vai', e ele vai; e a outro: 'Vem', e ele vem; e a meu servo: 'Faz isto', e ele faz."
                 }
             ]
         },
@@ -79,7 +87,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Jesus ouviu isso, admirou-se dele; então se virou, e disse à multidão que o seguia: Digo-vos que nem mesmo em Israel achei tanta fé."
+                    "text": "Quando Jesus ouviu isso, admirou-se dele; então se virou, e disse à multidão que o seguia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Digo-vos que nem mesmo em Israel achei tanta fé."
                 }
             ]
         },
@@ -115,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando o Senhor a viu, comoveu-se de intima compaixão por ela, e disse-lhe: Não chores."
+                    "text": "Quando o Senhor a viu, comoveu-se de intima compaixão por ela, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não chores."
                 }
             ]
         },
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então se aproximou, tocou o caixão (e os que a levavam, pararam), e disse: Jovem, a ti eu digo: levanta-te."
+                    "text": "Então se aproximou, tocou o caixão (e os que a levavam, pararam), e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Jovem, a ti eu digo: levanta-te."
                 }
             ]
         },
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Todos se encheram de temor, e glorificavam a Deus, dizendo: “Um grande profeta se levantou entre nós, e Deus visitou o seu povo!”"
+                    "text": "Todos se encheram de temor, e glorificavam a Deus, dizendo:"
+                },
+                {
+                    "speaker": "naim_crowd",
+                    "text": "Um grande profeta se levantou entre nós, e Deus visitou o seu povo!"
                 }
             ]
         },
@@ -169,7 +193,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então João chamou dois de seus discípulos, e os enviou ao Senhor, dizendo: “És tu aquele que havia de vir, ou esperamos outro?”"
+                    "text": "Então João chamou dois de seus discípulos, e os enviou ao Senhor, dizendo:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "És tu aquele que havia de vir, ou esperamos outro?"
                 }
             ]
         },
@@ -178,7 +206,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando aqueles homens vieram a ele, disseram: “João Batista nos enviou a ti, dizendo: 'És tu aquele que havia de vir, ou esperamos outro?'”"
+                    "text": "E quando aqueles homens vieram a ele, disseram:"
+                },
+                {
+                    "speaker": "john_disciples",
+                    "text": "João Batista nos enviou a ti, dizendo: 'És tu aquele que havia de vir, ou esperamos outro?'"
                 }
             ]
         },
@@ -196,7 +228,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes respondeu: Ide, e anunciai a João as coisas que tendes visto e ouvido: que os cegos veem, os mancos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e aos pobres é anunciado o Evangelho."
+                    "text": "E ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide, e anunciai a João as coisas que tendes visto e ouvido: que os cegos veem, os mancos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e aos pobres é anunciado o Evangelho."
                 }
             ]
         },
@@ -204,7 +240,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E bendito é aquele que não se ofender em mim."
                 }
             ]
@@ -214,7 +250,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando os mensageiros de João se foram, [Jesus] começou a dizer às multidões acerca de João: Que saístes para ver no deserto? Alguma cana sacudida pelo vento?"
+                    "text": "E quando os mensageiros de João se foram, [Jesus] começou a dizer às multidões acerca de João:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que saístes para ver no deserto? Alguma cana sacudida pelo vento?"
                 }
             ]
         },
@@ -222,7 +262,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas que saístes para ver? Um homem vestido de roupas delicadas? Eis que os que [vestem] roupas delicadas e vivem no luxo estão nos palácios reais."
                 }
             ]
@@ -231,7 +271,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas que saístes para ver? Um profeta? Sim, vos digo, e muito mais que profeta."
                 }
             ]
@@ -240,7 +280,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Este é aquele de quem está escrito: Eis que envio o meu mensageiro adiante de tua face, o qual preparará o teu caminho diante de ti."
                 }
             ]
@@ -249,7 +289,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu vos digo, que dentre os nascidos de mulheres, ninguém há maior que João; mas o menor no reino dos céus é maior que ele."
                 }
             ]
@@ -277,7 +317,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o Senhor disse: “A quem, pois, compararei as pessoas desta geração? E a quem são semelhantes?"
+                    "text": "E o Senhor disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A quem, pois, compararei as pessoas desta geração? E a quem são semelhantes?"
                 }
             ]
         },
@@ -285,7 +329,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "São semelhantes às crianças sentadas na praça, que gritam umas às outras: 'Nós vos tocamos flautas, mas não dançastes; nós cantamos lamentações, mas não chorastes'."
                 }
             ]
@@ -294,7 +338,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque veio João Batista, que não comia pão, nem bebia vinho, e dizeis: 'Ele tem demônio';"
                 }
             ]
@@ -303,7 +347,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Veio o Filho do homem, que come e bebe, e dizeis: 'Eis um homem comilão e bebedor de vinho, amigo dos publicanos e dos pecadores'."
                 }
             ]
@@ -312,8 +356,8 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas a sabedoria foi considerada justa por todos os seus filhos”."
+                    "speaker": "jesus",
+                    "text": "Mas a sabedoria foi considerada justa por todos os seus filhos."
                 }
             ]
         },
@@ -349,7 +393,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando o fariseu que o havia convidado viu [isso] , falou consigo mesmo: Se ele fosse profeta, saberia quem e qual é a mulher que o toca; porque ela é pecadora."
+                    "text": "E quando o fariseu que o havia convidado viu [isso] , falou consigo mesmo:"
+                },
+                {
+                    "speaker": "simon_pharisee",
+                    "text": "Se ele fosse profeta, saberia quem e qual é a mulher que o toca; porque ela é pecadora."
                 }
             ]
         },
@@ -358,7 +406,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe respondeu: “Simão, tenho uma coisa a te dizer”; e ele disse: “Dize-a, Mestre”."
+                    "text": "E Jesus lhe respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Simão, tenho uma coisa a te dizer;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e ele disse:"
+                },
+                {
+                    "speaker": "simon_pharisee",
+                    "text": "Dize-a, Mestre."
                 }
             ]
         },
@@ -367,7 +427,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] disse: “Certo credor tinha dois devedores. Um lhe devia quinhentas moedas de prata, e o outro cinquenta."
+                    "text": "[Jesus] disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Certo credor tinha dois devedores. Um lhe devia quinhentas moedas de prata, e o outro cinquenta."
                 }
             ]
         },
@@ -375,8 +439,8 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Como não tinham com que pagar, perdoou-lhes [a dívida] de ambos. Qual, pois, deles o amará mais?”"
+                    "speaker": "jesus",
+                    "text": "Como não tinham com que pagar, perdoou-lhes [a dívida] de ambos. Qual, pois, deles o amará mais?"
                 }
             ]
         },
@@ -385,7 +449,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Simão respondeu: Tenho para mim que aquele a quem mais perdoou. E ele lhe disse: Julgaste corretamente."
+                    "text": "Simão respondeu:"
+                },
+                {
+                    "speaker": "simon_pharisee",
+                    "text": "Tenho para mim que aquele a quem mais perdoou."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Julgaste corretamente."
                 }
             ]
         },
@@ -394,7 +470,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele se voltou à mulher, e disse a Simão: Vês tu esta mulher? Entrei na tua casa, e não me deste água para os pés; porém esta molhou os meus pés com lágrimas, e os enxugou com os seus cabelos."
+                    "text": "Ele se voltou à mulher, e disse a Simão:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vês tu esta mulher? Entrei na tua casa, e não me deste água para os pés; porém esta molhou os meus pés com lágrimas, e os enxugou com os seus cabelos."
                 }
             ]
         },
@@ -402,7 +482,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Tu não me beijaste; porém esta, desde que entrou, não parou de me beijar os pés."
                 }
             ]
@@ -411,7 +491,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Não ungiste a minha cabeça com óleo, porém esta ungiu os meus pés com óleo perfumado."
                 }
             ]
@@ -420,7 +500,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por isso te digo, os muitos pecados dela são perdoados, porque muito amou; mas ao que pouco se perdoa, pouco ama."
                 }
             ]
@@ -430,7 +510,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a ela: Os teus pecados são perdoados."
+                    "text": "E disse a ela:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Os teus pecados são perdoados."
                 }
             ]
         },
@@ -439,7 +523,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os que estavam sentados começaram a dizer entre si: Quem é este, que até perdoa pecados?"
+                    "text": "E os que estavam sentados começaram a dizer entre si:"
+                },
+                {
+                    "speaker": "simon_guests",
+                    "text": "Quem é este, que até perdoa pecados?"
                 }
             ]
         },
@@ -448,7 +536,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse à mulher: A tua fé te salvou; vai em paz."
+                    "text": "E disse à mulher:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A tua fé te salvou; vai em paz."
                 }
             ]
         }
