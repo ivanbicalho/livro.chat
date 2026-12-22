@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cântico dos degraus:Das profundezas clamo a ti, SENHOR."
+                    "text": "Cântico dos degraus:"
+                },
+                {
+                    "speaker": "psalmist",
+                    "text": "Das profundezas clamo a ti, SENHOR."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ouve, Senhor, a minha voz; sejam teus ouvidos atentos à voz de minhas súplicas."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Se tu, SENHOR, considerares todas as perversidades, quem resistirá, Senhor?"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Mas contigo está o perdão, para que tu sejas temido."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Mantenho esperança no SENHOR, a minha alma espera; e persisto em sua palavra."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Minha alma [espera ansiosamente] pelo Senhor, mais que os guardas [esperam] pela manhã, [mais] que os vigilantes pelo alvorecer."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Espere, Israel, pelo SENHOR; porque com o SENHOR há bondade, e com ele muito resgate."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E ele resgatará Israel de todas as suas perversidades."
                 }
             ]

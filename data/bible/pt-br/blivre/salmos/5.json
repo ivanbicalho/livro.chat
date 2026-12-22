@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi para o regente, com instrumentos de sopro:SENHOR, escuta as minhas palavras; entende aquilo que estou meditando;"
+                    "text": "Salmo de Davi para o regente, com instrumentos de sopro:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "SENHOR, escuta as minhas palavras; entende aquilo que estou meditando;"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ouve a voz do meu clamor, meu Rei e meu Deus; porque a ti eu oro."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "SENHOR, pela manhã ouvirás minha voz; pela manhã apresentarei [meu clamor] a ti, e ficarei esperando."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque tu não [és] Deus que tens prazer na maldade; contigo não habitará o mau."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Os arrogantes não ficarão de pé diante dos teus olhos; tu odeias todas os praticantes de maldade."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Tu destruirás aos que falam mentiras; o SENHOR abomina ao homem sanguinário e enganador."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas eu, pela grandeza de tua bondade, entrarei em tua casa; adorarei inclinado para o templo de tua santidade em temor a ti."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "SENHOR, guia-me em tua justiça, por causa dos meus adversários; prepara diante de mim o teu caminho."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque não há verdade na boca deles; seu interior são meras destruições; a garganta deles é uma sepultura aberta; com suas línguas elogiam falsamente."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Declara-os culpados, ó Deus, [e] que caiam de seus próprios conselhos; expulsa-os por causa da abundância de suas transgressões, porque eles se rebelaram contra ti."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas se alegrem todos os que confiam em ti; clamai de alegria para sempre; porque tu os proteges; e fiquem contentes em ti aqueles que amam o teu nome."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque tu, SENHOR, abençoarás ao justo; como com um escudo tu o rodearás com tua bondade."
                 }
             ]

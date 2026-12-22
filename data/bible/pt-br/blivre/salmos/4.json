@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi para o regente, com instrumentos de cordas:Quando eu clamar, ouve-me, ó Deus de minha justiça; na angústia tu me alivias; tem misericórdia de mim, e ouve a minha oração."
+                    "text": "Salmo de Davi para o regente, com instrumentos de cordas:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Quando eu clamar, ouve-me, ó Deus de minha justiça; na angústia tu me alivias; tem misericórdia de mim, e ouve a minha oração."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Filhos dos homens, até quando [tornareis] minha glória em infâmia, e amareis as coisas vãs? [Até quando] buscareis a mentira? (Selá)"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Sabei pois, que o SENHOR separou para si aquele que é fiel; o SENHOR ouvirá, quando a ele eu clamar."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Quando estiverdes perturbados, não pequeis; meditai em vosso coração sobre a vossa cama, e fazei silêncio. (Selá)"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Sacrificai sacrifícios de justiça, e confiai no SENHOR."
                 }
             ]
@@ -51,8 +55,8 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Muitos dizem: Quem nos mostrará o bem?Levanta sobre nós, SENHOR, a luz de teu rosto."
+                    "speaker": "david",
+                    "text": "Muitos dizem: Quem nos mostrará o bem? Levanta sobre nós, SENHOR, a luz de teu rosto."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Tu me deste alegria em meu coração, maior do que quando o trigo e o vinho deles se multiplicaram."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eu deitarei, e dormirei em paz; porque só tu, SENHOR, me fazes descansar seguro."
                 }
             ]

@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Aleluia! Louvai o nome do SENHOR; louvai [-o] vós, servos do SENHOR,"
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Que prestais serviço na Casa do SENHOR, nos pátios da Casa do nosso Deus."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Louvai ao SENHOR, porque o SENHOR é bom; cantai louvores ao seu nome, porque é agradável;"
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque o SENHOR escolheu para si a Jacó, a Israel como propriedade sua;"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque eu sei que o SENHOR é grande, e nosso Senhor está acima de todos os deuses."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "O SENHOR faz tudo o que quer, nos céus, na terra, nos mares, e [em] todos os abismos."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele faz as nuvens subirem desde os confins da terra, faz os relâmpagos com a chuva; ele produz os ventos de seus tesouros."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele feriu os primogênitos do Egito, desde os homens até os animais."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele enviou sinais e prodígios no meio de ti, Egito; contra Faraó, e contra todos os seus servos."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele feriu muitas nações, e matou reis poderosos:"
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Seom, rei dos amorreus, e Ogue, rei de Basã; e todos os reinos de Canaã."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E deu a terra deles como herança; como herança a Israel, seu povo."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ó SENHOR, teu nome [dura] para sempre; [e] tua memória, SENHOR, de geração em geração."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque o SENHOR julgará a seu povo; e terá compaixão de seus servos."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Os ídolos das nações [são] prata e ouro; [são] obra de mãos humanas."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Têm boca, mas não falam; têm olhos, mas não veem."
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Têm ouvidos, mas não ouvem; não têm respiração em sua boca."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Tornem-se como eles os que os fazem, [e] todos os que confiam neles."
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Casa de Israel, bendizei ao SENHOR! Casa de Arão, bendizei ao SENHOR!"
                 }
             ]
@@ -177,7 +177,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Casa de Levi, bendizei ao SENHOR! Vós que temeis ao SENHOR, bendizei ao SENHOR."
                 }
             ]
@@ -186,7 +186,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Bendito seja o SENHOR desde Sião, ele que habita em Jerusalém. Aleluia!"
                 }
             ]

@@ -350,6 +350,36 @@ Jó 40-41 (imagens): o beemote aparece como hipopótamo e o leviatã como criatu
 Jó 42:3-4: as frases em que Jó repete as palavras de Deus ("Quem é esse que obscurece..." e "eu te perguntarei, e tu me ensina") ficaram com `job`.
 Jó 1:5, 1:16, 2:1, 2:7, 3:22, 3:25, 7:5, 7:13, 7:20, 9:9, 9:11, 13:11, 15:13, 15:28, 15:30, 15:34, 16:13, 17:1, 17:2, 18:5, 19:22, 20:2, 20:18, 20:23, 21:18, 21:21, 21:27, 21:28, 21:34: possíveis erros da fonte mantidos ("holocaustos[conforme]", "para te trazer-te", "e e Satanás", "até a topo", "saltam de alegram", "aquilo eu temia tanto", "minhas queixa", "o eu que te fiz", "a Usra", "sem que eu não o veja", "cairá sobre sobre vós", "[tais] tais palavras", "em cidades desoladas cidades", "desparecerá", "a ajuntamento", "me cercaram-me", "etá pronta", "dos perverso", "minhas carne", "meus meus pensamentos", "comério", "vendre", "o restos", "quando o número for cortado o número", "os mais intentos", "Onde está tenda", "já que vossas em vossas respostas").
 Jó 24:10, 24:20, 26:12, 28:22, 31:9, 34:10, 34:25, 35:4, 36:18, 37:6, 37:13, 39:24, 39:27, 40:15, 42:11: possíveis erros da fonte mantidos ("Ao nus", "um árvore", "fere abate a Raabe", "O perdição", "Se foi meu coração", "estive espreitei", "Todo- Poderoso", "trastorna", "reposta", "Por causa da furor", "Cai sobre à terra", "Seja que ou por vara", "Sacudido-se", "a água voa alto" em lugar de "a águia", "come erva come", "vieram e ele").
+Sl (autoria): os títulos definem quem fala: `david` onde o título diz Davi, mais `asaph`, `korah_sons`, `heman`, `ethan`, `moses`, `solomon` e `afflicted_man`; os salmos sem autor no título ficaram com o novo id `psalmist` ("Salmista"). Alternativas em alguns: Sl 2 `david` (At 4:25), Sl 95 `david` (Hb 4:7), Sl 10 `david` (continuação do Sl 9).
+Sl (títulos): o título de cada salmo ficou como narrador, mesmo quando cita alguém (Sl 52:1, Doegue; Sl 54:1, os zifeus); alternativa: separar essas citações com os ids que já existem.
+Sl ("Selá"): "(Selá)" e "(Higaiom, Selá)" ficaram dentro da fala do salmista, por serem marcas do canto; alternativa: narrador.
+Sl (falas de Deus): as palavras de Deus citadas nos salmos viraram bolhas de `god` (2:6-9, 12:5, 46:10, 50, 60:6-8, 68:22-23, 75:2-5, 81:6-16, 82:2-7, 87:4, 89:3-4, 89:19-37, 91:14-16, 95:8-11, 105:11, 105:15, 108:7-9, 110, 132:11-18), em vez de seguir a regra de citação aninhada; em 1Cr 16:18 e 16:22 as mesmas palavras do Sl 105 ficaram com quem canta. Falas curtas de inimigos e outros (ex.: 2:3, 22:8, 27:8, 35:3, 90:3) ficaram com o salmista.
+Sl (espaços): foram repostos espaços que faltavam na fonte depois dos títulos e em alguns versículos (3, 4, 13:4, 14, 20:9, 27, 31, 32, 35:15, 35:25, 38, 49:11, 53, 55:19, 57:3, 65:10, 75, 79, 80:1, 94, 102:24, 102:28, 104:16, 105:25, 106:9, 116:8, 137:7); nenhuma palavra mudou.
+Sl (novos ids): `asaph` é separado de `asaph_brothers` e `asaph_levites`; `korah_sons` aparece como grupo, embora alguns salmos falem na primeira pessoa do singular.
+Sl 2:7: "tu és meu Filho..." ficou com `god`, citado pelo rei ungido; a frase inicial ("Eu declararei o decreto") ficou com `psalmist`.
+Sl 14:4 e 53:4: "meu povo" pode ser fala de Deus; ficou com `david`.
+Sl 20, 24, 118, 121 e 134: podem ter mais de uma voz (povo, sacerdote, porteiros); o texto não as identifica e cada salmo ficou com um só falante.
+Sl 32:8-9: "Eu te instruirei..." pode ser fala de Deus; ficou com `david`.
+Sl 41:13, 72:18-19, 89:52 e 106:48: as doxologias que fecham os livros dos Salmos ficaram com quem fala no salmo; alternativa: narrador. O Sl 72:20 ("terminam as orações de Davi") ficou como narrador.
+Sl 43: sem título; ficou com `korah_sons` por continuar o Sl 42 (mesmo refrão).
+Sl 50:14-15 e 50:23: foram mantidos na fala de `god`, sem marca de onde ela termina.
+Sl 68:11-14 e 68:26: podem conter palavras de Deus ou do povo; ficaram com `david`.
+Sl 72: "Para Salomão" foi lido como oração de `david` por Salomão (72:20); alternativa: `solomon`.
+Sl 74 e 79: o título diz Asafe, mas descrevem o Templo destruído; ficaram com `asaph`; alternativa: um id para descendentes dele, como `asaph_levites`.
+Sl 75:2-5 e 75:10: não há verbo de fala; os vv. 2-5 ficaram com `god` e o v. 10 com `asaph`.
+Sl 81:5 e 81:15-16: o limite da fala de Deus é discutido; o v. 5 ficou com `asaph` e os vv. 15-16 com `god`.
+Sl 82:5: pode ser comentário de Asafe; ficou na fala de `god`.
+Sl 87:4: ficou com `god`; alternativa: `korah_sons`.
+Sl 88: o título cita os filhos de Coré e Hemã; ficou com `heman`.
+Sl 95:7-8: a fala de Deus começa no v. 8, no meio da frase.
+Sl 102: "Oração do aflito" ganhou o id `afflicted_man`, separado de `psalmist`.
+Sl 109:6-19: alguns leem as maldições como palavras dos inimigos contra Davi; ficaram com `david`.
+Sl 110:2: "Domina tu no meio de teus inimigos" ficou com `god`; alternativa: `david`.
+Sl 119: os nomes das letras hebraicas ("[Álefe]" etc.) ficaram como narrador.
+Sl 132:3-5: o voto de Davi citado ficou com `psalmist`; alternativa: `david`.
+Sl (perfis): as fontes consultadas não trazem a aparência de Asafe, Hemã, Etã, dos filhos de Coré, do salmista nem do aflito; idade, pele, barba e roupas são escolhas plausíveis.
+Sl 17:7, 18:7, 19:7, 20:4, 25:16, 28:2, 28:3, 29:3, 31:19, 32:8, 33:6, 33:20, 33:22, 34:18, 36:11, 37:14, 37:20, 40:16, 44:18, 44:19: possíveis erros da fonte mantidos (ex.: "a terra de abalou", "com sem próximo", "SEHOR", "e de ensinarei", "Pala palavra", "SENOR", "sava", "a não dos perversos", "sobra de morte").
+Sl 57:3, 65:5, 77:18, 80:1, 91:16, 95:10, 103:18, 104:15, 106:23, 111:4, 111:6, 113:7, 141:4, 150:3: possíveis erros da fonte mantidos (ex.: "me demorar", "tremou", "Samo de Asafe", "vida , e", "faz o rosto brilhar o rosto", "Que do levanta", "com com de trombeta").
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

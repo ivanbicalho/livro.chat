@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi, para o regente:Eu confio em ti, SENHOR; não me deixes envergonhado para sempre; livra-me por tua justiça."
+                    "text": "Salmo de Davi, para o regente:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Eu confio em ti, SENHOR; não me deixes envergonhado para sempre; livra-me por tua justiça."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Inclina a mim os teus ouvidos, faze-me escapar depressa [do perigo] ; sê tu por minha rocha firme, por casa fortíssima, para me salvar."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque tu [és] minha rocha e minha fortaleza; guia-me e conduz-me por causa do teu nome."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Tira-me da rede que me prepararam em segredo, pois tu [és] minha força."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Em tuas mãos eu confio meu espírito; tu me resgataste, SENHOR, Deus da verdade."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Odeio os que dedicam sua atenção a coisas vãs [e] enganosas; porém eu confio no SENHOR."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Em tua bondade eu me alegrarei e ficarei cheio de alegria, porque tu viste minha situação miserável; tu reconheceste as angústias de minha alma."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E tu não me entregastes nas mãos do [meu] inimigo; tu puseste meus pés num lugar amplo."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Tem misericórdia de mim, SENHOR, porque eu estou angustiado; meus olhos, minha alma e meu ventre foram consumidos pelo sofrimento."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque minha vida foi destruída pela aflição, e meus anos pelos suspiros; minha força descaiu por minha maldade; e meus ossos se enfraqueceram."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Por causa de todos os meus adversários eu fui humilhado até entre os meus próximos; e fui feito horrível entre os meus conhecidos; os que me veem na rua fogem de mim."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "No coração [deles] eu fui esquecido, como se [estivesse] morto; me tornei como um vaso destruído."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque ouvi a murmuração de muitos, temor [há] ao redor; juntamente tramam contra mim, planejam como matar minha alma."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas eu confio em ti, SENHOR, eu te chamo de meu Deus."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Meus tempos estão em tuas mãos; livra-me da mão dos meus inimigos e daqueles que me perseguem."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Faz brilhar o teu rosto sobre teu servo; salva-me por tua bondade."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "SENHOR, não me deixes envergonhado, pois eu clamo a ti; que os perversos se envergonhem e se calem no Xeol."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Emudeçam os lábios mentirosos, que falam coisas duras contra o justo, com arrogância e desprezo."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Como [é] grade a tua bondade, que guardaste para aqueles que te temem! Tu trabalhaste para os que confiam em ti, na presença dos filhos dos homens."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "No esconderijo de tua presença tu os escondes das arrogâncias dos homens; em [tua] tenda tu os encobres da rivalidade das línguas."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Bendito [seja] o SENHOR, pois ele fez maravilhosa sua bondade para comigo, [como] uma cidade segura."
                 }
             ]
@@ -195,8 +199,8 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eu dizia em minha aflição: Estou cortado de diante de teus olhos.Porém tu ouviste a voz de minhas súplicas quando clamei a ti."
+                    "speaker": "david",
+                    "text": "Eu dizia em minha aflição: Estou cortado de diante de teus olhos. Porém tu ouviste a voz de minhas súplicas quando clamei a ti."
                 }
             ]
         },
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Amai ao SENHOR, todos vós santos dele; o SENHOR guarda aos fiéis, e retribui abundantemente ao que usa de arrogância."
                 }
             ]
@@ -213,7 +217,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Sede fortes, e ele fortalecerá vosso coração, todos vós que esperais no SENHOR."
                 }
             ]

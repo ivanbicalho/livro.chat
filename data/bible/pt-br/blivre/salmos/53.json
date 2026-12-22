@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Instrução de Davi, para o regente, sobre “Maalate”:O tolo diz em seu coração: Não há Deus.Eles se corrompem, e cometem abominável perversidade, ninguém há que faça o bem."
+                    "text": "Instrução de Davi, para o regente, sobre “Maalate”:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "O tolo diz em seu coração: Não há Deus. Eles se corrompem, e cometem abominável perversidade, ninguém há que faça o bem."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Deus olhou desde os céus para os filhos dos homens, para ver se havia alguém prudente, que buscasse a Deus."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Todos se desviaram, juntamente se fizeram detestáveis; ninguém há que faça o bem, nem um sequer."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Será que não tem conhecimento os praticantes de maldade, que devoram a meu povo, [como se] comessem pão? Eles não clamam a Deus."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ali eles terão grande medo, [onde] não havia medo; porque Deus espalhou os ossos daquele que te cercava; tu os humilhaste, porque Deus os rejeitou."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ah, que de Sião venha a salvação de Israel! Quando Deus restaurar seu povo de seu infortúnio, Jacó jubilará, Israel se alegrará."
                 }
             ]

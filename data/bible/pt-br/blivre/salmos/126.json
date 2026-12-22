@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cântico dos degraus:Quando o SENHOR restaurou Sião de seu infortúnio, estivemos como os que sonham."
+                    "text": "Cântico dos degraus:"
+                },
+                {
+                    "speaker": "psalmist",
+                    "text": "Quando o SENHOR restaurou Sião de seu infortúnio, estivemos como os que sonham."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Então nossa boca se encheu de riso, e nossa língua de alegria; então diziam entre as nações: O SENHOR fez grandes coisas para estes."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Grandes coisas o SENHOR fez para nós; [por isso] estamos alegres."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Restaura-nos, ó SENHOR, como as correntes de águas no sul."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Os que semeiam em lágrimas colherão com alegria."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Aquele que sai chorando com semente para semear voltará com alegria, trazendo sua colheita."
                 }
             ]

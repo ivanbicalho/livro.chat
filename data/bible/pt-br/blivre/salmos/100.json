@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de louvor:Gritai de alegria ao SENHOR toda a terra!"
+                    "text": "Salmo de louvor:"
+                },
+                {
+                    "speaker": "psalmist",
+                    "text": "Gritai de alegria ao SENHOR toda a terra!"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Servi ao SENHOR com alegria; vinde com alegre canto perante sua presença."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Sabei que o SENHOR é Deus; foi ele, e não nós, que nos fez seu povo, e ovelhas de seu pasto."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Entrai pelas portas dele com agradecimento, por seus pátios com canto de louvor; agradecei a ele, [e] bendizei o seu nome."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque o SENHOR é bom, sua bondade [dura] para sempre; e a fidelidade dele [continua] de geração após geração."
                 }
             ]

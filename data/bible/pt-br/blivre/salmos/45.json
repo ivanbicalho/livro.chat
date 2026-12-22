@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Instrução e canção de amor, para o regente; dos filhos de Coré, conforme “os lírios”:Meu coração derrama palavras boas; digo meus versos sobre o Rei; minha língua é pena de um habilidoso escriba."
+                    "text": "Instrução e canção de amor, para o regente; dos filhos de Coré, conforme “os lírios”:"
+                },
+                {
+                    "speaker": "korah_sons",
+                    "text": "Meu coração derrama palavras boas; digo meus versos sobre o Rei; minha língua é pena de um habilidoso escriba."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Tu és o mais belo dos filhos dos homens; graça foi derramada em teus lábios, por isso Deus te bendisse para sempre."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Põe tua espada ao redor de tua coxa, ó valente; [com] tua glória e tua honra."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "E [em] tua glória prosperamente cavalga, sobre a palavra da verdade e da justa mansidão; e tua mão direita ensinará coisas temíveis."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Tuas flechas [são] afiadas no coração dos inimigos do Rei; povos cairão debaixo de ti."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Deus, teu trono é eterno e dura para sempre; o cetro de teu reino [é] cetro de equidade."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Tu amas a justiça e odeias a maldade; por isso Deus, o teu Deus te ungiu com azeite de alegria, mais que a teus companheiros."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Todos as tuas roupas [cheiram] a mirra, aloés e cássia; alegram-te desde os palácios de marfim."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Filhas de reis estão entre tuas damas de honra; e a rainha está à tua direita, [ornada] com o valioso ouro de Ofir."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Ouve, filha, e olha, e inclina os teus ouvidos; e esquece-te de teu povo, e da casa de teu pai."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Então o rei desejará tua beleza; inclina-te a ele, pois ele é teu Senhor."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "E a filha de Tiro, os ricos dentre o povo, suplicarão teu favor com presentes."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Gloriosa é a filha do Rei dentro [do palácio] ; de fios de ouro é a sua roupa."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Com roupas bordadas a levarão ao Rei; as virgens atrás dela, suas companheiras, serão trazidas a ti."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Serão trazidas com alegria e grande satisfação; entrarão no palácio do Rei."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Em vez de teus pais, serão teus filhos; tu os porás por príncipes sobre toda a terra."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "korah_sons",
                     "text": "Farei memória de teu nome em toda geração após geração; por isso os povos te louvarão para todo o sempre."
                 }
             ]

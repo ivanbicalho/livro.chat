@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Instrução de Davi, para o regente, com instrumento de cordas:Deus, inclina os teus ouvidos à minha oração; e não te escondas de minha súplica."
+                    "text": "Instrução de Davi, para o regente, com instrumento de cordas:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Deus, inclina os teus ouvidos à minha oração; e não te escondas de minha súplica."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Presta atenção em mim, e responde-me; clamo por meu sofrimento, e grito,"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Por causa da voz do inimigo, [e] pela opressão do perverso; porque me preparam [suas] maldades, e com furor eles me odeiam."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Meu coração sofre dores em meu interior, e terrores de morte caíram sobre mim."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Temor e tremor vêm sobre mim, e o horror me toma por completo."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Então eu digo: Ah, quem me dera se eu tivesse asas como uma pomba! Eu voaria, e pousaria."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eis que eu fugiria para longe, e ficaria no deserto. (Selá)"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eu me apressaria para escapar do vento violento [e] da tempestade."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Devora-os, Senhor, divide a língua deles; porque tenho visto violência e briga na cidade."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Dia e noite cercam sobre seus muros; perversidade e opressão há dentro dela."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Coisas destrutivas [estão] dentro dela; e a falsidade e o engano não sai de suas praças."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque não [é] um inimigo o que me insulta, pois [se fosse] eu o suportaria; nem é alguém que me odeia o que se engrandece contra mim, pois [se fosse] eu me esconderia dele."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas és tu, homem semelhante a mim; meu guia, e meu conhecido;"
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que juntos agradavelmente dávamos conselhos [um ao outro] ; na casa de Deus andávamos entre a multidão."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que a morte os tome de surpresa, e desçam ao Xeol vivos; porque há maldades em suas moradas, e no meio deles."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Clamarei a Deus, e o SENHOR me salvará."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "À tarde, e pela manhã, e ao meio dia, orarei e clamarei; e ele ouvirá a minha voz."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ele resgatou em paz a minha alma da batalha [que havia] contra mim; porque muitos vieram para me [prejudicar] ."
                 }
             ]
@@ -168,8 +172,8 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Deus ouvirá, e os humilhará, ele que governa desde os princípios dos tempos. (Selá)Porque eles não mudam [de comportamento] , nem temem a Deus."
+                    "speaker": "david",
+                    "text": "Deus ouvirá, e os humilhará, ele que governa desde os princípios dos tempos. (Selá) Porque eles não mudam [de comportamento] , nem temem a Deus."
                 }
             ]
         },
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "[Meu antigo amigo] se voltou contra os que tinham paz com ele, e violou seu pacto."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Sua boca é agradável como a manteiga, mas seu coração [deseja] a guerra; suas palavras [parecem] mais suaves que o azeite, mas são espadas prontas para o ataque."
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Entrega [tuas preocupações] ao SENHOR, e ele te sustentará; ele não permitirá que o justo fique caído para sempre."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porém tu, SENHOR, farás com que eles desçam ao poço da perdição; os homens sanguinários e enganadores não viverão a metade de seus dias; e eu confiarei em ti."
                 }
             ]

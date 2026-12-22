@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi, para o regente:Os céus declaram a glória de Deus; e o firmamento anuncia a obra de suas mãos."
+                    "text": "Salmo de Davi, para o regente:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Os céus declaram a glória de Deus; e o firmamento anuncia a obra de suas mãos."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Dia após dia ele fala; e noite após noite ele mostra sabedoria."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Não há língua, nem palavras, onde não se ouça a voz deles."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Por toda a terra sai sua corda, e suas palavras até o fim do mundo; para o sol ele pôs uma tenda neles."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E ele [é] como o noivo, que sai de sua câmara; [e] se alegra como um homem valente, para correr [seu] caminho."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Desde uma extremidade dos céus [é] sua saída, e seu curso até as [outras] extremidades deles; e nada se esconde de seu calor."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "A lei do SENHOR é perfeita, [e] restaura a alma; o testemunho do SENHOR é fiel, [e] da sabedoria aos simples."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Os preceitos do SENHOR são corretos, [e] alegram ao coração; o mandamento do SENHOR é puro, [e] ilumina aos olhos."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "O temor ao SENHOR é limpo, [e] permanece para sempre; os juízos do SENHOR são verdade; juntamente são justos."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "[São] mais desejáveis que ouro, mais do que muito ouro fino; e mais doces que o mel, e o licor de seus favos."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Também por eles teu servo é advertido; por guardá-los, [há] muita recompensa."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Quem pode entender [seus próprios] erros? Limpa-me dos que [me] são ocultos."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Também retém a teu servo de arrogâncias, para que elas não me controlem; então eu serei sincero, e ficarei limpo de grande transgressão."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Sejam agradáveis as palavras de minha boca, e o pensamento do meu coração, diante de ti, ó SENHOR, minha rocha e meu Libertador."
                 }
             ]

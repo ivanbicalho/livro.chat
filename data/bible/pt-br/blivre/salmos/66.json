@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cântico e salmo para o regente:Gritai de alegria a Deus toda a terra."
+                    "text": "Cântico e salmo para o regente:"
+                },
+                {
+                    "speaker": "psalmist",
+                    "text": "Gritai de alegria a Deus toda a terra."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Cantai a glória do nome dele; reconhecei a glória de seu louvor."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Dizei a Deus: Tu [és] temível [em] tuas obras; pela grandeza de tua força os teus inimigos se sujeitarão a ti."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Toda a terra te adorará, e cantará a ti; cantarão ao teu nome. (Selá)"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Vinde, e vede os atos de Deus; a obra dele é temível aos filhos dos homens."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele fez o mar ficar seco, passaram o rio a pé; ali nos alegramos nele."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele governa com seu poder para sempre; seus olhos vigiam as nações; não se exaltem os rebeldes. (Selá)"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Vós povos, bendizei a nosso Deus, e fazei ouvir a voz do louvor a ele,"
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Que conserva nossas almas em vida, e não permite que nossos pés se abalem."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque tu, Deus, tem nos provado; tu nos refinas como se refina a prata."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Tu nos levaste a uma rede; prendeste-nos em nossas cinturas."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Fizeste um homem cavalgar sobre nossas cabeças; passamos pelo fogo e pela água, porém tu nos tiraste para um [lugar] confortável."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Entrarei em tua casa com holocaustos; pagarei a ti os meus votos,"
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Que meus lábios pronunciaram, e minha boca falou, quando eu estava angustiado."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Eu te oferecerei holocaustos de animais gordos, com incenso de carneiros; prepararei bois com bodes. (Selá)"
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Vinde, ouvi, todos vós que temeis a Deus, e eu contarei o que ele fez à minha alma."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Clamei a ele com minha boca, e ele foi exaltado pela minha língua."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Se eu tivesse dado valor para a maldade em meu coração, o Senhor não teria [me] ouvido."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Mas certamente Deus [me] ouviu; ele prestou atenção à voz de minha oração."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Bendito seja Deus, que não ignorou minha oração, nem sua bondade [se desviou] de mim."
                 }
             ]

@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Para o regente, conforme “Susanedute”. Samo de Asafe:Ó Pastor de Israel, inclina teus ouvidos [a mim] ,tu que pastoreias a José como a ovelhas, que habitas entre os querubins, mostra teu brilho,"
+                    "text": "Para o regente, conforme “Susanedute”. Samo de Asafe:"
+                },
+                {
+                    "speaker": "asaph",
+                    "text": "Ó Pastor de Israel, inclina teus ouvidos [a mim] , tu que pastoreias a José como a ovelhas, que habitas entre os querubins, mostra teu brilho,"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Perante Efraim, Benjamim e Manassés, desperta o teu poder, e vem para nos salvar."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Restaura-nos, Deus, e faz brilhar o teu rosto; e [assim] seremos salvos."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Ó SENHOR Deus dos exércitos, até quando ficarás irritado contra a oração de teu povo?"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Tu os alimentas com pão de lágrimas, e lhes faz beber lágrimas com grande medida."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Puseste-nos como a briga de nossos vizinhos, e nossos inimigos zombam [de nós] ."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Restaura-nos, ó Deus dos exércitos, e faz brilhar o teu rosto; e [assim] seremos salvos."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Tu transportaste [tua] vinha do Egito, tiraste as nações, e a plantaste."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Preparaste [um lugar] para ela, e a fizeste estender suas raízes, e ela encheu a terra."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Os montes foram cobertos pela sombra dela, e seus ramos [se tornaram] como o dos mais fortes cedros."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Ela espalhou seus ramos até o mar, e seus brotos até o rio."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Por que [pois] quebraste seus muros, de modo que os que passam arrancam seus frutos?"
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "O porco do campo a destruiu; os animais selvagens a devoraram."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Ó Deus dos exércitos, volta, te pedimos; olha desde os céus, e vê, e visita esta vinha;"
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "E a videira que tua mão direita plantou; o ramo que fortificaste para ti."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "[Ela está] queimada pelo fogo, [e] cortada; perecem pela repreensão de tua face."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Seja tua mão sobre o homem de tua mão direita, sobre o filho do homem a quem fortificaste para ti."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Assim não desviaremos de ti; guarda-nos em vida, e chamaremos o teu nome."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "SENHOR Deus dos exércitos, restaura-nos; faz brilhar o teu rosto, e [assim] seremos salvos."
                 }
             ]

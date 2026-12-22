@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Asafe:Deus está na congregação dos poderosos, e julga no meio dos deuses."
+                    "text": "Salmo de Asafe:"
+                },
+                {
+                    "speaker": "asaph",
+                    "text": "Deus está na congregação dos poderosos, e julga no meio dos deuses."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Até quando julgareis injustamente, e favoreceis a aparência dos perversos? (Selá)"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fazei justiça ao pobre e ao órfão; defendei o afligido e o pobre."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Livrai ao pobre e necessitado, resgatai [-o] das mãos dos perversos."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eles nada conhecem, nem entendem; continuamente andam em trevas; abalam-se todos os fundamentos da terra."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu disse: Sois deuses; e todos vós sois filhos do Altíssimo."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém morrereis como homens, e caireis como qualquer um dos líderes."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Levanta-te, ó Deus; julga a terra, pois tu és o dono de todas as nações."
                 }
             ]

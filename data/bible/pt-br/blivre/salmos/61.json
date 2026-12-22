@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi, para o regente, com instrumento de cordas:Ouve, ó Deus, o meu clamor; presta atenção à minha oração."
+                    "text": "Salmo de Davi, para o regente, com instrumento de cordas:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ouve, ó Deus, o meu clamor; presta atenção à minha oração."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Desde o limite da terra eu clamo a ti, pelo sofrimento do meu coração; leva-me para uma rocha alta para mim."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Pois tu tens sido o meu refúgio [e] torre forte perante o inimigo."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eu habitarei em tua tenda para sempre; tomarei refúgio [me] escondendo sob tuas asas. (Selá)"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Pois tu, ó Deus, ouviste meus votos; tu tens [me] dado a herança dos que temem o teu nome."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Acrescentarás dias e mais dias ao Rei; seus anos serão como de geração em geração."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ele habitará para sempre diante de Deus; prepara que [tua] bondade e fidelidade o guardem."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Assim cantarei ao teu nome para sempre, para eu pagar meus votos dia após dia."
                 }
             ]

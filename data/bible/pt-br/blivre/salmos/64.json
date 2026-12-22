@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi, para o regente:Ouve, Deus, minha voz, em minha meditação [de súplica] ; guarda minha vida do terror do inimigo."
+                    "text": "Salmo de Davi, para o regente:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ouve, Deus, minha voz, em minha meditação [de súplica] ; guarda minha vida do terror do inimigo."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Esconde-me do grupo dos malignos, e do ajuntamento dos praticantes de maldade,"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que afiam sua língua como [se fosse] espada; e armaram palavras amargas [como se fossem] flechas."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Para atirarem no inocente às escondidas; disparam apressadamente contra ele, e não têm medo."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eles são ousados para [fazerem] coisas más, comentam sobre como esconder armadilhas, [e] dizem: Quem as verá?"
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eles buscam por perversidades; procuram tudo o que pode ser procurado, até o interior de [cada] homem, e as profundezas do coração."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas Deus os atingirá com flecha de repente; e [logo] serão feridos."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E a língua deles fará com que tropecem em si mesmos; todo aquele que olhar para eles se afastará."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E todos os homens terão medo, e anunciarão a obra de Deus, e observarão cuidadosamente o que ele fez."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "O justo se alegará no SENHOR, e confiará nele; e todos os corretos de coração [o] glorificarão."
                 }
             ]

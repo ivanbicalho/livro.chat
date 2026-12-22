@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cântico dos degraus:Lembra-te, SENHOR, de Davi, [e] de todas as aflições dele."
+                    "text": "Cântico dos degraus:"
+                },
+                {
+                    "speaker": "psalmist",
+                    "text": "Lembra-te, SENHOR, de Davi, [e] de todas as aflições dele."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele, que jurou ao SENHOR, [e] fez um voto ao Poderoso de Jacó,"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "[dizendo] : Não entrarei na tenda de minha casa, nem subirei no leito de minha cama;"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Não darei sono aos meus olhos, [nem] cochilo às minhas pálpebras;"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Enquanto eu não achar um lugar para o SENHOR, moradas para o Poderoso de Jacó."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Eis que ouvimos dela em Efrata, e [a] achamos nos campos de Jaar."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Entraremos em suas moradas, [e] nos prostraremos perante o escabelo de seus pés."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Levanta-te, SENHOR, a teu repouso; tu e a arca de teu poder."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Que teus sacerdotes se vistam de justiça, e teus santos gritem de alegria."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Por causa de Davi teu servo, não rejeites o rosto de teu ungido."
                 }
             ]
@@ -96,8 +100,12 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O SENHOR jurou a Davi [com] fidelidade; dela não se desviará. [Ele disse] : Do fruto do teu ventre porei sobre o teu trono."
+                    "speaker": "psalmist",
+                    "text": "O SENHOR jurou a Davi [com] fidelidade; dela não se desviará. [Ele disse] :"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Do fruto do teu ventre porei sobre o teu trono."
                 }
             ]
         },
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se teus filhos guardarem meu pacto e meus testemunhos que eu lhes ensinar, também seus filhos se sentarão sobre teu trono para sempre."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque o SENHOR escolheu a Sião, desejou-a para sua habitação,"
                 }
             ]
@@ -123,8 +131,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Dizendo] : Este é o meu repouso para sempre; aqui habitarei, pois assim desejei."
+                    "speaker": "psalmist",
+                    "text": "[Dizendo] :"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Este é o meu repouso para sempre; aqui habitarei, pois assim desejei."
                 }
             ]
         },
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Abençoarei seu sustento abundantemente, [e] fartarei seus necessitados de pão."
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a seus sacerdotes vestirei de salvação; e seus santos gritarão de alegria abundantemente."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ali farei brotar o poder de Davi; e preparei uma lâmpada para o meu ungido."
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A seus inimigos vestirei de vergonha; mas sobre ele florescerá sua coroa."
                 }
             ]

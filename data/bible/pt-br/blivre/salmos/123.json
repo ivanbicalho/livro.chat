@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cântico dos degraus:Levanto meus olhos a ti, que moras nos céus."
+                    "text": "Cântico dos degraus:"
+                },
+                {
+                    "speaker": "psalmist",
+                    "text": "Levanto meus olhos a ti, que moras nos céus."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Eis que, assim como os olhos dos servos [olham] para a mão de seus senhores, e os olhos da serva para a mão de sua senhora, assim também nossos olhos [olharão] para o SENHOR nosso Deus, até que ele tenha piedade de nós."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Tem piedade de nós, SENHOR! Tem piedade de nós; pois temos sido humilhados em excesso."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Nossa alma está cheia da zombaria dos insolentes, e da humilhação dos arrogantes."
                 }
             ]
