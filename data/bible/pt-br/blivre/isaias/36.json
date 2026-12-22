@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [Rabsaqué] lhes disse: Dizei, pois, a Ezequias: Assim diz o grande rei, o rei da Assíria: Que confiança é essa, em que confias?"
+                    "text": "E [Rabsaqué] lhes disse:"
+                },
+                {
+                    "speaker": "rabshakeh",
+                    "text": "Dizei, pois, a Ezequias: Assim diz o grande rei, o rei da Assíria: Que confiança é essa, em que confias?"
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Eu, de fato, digo, que [teus] conselhos e poder de guerra são apenas palavras vazias. Em quem, pois, confias, para te rebelares contra mim?"
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Eis que confias no Egito, aquele bastão de cana quebrada, em quem se alguém se apoiar, entrará pela mão e a perfurará; assim é Faraó, rei do Egito, para com todos os que nele confiam."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Porém, se me disseres: Confiamos no SENHOR, nosso Deus; Por acaso não é este aquele cujos altos e cujos altares Ezequias tirou, e disse a Judá e a Jerusalém: Perante este altar adorareis?"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Agora, pois, submeta-te à proposta do meu senhor, o rei da Assíria; e eu te darei dois mil cavalos, se tu podes dar dois mil cavaleiros para eles."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Como, pois, te oporias a um chefe dentre os menores servos do meu senhor, [apenas] confiando nas carruagens e cavaleiros do Egito?"
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Ora, subi eu sem o SENHOR contra esta terra, para destruí-la? O [próprio] SENHOR me disse: Sobe contra esta terra, e destrói-a."
                 }
             ]
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Eliaquim, Sebna e Joá disseram a Rabsaqué: Pedimos que fale a teus servos em aramaico, porque nós o entendemos; e não nos fale na língua judaica, aos ouvidos do povo, que está sobre o muro."
+                    "text": "Então Eliaquim, Sebna e Joá disseram a Rabsaqué:"
+                },
+                {
+                    "speaker": "hezekiah_officials",
+                    "text": "Pedimos que fale a teus servos em aramaico, porque nós o entendemos; e não nos fale na língua judaica, aos ouvidos do povo, que está sobre o muro."
                 }
             ]
         },
@@ -106,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Rabsaqué disse: Por acaso meu senhor me mandou falar estas palavras [só] a teu senhor e a ti, e não [também] aos homens que estão sentados sobre o muro, que juntamente convosco comerão suas próprias fezes, e beberão sua própria urina?"
+                    "text": "Porém Rabsaqué disse:"
+                },
+                {
+                    "speaker": "rabshakeh",
+                    "text": "Por acaso meu senhor me mandou falar estas palavras [só] a teu senhor e a ti, e não [também] aos homens que estão sentados sobre o muro, que juntamente convosco comerão suas próprias fezes, e beberão sua própria urina?"
                 }
             ]
         },
@@ -115,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Rabsaqué se pôs de pé, clamou em alta voz na língua judaica, e disse: Ouvi as palavras do grande rei, o rei da Assíria!"
+                    "text": "Então Rabsaqué se pôs de pé, clamou em alta voz na língua judaica, e disse:"
+                },
+                {
+                    "speaker": "rabshakeh",
+                    "text": "Ouvi as palavras do grande rei, o rei da Assíria!"
                 }
             ]
         },
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Assim diz o rei: Que Ezequias não vos engane, pois ele não poderá vos livrar."
                 }
             ]
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Nem deixeis que Ezequias vos faça confiar no SENHOR, dizendo: Com certeza o SENHOR nos livrará; esta cidade não será entregue nas mãos do rei da Assíria."
                 }
             ]
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Não escuteis a Ezequias; porque assim diz o rei da Assíria: fazei as pazes comigo, e saí até mim; e cada um com de sua vide, e de sua figueira, e cada um beba a água de sua [própria] cisterna;"
                 }
             ]
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Até que eu venha, e vos leve a uma terra como a vossa, terra de trigo e de suco de uva, terra de pão e de vinhas."
                 }
             ]
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Que Ezequias não vos engane, dizendo: O SENHOR nos livrará; por acaso os deuses das nações livraram cada um sua terra das mãos do rei da Assíria?"
                 }
             ]
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Onde estão os deuses de Hamate e de Arpade? Onde estão os deuses de Sefarvaim? Por acaso eles livraram a Samaria das minhas mãos?"
                 }
             ]
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rabshakeh",
                     "text": "Quem são dentre todos os deuses destas terras, que livraram sua terra das minhas mãos? Como, pois, o SENHOR livrará a Jerusalém das minhas mãos?"
                 }
             ]
@@ -187,7 +203,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém eles ficaram calados, e nenhuma palavra lhe responderam; porque tinham ordem do rei, dizendo: Não lhe respondereis."
+                    "text": "Porém eles ficaram calados, e nenhuma palavra lhe responderam; porque tinham ordem do rei, dizendo:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Não lhe respondereis."
                 }
             ]
         },

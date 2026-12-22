@@ -25,7 +25,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o profeta Isaías veio ao rei Ezequias, e lhe disse: O que aqueles homens disseram? E de onde eles vieram a ti?E Ezequias disse: Eles vieram a mim de uma terra distante, da Babilônia."
+                    "text": "Então o profeta Isaías veio ao rei Ezequias, e lhe disse:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "O que aqueles homens disseram? E de onde eles vieram a ti?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Ezequias disse:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Eles vieram a mim de uma terra distante, da Babilônia."
                 }
             ]
         },
@@ -34,7 +46,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: O que viram em tua casa?E Ezequias disse: Eles viram tudo quanto há em minha casa; coisa nenhuma há em meus tesouros que eu não tenha lhes mostrado."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "O que viram em tua casa?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Ezequias disse:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Eles viram tudo quanto há em minha casa; coisa nenhuma há em meus tesouros que eu não tenha lhes mostrado."
                 }
             ]
         },
@@ -43,7 +67,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Isaías disse a Ezequias: Ouve a palavra do SENHOR dos exércitos:"
+                    "text": "Então Isaías disse a Ezequias:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Ouve a palavra do SENHOR dos exércitos:"
                 }
             ]
         },
@@ -51,7 +79,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que vem dias em que tudo quanto houver em tua casa, e que teus pais acumularam até o dia de hoje, será levado à Babilônia; nada restará, diz o SENHOR."
                 }
             ]
@@ -60,7 +88,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E [até] de teus filhos, que procederem de ti, e tu gerares, tomarão; e eles serão eunucos no palácio do rei da Babilônia."
                 }
             ]
@@ -70,7 +98,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Ezequias disse a Isaías: Boa é a palavra do SENHOR que falaste.Disse também: Pois haverá paz e segurança em meus dias."
+                    "text": "Então Ezequias disse a Isaías:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Boa é a palavra do SENHOR que falaste."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Disse também:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Pois haverá paz e segurança em meus dias."
                 }
             ]
         }

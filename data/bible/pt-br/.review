@@ -416,6 +416,34 @@ Ct 8:5: "Quem é esta" ficou com `song_onlookers` ("Outros"), nome dado pela fon
 Ct 8:11-12: ficou com `shulammite`, como na fonte; alternativa: `beloved`.
 Ct (perfis): o texto só dá traços da Sulamita (1:5-6, 4:1-3) e do Amado (5:10-11); a aparência dos outros é uma escolha plausível.
 Ct 1:7, 5:4, 7:5, 7:9, 8:8: 5:4 teve um espaço reposto; nos outros, possíveis erros da fonte mantidos (ex.: "meio- dia", "o trançado dos cabelos cabeça", "que se entra a meu amado", "não têm seios"). A lista pode não estar completa.
+Is (geral): a primeira pessoa do profeta e as introduções dele ("Assim diz o SENHOR") ficaram com `isaiah`; o oráculo que segue e a fala divina em primeira pessoa, com `god`; trechos que citam o SENHOR em terceira pessoa, com `isaiah`, salvo no meio de um oráculo. Os limites sem marca no texto são uma escolha.
+Is (geral): falas citadas dentro de uma fala ficaram com quem as cita (ex.: 4:1, 5:19, 10:8-14, 14:4-21, 14:13-14, 23:16, 28:15, 29:11-12, 47:8, 65:5).
+Is (geral): 110 versículos tiveram só espaços repostos ou retirados junto à pontuação; nenhuma palavra mudou.
+Is 1:27-31, 3:4, 3:12, 3:17, 5:3-6, 5:13: a troca entre `god` e `isaiah` não é marcada no texto; 3:17 ficou com `god` porque completa a frase do 3:16.
+Is 6:3, 6:7: criados `seraphim` (o coro) e `seraph` (o que traz a brasa); alternativa: um só id.
+Is 6:12-13, 8:16: a fala pode ser do SENHOR ou do profeta.
+Is 13:13-22, 14:29-32, 17:7-11, 18:5-6, 19:5-10: trechos de oráculo que passam da primeira para a terceira pessoa; o limite é uma escolha.
+Is 15:5, 15:9, 16:3-4, 16:10: 15:9 foi dividido no "porém porei"; o lamento por Moabe ficou com `isaiah`, e pode ser lido como do SENHOR.
+Is 21:9, 21:11-12: criados `isaiah_watchman`, `seir_caller` e `seir_watchman`; alternativa: o próprio `isaiah` como guarda.
+Is 22:17-18, 27:2-5, 29:1, 29:5-6, 30:6-11, 31:6-9, 34:5, 34:16: limite entre `god` e `isaiah` a conferir.
+Is 28:9-10: ficou com `isaiah`; há quem leia como zombaria dos sacerdotes e profetas bêbados. Conferir também 28:12 e 28:20.
+Is 37:3, 37:21-22: a mensagem de Ezequias foi dada a quem a leva ou envia, como em 2Rs 19.
+Is 37:36: a fonte traz "cento e oitenta mil" e 2Rs 19:35 traz "cento oitenta e cinco mil"; mantido.
+Is 40:3-8: `crying_voice` serve para as duas vozes (v. 3 e v. 6); "O que clamarei?" ficou com `isaiah`. Alternativa: um id para cada voz.
+Is 41:5-7, 42:18-20, 44:9-20, 45:15, 45:24-25, 46:1-2, 47:4: falante não marcado; ficou o mais provável pelo contexto.
+Is 48:14, 48:16: o "eu" pode ser do SENHOR, do profeta ou do Servo.
+Is 49:1-6, 50:4-9, 61:1-11: cantos do Servo em primeira pessoa; ficaram com `isaiah`. Alternativas: um id para o Servo, `jesus` (Lc 4:18-21) ou, em 61:10-11, `zion`.
+Is 49:14: a queixa de Sião ganhou o id `zion`, embora seja citada, porque o SENHOR responde a ela no versículo seguinte. Conferir também 49:24.
+Is 50:10-11, 51:3, 51:9-11, 51:19, 52:11-15: limite entre `god` e `isaiah` a conferir.
+Is 53:1-11: o "nós" ficou com `isaiah`; pode ser o povo ou as nações. O v. 11 volta para `god` em "meu servo".
+Is 55:6-7, 55:12-13, 56:9-12, 57:1-2, 58:8-12: falante não marcado; 55:12-13 ficou com `god`, continuando o v. 11.
+Is 57:20-21: ficaram com `god`, como em 48:22, com "(diz meu Deus)" dentro da fala; alternativa: `isaiah`.
+Is 59:9-13, 63:15-64:12: a confissão e a oração em "nós" ficaram com `isaiah`; alternativa: um id para o povo.
+Is 60:1-6, 60:19-20, 62:1, 62:12, 65:15, 66:6-8, 66:10-11: sem marca de quem fala; ficou o mais provável.
+Is 62:6: "Sobre os teus muros eu pus guardas" ficou com `god`, e o apelo aos que fazem menção do SENHOR, com `isaiah`; alternativa: tudo `isaiah`.
+Is 63:1-6: o guerreiro que vem de Edom ficou com `god`; a tradição cristã também o lê como o Messias (`jesus`).
+Is (perfis): o texto não descreve o vigilante, as duas vozes de Seir nem Sião; a aparência é uma escolha plausível. `seraphim`, `seraph` e `crying_voice` são desenhos simbólicos.
+Is 1:25, 2:2, 7:15, 8:1, 10:1, 16:12, 38:8, 42:13, 43:9, 43:25, 44:23, 45:21, 51:4, 51:6, 51:11, 53:12, 59:17, 62:6, 65:5, 66:3, 66:14: possíveis erros da fonte mantidos (ex.: "Manteiga e mal", "não há ouro Deus", "cobriu-se de selo", "obre os teus muros", "sangue de proco"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

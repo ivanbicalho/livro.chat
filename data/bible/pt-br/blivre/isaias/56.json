@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Guardai o que é justo, e praticai a justiça; porque minha salvação já está perto de vir, e minha justiça de se manifestar."
+                    "speaker": "isaiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Guardai o que é justo, e praticai a justiça; porque minha salvação já está perto de vir, e minha justiça de se manifestar."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Bem-aventurado o homem que fizer isto, e o filho do homem que permanece nisto; que se guarda para não profanar o sábado, e guarda sua mão para não cometer algum mal."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E não fale o filho do estrangeiro, que tiver se ligado ao SENHOR, dizendo: Certamente o SENHOR me excluiu de seu povo; nem fale o eunuco: Eis que sou uma árvore seca."
                 }
             ]
@@ -33,8 +37,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim diz o SENHOR: Aos eunucos, que guardam os meus sábados, e escolhe aquilo em que me agrado, e permanecem em meu pacto,"
+                    "speaker": "isaiah",
+                    "text": "Porque assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Aos eunucos, que guardam os meus sábados, e escolhe aquilo em que me agrado, e permanecem em meu pacto,"
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu também lhes darei em minha casa, e dentro de meus muros, lugar e nome, melhor que o de filhos e filhas; darei um nome eterno a cada um deles, que nunca se apagará."
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E aos filhos dos estrangeiros, que se ligarem ao SENHOR, para o servirem, e para amarem o nome do SENHOR, e para serem seus servos, todos os que guardarem o sábado, não o profanando, e os que permanecerem em meu pacto,"
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu os levarei ao meu santo monte, e lhes farei se alegrarem em minha casa de oração; seus holocaustos e seus sacrifícios serão aceitos em meu altar; porque minha casa será chamada “Casa de oração para todos os povos”."
                 }
             ]
@@ -69,8 +77,12 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Assim] diz o Senhor DEUS, que junta os dispersos de Israel: Ainda [outros] mais lhe ajuntarei, além dos que já lhe foram ajuntados."
+                    "speaker": "isaiah",
+                    "text": "[Assim] diz o Senhor DEUS, que junta os dispersos de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ainda [outros] mais lhe ajuntarei, além dos que já lhe foram ajuntados."
                 }
             ]
         },
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Todos vós, animais do campo, vinde comer!"
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Todos os seus vigilantes são cegos, nada sabem; todos são cães mudos, não podem latir; andam adormecidos, estão deitados, e amam cochilar."
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E estes são cães gulosos, não conseguem se satisfazer; e eles são pastores que nada sabem entender; todos eles se viram a seus caminhos, cada um à sua ganância, [cada um] por si."
                 }
             ]
@@ -105,8 +117,8 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Eles dizem] : Vinde, trarei vinho, e nos encheremos de bebida alcoólica; e o dia de amanhã será como hoje, e muito melhor!"
+                    "speaker": "isaiah",
+                    "text": "[Eles dizem]: Vinde, trarei vinho, e nos encheremos de bebida alcoólica; e o dia de amanhã será como hoje, e muito melhor!"
                 }
             ]
         }

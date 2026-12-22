@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ai dos que decretam ordenanças injustas, e dos que escribas que escrevem coisas opressivas,"
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Para afastarem aos pobres de seu direito, e para tomarem o direito dos pobres de meu povo; para despojarem as viúvas, e para roubarem aos órfãos."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Mas que fareis no dia da visitação e da assolação, [que] virá de longe? A quem recorrereis por socorro? E onde deixareis vossa glória?"
                 }
             ]
@@ -33,8 +33,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Nada podem fazer] ,a não ser se abaterem entre os presos, e caírem entre os mortos. Com tudo isto, sua ira não cessará, e sua mão ainda está estendida."
+                    "speaker": "isaiah",
+                    "text": "[Nada podem fazer], a não ser se abaterem entre os presos, e caírem entre os mortos. Com tudo isto, sua ira não cessará, e sua mão ainda está estendida."
                 }
             ]
         },
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ai da Assíria, a vara de minha ira; porque minha indignação é pão em suas mãos."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu a enviarei contra um povo corrompido, e lhe darei ordem contra um povo do qual me enfureço; para que roube ao roubo, e despoje ao despojo, e para que o pisem como a lama das ruas;"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ainda que ela não pense assim, nem pretenda isso seu coração; em vez disso, [deseja] em seu coração destruir e eliminar não poucas nações."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois diz: Por acaso os meus generais, não são todos eles reis?"
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não é Calno como Carquemis? Não é Hamate como Arpade? Não é Samaria como Damasco?"
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim como minha mão tomou aos reinos dos ídolos, cujas imagens eram melhores que Jerusalém e as de Samaria,"
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso não farei eu a Jerusalém e a seus ídolos da mesma maneira que fiz a Samaria e a seus ídolos?"
                 }
             ]
@@ -105,8 +105,12 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque acontecerá que, quando o Senhor tiver acabado toda sua obra no monte de Sião em Jerusalém, então: Visitarei [para castigar] o fruto da arrogância da rei da Assíria e a pompa do orgulho de seus olhos."
+                    "speaker": "isaiah",
+                    "text": "Porque acontecerá que, quando o Senhor tiver acabado toda sua obra no monte de Sião em Jerusalém, então:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Visitarei [para castigar] o fruto da arrogância da rei da Assíria e a pompa do orgulho de seus olhos."
                 }
             ]
         },
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois ele diz: Fiz [isso] com a força de minha mão e com minha sabedoria, pois sou esperto; e tirei as fronteiras dos povos, e roubei seus bens, e como guerreiro abati aos moradores."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E minha mão tomou as riquezas dos povos como a um ninho; e como se juntam ovos abandonados, assim eu juntei toda a terra; e não houve quem movesse asa, ou abrisse boca, ou fizesse ruído."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Por acaso o machado se glorificará contra aquele que com ele corta? Ou a serra se engrandecerá contra aquele que a manuseia? [Seria] como se fosse o bastão que movesse aos que o levantam, como se a vara fosse capaz de levantar, [como se ela] não [fosse apenas] madeira."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Por isso o Senhor DEUS dos exércitos enviará magreza entre seus gordos; e em lugar de sua glória ele inflamará um incêndio, como um incêndio de fogo."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E a Luz de Israel virá a ser fogo, e seu Santo, labareda, que queima e consome seus espinhos e seus cardos em um dia."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Também consumirá a glória de sua floresta, e de seu campo fértil, desde a alma até a carne; e será como quando um doente se definha."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E o resto das árvores de sua floresta será tão pouco em número, que um menino será capaz de contá-las."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E acontecerá naquele dia, que os restantes de Israel e os que escaparam da casa de Jacó nunca mais confiarão naquele que os feriu; ao invés disso, confiarão verdadeiramente no SENHOR, o Santo de Israel."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Os restantes se converterão, os restantes de Jacó, ao Deus Forte."
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porque ainda que teu povo, ó Israel, seja como a areia do mar, [apenas] o restante dele se converterá; a destruição já está decretada, transbordante em justiça."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Pois a destruição que foi decretada, o Senhor DEUS dos exércitos a executará no meio de toda a terra."
                 }
             ]
@@ -213,8 +217,12 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso assim diz o Senhor DEUS dos exércitos: Não temas, povo meu, que habita em Sião, ao assírio, quando te ferir com vara, e contra ti levantar seu bastão da maneira dos egípcios."
+                    "speaker": "isaiah",
+                    "text": "Por isso assim diz o Senhor DEUS dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não temas, povo meu, que habita em Sião, ao assírio, quando te ferir com vara, e contra ti levantar seu bastão da maneira dos egípcios."
                 }
             ]
         },
@@ -222,7 +230,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois em breve se completará a indignação e a minha ira, para os consumir."
                 }
             ]
@@ -231,7 +239,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Pois o SENHOR dos exércitos levantará um açoite contra ele, como a matança de Midiã junto à rocha de Orebe; e sua vara [estará] sobre o mar, a qual ele levantará da maneira [que ele fez] aos egípcios."
                 }
             ]
@@ -240,7 +248,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E acontecerá naquele dia, que sua carga será tirada de teu ombro, e seu jugo de teu pescoço; e o jugo será despedaçado por causa da unção."
                 }
             ]
@@ -249,8 +257,8 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eles, [os assírios] ,chegaram a Aiate, passaram por Migrom, em Micmás puseram seus instrumentos."
+                    "speaker": "isaiah",
+                    "text": "Eles, [os assírios], chegaram a Aiate, passaram por Migrom, em Micmás puseram seus instrumentos."
                 }
             ]
         },
@@ -258,7 +266,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Passaram o vau, se abrigaram em Geba. Ramá está tremendo, Gibeá de Saul está fugindo."
                 }
             ]
@@ -267,7 +275,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Grita com tua voz, ó filha de Galim! Ouve, Laís! Pobre de ti, Anatote!"
                 }
             ]
@@ -276,7 +284,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Madmena foge; os moradores de Gebim procuram refúgios."
                 }
             ]
@@ -285,7 +293,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ainda hoje parará em Nobe; moverá sua mão [contra] o monte da Filha de Sião, o morro de Jerusalém."
                 }
             ]
@@ -294,7 +302,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Eis que o Senhor DEUS dos exércitos cortará os galhos com violência; e os de alta estatura serão cortados, e os elevados serão abatidos."
                 }
             ]
@@ -303,7 +311,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E cortará os emaranhados da floresta com machado de ferro; e o Líbano cairá pelo Grandioso."
                 }
             ]

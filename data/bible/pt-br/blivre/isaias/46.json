@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Bel se abaixa, Nebo se curva; seus ídolos são postos sobre os animais e sobre o gado; as cargas de vossos fardos são exaustivas para os [animais] já cansados."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Juntamente se encurvam e se abaixam; não podem salvar a carga, mas eles mesmos vão ao cativeiro."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ouvi-me, ó casa de Jacó, e todo o restante da casa de Israel; vós a quem eu carreguei desde o ventre, a quem levei desde o útero."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E até [vossa] velhice eu serei o mesmo, e ainda até [à idade dos] cabelos grisalhos eu [vos] carregarei; eu [vos] fiz, e eu [vos] levarei; eu [vos] carregarei e [vos] livrarei."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A quem me considerareis semelhante, e com quem [me] igualareis, e me comparareis, para que sejamos semelhantes?"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eles gastam o ouro da bolsa, e pesam a prata com balanças; pagam ao ourives, e daquilo ele faz um deus, e se prostram e adoram."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Sobre os ombros o temam, o carregam, e o põem em seu lugar; ali ele fica, de seu lugar não se move; e se chamarem por ele, resposta nenhuma ele dá, nem o livra de sua aflição."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Lembrai-vos disto, e sede corajosos; fazei memória disso no coração, ó transgressores!"
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Lembrai-vos das coisas passadas desde a antiguidade; porque eu sou Deus, e nenhum outro deus há, e ninguém há semelhante a mim,"
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Que declaro o fim desde o princípio, e desde a antiguidade as coisas que ainda não aconteceram; que digo: Minha intenção será firme, e farei toda a minha vontade."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Que chamo a ave de rapina desde o oriente, ao homem da minha intenção desde as terras distantes; porque assim disse; e assim o cumprirei; eu [o] formei, também o farei."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ouvi-me, ó duros de coração; vós que estais longe da justiça:"
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu trago para perto minha justiça, ela não ficará longe; e minha salvação não tardará; mas porei salvação em Sião, a Israel minha glória."
                 }
             ]
