@@ -1384,6 +1384,18 @@
         "name": "Jonadabe, filho de Recabe"
     },
     {
+        "id": "jonah",
+        "name": "Jonas"
+    },
+    {
+        "id": "jonah_captain",
+        "name": "Capitão do navio"
+    },
+    {
+        "id": "jonah_sailors",
+        "name": "Marinheiros"
+    },
+    {
         "id": "jonathan",
         "name": "Jônatas"
     },
@@ -1806,6 +1818,10 @@
     {
         "id": "nicodemus",
         "name": "Nicodemos"
+    },
+    {
+        "id": "nineveh_king_nobles",
+        "name": "Rei e nobres de Nínive"
     },
     {
         "id": "noah",

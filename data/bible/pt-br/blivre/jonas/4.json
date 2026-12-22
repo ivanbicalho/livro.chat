@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E orou ao SENHOR, e disse: Ah, SENHOR, não foi isto o que eu dizia enquanto ainda estava em minha terra? Por isso me preveni fugindo a Társis; porque sabia eu que tu és Deus gracioso e misericordioso, que demoras a te irar, tens grande misericórdia, e te arrependes do mal."
+                    "text": "E orou ao SENHOR, e disse:"
+                },
+                {
+                    "speaker": "jonah",
+                    "text": "Ah, SENHOR, não foi isto o que eu dizia enquanto ainda estava em minha terra? Por isso me preveni fugindo a Társis; porque sabia eu que tu és Deus gracioso e misericordioso, que demoras a te irar, tens grande misericórdia, e te arrependes do mal."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jonah",
                     "text": "Agora pois, ó SENHOR, peço-te que me mates, porque é melhor para mim morrer do que viver."
                 }
             ]
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR lhe disse: É correta essa tua ira?"
+                    "text": "E o SENHOR lhe disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "É correta essa tua ira?"
                 }
             ]
         },
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, ao levantar do sol, Deus preparou um quente vento oriental; e o sol feriu a Jonas na cabeça, de modo que ele se desmaiava, e desejava a morte, dizendo: Melhor é para mim morrer do que viver."
+                    "text": "E aconteceu que, ao levantar do sol, Deus preparou um quente vento oriental; e o sol feriu a Jonas na cabeça, de modo que ele se desmaiava, e desejava a morte, dizendo:"
+                },
+                {
+                    "speaker": "jonah",
+                    "text": "Melhor é para mim morrer do que viver."
                 }
             ]
         },
@@ -79,7 +91,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Deus disse a Jonas: É correta a tua ira pela planta?E ele respondeu: É correto eu me irar até a morte."
+                    "text": "Então Deus disse a Jonas:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "É correta a tua ira pela planta?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jonah",
+                    "text": "É correto eu me irar até a morte."
                 }
             ]
         },
@@ -88,7 +112,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o SENHOR disse: Tu tiveste pena da planta, na qual não trabalhaste, nem tu a fizeste crescer, que em uma noite nasceu, e em outra noite pereceu;"
+                    "text": "E o SENHOR disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tu tiveste pena da planta, na qual não trabalhaste, nem tu a fizeste crescer, que em uma noite nasceu, e em outra noite pereceu;"
                 }
             ]
         },
@@ -96,7 +124,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E não teria eu pena de Nínive, aquela grande cidade onde há mais de cem e vinte mil pessoas que não sabem a diferença entre sua mão direita e a esquerda, e muitos animais?"
                 }
             ]
