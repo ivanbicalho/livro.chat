@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Abre tuas portas, ó Líbano, para que o fogo consuma teus cedros."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Lamenta, ó cipreste, porque o cedro caiu, porque os maiorais foram destruídos. Lamentai, ó carvalhos de Basã, porque o forte bosque foi derrubado."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "[Ouve-se] voz de lamentação de pastores, porque sua glória foi destruída; [ouve-se] voz dos bramidos de leões jovens, porque a arrogância do Jordão foi destruída."
                 }
             ]
@@ -33,8 +33,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR meu Deus: Apascenta as ovelhas da matança,"
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR meu Deus:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Apascenta as ovelhas da matança,"
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Cujos compradores as matam, e ninguém os considera culpados; e os que as vendem dizem: Bendito seja o SENHOR, porque estou rico; nem seus pastores se compadecem delas."
                 }
             ]
@@ -51,8 +55,8 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Certamente não mais pouparei os moradores da terra,diz o SENHOR; mas eis que eu entregarei os homens, cada um na mão de seu próximo, e em mão de seu rei; e despedaçarão esta terra, e eu não [os] livrarei de suas mãos."
+                    "speaker": "god",
+                    "text": "Certamente não mais pouparei os moradores da terra, diz o SENHOR; mas eis que eu entregarei os homens, cada um na mão de seu próximo, e em mão de seu rei; e despedaçarão esta terra, e eu não [os] livrarei de suas mãos."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Então eu apascentei as ovelhas da matança, as pobres do rebanho. E tomei para mim duas varas; a uma chamei Agrado e à outra chamei União; e apascentei as ovelhas."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E acabei com três pastores em um mês, pois minha alma estava impaciente com eles, e também a almas deles me odiavam."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E eu disse: Não vos apascentarei; a que morrer, morra; e a que se perder, se perca; e as que restarem, que uma devore a carne da outra."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E peguei minha vara Agrado, e a quebrei, para desfazer meu pacto que tinha estabelecido com todos os povos."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Assim foi desfeito naquele dia, e assim as pobres do rebanho que me observavam reconheceram que isto era palavra do SENHOR."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Pois eu havia lhes dito: Se vos parece bem aos vossos olhos, dai-me meu salário; e se não, deixai-o. E pesaram meu salário: trinta [moedas] de prata."
                 }
             ]
@@ -114,8 +118,16 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O SENHOR, pois, me disse: Lança-as ao oleiro, este belo preço que me avaliaram.E tomei as trinta [moedas] de prata, e as lancei na casa do SENHOR ao oleiro."
+                    "speaker": "zechariah_prophet",
+                    "text": "O SENHOR, pois, me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Lança-as ao oleiro, este belo preço que me avaliaram."
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "E tomei as trinta [moedas] de prata, e as lancei na casa do SENHOR ao oleiro."
                 }
             ]
         },
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Então quebrei logo minha segunda vara União, rompendo a fraternidade entre Judá e Israel."
                 }
             ]
@@ -132,8 +144,12 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E o SENHOR me disse mais: Toma ainda para ti os instrumentos de um pastor insensato;"
+                    "speaker": "zechariah_prophet",
+                    "text": "E o SENHOR me disse mais:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Toma ainda para ti os instrumentos de um pastor insensato;"
                 }
             ]
         },
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque eis que eu levantarei um pastor na terra, que não cuidará das perdidas, não buscará a pequena, não tratará de curar a que estiver machucada, nem apascentará a sã; em vez disso, ele comerá a carne da que estiver gorda, e quebrará suas unhas."
                 }
             ]
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ai do pastor inútil, que desampara o rebanho! Espada [virá] contra seu braço, e contra seu olho direito; seu braço se secará por completo, e seu olho direito será obscurecido."
                 }
             ]

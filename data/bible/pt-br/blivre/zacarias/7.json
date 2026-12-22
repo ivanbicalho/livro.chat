@@ -7,7 +7,7 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Aconteceu, pois, no quarto ano do rei Dario, que a palavra do SENHOR veio a Zacarias noquarto [dia] do nono mês, [que é] Quisleu,"
+                    "text": "Aconteceu, pois, no quarto ano do rei Dario, que a palavra do SENHOR veio a Zacarias no quarto [dia] do nono mês, [que é] Quisleu,"
                 }
             ]
         },
@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E para dizerem aos sacerdotes que estavam na casa do SENHOR dos exércitos e aos profetas o seguinte: Devemos chorar e jejuar no quinto mês, como já temos feito há tantos anos?"
+                    "text": "E para dizerem aos sacerdotes que estavam na casa do SENHOR dos exércitos e aos profetas o seguinte:"
+                },
+                {
+                    "speaker": "bethel_envoys",
+                    "text": "Devemos chorar e jejuar no quinto mês, como já temos feito há tantos anos?"
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Então a palavra do SENHOR dos exércitos veio a mim, dizendo:"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala a todo o povo desta terra, e aos sacerdotes, dizendo: Quando jejuastes e chorastes no quinto e no sétimo [mês] durante estes setenta anos, por acaso jejuastes verdadeiramente para mim?"
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando comeis e bebeis, não foi para vós que comeis e bebeis?"
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não são estas as palavras que o SENHOR pregou por meio dos antigos profetas, quando Jerusalém estava habitada e tranquila, com suas cidades ao seu redor, e o Sul e a campina eram habitadas?"
                 }
             ]
@@ -78,8 +82,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim falou o SENHOR dos exércitos, dizendo: Julgai juízo verdadeiro, e praticai piedade e misericórdia cada um com seu irmão;"
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim falou o SENHOR dos exércitos, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Julgai juízo verdadeiro, e praticai piedade e misericórdia cada um com seu irmão;"
                 }
             ]
         },
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não oprimais à viúva, nem ao órfão, nem ao estrangeiro, nem ao pobre; e ninguém planeje o mal em seu coração contra seu irmão."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Porém não quiseram prestar atenção; ao invés disso deram as costas e taparam suas orelhas para não ouvirem."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E fizeram seus corações duros como diamante, para não ouvirem a Lei nem as palavras que o SENHOR dos exércitos enviou por seu Espírito através dos antigos profetas; por isso veio grande ira da parte do SENHOR dos exércitos."
                 }
             ]
@@ -114,8 +122,8 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por causa disso, tal como eles não ouviram quando eu clamei, assim tamb em quando eles clamaram eu não ouvi,diz o SENHOR dos exércitos;"
+                    "speaker": "god",
+                    "text": "Por causa disso, tal como eles não ouviram quando eu clamei, assim tamb em quando eles clamaram eu não ouvi, diz o SENHOR dos exércitos;"
                 }
             ]
         },
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu os espalhei com turbilhão entre todas as nações, que eles não conheciam, e a terra foi assolada atrás deles, de maneira que ninguém passava por ela, nem voltava; porque tornaram a terra desejada em ruínas."
                 }
             ]

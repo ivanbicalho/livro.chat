@@ -605,6 +605,31 @@ Ag 2:11: o versículo inteiro ficou com `god`, porque a ordem é dada ao própri
 Ag 2:12: a pergunta aos sacerdotes ficou com `god`, que a dita a Ageu. Alternativa: `haggai`, que a faz em voz alta.
 Ag 2:14: a resposta de Ageu ("Assim é este povo... diante de mim, diz o SENHOR") ficou com `god`, pela primeira pessoa. Alternativa: `haggai`.
 Ag 1:1, 1:11, 2:1, 2:7, 2:18: possíveis erros da fonte mantidos ("No segundo ano segundo", "sobre os homens sobre e os animais", "[dia] mês", "virá as coisas preciosas", "o dia em o fundamento"). A lista pode não estar completa.
+Zc (perfis): o texto não descreve ninguém; `zechariah_prophet` foi retratado como jovem por tradição (o "rapaz" de Zc 2:4), e os rostos dos anjos e cavaleiros são escolhas.
+Zc 1:1: novo id `zechariah_prophet` para o profeta, separado de `zechariah_jehoiada` (2Cr 24).
+Zc 1:2-6: ficaram com `god`, como a palavra que veio a Zacarias, embora 1:2 cite o SENHOR na terceira pessoa.
+Zc 1:9: "o anjo que falava comigo" ganhou o novo id `interpreting_angel`, separado de `angel` (o anjo do SENHOR), com quem aparece em 1:12-13.
+Zc 1:10: o homem entre as murtas ficou com `angel`, porque 1:11 chama de anjo do SENHOR quem está entre as murtas. Alternativa: id próprio.
+Zc 1:11: novo id `patrol_riders` para os cavaleiros que respondem; o texto diz só "eles".
+Zc 1:14-17: a mensagem que o anjo dita ficou com `god` depois de "Assim diz o SENHOR"; os comandos ficaram com `interpreting_angel`. Alternativa: tudo com o anjo, como citação.
+Zc 1:21: "E ele falou" não diz quem; ficou com `interpreting_angel`. Alternativa: `god`, citado em 1:20.
+Zc 2:2: novo id `jerusalem_measurer`, separado de `measuring_man` (Ez 40). Zc 2:4: novo id `second_angel` para o "outro anjo"; o texto permite ler que quem fala é o anjo de 1:9.
+Zc 2:5-13: não há marca de onde termina a mensagem do anjo; as falas em primeira pessoa de Deus ficaram com `god`, e as demais com `zechariah_prophet`.
+Zc 2:8, 2:9, 2:11, 4:9, 6:15: as frases com "o SENHOR me enviou" ficaram com `zechariah_prophet`, às vezes cortando o versículo; em 2:8, mesmo depois de "assim diz o SENHOR". Alternativa: `god`, ou o anjo.
+Zc 3:2: "O SENHOR te repreenda, Satanás" ficou com `god`, seguindo a introdução. Alternativa: `angel`.
+Zc 3:5: "Depois disse: Ponham um turbante" ficou com `angel`. Alternativa: `zechariah_prophet`, pois o texto hebraico tradicional traz "e eu disse".
+Zc 4:10: o parêntese "(esses são os olhos do SENHOR...)" ficou dentro da fala de `god`. Alternativa: `interpreting_angel`, explicando as sete lâmpadas.
+Zc 5:4: "Eu a mando, diz o SENHOR" ficou com `god`, no meio da explicação do anjo. Alternativa: `interpreting_angel`.
+Zc 6:7-8: "ele disse" e "ele me chamou" não dizem quem; ficaram com `god`, por "meu Espírito" em 6:8. Alternativa: `interpreting_angel`.
+Zc 7:3: novo id `bethel_envoys` para os enviados de Betel.
+Zc 7:7, 7:11-12: 7:7 ficou com `god`, continuando a fala; 7:11-12 com `zechariah_prophet`, que conta a recusa dos pais. Alternativa: tudo com `god`.
+Zc 9:1: o título e a mensagem estão na mesma frase; o narrador ficou até "seu repouso;" e o resto com `zechariah_prophet`. Alternativa: narrador só em "Revelação da palavra do SENHOR".
+Zc 9:6-13: ficaram com `god`, inclusive "serão para nosso Deus" (9:7) e "Alegra-te muito, ó filha de Sião" (9:9), sem marca própria. Alternativa: 9:9 com `zechariah_prophet`.
+Zc 10:3-5, 10:11: os trechos que falam do SENHOR na terceira pessoa ficaram com `zechariah_prophet`, cortando 10:3 no meio. Alternativa: `god` no capítulo todo a partir de 10:3.
+Zc 11:7-14: a narração do pastor ficou com `zechariah_prophet`, embora "meu pacto... com todos os povos" (11:10) combine com Deus. Zc 11:17: o "Ai" ficou com `god`; alternativa: `zechariah_prophet`.
+Zc 12:7-8, 12:11-14, 13:1: ficaram com `god`, dentro da fala aberta em 12:1, embora citem o SENHOR na terceira pessoa ou não tenham marca. Alternativa: `zechariah_prophet`, como em 14:3-21.
+Zc 14:2: único versículo do capítulo na primeira pessoa de Deus; ficou com `god`, entre falas de `zechariah_prophet`. Alternativa: o capítulo inteiro com `zechariah_prophet`.
+Zc 1:6, 2:6, 3:4, 7:13, 8:19, 10:2, 10:11, 11:8, 12:12, 13:2, 14:6, 14:20: possíveis erros da fonte mantidos (ex.: "nossos antos", "diante de dele", "tamb em", "pela mar", "a almas deles", "a terra prateará", "as sinos"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
