@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o rei lhes disse: Sonhei um sonho, e meu espírito está perturbado para saber o sonho."
+                    "text": "E o rei lhes disse:"
+                },
+                {
+                    "speaker": "nebuchadnezzar",
+                    "text": "Sonhei um sonho, e meu espírito está perturbado para saber o sonho."
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os caldeus falaram ao rei em língua aramaica: Ó rei, vive para sempre vive! Dize o sonho a teus servos, e mostraremos a interpretação."
+                    "text": "Então os caldeus falaram ao rei em língua aramaica:"
+                },
+                {
+                    "speaker": "chaldeans",
+                    "text": "Ó rei, vive para sempre vive! Dize o sonho a teus servos, e mostraremos a interpretação."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei respondeu aos caldeus, e disse: Minha decisão é firme: se não me mostrardes o sonho e sua interpretação, sereis despedaçados, e vossas casas se tornarão em monturos."
+                    "text": "Então o rei respondeu aos caldeus, e disse:"
+                },
+                {
+                    "speaker": "nebuchadnezzar",
+                    "text": "Minha decisão é firme: se não me mostrardes o sonho e sua interpretação, sereis despedaçados, e vossas casas se tornarão em monturos."
                 }
             ]
         },
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nebuchadnezzar",
                     "text": "Mas se mostrardes o sonho e sua interpretação, recebereis de mim presentes, recompensas e grande honra; portanto, mostrai-me o sonho e sua interpretação."
                 }
             ]
@@ -61,7 +73,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Responderam pela segunda vez, e disseram: Diga o rei o sonho a seus servos, e mostraremos sua interpretação."
+                    "text": "Responderam pela segunda vez, e disseram:"
+                },
+                {
+                    "speaker": "chaldeans",
+                    "text": "Diga o rei o sonho a seus servos, e mostraremos sua interpretação."
                 }
             ]
         },
@@ -70,7 +86,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O rei respondeu, e disse: Eu bem sei que vós quereis ganhar tempo; porque sabeis que minha decisão é firme."
+                    "text": "O rei respondeu, e disse:"
+                },
+                {
+                    "speaker": "nebuchadnezzar",
+                    "text": "Eu bem sei que vós quereis ganhar tempo; porque sabeis que minha decisão é firme."
                 }
             ]
         },
@@ -78,7 +98,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nebuchadnezzar",
                     "text": "Pois se não me mostrardes o sonho, haverá uma única sentença para vós. Pois preparastes uma resposta mentirosa e perversa para dizer diante de mim, até que o tempo se mude; portanto, dizei-me o sonho, para que eu tenha certeza de que podeis me mostrar sua interpretação."
                 }
             ]
@@ -88,7 +108,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os caldeus responderam diante do rei, e disseram: Ninguém há sobre a terra que possa mostrar a palavra do rei; pois nenhum rei, príncipe, nem governante, jamais exigiu coisa semelhante a algum mago, astrólogo, ou caldeu."
+                    "text": "Os caldeus responderam diante do rei, e disseram:"
+                },
+                {
+                    "speaker": "chaldeans",
+                    "text": "Ninguém há sobre a terra que possa mostrar a palavra do rei; pois nenhum rei, príncipe, nem governante, jamais exigiu coisa semelhante a algum mago, astrólogo, ou caldeu."
                 }
             ]
         },
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "chaldeans",
                     "text": "Pois a coisa que o rei exige é tão difícil que não há quem a possa revelar diante do rei, a não ser os deuses, cuja morada não é entre a raça humana."
                 }
             ]
@@ -133,7 +157,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele respondeu e disse a Arioque, capitão do rei: Por que houve este mandamento do rei tão repentinamente? Então Arioque explicou o ocorrido a Daniel."
+                    "text": "Ele respondeu e disse a Arioque, capitão do rei:"
+                },
+                {
+                    "speaker": "daniel",
+                    "text": "Por que houve este mandamento do rei tão repentinamente?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Arioque explicou o ocorrido a Daniel."
                 }
             ]
         },
@@ -178,7 +210,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Daniel falou, e disse: Bendito seja o nome de Deus para todo o sempre! Porque a ele pertence a sabedoria e o poder."
+                    "text": "Daniel falou, e disse:"
+                },
+                {
+                    "speaker": "daniel",
+                    "text": "Bendito seja o nome de Deus para todo o sempre! Porque a ele pertence a sabedoria e o poder."
                 }
             ]
         },
@@ -186,7 +222,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "E ele é o que muda os tempos e as estações; ele tira os reis, e confirma os reis; ele é o que dá a sabedoria aos sábios, e a conhecimento aos entendidos;"
                 }
             ]
@@ -195,7 +231,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Ele revela o profundo e o escondido; conhece o que está nas trevas, e a luz mora com ele."
                 }
             ]
@@ -204,7 +240,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "A ti, ó Deus de meus pais, te agradeço e louvo, pois tu me deste sabedoria e poder, e agora me fizeste saber o que te pedimos; porque tu nos fizeste saber o assunto do rei."
                 }
             ]
@@ -214,7 +250,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois disto Daniel veio a Arioque, ao qual o rei tinha constituído para matar os sábios da Babilônia; ele veio, e disse-lhe assim: Não mates os sábios da Babilônia; leva-me diante do rei, que eu mostrarei ao rei a interpretação."
+                    "text": "Depois disto Daniel veio a Arioque, ao qual o rei tinha constituído para matar os sábios da Babilônia; ele veio, e disse-lhe assim:"
+                },
+                {
+                    "speaker": "daniel",
+                    "text": "Não mates os sábios da Babilônia; leva-me diante do rei, que eu mostrarei ao rei a interpretação."
                 }
             ]
         },
@@ -223,7 +263,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Arioque levou depressa a Daniel diante do rei, e disse-lhe assim: Achei um homem dos do cativos de Judá, o qual mostrará ao rei a interpretação."
+                    "text": "Então Arioque levou depressa a Daniel diante do rei, e disse-lhe assim:"
+                },
+                {
+                    "speaker": "arioch",
+                    "text": "Achei um homem dos do cativos de Judá, o qual mostrará ao rei a interpretação."
                 }
             ]
         },
@@ -232,7 +276,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Respondeu o rei, e disse a Daniel (cujo nome era Beltessazar): Podes tu me explicar o sonho que vi, e sua interpretação?"
+                    "text": "Respondeu o rei, e disse a Daniel (cujo nome era Beltessazar):"
+                },
+                {
+                    "speaker": "nebuchadnezzar",
+                    "text": "Podes tu me explicar o sonho que vi, e sua interpretação?"
                 }
             ]
         },
@@ -241,7 +289,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Daniel respondeu diante do rei, e disse: O mistério que o rei demanda, nem sábios, nem astrólogos, nem magos, nem adivinhos podem explicar ao rei;"
+                    "text": "Daniel respondeu diante do rei, e disse:"
+                },
+                {
+                    "speaker": "daniel",
+                    "text": "O mistério que o rei demanda, nem sábios, nem astrólogos, nem magos, nem adivinhos podem explicar ao rei;"
                 }
             ]
         },
@@ -249,7 +301,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Mas há um Deus nos céus, o qual revela os mistérios; ele, pois, fez saber ao rei Nabucodonosor o que haverá de acontecer no fim dos dias. Teu sonho, e as visões de tua cabeça sobre tua cama, são o seguinte:"
                 }
             ]
@@ -258,7 +310,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Enquanto tu, ó rei, estava em tua cama, vieram teus pensamentos saber o irá acontecer no futuro; pois aquele que revela os mistérios te mostrou o que haverá de acontecer."
                 }
             ]
@@ -267,7 +319,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "E a mim foi revelado este mistério, não porque em mim há mais sabedoria que em todos os viventes, mas sim para que eu explique a interpretação ao rei, e assim entendas os pensamentos de teu coração."
                 }
             ]
@@ -276,7 +328,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Tu, ó rei, estavas vendo, e eis uma grande estátua. Esta estátua, que era muito grande, e tinha um esplendor excelente, estava em pé diante de ti; e sua aparência era terrível."
                 }
             ]
@@ -285,7 +337,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "A cabeça da estátua era de ouro puro; seus peito e seus braços, de prata; seu ventre e suas coxas, de bronze;"
                 }
             ]
@@ -294,7 +346,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Suas pernas de ferro; seus pés, em parte de ferro, e em parte de barro."
                 }
             ]
@@ -303,7 +355,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Estavas tu vendo, até que uma pedra foi cortada sem [auxílio de] mãos, a qual feriu a estátua em seus pés de ferro e de barro, e os esmigalhou."
                 }
             ]
@@ -312,7 +364,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Então foi juntamente esmigalhado o ferro, o barro, o bronze, a prata e o ouro, e se tornaram como o pó das eiras de verão; e o vento os levou, e nunca se achou algum lugar para eles. Mas a pedra que feriu a estátua, se tornou um grande monte, que encheu toda a terra."
                 }
             ]
@@ -321,7 +373,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Este é o sonho; a interpretação dele também diremos diante do rei."
                 }
             ]
@@ -330,7 +382,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Tu, ó rei, és rei de reis; pois o Deus do céu te deu o reino, poder, força, e majestade."
                 }
             ]
@@ -339,7 +391,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "E onde quer que habitam filhos de homens, animais do campo, e aves do céu, ele os entregou em tuas mãos, e fez com que tivesses domínio sobre tudo; tu és a cabeça de ouro."
                 }
             ]
@@ -348,7 +400,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "E depois de ti se levantará outro reino inferior ao; e outro terceiro reino de bronze, o qual dominará toda a terra."
                 }
             ]
@@ -357,7 +409,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "E o quarto reino será forte como o ferro; e tal como o ferro esmigalha e despedaça tudo, e tal como o ferro que quebra todas estas coisas, assim também ele esmigalhará e quebrará."
                 }
             ]
@@ -366,7 +418,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "E o que viste dos pés e dos dedos, em parte de barro de oleiro, e em parte de ferro, isso será um o reino dividido; mas haverá nele [algo] da força do ferro, conforme o que viste o ferro misturado com o barro mole."
                 }
             ]
@@ -375,7 +427,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "E os dedos dos pés em parte de ferro, e em parte de barro, são que em parte o reino será forte, e em parte será frágil."
                 }
             ]
@@ -384,7 +436,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Quanto ao que viste, o ferro misturado com barro mole, misturar-se-ão com semente humana, mas não se ligarão um ao outro, como o ferro não se mistura com o barro."
                 }
             ]
@@ -393,7 +445,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Mas nos dias destes reis, o Deus do céu levantará um reino que nunca será destruído; e este reino não será deixado para outro povo; ao contrário, esmigalhará e consumirá todos estes reinos, e [tal reino] permanecerá para sempre."
                 }
             ]
@@ -402,7 +454,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Por isso viste que do monte foi cortada uma pedra sem [auxílio de] mãos, a qual esmigalhou o ferro, o bronze, o barro, a prata, e o ouro. O grande Deus mostrou ao rei o que irá acontecer no futuro. O sonho é verdadeiro, e sua interpretação é fiel."
                 }
             ]
@@ -421,7 +473,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O rei respondeu a Daniel, e disse: Certamente vosso Deus é o Deus dos deuses, o Senhor dos reis, e o revelador dos mistérios, pois pudeste revelar este mistério."
+                    "text": "O rei respondeu a Daniel, e disse:"
+                },
+                {
+                    "speaker": "nebuchadnezzar",
+                    "text": "Certamente vosso Deus é o Deus dos deuses, o Senhor dos reis, e o revelador dos mistérios, pois pudeste revelar este mistério."
                 }
             ]
         },

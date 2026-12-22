@@ -196,6 +196,10 @@
         "name": "Araúna"
     },
     {
+        "id": "arioch",
+        "name": "Arioque"
+    },
+    {
         "id": "army_commanders",
         "name": "Chefes do exército"
     },
@@ -236,6 +240,14 @@
         "name": "Homens de Asdode"
     },
     {
+        "id": "ashpenaz",
+        "name": "Aspenaz"
+    },
+    {
+        "id": "asking_holy_one",
+        "name": "Santo que pergunta"
+    },
+    {
         "id": "assyrian_informants",
         "name": "Informantes do rei da Assíria"
     },
@@ -266,6 +278,14 @@
     {
         "id": "baal_prophets",
         "name": "Profetas de Baal"
+    },
+    {
+        "id": "babylon_herald",
+        "name": "Arauto da Babilônia"
+    },
+    {
+        "id": "babylon_queen",
+        "name": "Rainha da Babilônia"
     },
     {
         "id": "bahurim_woman",
@@ -318,6 +338,10 @@
     {
         "id": "beloved_disciple",
         "name": "Discípulo amado"
+    },
+    {
+        "id": "belshazzar",
+        "name": "Belsazar"
     },
     {
         "id": "ben_hadad",
@@ -432,6 +456,14 @@
         "name": "Povo no Carmelo"
     },
     {
+        "id": "chaldean_accusers",
+        "name": "Acusadores caldeus"
+    },
+    {
+        "id": "chaldeans",
+        "name": "Sábios caldeus"
+    },
+    {
         "id": "chariot_captains",
         "name": "Capitães dos carros"
     },
@@ -488,6 +520,10 @@
         "name": "Mulheres que dançavam"
     },
     {
+        "id": "daniel",
+        "name": "Daniel"
+    },
+    {
         "id": "danite_scouts",
         "name": "Espias de Dã"
     },
@@ -498,6 +534,14 @@
     {
         "id": "darius",
         "name": "Dario"
+    },
+    {
+        "id": "darius_governors",
+        "name": "Supervisores e governadores"
+    },
+    {
+        "id": "darius_mede",
+        "name": "Dario, o medo"
     },
     {
         "id": "dathan_abiram",
@@ -760,6 +804,10 @@
         "name": "Gaal"
     },
     {
+        "id": "gabriel",
+        "name": "Gabriel"
+    },
+    {
         "id": "gad",
         "name": "Gade"
     },
@@ -908,6 +956,10 @@
         "name": "Chefes, sacerdotes e levitas"
     },
     {
+        "id": "heaven_voice",
+        "name": "Voz do céu"
+    },
+    {
         "id": "hebrew_man",
         "name": "Hebreu"
     },
@@ -954,6 +1006,10 @@
     {
         "id": "hobab",
         "name": "Hobabe"
+    },
+    {
+        "id": "holy_one",
+        "name": "Santo que responde"
     },
     {
         "id": "house_messenger",
@@ -1700,6 +1756,10 @@
         "name": "Nabucodonosor"
     },
     {
+        "id": "nebuchadnezzar_counselors",
+        "name": "Conselheiros de Nabucodonosor"
+    },
+    {
         "id": "nebuzaradan",
         "name": "Nabuzaradã"
     },
@@ -2180,6 +2240,10 @@
         "name": "Servos e oficiais"
     },
     {
+        "id": "shadrach_companions",
+        "name": "Sadraque, Mesaque e Abednego"
+    },
+    {
         "id": "shaphan",
         "name": "Safã"
     },
@@ -2344,6 +2408,14 @@
         "name": "Tomé"
     },
     {
+        "id": "tigris_bank_figure",
+        "name": "Ser à margem do rio"
+    },
+    {
+        "id": "tigris_linen_man",
+        "name": "Homem de linho do Tigre"
+    },
+    {
         "id": "timnah_companions",
         "name": "Companheiros de Timna"
     },
@@ -2364,12 +2436,20 @@
         "name": "Dois discípulos"
     },
     {
+        "id": "ulai_voice",
+        "name": "Voz do rio Ulai"
+    },
+    {
         "id": "unclean_men",
         "name": "Homens impuros"
     },
     {
         "id": "uriah",
         "name": "Urias"
+    },
+    {
+        "id": "vision_interpreter",
+        "name": "Intérprete da visão"
     },
     {
         "id": "wall_builders",

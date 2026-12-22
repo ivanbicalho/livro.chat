@@ -495,6 +495,24 @@ Ez 40-47: o homem que mede é `measuring_man`; quando a fala é de Deus em prime
 Ez 43:13-18: as medidas do altar ficaram com `god`, seguindo "esta é a lei do templo"; alternativa: `ezekiel`. Em 43:18 "ele me disse" pode ser o homem que mede.
 Ez 47:13: "Assim diz o Senhor DEUS:" ficou com `ezekiel`, porque vem logo depois da fala do homem que mede.
 Ez 1:20, 1:23, 1:28, 3:10, 3:11, 4:17, 5:9, 5:14, 6:9, 7:20, 8:4, 9:1, 9:4, 10:9, 10:12, 11:15, 12:22, 15:2, 15:8, 16:29, 17:18, 17:23, 17:24, 18:19, 18:26, 19:8, 19:14, 20:8, 20:28, 21:18, 22:2, 22:10, 22:28, 23:45, 24:14, 26:21, 28:2, 32:4, 32:7, 33:7, 33:13, 33:24, 38:20, 39:27, 43:1, 43:18, 45:4, 46:13, 47:9: possíveis erros da fonte mantidos (ex.: "a a glória", "de de Deus", "todas todas", "tonarei", "Quando eu ao justo", "estes rio"). A lista pode não estar completa.
+Dn (geral): nos capítulos 7-12 a narração em primeira pessoa e as introduções ("E ele me disse:") ficaram com `daniel`; a narração em terceira pessoa (1-6, 7:1, 10:1) ficou com `narrator`.
+Dn (geral): 11 versículos tiveram correções só de espaço em volta de pontuação e colchetes. Nenhuma palavra mudou.
+Dn (perfis): o texto quase não descreve ninguém além de 10:5-6; as aparências são escolhas plausíveis. Os trajes da corte babilônica são aproximados, porque as fontes encontradas tratam mais de assírios, medos e persas.
+Dn 4: é uma carta de Nabucodonosor, então a primeira pessoa (4:1-18, 34-37) ficou com `nebuchadnezzar`; onde o texto o cita em terceira pessoa (4:19, 28-33) ficou `narrator`. Alternativa: tudo com `nebuchadnezzar`.
+Dn 4:14-17: a fala do vigilante fica dentro do relato de Nabucodonosor. Alternativa: um id próprio para o vigilante.
+Dn 4:31-32: novo id `heaven_voice` para a voz que cai do céu. Alternativa: `god`.
+Dn 5:10: `babylon_queen` foi desenhada como rainha-mãe, porque as mulheres do rei já estavam no banquete (5:3).
+Dn 5:31 e 6: novo id `darius_mede`, separado de `darius` (o rei persa de Esdras).
+Dn 6:5-15: supervisores e governadores falam sempre como `darius_governors`, mesmo onde o texto diz só "aqueles homens".
+Dn 7:5: "Levanta-te, devora muita carne" não diz quem fala; ficou dentro da fala de `daniel`.
+Dn 7:16-27: quem explica a visão é "um dos que estavam em pé"; novo id `vision_interpreter`. Alternativa: `angel`.
+Dn 8:13-14: `asking_holy_one` pergunta e `holy_one` responde; em 8:14 o texto diz só "ele me disse".
+Dn 8:16: novo id `ulai_voice` para a voz "de homem". Alternativa: `god`.
+Dn 9:1: ficou com `daniel`, porque a frase continua em 9:2 com "eu, Daniel". Alternativa: `narrator`.
+Dn 10:11-12:13: quem fala com Daniel é `tigris_linen_man` do começo ao fim, embora 10:10, 10:16 e 10:18 não digam que é o homem de linho. Alternativas: `gabriel` ou um id próprio.
+Dn 12:6: a pergunta ficou com `tigris_bank_figure`, um dos dois de 12:5; algumas versões antigas leem "eu disse" (`daniel`).
+Dn 12:7: o juramento em discurso indireto ("que será depois de um tempo...") virou balão de `tigris_linen_man`, porque responde à pergunta. Alternativa: versículo inteiro com `daniel`.
+Dn 2:4, 2:21, 2:25, 2:29, 2:32, 2:39, 2:41, 3:7, 3:10, 3:28, 3:29, 4:26, 5:16, 5:28, 6:1, 6:15, 6:20, 7:5, 7:7, 7:17, 8:27, 9:16, 10:20, 11:5, 11:12, 11:25, 11:38, 11:45, 12:1: possíveis erros da fonte mantidos (ex.: "vive para sempre vive", "puderes puderes", "os a medos", "decreto um ordenança", "O teus Deus", "do do rei", "horará"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

@@ -88,7 +88,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o chefe dos eunucos a Daniel: Tenho medo de meu senhor o rei, que determinou vossa comida e vossa bebida; pois, e se ele perceber que vossos rostos estão com pior aparência que os dos rapazes que são semelhantes a vós? Assim poríeis minha cabeça em risco diante do rei."
+                    "text": "E disse o chefe dos eunucos a Daniel:"
+                },
+                {
+                    "speaker": "ashpenaz",
+                    "text": "Tenho medo de meu senhor o rei, que determinou vossa comida e vossa bebida; pois, e se ele perceber que vossos rostos estão com pior aparência que os dos rapazes que são semelhantes a vós? Assim poríeis minha cabeça em risco diante do rei."
                 }
             ]
         },
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Faze um teste, eu te peço, com teus servos por dez dias, e dê-nos legumes para comer, e água para beber."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "daniel",
                     "text": "Então se vejam diante de ti nossos rostos, e os rostos dos rapazes que comem da porção de alimento da comida do rei; e faze com teus servos conforme o que vires."
                 }
             ]
