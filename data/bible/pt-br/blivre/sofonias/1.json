@@ -15,8 +15,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Destruirei tudo de sobre a face da terra,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Destruirei tudo de sobre a face da terra, diz o SENHOR."
                 }
             ]
         },
@@ -24,8 +24,8 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Destruirei as pessoas e os animais; destruirei as aves do céu, e os peixes do mar, e as pedras de tropeço com os perversos; e exterminarei os seres humanos de sobre a face da terra,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Destruirei as pessoas e os animais; destruirei as aves do céu, e os peixes do mar, e as pedras de tropeço com os perversos; e exterminarei os seres humanos de sobre a face da terra, diz o SENHOR."
                 }
             ]
         },
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E estenderei minha mão contra Judá, e contra todos os moradores de Jerusalém; e exterminarei deste lugar o restante de Baal, [e] o nome dos idólatras com os sacerdotes;"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os que se encurvam sobre os terraços ao exército do céu; e aos que se encurvam jurando pelo SENHOR, mas também jurando por Milcom;"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E aos que dão as costas ao SENHOR, aos que não buscam ao SENHOR, nem perguntam por ele."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zephaniah",
                     "text": "Cala-te na presença do Senhor DEUS, porque o dia do SENHOR está perto; porque o SENHOR tem preparado um sacrifício, [e] santificou a seus convidados."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que, no dia do sacrifício do SENHOR, punirei os príncipes, os filhos do rei, e todos os que vestem roupas estrangeiras."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Também punirei naquele dia todos os que saltam sobre o umbral, os que enchem as casas de seus senhores de [produtos de] violência e de engano."
                 }
             ]
@@ -87,8 +87,8 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E naquele dia,diz o SENHOR, haverá voz de clamor desde a porta dos peixes, lamentação desde a segunda parte [da cidade] ,e grande quebrantamento desde os morros."
+                    "speaker": "god",
+                    "text": "E naquele dia, diz o SENHOR, haverá voz de clamor desde a porta dos peixes, lamentação desde a segunda parte [da cidade], e grande quebrantamento desde os morros."
                 }
             ]
         },
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Lamentai, vós moradores do vale, porque todo o povo mercador está destruído; todos os que pesavam dinheiro são exterminados."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será naquele tempo, que farei busca em Jerusalém com lâmpadas, e punirei os homens que estão acomodados como sedimentos de vinho, os quais dizem em seu coração: O SENHOR nem fará bem nem mal."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso a riqueza deles será despojada, e suas casas serão arruinadas; edificarão casas, mas não habitarão nelas; e plantarão vinhas, mas não beberão seu vinho."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zephaniah",
                     "text": "Perto está o grande dia do SENHOR; perto está, e com muita pressa se aproxima; a voz do Dia do SENHOR; ali o guerreiro gritará amargamente."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zephaniah",
                     "text": "Aquele dia será dia de fúria; dia de angústia e de aflição, dia de devastação e de ruína; dia de trevas e de escuridão, dia de nuvens e de espessa obscuridade."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zephaniah",
                     "text": "Dia de trombeta e de alarme contra as cidades forte e contra as torres as altas."
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E angustiarei as pessoas, que andarão como cegas, porque pecaram contra o SENHOR; e o sangue delas será derramado como pó, e sua carne será como esterco."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zephaniah",
                     "text": "Nem sua prata nem seu ouro poderá os livrar no dia do furor do SENHOR; pois toda esta terra será consumida pelo fogo de seu zelo; porque ele certamente fará destruição repentina com todos os moradores da terra."
                 }
             ]
