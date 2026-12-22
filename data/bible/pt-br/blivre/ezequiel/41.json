@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Então ele me levou ao templo e mediu os pilares, seis côvados a largura de um lado, e seis côvados do outro, que era a largura da tenda."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E a largura da entrada era de dez côvados; e os lados da entrada, de cinco côvados de um lado, e cinco do outro. Também mediu seu comprimento de quarenta côvados, e a largura de vinte côvados."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Então entrou, e mediu o pilar da entrada de dois côvados, e a entrada de seis côvados; e a largura da entrada de sete côvados."
                 }
             ]
@@ -33,8 +33,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Também mediu seu comprimento, de vinte côvados, e a largura de vinte côvados, diante do templo; e me disse: Este é o Santo dos Santos."
+                    "speaker": "ezekiel",
+                    "text": "Também mediu seu comprimento, de vinte côvados, e a largura de vinte côvados, diante do templo; e me disse:"
+                },
+                {
+                    "speaker": "measuring_man",
+                    "text": "Este é o Santo dos Santos."
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Depois mediu a parede do templo, de seis côvados; e quatro côvados era a largura das câmaras que ficavam de lado ao redor do templo."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E as câmaras laterais eram em três andares câmara sobre câmara, e havia trinta para cada andar; e havia apoios na parede ao redor do templo, sobre os quais as câmaras se apoiavam, pois não se apoiavam na parede do templo."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E havia maior largura nas câmaras laterais mais para cima, pois o entorno do templo subia de andar em andar ao redor do templo; por isso o templo era mais largo acima; e se subia da câmara baixa se subia à alta pela do meio."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E olhei para a altura da casa ao redor; os fundamentos das câmaras laterais eram de uma cana inteira de seis côvados maiores de tamanho."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "A largura da parede das câmaras externas era de cinco côvados, e o espaço que restava era o lugar das câmaras laterais que eram junto ao templo."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E entre as câmaras havia a largura de vinte côvados ao redor do templo por todos os lados."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E as entradas de cada câmara [estavam voltadas] para o espaço vazio; uma entrada para o norte, e outra entrada para o sul; e a largura do espaço vazio era de cinco côvados ao redor."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E o edifício que estava diante do lugar separado ao lado do ocidente era da largura de setenta côvados; e a parede do edifício era de cinco côvados de largura ao redor, e seu comprimento era de noventa côvados."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E mediu o templo, cem côvados de comprimento; e o lugar separado, e o edifício, e suas paredes, de comprimento de cem côvados;"
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E a largura da dianteira do templo, e do lugar separado ao oriente, era de cem côvados."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Também mediu o comprimento do edifício que estava diante do lugar separado que estava detrás dele, e suas galerias de um lado e do outro eram de cem côvados, com o templo interno, e o pórtico do pátio."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Os umbrais, e as janelas estreitas, e as galerias ao redor dos três andares, de frente ao umbral, estavam cobertas de madeira ao redor, desde o chão até as janelas; e as janelas estavam cobertas,"
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Até o que havia acima da porta, e até o templo interior e exterior, e até toda a parede em redor, por dentro e por fora, [tudo] por medida."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E era feita com querubins e palmeiras, de maneira que [cada] palmeira ficava entre um querubim e outro; e cada querubim tinha dois rostos:"
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Um rosto de homem voltado para palmeira da uma lado, e um rosto de leão voltado para a palmeira do outro lado, [assim era] por todo o templo ao redor."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Desde o chão até encima da entrada foram feitos os querubins e as palmeiras, e também por toda a parede do templo."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Os umbrais do templo eram quadrados; e a dianteira do santuário tinha a aparência como a da outra."
                 }
             ]
@@ -195,8 +199,12 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O altar de madeira era de três côvados de altura, e seu comprimento de dois côvados; e seus cantos, seu comprimento, e suas laterais eram de madeira. E ele me falou: Esta é a mesa que está diante do SENHOR."
+                    "speaker": "ezekiel",
+                    "text": "O altar de madeira era de três côvados de altura, e seu comprimento de dois côvados; e seus cantos, seu comprimento, e suas laterais eram de madeira. E ele me falou:"
+                },
+                {
+                    "speaker": "measuring_man",
+                    "text": "Esta é a mesa que está diante do SENHOR."
                 }
             ]
         },
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E o templo e o santuário, [ambos] tinham duas portas."
                 }
             ]
@@ -213,7 +221,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E em cada portada havia duas divisões que podiam se virar; duas divisões em uma porta, e duas na outra."
                 }
             ]
@@ -222,7 +230,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E nelas, nas portas do templo, foram feitos querubins e palmeiras, assim como estavam feitos nas paredes; e havia uma viga espessa de madeira na dianteira do pórtico por fora."
                 }
             ]
@@ -231,7 +239,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E havia janelas estreitas e palmeiras de um lado e do outro, pelas laterais do pórtico, assim como nas câmaras laterais do templo, e nas vigas espessas."
                 }
             ]

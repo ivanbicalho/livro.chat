@@ -704,6 +704,14 @@
         "name": "Eva"
     },
     {
+        "id": "exiled_people",
+        "name": "Povo do exílio"
+    },
+    {
+        "id": "ezekiel",
+        "name": "Ezequiel"
+    },
+    {
         "id": "ezra",
         "name": "Esdras"
     },
@@ -1188,6 +1196,10 @@
         "name": "Jeroboão"
     },
     {
+        "id": "jerusalem_fugitive",
+        "name": "Fugitivo de Jerusalém"
+    },
+    {
         "id": "jerusalem_people",
         "name": "Moradores de Jerusalém"
     },
@@ -1456,6 +1468,10 @@
         "name": "Levitas na escadaria"
     },
     {
+        "id": "linen_man",
+        "name": "Homem vestido de linho"
+    },
+    {
         "id": "litigant",
         "name": "Homem com uma causa"
     },
@@ -1522,6 +1538,10 @@
     {
         "id": "mary_magdalene",
         "name": "Maria Madalena"
+    },
+    {
+        "id": "measuring_man",
+        "name": "Homem da cana de medir"
     },
     {
         "id": "melchizedek",
@@ -1990,6 +2010,10 @@
     {
         "id": "reuben",
         "name": "Rúben"
+    },
+    {
+        "id": "rumbling_voice",
+        "name": "Voz de grande estrondo"
     },
     {
         "id": "ruth",
