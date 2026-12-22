@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que lhe trouxeram um paralítico, deitado em um leito. Quando Jesus viu a fé deles, disse ao paralítico: Tem bom ânimo, filho! Teus pecados são perdoados."
+                    "text": "E eis que lhe trouxeram um paralítico, deitado em um leito. Quando Jesus viu a fé deles, disse ao paralítico:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tem bom ânimo, filho! Teus pecados são perdoados."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que alguns dos escribas disseram entre si: Ele blasfema."
+                    "text": "E eis que alguns dos escribas disseram entre si:"
+                },
+                {
+                    "speaker": "scribes",
+                    "text": "Ele blasfema."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus, conhecendo seus pensamentos, disse: “Por que pensais o mal em vossos corações?"
+                    "text": "Mas Jesus, conhecendo seus pensamentos, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que pensais o mal em vossos corações?"
                 }
             ]
         },
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois o que é mais fácil? Dizer: ‘Teus pecados estão perdoados’, ou dizer: ‘Levanta-te, e anda’?"
                 }
             ]
@@ -51,8 +63,16 @@
             "verse": 6,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Ora, para que saibais que o Filho do homem tem autoridade na terra para perdoar pecados,"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Ora, para que saibais que o Filho do homem tem autoridade na terra para perdoar pecados”, (Ele, então, disse ao paralítico): Levanta-te, toma o teu leito, e vai para tua casa."
+                    "text": "(Ele, então, disse ao paralítico):"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Levanta-te, toma o teu leito, e vai para tua casa."
                 }
             ]
         },
@@ -79,7 +99,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus, ao passar dali, viu um homem sentado na coletoria de impostos, chamado Mateus; e disse-lhe: Segue-me. Então este se levantou e o seguiu."
+                    "text": "E Jesus, ao passar dali, viu um homem sentado na coletoria de impostos, chamado Mateus; e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Segue-me."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então este se levantou e o seguiu."
                 }
             ]
         },
@@ -97,7 +125,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando os fariseus viram [isto] , perguntaram aos seus discípulos: Por que o vosso Mestre come com publicanos e pecadores?"
+                    "text": "E quando os fariseus viram [isto] , perguntaram aos seus discípulos:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Por que o vosso Mestre come com publicanos e pecadores?"
                 }
             ]
         },
@@ -106,7 +138,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém [Jesus] ouviu, e respondeu: Os que têm saúde não precisam de médico, mas sim os que estão doentes."
+                    "text": "Porém [Jesus] ouviu, e respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Os que têm saúde não precisam de médico, mas sim os que estão doentes."
                 }
             ]
         },
@@ -114,7 +150,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas ide aprender o que significa: ‘Quero misericórdia, e não sacrifício’. Porque eu não vim chamar os justos, mas sim, os pecadores."
                 }
             ]
@@ -124,7 +160,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os discípulos de João vieram a ele, e perguntaram: Por que nós e os fariseus jejuamos, mas os teus discípulos não jejuam?"
+                    "text": "Então os discípulos de João vieram a ele, e perguntaram:"
+                },
+                {
+                    "speaker": "john_disciples",
+                    "text": "Por que nós e os fariseus jejuamos, mas os teus discípulos não jejuam?"
                 }
             ]
         },
@@ -133,7 +173,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes respondeu: Podem, por acaso, os convidados do casamento andar tristes enquanto o noivo está com eles? Mas dias virão, quando o noivo lhes for tirado, e então jejuarão."
+                    "text": "E Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Podem, por acaso, os convidados do casamento andar tristes enquanto o noivo está com eles? Mas dias virão, quando o noivo lhes for tirado, e então jejuarão."
                 }
             ]
         },
@@ -141,7 +185,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ninguém põe remendo de pano novo em roupa velha; porque tal remendo rasga a roupa, e o rompimento se torna pior."
                 }
             ]
@@ -150,7 +194,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Nem põem vinho novo em odres velhos; pois senão os odres se rompem, o vinho se derrama, e os odres se perdem; mas põem o vinho novo em odres novos, e ambos juntamente se conservam."
                 }
             ]
@@ -160,7 +204,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Enquanto ele lhes dizia estas coisas, eis que um chefe [de sinagoga] veio prostrar-se diante dele, e disse: Minha filha faleceu ainda agora; mas vem, e põe tua mão sobre ela, e ela viverá."
+                    "text": "Enquanto ele lhes dizia estas coisas, eis que um chefe [de sinagoga] veio prostrar-se diante dele, e disse:"
+                },
+                {
+                    "speaker": "jairus",
+                    "text": "Minha filha faleceu ainda agora; mas vem, e põe tua mão sobre ela, e ela viverá."
                 }
             ]
         },
@@ -187,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque dizia consigo mesma: Se eu tão-somente tocar a roupa dele, serei curada."
+                    "text": "Porque dizia consigo mesma:"
+                },
+                {
+                    "speaker": "bleeding_woman",
+                    "text": "Se eu tão-somente tocar a roupa dele, serei curada."
                 }
             ]
         },
@@ -196,7 +248,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus se virou e a viu. Então disse: Tem bom ânimo, filha, a tua fé te sarou. E desde aquela hora a mulher ficou com saúde.)"
+                    "text": "Jesus se virou e a viu. Então disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tem bom ânimo, filha, a tua fé te sarou."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E desde aquela hora a mulher ficou com saúde.)"
                 }
             ]
         },
@@ -214,7 +274,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Retirai-vos, porque a menina não está morta, mas sim dormindo. E riram dele."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Retirai-vos, porque a menina não está morta, mas sim dormindo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E riram dele."
                 }
             ]
         },
@@ -241,7 +309,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E saindo Jesus dali, dois cegos o seguiram, gritando: Tem compaixão de nós, Filho de Davi!"
+                    "text": "E saindo Jesus dali, dois cegos o seguiram, gritando:"
+                },
+                {
+                    "speaker": "blind_men",
+                    "text": "Tem compaixão de nós, Filho de Davi!"
                 }
             ]
         },
@@ -250,7 +322,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ele entrou em casa, os cegos vieram a ele. Jesus lhes perguntou: Credes que posso fazer isto? Eles lhe responderam: Sim, Senhor."
+                    "text": "E quando ele entrou em casa, os cegos vieram a ele. Jesus lhes perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Credes que posso fazer isto?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Eles lhe responderam:"
+                },
+                {
+                    "speaker": "blind_men",
+                    "text": "Sim, Senhor."
                 }
             ]
         },
@@ -259,7 +343,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então tocou os olhos deles, dizendo: Seja feito convosco conforme a vossa fé."
+                    "text": "Então tocou os olhos deles, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Seja feito convosco conforme a vossa fé."
                 }
             ]
         },
@@ -268,7 +356,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os olhos deles se abriram. Então Jesus os advertiu severamente, dizendo: Tende o cuidado de que ninguém saiba disso."
+                    "text": "E os olhos deles se abriram. Então Jesus os advertiu severamente, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tende o cuidado de que ninguém saiba disso."
                 }
             ]
         },
@@ -295,7 +387,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando o demônio foi expulso, o mudo passou a falar. Então as multidões ficaram maravilhadas, e disseram: Nunca se viu algo assim em Israel!"
+                    "text": "Quando o demônio foi expulso, o mudo passou a falar. Então as multidões ficaram maravilhadas, e disseram:"
+                },
+                {
+                    "speaker": "multitudes",
+                    "text": "Nunca se viu algo assim em Israel!"
                 }
             ]
         },
@@ -304,7 +400,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas os fariseus diziam: É pelo chefe dos demônios que ele expulsa os demônios."
+                    "text": "Mas os fariseus diziam:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "É pelo chefe dos demônios que ele expulsa os demônios."
                 }
             ]
         },
@@ -331,7 +431,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disse aos seus discípulos: Em verdade a colheita é grande, porém os trabalhadores são poucos."
+                    "text": "Então disse aos seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade a colheita é grande, porém os trabalhadores são poucos."
                 }
             ]
         },
@@ -339,7 +443,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto rogai ao Senhor da colheita que envie trabalhadores à sua colheita."
                 }
             ]

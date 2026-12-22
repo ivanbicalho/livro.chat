@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes falou muitas coisas por parábolas. Ele disse: Eis que o semeador saiu a semear."
+                    "text": "E ele lhes falou muitas coisas por parábolas. Ele disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eis que o semeador saiu a semear."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E enquanto semeava, caiu parte [das sementes] junto ao caminho, e vieram as aves e a comeram."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outra [parte] caiu entre pedras, onde não havia muita terra, e logo nasceu, porque não tinha terra funda."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas quando o sol surgiu, queimou-se; e por não ter raiz, secou-se."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outra [parte] caiu entre espinhos, e os espinhos cresceram e a sufocaram."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outra [parte] caiu em boa terra, e rendeu fruto: um a cem, outro a sessenta, e outro a trinta."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem tem ouvidos, ouça."
                 }
             ]
@@ -88,7 +92,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então os discípulos se aproximaram, e lhe perguntaram: Por que falas a eles por parábolas?"
+                    "text": "Então os discípulos se aproximaram, e lhe perguntaram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Por que falas a eles por parábolas?"
                 }
             ]
         },
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: Porque a vós é dado saber os mistérios do Reino dos céus, mas a eles não é dado."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Porque a vós é dado saber os mistérios do Reino dos céus, mas a eles não é dado."
                 }
             ]
         },
@@ -105,7 +117,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois a quem tem, lhe será dado, e terá em abundância; mas a quem não tem, até aquilo que tem lhe será tirado."
                 }
             ]
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por isso falo a eles por parábolas; porque vendo, não veem; e ouvindo, não ouvem, nem entendem."
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim neles se cumpre a profecia de Isaías, que diz: De fato ouvireis, mas não entendereis; De fato vereis, mas não percebereis."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque o coração deste povo está insensível; Com seus ouvidos dificilmente ouvem, e seus olhos fecharam; A fim de não haver que seus olhos vejam, seus ouvidos ouçam, Seus corações entendam, e se arrependam, E eu os cure."
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas benditos são os vossos olhos, porque veem; e os vossos ouvidos, porque ouvem."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois em verdade vos digo que muitos profetas e justos desejaram ver o que vós vedes, mas não viram; e [desejaram] ouvir o que vós ouvis, mas não ouviram."
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, ouvi vós a parábola do semeador:"
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quando alguém ouve a palavra do Reino e não a entende, o maligno vem e arranca o que foi semeado em seu coração; este é o que foi semeado junto ao caminho."
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o que foi semeado entre as pedras é o que ouve a palavra, e logo a recebe com alegria,"
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "mas não tem raiz em si mesmo. Em vez disso, dura um pouco, mas quando vem a aflição ou a perseguição pela palavra, logo tropeça na fé."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o que foi semeado entre os espinhos é o que ouve a palavra, mas a ansiedade com o tempo presente e a sedução das riquezas sufocam a palavra, e fica sem dar fruto."
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas o que foi semeado em boa terra, este é o que ouve e entende a palavra, e o que dá e produz fruto, um a cem, outro a sessenta, e outro a trinta."
                 }
             ]
@@ -214,7 +226,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes declarou outra parábola, dizendo: O Reino dos céus é semelhante a um homem que semeia boa semente em seu campo,"
+                    "text": "E ele lhes declarou outra parábola, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O Reino dos céus é semelhante a um homem que semeia boa semente em seu campo,"
                 }
             ]
         },
@@ -222,7 +238,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas, enquanto as pessoas dormiam, o inimigo dele veio, semeou joio entre o trigo, e foi embora."
                 }
             ]
@@ -231,7 +247,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E, quando a erva cresceu e produziu fruto, então apareceu também o joio."
                 }
             ]
@@ -240,7 +256,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então os servos do dono da propriedade chegaram, e lhe perguntaram: “Senhor, não semeaste boa semente no teu campo? De onde, pois, veio o joio?”"
                 }
             ]
@@ -249,7 +265,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ele lhes respondeu: “Um inimigo fez isto”. Em seguida, os servos lhe perguntaram: “Queres, pois, que vamos e o tiremos?”"
                 }
             ]
@@ -258,7 +274,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ele, porém, lhes respondeu: “Não, para não haver que, enquanto tirais o joio, arranqueis com ele também o trigo."
                 }
             ]
@@ -267,7 +283,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Deixai-os crescer ambos juntos até a colheita; e no tempo da colheita direi aos que colhem: ‘Recolhei primeiro o joio, e amarrai-o em molhos, para o queimarem; mas ao trigo ajuntai no meu celeiro’.”"
                 }
             ]
@@ -277,7 +293,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele lhes propôs outra parábola: O Reino dos céus é semelhante a um grão de mostarda que alguém tomou e semeou no seu campo."
+                    "text": "Ele lhes propôs outra parábola:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O Reino dos céus é semelhante a um grão de mostarda que alguém tomou e semeou no seu campo."
                 }
             ]
         },
@@ -285,7 +305,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "De fato, dentre todas as sementes, esta é a menor. Mas quando cresce, é a maior das hortaliças; e se torna [tamanha] árvore, que as aves do céu vêm e se aninham em seus ramos."
                 }
             ]
@@ -295,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele lhes disse outra parábola: O Reino dos céus é semelhante ao fermento que uma mulher tomou e misturou em três medidas de farinha, até que tudo ficasse fermentado."
+                    "text": "Ele lhes disse outra parábola:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O Reino dos céus é semelhante ao fermento que uma mulher tomou e misturou em três medidas de farinha, até que tudo ficasse fermentado."
                 }
             ]
         },
@@ -322,7 +346,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então [Jesus] despediu as multidões, e foi para casa. Seus discípulos se aproximaram dele, e disseram: Explica-nos a parábola do joio do campo."
+                    "text": "Então [Jesus] despediu as multidões, e foi para casa. Seus discípulos se aproximaram dele, e disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Explica-nos a parábola do joio do campo."
                 }
             ]
         },
@@ -331,7 +359,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele respondeu: O que semeia a boa semente é o Filho do homem."
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que semeia a boa semente é o Filho do homem."
                 }
             ]
         },
@@ -339,7 +371,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o campo é o mundo; e a boa semente, estes são os filhos do Reino; e o joio são os filhos do maligno."
                 }
             ]
@@ -348,7 +380,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o inimigo, que o semeou, é o diabo; e a colheita é o fim da era; e os que colhem são os anjos."
                 }
             ]
@@ -357,7 +389,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, como o joio é colhido e queimado no fogo, assim também será no fim da era."
                 }
             ]
@@ -366,7 +398,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O Filho do homem enviará seus anjos, e eles recolherão do seu Reino todas as causas do pecado, assim como os que praticam injustiça,"
                 }
             ]
@@ -375,7 +407,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e os lançarão na fornalha de fogo. Ali haverá choro e ranger de dentes."
                 }
             ]
@@ -384,7 +416,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então os justos brilharão como o sol, no Reino de seu Pai. Quem tem ouvidos, ouça."
                 }
             ]
@@ -393,7 +425,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O Reino dos céus é semelhante a um tesouro escondido num campo, que um homem, depois de achá-lo, escondeu. Então, em sua alegria, vai, vende tudo quanto tem, e compra aquele campo."
                 }
             ]
@@ -402,7 +434,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O Reino dos céus também é semelhante a um homem negociante, que buscava boas pérolas."
                 }
             ]
@@ -411,7 +443,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quando este achou uma pérola de grande valor, foi, vendeu tudo quanto tinha, e a comprou."
                 }
             ]
@@ -420,7 +452,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O Reino dos céus também é semelhante a uma rede lançada ao mar, que colhe toda espécie [de peixes] ."
                 }
             ]
@@ -429,7 +461,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando está cheia, [os pescadores] puxam-na à praia, sentam-se, e recolhem os bons em cestos, mas os ruins lançam fora."
                 }
             ]
@@ -438,7 +470,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim será ao fim da era; os anjos sairão, e separarão dentre os justos os maus,"
                 }
             ]
@@ -447,7 +479,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e os lançarão na fornalha de fogo. Ali haverá choro e ranger de dentes."
                 }
             ]
@@ -456,8 +488,16 @@
             "verse": 51,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Entendestes todas estas coisas?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Entendestes todas estas coisas?Eles lhe responderam: Sim."
+                    "text": "Eles lhe responderam:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Sim."
                 }
             ]
         },
@@ -466,7 +506,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Portanto todo escriba que se tornou discípulo no Reino dos céus é semelhante a um chefe de casa, que do seu tesouro tira coisas novas e velhas."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Portanto todo escriba que se tornou discípulo no Reino dos céus é semelhante a um chefe de casa, que do seu tesouro tira coisas novas e velhas."
                 }
             ]
         },
@@ -484,7 +528,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vindo à sua terra, ensinava-os na sinagoga deles, de tal maneira que ficavam admirados, e diziam: De onde [vêm] a este tal sabedoria, e os milagres?"
+                    "text": "E vindo à sua terra, ensinava-os na sinagoga deles, de tal maneira que ficavam admirados, e diziam:"
+                },
+                {
+                    "speaker": "people_nazareth",
+                    "text": "De onde [vêm] a este tal sabedoria, e os milagres?"
                 }
             ]
         },
@@ -492,7 +540,7 @@
             "verse": 55,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "people_nazareth",
                     "text": "Não é este o filho do carpinteiro? E não se chama sua mãe Maria, e seus irmãos Tiago, José, Simão, e Judas?"
                 }
             ]
@@ -501,7 +549,7 @@
             "verse": 56,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "people_nazareth",
                     "text": "Não estão todas as suas irmãs conosco? Ora, de onde [vem] a este tudo isto?"
                 }
             ]
@@ -511,7 +559,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ofenderam-se por causa dele. Mas Jesus lhes disse: Não há profeta sem honra, a não ser em sua terra, e em sua casa."
+                    "text": "E ofenderam-se por causa dele. Mas Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não há profeta sem honra, a não ser em sua terra, e em sua casa."
                 }
             ]
         },

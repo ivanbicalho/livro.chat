@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O reino dos céus é semelhante a um rei que fez uma festa de casamento para o seu filho;"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e mandou a seus servos que chamassem os convidados para a festa de casamento, mas não quiseram vir."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Outra vez ele mandou outros servos, dizendo: “Dizei aos convidados: ‘Eis que já preparei meu jantar: meus bois e animais cevados já foram mortos, e tudo está pronto. Vinde à festa de casamento’”."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém eles não deram importância e foram embora, um ao seu campo, e outro ao seu comércio;"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e outros agarraram os servos dele, e os humilharam e os mataram."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O rei Então enviou os seus exércitos, destruiu aqueles homicidas, e incendiou a cidade deles."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em seguida, disse aos seus servos: “Certamente a festa de casamento está pronta, porém os convidados não eram dignos."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ide, pois, às saídas dos caminhos, e convidai à festa de casamento tantos quantos achardes."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Aqueles servos saíram pelos caminhos, e ajuntaram todos quantos acharam, tanto maus como bons; e a sala da festa de casamento se encheu de convidados."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas quando o rei entrou para ver os convidados, percebeu ali um homem que não estava vestido com roupa adequada para a festa de casamento."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então lhe perguntou: “Amigo, como entraste aqui sem ter roupa para a festa?” E ele emudeceu."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Então o rei disse aos servos: “Amarrai-o nos pés e nas mãos, e lançai-o nas trevas de fora. Ali haverá pranto e o ranger de dentes”."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois muitos são chamados, porém poucos escolhidos."
                 }
             ]
@@ -142,7 +142,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois lhe enviaram seus discípulos, juntamente com os apoiadores de Herodes, e perguntaram: Mestre, bem sabemos que tu és verdadeiro, e que com verdade ensinas o caminho de Deus, e que não te importas com a opinião de ninguém, porque não dás atenção à aparência humana."
+                    "text": "Depois lhe enviaram seus discípulos, juntamente com os apoiadores de Herodes, e perguntaram:"
+                },
+                {
+                    "speaker": "pharisees_herodians",
+                    "text": "Mestre, bem sabemos que tu és verdadeiro, e que com verdade ensinas o caminho de Deus, e que não te importas com a opinião de ninguém, porque não dás atenção à aparência humana."
                 }
             ]
         },
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pharisees_herodians",
                     "text": "Dize-nos, pois, o que te parece: é lícito dar tributo a César, ou não?"
                 }
             ]
@@ -160,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus, entendendo a sua malícia, disse: Por que me tentais, hipócritas?"
+                    "text": "Mas Jesus, entendendo a sua malícia, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que me tentais, hipócritas?"
                 }
             ]
         },
@@ -168,8 +176,12 @@
             "verse": 19,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Mostrai-me a moeda do tributo."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Mostrai-me a moeda do tributo.E eles lhe trouxeram um denário."
+                    "text": "E eles lhe trouxeram um denário."
                 }
             ]
         },
@@ -178,7 +190,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes perguntou: De quem é esta imagem, e a inscrição?"
+                    "text": "E ele lhes perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "De quem é esta imagem, e a inscrição?"
                 }
             ]
         },
@@ -187,7 +203,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles responderam: De César. Então ele lhes disse: Dai, pois, a César o que é de César, e a Deus o que é de Deus."
+                    "text": "Eles responderam:"
+                },
+                {
+                    "speaker": "pharisees_herodians",
+                    "text": "De César."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Dai, pois, a César o que é de César, e a Deus o que é de Deus."
                 }
             ]
         },
@@ -214,7 +242,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo: Mestre, Moisés disse: Se um homem morrer sem ter filhos, seu irmão se casará com sua mulher, e gerará descendência ao seu irmão."
+                    "text": "dizendo:"
+                },
+                {
+                    "speaker": "sadducees",
+                    "text": "Mestre, Moisés disse: Se um homem morrer sem ter filhos, seu irmão se casará com sua mulher, e gerará descendência ao seu irmão."
                 }
             ]
         },
@@ -222,7 +254,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "Ora, havia entre nós sete irmãos. O primeiro se casou, e depois morreu; e sem ter tido filhos, deixou sua mulher ao seu irmão."
                 }
             ]
@@ -231,7 +263,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "E da mesma maneira também foi com o segundo, o terceiro, até os sete."
                 }
             ]
@@ -240,7 +272,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "Por último, depois de todos, a mulher morreu."
                 }
             ]
@@ -249,7 +281,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "Assim, na ressurreição, a mulher será de qual dos sete? Pois todos a tiveram."
                 }
             ]
@@ -259,7 +291,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, porém, lhes respondeu: Errais, por não conhecerdes as Escrituras, nem o poder de Deus."
+                    "text": "Jesus, porém, lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Errais, por não conhecerdes as Escrituras, nem o poder de Deus."
                 }
             ]
         },
@@ -267,7 +303,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque na ressurreição, nem se tomam, nem se dão em casamento; mas são como os anjos no céu."
                 }
             ]
@@ -276,7 +312,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E sobre a ressurreição dos mortos, não lestes o que Deus vos falou:"
                 }
             ]
@@ -285,7 +321,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu sou o Deus de Abraão, o Deus de Isaque, e o Deus de Jacó? Deus não é dos mortos, mas sim dos vivos!"
                 }
             ]
@@ -321,7 +357,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "law_expert",
                     "text": "Mestre, qual é o grande mandamento na Lei?"
                 }
             ]
@@ -331,7 +367,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [Jesus] lhe respondeu: Amarás ao Senhor teu Deus com todo o teu coração, com toda a tua alma, e com todo o teu entendimento:"
+                    "text": "E [Jesus] lhe respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Amarás ao Senhor teu Deus com todo o teu coração, com toda a tua alma, e com todo o teu entendimento:"
                 }
             ]
         },
@@ -339,7 +379,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "este é o grande e primeiro mandamento."
                 }
             ]
@@ -348,7 +388,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O segundo, semelhante a este, [é] : Amarás o teu próximo como a ti mesmo."
                 }
             ]
@@ -357,7 +397,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Destes dois mandamentos dependem toda a Lei e os Profetas."
                 }
             ]
@@ -376,7 +416,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo: Que pensais vós acerca do Cristo? De quem ele é filho? Eles lhe responderam: De Davi."
+                    "text": "dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que pensais vós acerca do Cristo? De quem ele é filho?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Eles lhe responderam:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "De Davi."
                 }
             ]
         },
@@ -385,7 +437,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] lhes disse: Como, pois, Davi, em espírito, o chama Senhor, dizendo:"
+                    "text": "[Jesus] lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Como, pois, Davi, em espírito, o chama Senhor, dizendo:"
                 }
             ]
         },
@@ -393,7 +449,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Disse o Senhor a meu Senhor: “Senta-te à minha direita, até que eu ponha os teus inimigos debaixo de teus pés”."
                 }
             ]
@@ -402,7 +458,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ora, se Davi o chama Senhor, como é seu filho?"
                 }
             ]

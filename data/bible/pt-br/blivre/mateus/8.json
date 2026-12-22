@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que um leproso veio e prostrou-se diante dele, dizendo: Senhor, se quiseres, podes me limpar."
+                    "text": "E eis que um leproso veio e prostrou-se diante dele, dizendo:"
+                },
+                {
+                    "speaker": "leper",
+                    "text": "Senhor, se quiseres, podes me limpar."
                 }
             ]
         },
@@ -25,7 +29,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] estendeu a mão e o tocou, dizendo: Quero, sê limpo. E logo ele ficou limpo de sua lepra."
+                    "text": "[Jesus] estendeu a mão e o tocou, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quero, sê limpo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E logo ele ficou limpo de sua lepra."
                 }
             ]
         },
@@ -34,7 +46,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus lhe disse: Tem o cuidado de dizeres a ninguém; mas vai mostrar-te ao sacerdote, e oferece a oferta que Moisés ordenou, para que lhes haja testemunho."
+                    "text": "Então Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tem o cuidado de dizeres a ninguém; mas vai mostrar-te ao sacerdote, e oferece a oferta que Moisés ordenou, para que lhes haja testemunho."
                 }
             ]
         },
@@ -52,7 +68,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizendo: Senhor, o meu servo jaz em casa, paralítico, e gravemente atormentado."
+                    "text": "E dizendo:"
+                },
+                {
+                    "speaker": "centurion_capernaum",
+                    "text": "Senhor, o meu servo jaz em casa, paralítico, e gravemente atormentado."
                 }
             ]
         },
@@ -61,7 +81,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [Jesus] lhe disse: Eu irei, e o curarei."
+                    "text": "E [Jesus] lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu irei, e o curarei."
                 }
             ]
         },
@@ -70,7 +94,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o centurião respondeu: Senhor, não sou digno de que entres sob meu telhado; mas dize somente uma palavra, e o meu servo sarará."
+                    "text": "E o centurião respondeu:"
+                },
+                {
+                    "speaker": "centurion_capernaum",
+                    "text": "Senhor, não sou digno de que entres sob meu telhado; mas dize somente uma palavra, e o meu servo sarará."
                 }
             ]
         },
@@ -78,7 +106,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "centurion_capernaum",
                     "text": "Pois eu também sou homem debaixo de autoridade, e tenho debaixo de meu comando soldados; e digo a este: “Vai”, e ele vai; e ao outro: “Vem”, e vem; e a meu servo: “Faze isto”, e ele faz."
                 }
             ]
@@ -88,7 +116,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Jesus ouviu [isto] , maravilhou-se, e disse aos que o seguiam: Em verdade vos digo que ninguém em Israel achei com tanta fé."
+                    "text": "Quando Jesus ouviu [isto] , maravilhou-se, e disse aos que o seguiam:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade vos digo que ninguém em Israel achei com tanta fé."
                 }
             ]
         },
@@ -96,7 +128,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas eu vos digo que muitos virão do oriente e do ocidente, e se sentarão à mesa com Abraão, Isaque, e Jacó, no Reino dos céus."
                 }
             ]
@@ -105,7 +137,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Os filhos do reino, porém, serão lançados nas trevas de fora; ali haverá pranto e ranger de dentes."
                 }
             ]
@@ -115,7 +147,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus disse ao centurião: Vai, e assim como creste, a ti seja feito.E naquela mesma hora o servo foi sarado."
+                    "text": "Então Jesus disse ao centurião:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai, e assim como creste, a ti seja feito."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E naquela mesma hora o servo foi sarado."
                 }
             ]
         },
@@ -169,7 +209,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então um escriba se aproximou, e disse-lhe: Mestre, eu te seguirei aonde quer que fores."
+                    "text": "Então um escriba se aproximou, e disse-lhe:"
+                },
+                {
+                    "speaker": "scribe_follower",
+                    "text": "Mestre, eu te seguirei aonde quer que fores."
                 }
             ]
         },
@@ -178,7 +222,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhe respondeu: As raposas têm covis, e as aves do céu ninhos; mas o Filho do homem não tem onde recostar a cabeça."
+                    "text": "Jesus lhe respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "As raposas têm covis, e as aves do céu ninhos; mas o Filho do homem não tem onde recostar a cabeça."
                 }
             ]
         },
@@ -187,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E outro dos discípulos lhe disse: Senhor, permite-me ir primeiro enterrar meu pai."
+                    "text": "E outro dos discípulos lhe disse:"
+                },
+                {
+                    "speaker": "disciple_burying",
+                    "text": "Senhor, permite-me ir primeiro enterrar meu pai."
                 }
             ]
         },
@@ -196,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus lhe disse: Segue-me, e deixa aos mortos enterrarem seus mortos."
+                    "text": "Porém Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Segue-me, e deixa aos mortos enterrarem seus mortos."
                 }
             ]
         },
@@ -223,7 +279,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E se aproximaram para acordá-lo, dizendo: Senhor, salva-nos! Estamos sendo destruídos!"
+                    "text": "E se aproximaram para acordá-lo, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Senhor, salva-nos! Estamos sendo destruídos!"
                 }
             ]
         },
@@ -232,7 +292,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes respondeu: Por que temeis, [homens] de pouca fé? Então ele se levantou e repreendeu os ventos e o mar. E houve grande calmaria."
+                    "text": "E ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que temeis, [homens] de pouca fé?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então ele se levantou e repreendeu os ventos e o mar. E houve grande calmaria."
                 }
             ]
         },
@@ -241,7 +309,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aqueles homens se maravilharam, dizendo: Quem é este, que até os ventos e o mar lhe obedecem?"
+                    "text": "E aqueles homens se maravilharam, dizendo:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Quem é este, que até os ventos e o mar lhe obedecem?"
                 }
             ]
         },
@@ -259,7 +331,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que gritaram, dizendo: Que temos contigo, Filho de Deus? Vieste aqui nos atormentar antes do tempo?"
+                    "text": "E eis que gritaram, dizendo:"
+                },
+                {
+                    "speaker": "gadarene_demoniacs",
+                    "text": "Que temos contigo, Filho de Deus? Vieste aqui nos atormentar antes do tempo?"
                 }
             ]
         },
@@ -277,7 +353,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os demônios rogaram-lhe, dizendo: Se nos expulsares, manda-nos entrar naquela manada de porcos."
+                    "text": "E os demônios rogaram-lhe, dizendo:"
+                },
+                {
+                    "speaker": "gadarene_demoniacs",
+                    "text": "Se nos expulsares, manda-nos entrar naquela manada de porcos."
                 }
             ]
         },
@@ -286,7 +366,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Ide. Então eles saíram, e entraram nos porcos; e eis que toda aquela manada se lançou de um precipício ao mar, e morreram nas águas."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então eles saíram, e entraram nos porcos; e eis que toda aquela manada se lançou de um precipício ao mar, e morreram nas águas."
                 }
             ]
         },

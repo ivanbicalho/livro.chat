@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Onde está o Rei nascido dos Judeus? Porque vimos sua estrela no oriente, e viemos adorá-lo."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "magi",
+                    "text": "Onde está o Rei nascido dos Judeus? Porque vimos sua estrela no oriente, e viemos adorá-lo."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Em Belém da Judeia, porque assim está escrito pelo profeta:"
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "chief_priests_scribes",
+                    "text": "Em Belém da Judeia, porque assim está escrito pelo profeta:"
                 }
             ]
         },
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "chief_priests_scribes",
                     "text": "E tu Belém, terra de Judá, de maneira nenhuma és a menor entre as lideranças de Judá, porque de ti sairá o Guia que apascentará meu povo Israel."
                 }
             ]
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enviando-os a Belém, disse: Ide, e investigai cuidadosamente pelo menino; e quando o achardes, avisai-me, para que também eu venha e o adore."
+                    "text": "E enviando-os a Belém, disse:"
+                },
+                {
+                    "speaker": "herod_great",
+                    "text": "Ide, e investigai cuidadosamente pelo menino; e quando o achardes, avisai-me, para que também eu venha e o adore."
                 }
             ]
         },
@@ -115,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tendo eles partido, eis que um anjo do Senhor apareceu a José em sonho, dizendo: Levanta-te, toma o menino e sua mãe, e foge para o Egito; e fica lá até que eu te diga, porque Herodes buscará o menino para o matar."
+                    "text": "E tendo eles partido, eis que um anjo do Senhor apareceu a José em sonho, dizendo:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Levanta-te, toma o menino e sua mãe, e foge para o Egito; e fica lá até que eu te diga, porque Herodes buscará o menino para o matar."
                 }
             ]
         },
@@ -178,7 +194,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Levanta-te, toma o menino e sua mãe, e vai para a terra de Israel, porque já morreram os que procuravam a morte do menino."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Levanta-te, toma o menino e sua mãe, e vai para a terra de Israel, porque já morreram os que procuravam a morte do menino."
                 }
             ]
         },

@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então uns fariseus se aproximaram dele e, provando-o, perguntaram: É lícito se divorciar da sua mulher por qualquer causa?"
+                    "text": "Então uns fariseus se aproximaram dele e, provando-o, perguntaram:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "É lícito se divorciar da sua mulher por qualquer causa?"
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém ele respondeu: Não tendes lido que aquele que [os] criou no princípio, macho e fêmea os fez,"
+                    "text": "Porém ele respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não tendes lido que aquele que [os] criou no princípio, macho e fêmea os fez,"
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e disse: Portanto o homem deixará pai e mãe, e se unirá a sua mulher, e os dois serão uma única carne?"
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim eles já não são mais dois, mas sim uma única carne; portanto, o que Deus juntou, o ser humano não separe."
                 }
             ]
@@ -61,7 +69,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles lhe disseram: Por que, pois, Moisés mandou [lhe] dar carta de separação, e divorciar-se?"
+                    "text": "Eles lhe disseram:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Por que, pois, Moisés mandou [lhe] dar carta de separação, e divorciar-se?"
                 }
             ]
         },
@@ -70,7 +82,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] lhes disse: Por causa da dureza dos vossos corações Moisés vos permitiu divorciardes de vossas mulheres; mas no princípio não foi assim."
+                    "text": "[Jesus] lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por causa da dureza dos vossos corações Moisés vos permitiu divorciardes de vossas mulheres; mas no princípio não foi assim."
                 }
             ]
         },
@@ -78,7 +94,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém eu vos digo que qualquer um que se divorciar de sua mulher, a não ser por causa de pecado sexual, e se casar com outra, adultera."
                 }
             ]
@@ -88,7 +104,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os discípulos lhe disseram: Se assim é a condição do homem com a mulher, não convém se casar."
+                    "text": "Os discípulos lhe disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Se assim é a condição do homem com a mulher, não convém se casar."
                 }
             ]
         },
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém ele lhes disse: Nem todos recebem esta palavra, a não ser aqueles a quem é dado;"
+                    "text": "Porém ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nem todos recebem esta palavra, a não ser aqueles a quem é dado;"
                 }
             ]
         },
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois há castrados que nasceram assim do ventre da mãe; e há castrados que foram castrados pelos homens; e há castrados que castraram a si mesmos por causa do Reino dos céus. Quem pode receber [isto] ,receba."
                 }
             ]
@@ -124,7 +148,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus disse: Deixai as crianças, e não as impeçais de vir a mim, porque delas é o Reino dos céus."
+                    "text": "Mas Jesus disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Deixai as crianças, e não as impeçais de vir a mim, porque delas é o Reino dos céus."
                 }
             ]
         },
@@ -142,7 +170,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que alguém se aproximou-se dele, e perguntou: “Bom Mestre, que bem farei para eu ter a vida eterna?”"
+                    "text": "E eis que alguém se aproximou-se dele, e perguntou:"
+                },
+                {
+                    "speaker": "rich_young_man",
+                    "text": "Bom Mestre, que bem farei para eu ter a vida eterna?"
                 }
             ]
         },
@@ -151,7 +183,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: “Por que me perguntas sobre o que é bom? Somente um é bom: Deus. Porém, se queres entrar na vida, guarda os mandamentos.”"
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que me perguntas sobre o que é bom? Somente um é bom: Deus. Porém, se queres entrar na vida, guarda os mandamentos."
                 }
             ]
         },
@@ -160,7 +196,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Perguntou-lhe ele: “Quais?” E Jesus respondeu: “Não cometerás homicídio, não adulterarás, não furtarás, não darás falso testemunho;"
+                    "text": "Perguntou-lhe ele:"
+                },
+                {
+                    "speaker": "rich_young_man",
+                    "text": "Quais?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jesus respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não cometerás homicídio, não adulterarás, não furtarás, não darás falso testemunho;"
                 }
             ]
         },
@@ -168,8 +216,8 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "honra pai e mãe; e amarás ao teu próximo como a ti mesmo.”"
+                    "speaker": "jesus",
+                    "text": "honra pai e mãe; e amarás ao teu próximo como a ti mesmo."
                 }
             ]
         },
@@ -178,7 +226,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O rapaz lhe disse: “Tenho guardado tudo isso. Que me falta ainda?”"
+                    "text": "O rapaz lhe disse:"
+                },
+                {
+                    "speaker": "rich_young_man",
+                    "text": "Tenho guardado tudo isso. Que me falta ainda?"
                 }
             ]
         },
@@ -187,7 +239,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhe Jesus: “Se queres ser completo, vai, vende o que tens, e dá aos pobres. Assim terás um tesouro no céu. Então vem, segue-me.”"
+                    "text": "Disse-lhe Jesus:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se queres ser completo, vai, vende o que tens, e dá aos pobres. Assim terás um tesouro no céu. Então vem, segue-me."
                 }
             ]
         },
@@ -205,7 +261,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, então, disse aos seus discípulos: “Em verdade vos digo que dificilmente um rico entrará no reino dos céus."
+                    "text": "Jesus, então, disse aos seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade vos digo que dificilmente um rico entrará no reino dos céus."
                 }
             ]
         },
@@ -213,8 +273,8 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Aliás, eu vos digo que é mais fácil um camelo entrar pela abertura de uma agulha do que o rico entrar no reino de Deus.”"
+                    "speaker": "jesus",
+                    "text": "Aliás, eu vos digo que é mais fácil um camelo entrar pela abertura de uma agulha do que o rico entrar no reino de Deus."
                 }
             ]
         },
@@ -223,7 +283,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando os discípulos ouviram [isso] , espantaram-se muito, e disseram: “Quem, pois, pode se salvar?”"
+                    "text": "Quando os discípulos ouviram [isso] , espantaram-se muito, e disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Quem, pois, pode se salvar?"
                 }
             ]
         },
@@ -232,7 +296,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus olhou [para eles] ,e lhes respondeu: Para os seres humanos, isto é impossível; mas para Deus tudo é possível."
+                    "text": "Jesus olhou [para eles] ,e lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Para os seres humanos, isto é impossível; mas para Deus tudo é possível."
                 }
             ]
         },
@@ -241,7 +309,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Pedro se pôs a falar, e lhe perguntou: Eis que deixamos tudo, e te seguimos; o que, pois, conseguiremos ter?"
+                    "text": "Então Pedro se pôs a falar, e lhe perguntou:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Eis que deixamos tudo, e te seguimos; o que, pois, conseguiremos ter?"
                 }
             ]
         },
@@ -250,7 +322,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes disse: Em verdade vos digo que vós que me seguistes, na regeneração, quando o Filho do homem se sentar no trono de sua glória, vós também vos sentareis sobre doze tronos, para julgar as doze tribos de Israel."
+                    "text": "E Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade vos digo que vós que me seguistes, na regeneração, quando o Filho do homem se sentar no trono de sua glória, vós também vos sentareis sobre doze tronos, para julgar as doze tribos de Israel."
                 }
             ]
         },
@@ -258,7 +334,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E qualquer um que houver deixado casas, ou irmãos, ou irmãs, ou pai, ou mãe, ou filhos, ou terras por causa do meu nome, receberá muitas vezes mais, e herdará a vida eterna."
                 }
             ]
@@ -267,7 +343,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém muitos primeiros serão últimos; e últimos, primeiros."
                 }
             ]
