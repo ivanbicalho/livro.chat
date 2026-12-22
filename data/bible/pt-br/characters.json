@@ -200,6 +200,10 @@
         "name": "Anjos"
     },
     {
+        "id": "anointing_critics",
+        "name": "Alguns à mesa"
+    },
+    {
         "id": "araunah",
         "name": "Araúna"
     },
@@ -332,6 +336,10 @@
         "name": "Baraque"
     },
     {
+        "id": "bartimaeus",
+        "name": "Bartimeu"
+    },
+    {
         "id": "baruch",
         "name": "Baruque"
     },
@@ -412,6 +420,10 @@
         "name": "Mulheres de Belém"
     },
     {
+        "id": "bethsaida_blind_man",
+        "name": "Cego de Betsaida"
+    },
+    {
         "id": "bildad",
         "name": "Bildade"
     },
@@ -488,6 +500,10 @@
         "name": "Centurião de Cafarnaum"
     },
     {
+        "id": "centurion_cross",
+        "name": "Centurião da cruz"
+    },
+    {
         "id": "centurion_guards",
         "name": "Centurião e guardas"
     },
@@ -518,6 +534,10 @@
     {
         "id": "chief_priests_scribes",
         "name": "Sacerdotes e escribas"
+    },
+    {
+        "id": "colt_villagers",
+        "name": "Moradores da aldeia"
     },
     {
         "id": "concubine_father",
@@ -648,11 +668,19 @@
         "name": "Débora e Baraque"
     },
     {
+        "id": "decapolis_people",
+        "name": "Povo de Decápolis"
+    },
+    {
         "id": "delilah",
         "name": "Dalila"
     },
     {
         "id": "disciple_burying",
+        "name": "Um dos discípulos"
+    },
+    {
+        "id": "disciple_stones",
         "name": "Um dos discípulos"
     },
     {
@@ -844,6 +872,10 @@
         "name": "Falsas testemunhas"
     },
     {
+        "id": "fasting_questioners",
+        "name": "Alguns que perguntam"
+    },
+    {
         "id": "feast_crowd",
         "name": "Multidão da festa"
     },
@@ -870,6 +902,10 @@
     {
         "id": "folly",
         "name": "Mulher louca"
+    },
+    {
+        "id": "four_disciples",
+        "name": "Pedro, Tiago, João e André"
     },
     {
         "id": "gaal",
@@ -1066,6 +1102,10 @@
     {
         "id": "herod_great",
         "name": "Herodes, o Grande"
+    },
+    {
+        "id": "herodias",
+        "name": "Herodias"
     },
     {
         "id": "herodias_daughter",
@@ -1272,6 +1312,10 @@
         "name": "Jairo"
     },
     {
+        "id": "jairus_household",
+        "name": "Gente da casa de Jairo"
+    },
+    {
         "id": "james_john",
         "name": "Tiago e João"
     },
@@ -1360,6 +1404,10 @@
         "name": "Dois cegos de Jericó"
     },
     {
+        "id": "jericho_crowd",
+        "name": "Povo de Jericó"
+    },
+    {
         "id": "jericho_men",
         "name": "Homens de Jericó"
     },
@@ -1392,6 +1440,10 @@
         "name": "Moradores de Jerusalém"
     },
     {
+        "id": "jerusalem_scribes",
+        "name": "Escribas de Jerusalém"
+    },
+    {
         "id": "jesse",
         "name": "Jessé"
     },
@@ -1402,6 +1454,10 @@
     {
         "id": "jesus_brothers",
         "name": "Irmãos de Jesus"
+    },
+    {
+        "id": "jesus_family",
+        "name": "Familiares de Jesus"
     },
     {
         "id": "jethro",
@@ -1486,6 +1542,10 @@
     {
         "id": "johanan_kareah",
         "name": "Joanã, filho de Careá"
+    },
+    {
+        "id": "john_apostle",
+        "name": "João"
     },
     {
         "id": "john_baptist",
@@ -1654,6 +1714,10 @@
     {
         "id": "leah",
         "name": "Lia"
+    },
+    {
+        "id": "legion",
+        "name": "Legião"
     },
     {
         "id": "lemuel_mother",
@@ -2288,6 +2352,10 @@
         "name": "Voz de grande estrondo"
     },
     {
+        "id": "rumor_people",
+        "name": "Gente que comenta"
+    },
+    {
         "id": "ruth",
         "name": "Rute"
     },
@@ -2544,6 +2612,10 @@
         "name": "Simeão e Levi"
     },
     {
+        "id": "simon_companions",
+        "name": "Simão e companheiros"
+    },
+    {
         "id": "sisera",
         "name": "Sísera"
     },
@@ -2572,6 +2644,10 @@
         "name": "Espias"
     },
     {
+        "id": "sponge_man",
+        "name": "Homem da esponja"
+    },
+    {
         "id": "spring_blockers",
         "name": "Povo que fechou as fontes"
     },
@@ -2586,6 +2662,14 @@
     {
         "id": "succoth_chiefs",
         "name": "Principais de Sucote"
+    },
+    {
+        "id": "synagogue_demoniac",
+        "name": "Homem com espírito imundo"
+    },
+    {
+        "id": "synagogue_people",
+        "name": "Povo da sinagoga"
     },
     {
         "id": "syrian_army",
@@ -2680,6 +2764,14 @@
         "name": "Anjos do sepulcro"
     },
     {
+        "id": "tomb_women",
+        "name": "Mulheres no sepulcro"
+    },
+    {
+        "id": "tomb_young_man",
+        "name": "Jovem no sepulcro"
+    },
+    {
         "id": "two_disciples",
         "name": "Dois discípulos"
     },
@@ -2690,6 +2782,10 @@
     {
         "id": "unclean_men",
         "name": "Homens impuros"
+    },
+    {
+        "id": "unclean_spirits",
+        "name": "Espíritos imundos"
     },
     {
         "id": "uriah",
@@ -2730,6 +2826,10 @@
     {
         "id": "wisdom",
         "name": "Sabedoria"
+    },
+    {
+        "id": "wise_scribe",
+        "name": "Escriba sábio"
     },
     {
         "id": "worthless_men",

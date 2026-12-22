@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes também: Em verdade vos digo, que há alguns dos que aqui estão, que não experimentarão a morte, até que vejam o reino de Deus vindo com poder."
+                    "text": "E disse-lhes também:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade vos digo, que há alguns dos que aqui estão, que não experimentarão a morte, até que vejam o reino de Deus vindo com poder."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Pedro disse a Jesus: Mestre, é bom para nós estarmos aqui; façamos três tendas: uma para ti, uma para Moisés, e uma para Elias."
+                    "text": "Então Pedro disse a Jesus:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Mestre, é bom para nós estarmos aqui; façamos três tendas: uma para ti, uma para Moisés, e uma para Elias."
                 }
             ]
         },
@@ -61,7 +69,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então desceu uma nuvem, que os cobriu com a sua sombra, e veio uma voz da nuvem, que dizia: Este é meu Filho amado; a ele ouvi."
+                    "text": "Então desceu uma nuvem, que os cobriu com a sua sombra, e veio uma voz da nuvem, que dizia:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Este é meu Filho amado; a ele ouvi."
                 }
             ]
         },
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhe perguntaram: Por que os escribas dizem que Elias tem que vir primeiro?"
+                    "text": "Então lhe perguntaram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Por que os escribas dizem que Elias tem que vir primeiro?"
                 }
             ]
         },
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes respondeu: De fato Elias vem primeiro, e restaura todas as coisas. Então, como está escrito sobre o Filho do homem tem que sofrer muito, e ser desprezado?"
+                    "text": "E ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "De fato Elias vem primeiro, e restaura todas as coisas. Então, como está escrito sobre o Filho do homem tem que sofrer muito, e ser desprezado?"
                 }
             ]
         },
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém eu vos digo que Elias já veio, e fizeram-lhe tudo o que quiseram, como está escrito sobre ele."
                 }
             ]
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] lhes perguntou : O que estais discutindo com eles?"
+                    "text": "[Jesus] lhes perguntou :"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que estais discutindo com eles?"
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um da multidão lhe respondeu: Mestre, trouxe a ti o meu filho, que tem um espírito mudo."
+                    "text": "E um da multidão lhe respondeu:"
+                },
+                {
+                    "speaker": "epileptic_father",
+                    "text": "Mestre, trouxe a ti o meu filho, que tem um espírito mudo."
                 }
             ]
         },
@@ -159,7 +187,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "epileptic_father",
                     "text": "E onde quer que o toma, faz-lhe ter convulsões, solta espuma, range os dentes, e vai ficando rígido. Eu disse aos teus discípulos que o expulsassem, mas não conseguiram."
                 }
             ]
@@ -169,7 +197,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] lhes respondeu: Ó geração incrédula! Até quando estarei ainda convosco? Até quando vos suportarei? Trazei-o a mim."
+                    "text": "[Jesus] lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ó geração incrédula! Até quando estarei ainda convosco? Até quando vos suportarei? Trazei-o a mim."
                 }
             ]
         },
@@ -187,7 +219,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntou ao seu pai: Quanto tempo há que isto lhe sobreveio? E ele lhe disse: Desde a infância."
+                    "text": "E perguntou ao seu pai:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quanto tempo há que isto lhe sobreveio?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "epileptic_father",
+                    "text": "Desde a infância."
                 }
             ]
         },
@@ -195,7 +239,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "epileptic_father",
                     "text": "E muitas vezes o lançou também no fogo e na água para o destruir. Mas, se podes algo, tem compaixão de nós, e ajuda-nos."
                 }
             ]
@@ -205,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: Se podes? Tudo é possível ao que crê."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se podes? Tudo é possível ao que crê."
                 }
             ]
         },
@@ -214,7 +262,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Logo o pai do menino, clamando, disse: Creio! Ajuda-me na minha incredulidade."
+                    "text": "Logo o pai do menino, clamando, disse:"
+                },
+                {
+                    "speaker": "epileptic_father",
+                    "text": "Creio! Ajuda-me na minha incredulidade."
                 }
             ]
         },
@@ -223,7 +275,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Jesus viu que a multidão corria e se ajuntava, repreendeu o espírito imundo, dizendo-lhe: Espírito mudo e surdo, eu te ordeno, sai dele, e nunca mais entres nele!"
+                    "text": "Quando Jesus viu que a multidão corria e se ajuntava, repreendeu o espírito imundo, dizendo-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Espírito mudo e surdo, eu te ordeno, sai dele, e nunca mais entres nele!"
                 }
             ]
         },
@@ -250,7 +306,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando entrou em casa, seus discípulos lhe perguntaram à parte: Por que nós não conseguimos o expulsar?"
+                    "text": "E quando entrou em casa, seus discípulos lhe perguntaram à parte:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Por que nós não conseguimos o expulsar?"
                 }
             ]
         },
@@ -259,7 +319,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhes respondeu: Este tipo não pode sair por coisa alguma, a não ser com oração ."
+                    "text": "E lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Este tipo não pode sair por coisa alguma, a não ser com oração ."
                 }
             ]
         },
@@ -277,7 +341,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porque ensinava a seus discípulos, e lhes dizia: O Filho do homem será entregue em mãos de homens, e o matarão; e [estando] ele morto, ressuscitará ao terceiro dia."
+                    "text": "Porque ensinava a seus discípulos, e lhes dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O Filho do homem será entregue em mãos de homens, e o matarão; e [estando] ele morto, ressuscitará ao terceiro dia."
                 }
             ]
         },
@@ -295,7 +363,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio a Cafarnaum, e entrando em casa, perguntou-lhes: Que indagais entre vós pelo caminho?"
+                    "text": "E veio a Cafarnaum, e entrando em casa, perguntou-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que indagais entre vós pelo caminho?"
                 }
             ]
         },
@@ -313,7 +385,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sentando-se ele, chamou aos doze, e disse-lhes: Se alguém quiser ser o primeiro, seja o últimos de todos, e servo de todos."
+                    "text": "E sentando-se ele, chamou aos doze, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se alguém quiser ser o primeiro, seja o últimos de todos, e servo de todos."
                 }
             ]
         },
@@ -330,7 +406,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Qualquer que em meu nome receber a um dos tais meninos, recebe a mim; e qualquer que me receber, não é a mim que recebe, mas, sim, àquele que me enviou."
                 }
             ]
@@ -340,7 +416,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhe João, dizendo: Mestre, vimos um que em teu nome expulsava os demônios, e ele não nos segue. Então o proibimos, porque não nos segue."
+                    "text": "E respondeu-lhe João, dizendo:"
+                },
+                {
+                    "speaker": "john_apostle",
+                    "text": "Mestre, vimos um que em teu nome expulsava os demônios, e ele não nos segue. Então o proibimos, porque não nos segue."
                 }
             ]
         },
@@ -349,7 +429,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus disse: Não o proibais; porque ninguém há que faça milagre em meu nome, e logo possa falar mal de mim."
+                    "text": "Porém Jesus disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não o proibais; porque ninguém há que faça milagre em meu nome, e logo possa falar mal de mim."
                 }
             ]
         },
@@ -357,7 +441,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois quem não é contra nós, é por nós."
                 }
             ]
@@ -366,7 +450,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque qualquer que vos der um copo d'água para beber em meu nome, porque sois de Cristo, em verdade vos digo, que não perderá sua recompensa."
                 }
             ]
@@ -375,7 +459,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E qualquer que conduzir ao pecado um destes pequenos que creem em mim, melhor lhe fora que lhe pusesse ao pescoço uma grande pedra de moinho, e que fosse lançado no mar."
                 }
             ]
@@ -384,7 +468,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se a tua mão te faz pecar, corta-a; melhor te é entrar na vida mutilado, do que, tendo duas mãos, ir ao inferno, ao fogo que nunca se apaga."
                 }
             ]
@@ -402,7 +486,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se teu pé te faz pecar, corta-o; melhor te é entrar na vida manco, do que, tendo dois pés, ser lançado no inferno."
                 }
             ]
@@ -420,7 +504,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se teu olho te faz pecar, lança-o fora; melhor te é entrar no Reino de Deus com um olho, do que, tendo dois olhos, ser lançado no fogo do inferno,"
                 }
             ]
@@ -429,7 +513,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "onde seu verme não morre, e o fogo nunca se apaga."
                 }
             ]
@@ -438,7 +522,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque cada um será salgado com fogo."
                 }
             ]
@@ -447,7 +531,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O sal é bom; mas se o sal se tornar insípido, com que o temperareis? Tende sal em vós mesmos, e paz uns com os outros."
                 }
             ]

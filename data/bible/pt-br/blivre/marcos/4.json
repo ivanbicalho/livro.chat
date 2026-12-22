@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ouvi: eis que o semeador saiu a semear;"
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E aconteceu que, enquanto semeava, uma [parte das sementes] caiu junto ao caminho, e os pássaros vieram, e a comeram."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outra caiu em pedregulhos, onde não havia muita terra; e logo nasceu, porque não tinha terra profunda."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas, quando saiu o sol, queimou-se; e porque não tinha raiz, secou-se."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outra caiu entre espinhos; e os espinhos cresceram e a sufocaram, e não deu fruto."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas outra caiu em boa terra, e deu fruto, que subiu, e cresceu; e um deu trinta, outro sessenta, e outro cem."
                 }
             ]
@@ -79,7 +79,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse : Quem tem ouvidos para ouvir, ouça."
+                    "text": "E disse :"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem tem ouvidos para ouvir, ouça."
                 }
             ]
         },
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondeu-lhes: A vós é concedido o mistério do Reino de Deus; mas aos que são de fora, todas estas coisas se fazem por meio de parábolas;"
+                    "text": "E respondeu-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A vós é concedido o mistério do Reino de Deus; mas aos que são de fora, todas estas coisas se fazem por meio de parábolas;"
                 }
             ]
         },
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "para que vendo, vejam, e não percebam; e ouvindo, ouçam, e não entendam; para não haver de se converterem, e sejam perdoados ."
                 }
             ]
@@ -115,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Não sabeis o significado desta parábola? Como, pois, entendereis todas as parábolas?"
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não sabeis o significado desta parábola? Como, pois, entendereis todas as parábolas?"
                 }
             ]
         },
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O semeador semeia a palavra."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E estes são os de junto ao caminho: nos quais a palavra é semeada; mas depois de a ouvirem, Satanás logo vem, e tira a palavra que foi semeada neles ."
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E, semelhantemente, estes são os que se semeiam em pedregulhos: os que havendo ouvido a palavra, logo a recebem com alegria."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas não têm raiz em si mesmos; em vez disso, são temporários. Depois, quando se levanta a tribulação ou a perseguição por causa da palavra, logo tropeçam na fé."
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E outros são os que se semeiam entre espinhos: os que ouvem a palavra;"
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "mas as preocupações do mundo, a sedução das riquezas, e as cobiças por outras coisas, entram, sufocam a palavra, e ela fica sem gerar fruto."
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E estes são os que foram semeados em boa terra: os que ouvem a palavra, recebem-na, e dão fruto, um trinta, e outro sessenta, e outro cem."
                 }
             ]
@@ -187,7 +199,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Por acaso a lâmpada vem a ser posta debaixo de uma caixa ou sob da cama? Não deve ela ser posta na luminária?"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por acaso a lâmpada vem a ser posta debaixo de uma caixa ou sob da cama? Não deve ela ser posta na luminária?"
                 }
             ]
         },
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois não há nada encoberto que não haja de ser revelado; e nada se faz [para ficar] encoberto, mas sim, para ser vir à luz."
                 }
             ]
@@ -204,7 +220,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se alguém tem ouvidos para ouvir, ouça."
                 }
             ]
@@ -214,7 +230,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Prestai atenção ao que ouvis: com a medida que medirdes a vós mesmos se medirá, e será acrescentado a vós mesmos."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Prestai atenção ao que ouvis: com a medida que medirdes a vós mesmos se medirá, e será acrescentado a vós mesmos."
                 }
             ]
         },
@@ -222,7 +242,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois ao que tem, lhe será dado; e ao que não tem, até o que tem lhe será tirado."
                 }
             ]
@@ -232,7 +252,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia: Assim é o Reino de Deus, como se um homem lançasse semente na terra;"
+                    "text": "E dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Assim é o Reino de Deus, como se um homem lançasse semente na terra;"
                 }
             ]
         },
@@ -240,7 +264,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e dormisse, e se levantasse, de noite e de dia, e a semente brotasse, e crescesse, sem que ele saiba como."
                 }
             ]
@@ -249,7 +273,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A terra de si mesma frutifica, primeiro a erva, depois a espiga, depois o grão cheio na espiga."
                 }
             ]
@@ -258,7 +282,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando o fruto se mostra pronto, logo mete a foice, pois a colheita chegou."
                 }
             ]
@@ -268,7 +292,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia: A que assemelharemos o Reino de Deus? Ou com que parábola o compararemos?"
+                    "text": "E dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A que assemelharemos o Reino de Deus? Ou com que parábola o compararemos?"
                 }
             ]
         },
@@ -276,7 +304,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Com um grão da mostarda que, quando semeado na terra, é a menor de todas as sementes na terra."
                 }
             ]
@@ -285,7 +313,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas, depois de semeado, cresce, e se torna a maior de todas as hortaliças, e cria grandes ramos, de maneira que os pássaros do céu podem fazer ninhos sob a sua sombra."
                 }
             ]
@@ -313,7 +341,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naquele dia, chegando o entardecer, disse-lhes: Passemos para o outro lado."
+                    "text": "Naquele dia, chegando o entardecer, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Passemos para o outro lado."
                 }
             ]
         },
@@ -340,7 +372,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] estava na popa dormindo sobre uma almofada. Então despertaram-no, e disseram-lhe: Mestre, não te importas que pereçamos?"
+                    "text": "[Jesus] estava na popa dormindo sobre uma almofada. Então despertaram-no, e disseram-lhe:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Mestre, não te importas que pereçamos?"
                 }
             ]
         },
@@ -349,7 +385,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele se levantou, repreendeu o vento, e disse ao mar: Cala-te, aquieta-te! E o vento se aquietou, e fez-se grande bonança."
+                    "text": "Então ele se levantou, repreendeu o vento, e disse ao mar:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Cala-te, aquieta-te!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o vento se aquietou, e fez-se grande bonança."
                 }
             ]
         },
@@ -358,7 +402,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntou-lhes: Por que sois tão covardes? Como não tendes fé?"
+                    "text": "E perguntou-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que sois tão covardes? Como não tendes fé?"
                 }
             ]
         },
@@ -367,7 +415,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ficaram muito atemorizados, e diziam uns aos outros: Quem é este, que até o vento e o mar lhe obedecem?"
+                    "text": "E ficaram muito atemorizados, e diziam uns aos outros:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Quem é este, que até o vento e o mar lhe obedecem?"
                 }
             ]
         }

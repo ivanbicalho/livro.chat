@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo-lhes: Ide ao vilarejo que está adiante de vós; e assim que nela entrardes, achareis um jumentinho amarrado, sobre o qual ninguém se sentou; soltai-o, e trazei-o."
+                    "text": "dizendo-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide ao vilarejo que está adiante de vós; e assim que nela entrardes, achareis um jumentinho amarrado, sobre o qual ninguém se sentou; soltai-o, e trazei-o."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se alguém vos disser: Por que fazeis isso?, dizei: O Senhor precisa dele, e logo o devolverá para cá."
                 }
             ]
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguns dos que ali estavam lhes perguntaram: Que fazeis, soltando o jumentinho?"
+                    "text": "E alguns dos que ali estavam lhes perguntaram:"
+                },
+                {
+                    "speaker": "colt_villagers",
+                    "text": "Que fazeis, soltando o jumentinho?"
                 }
             ]
         },
@@ -79,7 +87,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os que iam adiante, e os que seguiam, clamavam: Hosana, bendito o que vem no Nome do Senhor!"
+                    "text": "E os que iam adiante, e os que seguiam, clamavam:"
+                },
+                {
+                    "speaker": "passover_crowd",
+                    "text": "Hosana, bendito o que vem no Nome do Senhor!"
                 }
             ]
         },
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "passover_crowd",
                     "text": "Bendito o Reino que vem, [o Reino] do nosso pai Davi! Hosana nas alturas!"
                 }
             ]
@@ -124,7 +136,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então [Jesus] lhe disse: Nunca mais ninguém coma fruto de ti! E seus discípulos ouviram isso."
+                    "text": "Então [Jesus] lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nunca mais ninguém coma fruto de ti!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E seus discípulos ouviram isso."
                 }
             ]
         },
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ensinava, dizendo-lhes: Não está escrito: Minha casa será chamada casa de oração de todas as nações? Mas vós fizestes dela esconderijo de ladrões!"
+                    "text": "E ensinava, dizendo-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não está escrito: Minha casa será chamada casa de oração de todas as nações? Mas vós fizestes dela esconderijo de ladrões!"
                 }
             ]
         },
@@ -187,7 +211,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pedro se lembrou disso, e disse-lhe: Mestre, eis que a figueira que amaldiçoaste, se secou."
+                    "text": "Pedro se lembrou disso, e disse-lhe:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Mestre, eis que a figueira que amaldiçoaste, se secou."
                 }
             ]
         },
@@ -196,7 +224,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo Jesus, disse-lhes: Tende fé em Deus."
+                    "text": "E respondendo Jesus, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tende fé em Deus."
                 }
             ]
         },
@@ -204,7 +236,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo que qualquer um que disser a este monte: Levanta-te, e lança-te no mar; e não duvidar em seu coração, mas crer que se fará o que diz, tudo o que disser lhe será feito."
                 }
             ]
@@ -213,7 +245,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto eu vos digo que tudo o que pedirdes orando, crede que recebereis, e vós [o] tereis."
                 }
             ]
@@ -222,7 +254,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando estiverdes orando, perdoai, se tendes algo contra alguém, para que o vosso Pai, que [está] nos céus, vos perdoe vossas ofensas."
                 }
             ]
@@ -250,7 +282,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhe: Com que autoridade fazes estas coisas? Ou quem te deu esta autoridade, para fazerdes estas coisas?"
+                    "text": "E disseram-lhe:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Com que autoridade fazes estas coisas? Ou quem te deu esta autoridade, para fazerdes estas coisas?"
                 }
             ]
         },
@@ -259,7 +295,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhes respondeu: Também eu vos farei uma pergunta, e respondei-me; então vos direi com que autoridade faço estas coisas."
+                    "text": "Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Também eu vos farei uma pergunta, e respondei-me; então vos direi com que autoridade faço estas coisas."
                 }
             ]
         },
@@ -267,7 +307,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O batismo de João era do céu ou dos homens? Respondei-me."
                 }
             ]
@@ -277,7 +317,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles argumentavam entre si, dizendo: Se dissermos do céu, ele dirá: Por que, pois, não crestes nele?"
+                    "text": "E eles argumentavam entre si, dizendo:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Se dissermos do céu, ele dirá: Por que, pois, não crestes nele?"
                 }
             ]
         },
@@ -285,7 +329,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "chief_priests_elders",
                     "text": "Porém, se dissermos dos homens, tememos ao povo, porque todos consideravam que João era verdadeiramente profeta."
                 }
             ]
@@ -295,7 +339,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então responderam a Jesus: Não sabemos. E Jesus lhes replicou: Também eu não vos direi com que autoridade faço estas coisas."
+                    "text": "Então responderam a Jesus:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Não sabemos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jesus lhes replicou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Também eu não vos direi com que autoridade faço estas coisas."
                 }
             ]
         }

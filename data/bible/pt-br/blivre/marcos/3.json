@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [Jesus] disse ao homem que tinha a mão definhada: Levanta-te, e vem para o meio."
+                    "text": "E [Jesus] disse ao homem que tinha a mão definhada:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Levanta-te, e vem para o meio."
                 }
             ]
         },
@@ -34,7 +38,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes:É lícito no sábado fazer o bem, ou o mal? Salvar uma pessoa, ou matá-la? E mantiveram-se calados."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "É lícito no sábado fazer o bem, ou o mal? Salvar uma pessoa, ou matá-la?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E mantiveram-se calados."
                 }
             ]
         },
@@ -43,7 +55,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E olhando ao redor para eles com indignação, sentindo pena da dureza dos seus corações, disse ao homem: Estende a mão. E ele estendeu; e sua mão foi restaurada ."
+                    "text": "E olhando ao redor para eles com indignação, sentindo pena da dureza dos seus corações, disse ao homem:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Estende a mão."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele estendeu; e sua mão foi restaurada ."
                 }
             ]
         },
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os espíritos imundos, quando o viam, prostravam-se diante dele, e exclamavam: Tu és o Filho de Deus."
+                    "text": "E os espíritos imundos, quando o viam, prostravam-se diante dele, e exclamavam:"
+                },
+                {
+                    "speaker": "unclean_spirits",
+                    "text": "Tu és o Filho de Deus."
                 }
             ]
         },
@@ -187,7 +211,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os seus [familiares] , ao ouvirem isso, saíram para detê-lo, porque diziam: “Ele stá fora de si”."
+                    "text": "Os seus [familiares] , ao ouvirem isso, saíram para detê-lo, porque diziam:"
+                },
+                {
+                    "speaker": "jesus_family",
+                    "text": "Ele stá fora de si."
                 }
             ]
         },
@@ -196,7 +224,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os escribas que haviam descido de Jerusalém diziam: Ele tem Belzebu, e é pelo chefe dos demônios que expulsa demônios."
+                    "text": "E os escribas que haviam descido de Jerusalém diziam:"
+                },
+                {
+                    "speaker": "jerusalem_scribes",
+                    "text": "Ele tem Belzebu, e é pelo chefe dos demônios que expulsa demônios."
                 }
             ]
         },
@@ -205,7 +237,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então [Jesus] os chamou, e lhes disse por parábolas: Como pode Satanás expulsar Satanás?"
+                    "text": "Então [Jesus] os chamou, e lhes disse por parábolas:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Como pode Satanás expulsar Satanás?"
                 }
             ]
         },
@@ -213,7 +249,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se algum reino estiver dividido contra si mesmo, tal reino não pode durar;"
                 }
             ]
@@ -222,7 +258,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "e se alguma casa estiver dividida contra si mesma, tal casa não pode durar firme."
                 }
             ]
@@ -231,7 +267,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se Satanás se levantar contra si mesmo, e for dividido, não pode durar, mas tem fim."
                 }
             ]
@@ -240,7 +276,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ninguém pode roubar os bens do valente, quando se entra na casa dele, se antes não amarrar ao valente; depois disso roubará a sua casa."
                 }
             ]
@@ -249,7 +285,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo que todos os pecados serão perdoados aos filhos dos homens, e todas as blasfêmias com que blasfemarem;"
                 }
             ]
@@ -258,7 +294,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "mas quem blasfemar contra o Espírito Santo ficará sem perdão para sempre; em vez disso, é culpado do pecado eterno."
                 }
             ]
@@ -268,7 +304,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pois diziam: “Ele tem espírito imundo”."
+                    "text": "Pois diziam:"
+                },
+                {
+                    "speaker": "jerusalem_scribes",
+                    "text": "Ele tem espírito imundo."
                 }
             ]
         },
@@ -286,7 +326,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A multidão estava sentada ao redor dele. Então disseram-lhe: Eis que a tua mãe , os teus irmãos , e as tuas irmãs estão lá fora a te procurar."
+                    "text": "A multidão estava sentada ao redor dele. Então disseram-lhe:"
+                },
+                {
+                    "speaker": "multitudes",
+                    "text": "Eis que a tua mãe , os teus irmãos , e as tuas irmãs estão lá fora a te procurar."
                 }
             ]
         },
@@ -295,7 +339,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele lhes respondeu: Quem é a minha mãe e os meus irmãos?"
+                    "text": "Ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem é a minha mãe e os meus irmãos?"
                 }
             ]
         },
@@ -304,7 +352,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E, olhando em redor aos que estavam sentados perto dele, disse: Eis aqui minha mãe e meus irmãos."
+                    "text": "E, olhando em redor aos que estavam sentados perto dele, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eis aqui minha mãe e meus irmãos."
                 }
             ]
         },
@@ -312,7 +364,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem fizer a vontade de Deus, esse é meu irmão, irmã, e mãe."
                 }
             ]

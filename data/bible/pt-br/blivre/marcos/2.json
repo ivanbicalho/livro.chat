@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Jesus viu a fé deles, disse ao paralítico: Filho, os teus pecados estão perdoados."
+                    "text": "Quando Jesus viu a fé deles, disse ao paralítico:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Filho, os teus pecados estão perdoados."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "scribes",
                     "text": "Por que este [homem] fala assim? Ele está blasfemando! Quem pode perdoar pecados, a não ser somente Deus?"
                 }
             ]
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Imediatamente Jesus percebeu em seu espírito que assim pensavam em si mesmos. Então perguntou-lhes: Por que pensais assim em vossos corações?"
+                    "text": "Imediatamente Jesus percebeu em seu espírito que assim pensavam em si mesmos. Então perguntou-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que pensais assim em vossos corações?"
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O que é mais fácil? Dizer ao paralítico: “Os teus pecados estão perdoados”, ou dizer, “Levanta-te, toma o teu leito, e anda”?"
                 }
             ]
@@ -87,8 +95,12 @@
             "verse": 10,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Mas para que saibais que o Filho do homem tem poder na terra para perdoar pecados,"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Mas para que saibais que o Filho do homem tem poder na terra para perdoar pecados,(disse ao paralítico):"
+                    "text": "(disse ao paralítico):"
                 }
             ]
         },
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "A ti eu digo: levanta-te, toma o teu leito, e vai para a tua casa."
                 }
             ]
@@ -106,7 +118,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E logo ele se levantou, tomou o leito, e saiu na presença de todos, de tal maneira, que todos ficaram admirados, e glorificaram a Deus, dizendo: Nunca vimos algo assim."
+                    "text": "E logo ele se levantou, tomou o leito, e saiu na presença de todos, de tal maneira, que todos ficaram admirados, e glorificaram a Deus, dizendo:"
+                },
+                {
+                    "speaker": "multitudes",
+                    "text": "Nunca vimos algo assim."
                 }
             ]
         },
@@ -124,7 +140,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enquanto passava, ele viu Levi, [filho] de Alfeu, sentado no posto de coleta de impostos, e disse-lhe: Segue-me.Então [Levi] se levantou e o seguiu."
+                    "text": "E enquanto passava, ele viu Levi, [filho] de Alfeu, sentado no posto de coleta de impostos, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Segue-me."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então [Levi] se levantou e o seguiu."
                 }
             ]
         },
@@ -142,7 +166,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando os escribas dos fariseus o viram comer com os publicanos e pecadores, disseram a seus discípulos: Por que é que ele come com os publicanos e os pecadores?"
+                    "text": "Quando os escribas dos fariseus o viram comer com os publicanos e pecadores, disseram a seus discípulos:"
+                },
+                {
+                    "speaker": "scribes",
+                    "text": "Por que é que ele come com os publicanos e os pecadores?"
                 }
             ]
         },
@@ -151,7 +179,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus ouviu e lhes respondeu: Os que têm saúde não precisam de médico, mas sim os que estão doentes. Eu não vim para chamar os justos, mas sim, os pecadores."
+                    "text": "Jesus ouviu e lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Os que têm saúde não precisam de médico, mas sim os que estão doentes. Eu não vim para chamar os justos, mas sim, os pecadores."
                 }
             ]
         },
@@ -160,7 +192,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os discípulos de João e os dos fariseus estavam jejuando; então vieram lhe perguntar: Por que os discípulos de João e os dos fariseus jejuam, e os teus discípulos não jejuam?"
+                    "text": "Os discípulos de João e os dos fariseus estavam jejuando; então vieram lhe perguntar:"
+                },
+                {
+                    "speaker": "fasting_questioners",
+                    "text": "Por que os discípulos de João e os dos fariseus jejuam, e os teus discípulos não jejuam?"
                 }
             ]
         },
@@ -169,7 +205,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhes respondeu: Podem os convidados do casamento jejuar enquanto o noivo estiver com eles? Enquanto tiverem o noivo consigo, eles não podem jejuar."
+                    "text": "Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Podem os convidados do casamento jejuar enquanto o noivo estiver com eles? Enquanto tiverem o noivo consigo, eles não podem jejuar."
                 }
             ]
         },
@@ -177,7 +217,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas dias virão, quando o noivo lhes for tirado; e então naquele dia jejuarão."
                 }
             ]
@@ -186,7 +226,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ninguém costura remendo de pano novo em roupa velha; senão o remendo novo rompe o velho, e se faz pior rasgo."
                 }
             ]
@@ -195,7 +235,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ninguém põe vinho novo em odres velhos; senão o vinho rompe os odres, e o vinho se perde com os odres; mas o vinho novo deve ser posto em odres novos."
                 }
             ]
@@ -214,7 +254,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os fariseus lhe disseram: Olha! Por que estão fazendo o que não é lícito no sábado?"
+                    "text": "Os fariseus lhe disseram:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Olha! Por que estão fazendo o que não é lícito no sábado?"
                 }
             ]
         },
@@ -223,7 +267,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Nunca lestes o que fez Davi, quando teve necessidade e fome, ele e os que com ele estavam?"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nunca lestes o que fez Davi, quando teve necessidade e fome, ele e os que com ele estavam?"
                 }
             ]
         },
@@ -231,7 +279,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Como ele entrou na Casa de Deus, quando Abiatar era sumo sacerdote, e comeu os pães da proposição (dos quais não é lícito comer, a não ser aos sacerdotes), e também deu aos que com ele estavam?"
                 }
             ]
@@ -241,7 +289,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes mais: O sábado foi feito por causa do ser humano, não o ser humano por causa do sábado."
+                    "text": "Disse-lhes mais:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O sábado foi feito por causa do ser humano, não o ser humano por causa do sábado."
                 }
             ]
         },
@@ -249,7 +301,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por isso o Filho do homem é Senhor até do sábado."
                 }
             ]
