@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Ai dos que estão tranquilos em Sião, e dos que se sentem seguros no monte de Samaria, que são os príncipes da principal das nações, aos quais o povo de Israel vem!"
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Passai a Calné, e vede; e dali ide à grande Hamate; depois descei a Gate dos filisteus; por acaso são aqueles reinos melhores que estes, ou seu território maior que vosso território?"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Vós que pensais estar distante o dia mau, e aproximais o assento da violência;"
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Eles se deitam em camas de marfim, e se estendem sobre seus leitos; comem os cordeiros do rebanho, e os bezerros de em meio do curral;"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Cantam ao som da harpa, e inventam para si instrumentos musicais, como Davi;"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Bebem vinho em tigelas, e se ungem com o óleo mais valioso; mas não se afligem pela ruína de José."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Por isso agora serão os primeiros a serem levados presos ao cativeiro, e o banquete dos que vivem no conforto se acabará."
                 }
             ]
@@ -69,8 +69,12 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O Senhor DEUS jurou por si mesmo; o SENHOR Deus dos exércitos diz: Eu abomino a arrogância de Jacó, e odeio seus palácios; por isso entregarei a cidade e tudo que ela tem [ao inimigo] ."
+                    "speaker": "amos",
+                    "text": "O Senhor DEUS jurou por si mesmo; o SENHOR Deus dos exércitos diz:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu abomino a arrogância de Jacó, e odeio seus palácios; por isso entregarei a cidade e tudo que ela tem [ao inimigo]."
                 }
             ]
         },
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "E acontecerá que, se dez homens restarem em uma casa, mesmo eles morrerão."
                 }
             ]
@@ -87,8 +91,8 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E quando seu parente vier para queimar [os cadáveres] ,para tirar os ossos de casa, então dirá ao que estiver dentro da da casa: Há ainda alguém contigo? E ele responderá: Não. Então aquele dirá: Cala-te! Não menciones o nome do SENHOR."
+                    "speaker": "amos",
+                    "text": "E quando seu parente vier para queimar [os cadáveres], para tirar os ossos de casa, então dirá ao que estiver dentro da da casa: Há ainda alguém contigo? E ele responderá: Não. Então aquele dirá: Cala-te! Não menciones o nome do SENHOR."
                 }
             ]
         },
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Porque eis que o SENHOR mandará, e ferirá a casa maior com quebrantamento, e a casa menor com despedaçamento."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Por acaso correm os cavalos pelos rochedos? Pode-se arar [ali] com bois? Porém vós pervertestes o juízo em veneno, e o fruto da justiça no amargo absinto."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "amos",
                     "text": "Vós que vos alegrais por nada, que dizeis: Não conquistamos Carnaim por nossa própria força?"
                 }
             ]
@@ -123,8 +127,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Diz o SENHOR Deus dos exércitos: Pois eis que eu levantarei contra vós, ó casa de Israel, uma nação que vos oprimirá desde a entrada de Hamate até o ribeiro de Arabá."
+                    "speaker": "amos",
+                    "text": "Diz o SENHOR Deus dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Pois eis que eu levantarei contra vós, ó casa de Israel, uma nação que vos oprimirá desde a entrada de Hamate até o ribeiro de Arabá."
                 }
             ]
         }

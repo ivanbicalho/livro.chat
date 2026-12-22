@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: O SENHOR bramará desde Sião, e dará sua voz desde Jerusalém; e as habitações dos pastores se prantearão, e o topo do Carmelo se secará."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "amos",
+                    "text": "O SENHOR bramará desde Sião, e dará sua voz desde Jerusalém; e as habitações dos pastores se prantearão, e o topo do Carmelo se secará."
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Por três transgressões de Damasco, e pela quarta, não desviarei [seu castigo] ; porque trilharam a Gileade com trilhos de ferro."
+                    "speaker": "amos",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por três transgressões de Damasco, e pela quarta, não desviarei [seu castigo]; porque trilharam a Gileade com trilhos de ferro."
                 }
             ]
         },
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso meterei fogo na casa de Hazael, que consumirá os palácios de Ben-Hadade."
                 }
             ]
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quebrarei o ferrolho de Damasco, e exterminarei o morador do vale de Áven, e o dono do cetro de de Bete-Éden; e o povo da Síria será levado em cativeiro a Quir, diz o SENHOR."
                 }
             ]
@@ -51,8 +59,12 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Por três transgressões de Gaza, e pela quarta, não desviarei [seu castigo] ; pois levaram a todos do povo em cativeiro, para os entregar a Edom."
+                    "speaker": "amos",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por três transgressões de Gaza, e pela quarta, não desviarei [seu castigo]; pois levaram a todos do povo em cativeiro, para os entregar a Edom."
                 }
             ]
         },
@@ -60,7 +72,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso meterei fogo no muro de Gaza, que consumirá seus palácios."
                 }
             ]
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E exterminarei o morador de Asdode, e o dono do cetro de Asquelom; e tornarei minha mão contra Ecrom, e o resto dos filisteus perecerá, diz o Senhor DEUS."
                 }
             ]
@@ -78,8 +90,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Por três transgressões de Tiro, e pela quarta, não desviarei [seu castigo] ; porque entregaram todo o povo em cativeiro a Edom, e não se lembraram do pacto de irmãos."
+                    "speaker": "amos",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por três transgressões de Tiro, e pela quarta, não desviarei [seu castigo]; porque entregaram todo o povo em cativeiro a Edom, e não se lembraram do pacto de irmãos."
                 }
             ]
         },
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso meterei fogo no muro de Tiro, que consumirá seus palácios."
                 }
             ]
@@ -96,8 +112,12 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Por três transgressões de Edom, e pela quarta, não desviarei [seu castigo] ; porque perseguiu seu irmão à espada, e extinguiu suas misericórdias; e sua ira [o] despedaçou continuamente, e mantém sua indignação eternamente."
+                    "speaker": "amos",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por três transgressões de Edom, e pela quarta, não desviarei [seu castigo]; porque perseguiu seu irmão à espada, e extinguiu suas misericórdias; e sua ira [o] despedaçou continuamente, e mantém sua indignação eternamente."
                 }
             ]
         },
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso meterei fogo em Temã, que consumirá os palácios de Bosra."
                 }
             ]
@@ -114,8 +134,12 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Por três transgressões dos filhos de Amom, e pelo quarta, não desviarei [seu castigo] ; porque rasgaram o ventre das grávidas de Gileade, para expandirem seus territórios."
+                    "speaker": "amos",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por três transgressões dos filhos de Amom, e pelo quarta, não desviarei [seu castigo]; porque rasgaram o ventre das grávidas de Gileade, para expandirem seus territórios."
                 }
             ]
         },
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso acenderei fogo no muro de Rabá, que consumirá seus palácios com grito no dia de batalha, com tempestade no dia do vento forte."
                 }
             ]
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E seu rei irá ao cativeiro, e junto dele seus príncipes, diz o SENHOR."
                 }
             ]
