@@ -403,6 +403,19 @@ Ec (citações): as falas citadas pelo Pregador (ex.: 1:10, 1:16, 2:1-2, 4:8, 8:
 Ec (espaços): espaços que faltavam foram repostos em 1:10, 5:8, 7:23 e 7:27.
 Ec (perfil): o Pregador tem retrato próprio, mais velho que o de `solomon`; a Bíblia não descreve sua aparência.
 Ec 3:19, 4:16, 5:7, 5:11, 7:1, 7:28, 8:8, 8:9, 8:13, 9:3, 9:5, 10:1, 10:3, 10:17, 10:18, 10:20, 11:3, 12:6: possíveis erros da fonte mantidos (ex.: "os cosomem", "sobre dia da morte", "diane de Deus", "filhos homens", "que é ele é tolo", "pala frouxidão", "para ou sul", "e de despedace"). A lista pode não estar completa.
+Ct (rótulos): os rótulos da fonte ("[Ela] :", "[Ele] :", "[Moças] :", "[Outros] :", "[Irmãos dela] :", "[Autor do poema (ou os amigos dos noivos)] :") foram usados na divisão e retirados do texto em 27 versículos, porque o nome já aparece na conversa. Eles são da tradução, não do hebraico.
+Ct (ids): os novos ids são `shulammite` ("Sulamita", por 6:13), `beloved` ("Amado"), `daughters_jerusalem` ("Filhas de Jerusalém", para "Moças"), `shulammite_brothers`, `wedding_friends` e `song_onlookers`.
+Ct 1:4: "Em ti nos alegraremos" ficou com `daughters_jerusalem` e "Elas estão certas em te amar" com `shulammite`, como na fonte.
+Ct 2:10-15: `beloved` segue até o v. 15 e `shulammite` volta no v. 16; a fonte não marca a volta. Alternativa: o v. 15 com `shulammite`.
+Ct 3:6-11: a chegada da liteira ficou com `shulammite`, como na fonte; alternativas: `song_onlookers`, como a frase parecida de 8:5, ou `daughters_jerusalem`.
+Ct 5:1: "Comei, amigos" ficou com `wedding_friends`; a fonte também admite o autor do poema.
+Ct 5:2: a fala do amado lembrada pela Sulamita ficou aninhada em `shulammite`; alternativa: `beloved`.
+Ct 1:11, 4:6, 4:16, 6:10, 6:13: há intérpretes que dão estes versículos, ou parte deles, a outra voz; ficaram como a fonte indica.
+Ct 6:11-12: ficou com `beloved`, como na fonte; alternativa: `shulammite`.
+Ct 8:5: "Quem é esta" ficou com `song_onlookers` ("Outros"), nome dado pela fonte; alternativa: `daughters_jerusalem`.
+Ct 8:11-12: ficou com `shulammite`, como na fonte; alternativa: `beloved`.
+Ct (perfis): o texto só dá traços da Sulamita (1:5-6, 4:1-3) e do Amado (5:10-11); a aparência dos outros é uma escolha plausível.
+Ct 1:7, 5:4, 7:5, 7:9, 8:8: 5:4 teve um espaço reposto; nos outros, possíveis erros da fonte mantidos (ex.: "meio- dia", "o trançado dos cabelos cabeça", "que se entra a meu amado", "não têm seios"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

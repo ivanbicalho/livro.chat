@@ -6,8 +6,8 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Moças] : Para onde foi o teu amado, ó tu mais bela entre as mulheres? Para que direção se virou o teu amado, para o procurarmos contigo?"
+                    "speaker": "daughters_jerusalem",
+                    "text": "Para onde foi o teu amado, ó tu mais bela entre as mulheres? Para que direção se virou o teu amado, para o procurarmos contigo?"
                 }
             ]
         },
@@ -15,8 +15,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ela] : Meu amado desceu ao seu jardim, aos canteiros de especiarias, para apascentar [seu rebanho] nos jardins, e para colher lírios."
+                    "speaker": "shulammite",
+                    "text": "Meu amado desceu ao seu jardim, aos canteiros de especiarias, para apascentar [seu rebanho] nos jardins, e para colher lírios."
                 }
             ]
         },
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Eu sou do meu amado, e meu amado é meu; ele apascenta entre os lírios."
                 }
             ]
@@ -33,8 +33,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ele] : Tu és bela, minha querida, como Tirza, agradável como Jerusalém; és formidável como bandeiras [de exércitos] ."
+                    "speaker": "beloved",
+                    "text": "Tu és bela, minha querida, como Tirza, agradável como Jerusalém; és formidável como bandeiras [de exércitos] ."
                 }
             ]
         },
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Afasta teus olhos de mim, pois eles me deixam desconcertado. Teu cabelo é como um rebanho de cabras, que descem de Gileade."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teus dentes são como um rebanho de ovelhas, que sobem do lavatório; todas produzem gêmeos, e não há estéril entre elas."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Como um pedaço de romã, assim são as laterais de teu rosto abaixo de teu véu."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Sessenta são as rainhas, e oitenta as concubinas; e as donzelas são inúmeras;"
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "[Porém] uma é a minha pomba, minha perfeita, a única de sua mãe, a mais querida daquela que a gerou. As moças a viram, e a chamaram de bem-aventurada; as rainhas e as concubinas a elogiaram."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Quem é esta, que aparece como o nascer do dia, bela como a lua, brilhante como o sol, formidável como bandeiras [de exércitos] ?"
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Desci ao jardim das nogueiras, para ver os frutos do vale; para ver se as videiras estavam floridas, [e se] as romãzeiras brotavam."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Sem eu perceber, minha alma me pôs nas carruagens de meu nobre povo."
                 }
             ]
@@ -114,8 +114,12 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Moças] : Volta! Volta, Sulamita! Volta! Volta, e nós te veremos! [Ele] : Por que [quereis] ver a Sulamita, como a dança de duas companhias?"
+                    "speaker": "daughters_jerusalem",
+                    "text": "Volta! Volta, Sulamita! Volta! Volta, e nós te veremos!"
+                },
+                {
+                    "speaker": "beloved",
+                    "text": "Por que [quereis] ver a Sulamita, como a dança de duas companhias?"
                 }
             ]
         }

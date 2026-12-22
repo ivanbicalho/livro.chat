@@ -6,8 +6,8 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ele] : Como são belos os teus pés nas sandálias, ó filha de príncipe! Os contornos de tuas coxas são como joias, [como] obra das mãos de um artesão."
+                    "speaker": "beloved",
+                    "text": "Como são belos os teus pés nas sandálias, ó filha de príncipe! Os contornos de tuas coxas são como joias, [como] obra das mãos de um artesão."
                 }
             ]
         },
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teu umbigo é [como] uma taça redonda, que não falta bebida; teu abdome é [como] um amontoado de trigo, rodeado de lírios."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teus dois seios são como dois filhos gêmeos da corça."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teu pescoço é como uma torre de marfim; teus olhos são [como] os tanques de peixes de Hesbom, junto à porta de Bate-Rabim. Teu nariz é como a torre do Líbano, que está de frente a Damasco."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Tua cabeça sobre ti, como o [monte] Carmelo, e o trançado dos cabelos cabeça como púrpura; o rei está [como que] atado em [tuas] tranças."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Como tu és bela! Como tu és agradável, ó amor em delícias!"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Esta tua estatura é semelhante à palmeira, e teus seios são [como] cachos [de uvas] ."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Eu disse: Subirei à palmeira, pegarei dos seus ramos; e então teus seios serão como os cachos da videira, e a fragrância de teu nariz como o das maçãs."
                 }
             ]
@@ -78,8 +78,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E tua boca [seja] como o bom vinho; [Ela] : [Vinho] que se entra a meu amado suavemente, e faz falarem os lábios dos que dormem."
+                    "speaker": "beloved",
+                    "text": "E tua boca [seja] como o bom vinho;"
+                },
+                {
+                    "speaker": "shulammite",
+                    "text": "[Vinho] que se entra a meu amado suavemente, e faz falarem os lábios dos que dormem."
                 }
             ]
         },
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Eu sou do meu amado, e ele me deseja."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Vem, amado meu! Saiamos ao campo, passemos as noites nas aldeias."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Saiamos de madrugada até às vinhas, vejamos se as videiras florescem, se suas flores estão se abrindo, se as romãzeiras já estão brotando; ali te darei os meus amores."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "As mandrágoras espalham seu perfume, e junto a nossas portas há todo tipo de excelentes frutos, novos e velhos; eu os guardei para ti, meu amado."
                 }
             ]
