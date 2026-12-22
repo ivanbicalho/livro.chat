@@ -578,6 +578,13 @@ Mq 6:9: "Ouvi a vara..." ficou com `god`, depois de "A voz do SENHOR clama à ci
 Mq 7:8-10: a voz que caiu e responde à inimiga ficou com `micah_prophet`. Alternativa: `zion`, pois 7:11 fala dos muros dela.
 Mq 7:15: "Eu lhes farei ver maravilhas" ficou com `god`, respondendo à oração de 7:14.
 Mq 1:3, 1:12, 4:6, 5:4, 5:6, 5:10, 6:5, 6:6, 7:5: possíveis erros da fonte mantidos (ex.: "eis que SENHOR", "E eles se levantará", "do assírios", "diante ele", "guardas as portas"). A lista pode não estar completa.
+Na 1:14: a frase muda de voz no meio ("o SENHOR mandou..." com `nahum`; "da casa de teu deus arrancarei..." com `god`, pela primeira pessoa). Alternativa: versículo inteiro com `god`.
+Na (perfil): o texto não descreve o profeta; a aparência de `nahum` é uma escolha plausível, e o local de Elcós é discutido.
+Na 2:8: "[Dizem]: Parai, parai" ficou dentro da fala de `nahum`, como citação. Alternativa: balão próprio com um id de grupo.
+Na 2:9: "Saqueai prata, saqueai ouro" ficou com `nahum`, sem mudança de voz marcada. Alternativa: `god` ou os invasores.
+Na 3:4: ficou com `nahum`, embora a frase dê o motivo da sentença de 3:5 (`god`). Alternativa: `god`.
+Na 3:8-19: sem marca de quem fala; ficaram com `nahum`, porque não há mais primeira pessoa de Deus depois de 3:7. Alternativa: `god` até o fim.
+Na 1:2, 3:17: possíveis erros da fonte mantidos ("e que guarda [ira]", "pousam em nas paredes"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
