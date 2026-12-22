@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala agora a Zorobabel filho de Sealtiel, governador de Judá, e a Josué filho de Jeozadaque, sumo sacerdote, e ao resto do povo, dizendo:"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Quem restou dentre vós que tenha visto esta casa em sua primeira glória? E como a vedes agora? Não é esta como nada diante de vossos olhos?"
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora, pois, esforça-te, Zorobabel, diz o SENHOR; esforça-te também Josué, filho de Jeozadaque, sumo sacerdote; e esforça-te, todo o povo da terra, diz o SENHOR, e trabalhai; porque eu estou convosco, diz o SENHOR dos exércitos."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Conforme o pacto que estabeleci convosco quando saístes do Egito, assim meu Espírito está em meio de vós; não temais."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque assim diz o SENHOR dos exércitos: Ainda uma vez, daqui a pouco, eu farei tremer os céus e a terra, o mar e a terra seca;"
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E farei tremer a todas as nações, e virá as coisas preciosas de todas as nações; e encherei esta casa de glória, diz o SENHOR dos exércitos."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Minha é a prata, e meu é o ouro, diz o SENHOR dos exércitos."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A glória desta última casa será maior que a da primeira, diz o SENHOR dos exércitos; e neste lugar darei paz, diz o SENHOR dos exércitos."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim diz o SENHOR dos exércitos: Pergunta agora aos sacerdotes acerca da lei, dizendo:"
                 }
             ]
@@ -105,8 +105,16 @@
             "verse": 12,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Se alguém levar carnes santas na borda de sua veste, e com sua borda tocar o pão, a comida, o vinho, o azeite, ou qualquer [outra] comida, por acaso isso será santificado?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Se alguém levar carnes santas na borda de sua veste, e com sua borda tocar o pão, a comida, o vinho, o azeite, ou qualquer [outra] comida, por acaso isso será santificado?E os sacerdotes responderam: Não."
+                    "text": "E os sacerdotes responderam:"
+                },
+                {
+                    "speaker": "haggai_priests",
+                    "text": "Não."
                 }
             ]
         },
@@ -115,7 +123,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ageu disse: Se um impuro por causa de um corpo morto tocar alguma destas coisas, ela será impura? E os sacerdotes responderam: Impura será."
+                    "text": "E Ageu disse:"
+                },
+                {
+                    "speaker": "haggai",
+                    "text": "Se um impuro por causa de um corpo morto tocar alguma destas coisas, ela será impura?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E os sacerdotes responderam:"
+                },
+                {
+                    "speaker": "haggai_priests",
+                    "text": "Impura será."
                 }
             ]
         },
@@ -124,7 +144,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Ageu respondeu: Assim é este povo, esta nação, diante de mim, diz o SENHOR; e assim é toda obra de suas mãos; e todo o que ali oferecem é impuro."
+                    "text": "Então Ageu respondeu:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Assim é este povo, esta nação, diante de mim, diz o SENHOR; e assim é toda obra de suas mãos; e todo o que ali oferecem é impuro."
                 }
             ]
         },
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora pois, considerai desde este dia em diante, antes que se ponha pedra sobre pedra no templo do SENHOR,"
                 }
             ]
@@ -141,8 +165,8 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Antes que fossem estas coisas, vinham ao amontoado de grãos [buscar] vinte [medidas] , conseguiam[apenas] dez; vinham à prensa de uvas para tirar dali cinquenta [vasos] mas ali havia[somente] vinte."
+                    "speaker": "god",
+                    "text": "Antes que fossem estas coisas, vinham ao amontoado de grãos [buscar] vinte [medidas], conseguiam [apenas] dez; vinham à prensa de uvas para tirar dali cinquenta [vasos] mas ali havia [somente] vinte."
                 }
             ]
         },
@@ -150,8 +174,8 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eu vos feri com ferrugem, mofo, e granizo em toda obra de vossas mãos; mas não vos [convertestes] a mim,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Eu vos feri com ferrugem, mofo, e granizo em toda obra de vossas mãos; mas não vos [convertestes] a mim, diz o SENHOR."
                 }
             ]
         },
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Considerai, pois, isto, desde este dia em diante, desde o dia vigésimo quatro [dia] do nono mês, desde o dia em o fundamento do templo do SENHOR foi posto; considerai."
                 }
             ]
@@ -168,7 +192,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ainda há semente no celeiro? A videira, a figueira, a romeira, e oliveira ainda não têm dado frutos; mas a partir de hoje eu [vos] abençoarei."
                 }
             ]
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala a Zorobabel, governador de Judá, dizendo: Eu farei tremer os céus e a terra;"
                 }
             ]
@@ -195,7 +219,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E transtornarei o trono dos reinos, e destruirei a força dos reinos das nações; e transtornarei as carruagens, e os que nelas se sentam; e os cavalos e os que neles montam cairão, cada um pela espada de seu irmão."
                 }
             ]
@@ -204,7 +228,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Naquele dia, diz o SENHOR dos exércitos, eu te tomarei, Zorobabel, filho de Sealtiel, servo meu, diz o SENHOR, e te porei como anel de selar; porque eu te escolhi, diz o SENHOR dos exércitos."
                 }
             ]
