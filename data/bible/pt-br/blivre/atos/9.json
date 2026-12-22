@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E caindo em terra, ouviu ma voz lhe dizendo: Saulo, Saulo, por que me persegues?"
+                    "text": "E caindo em terra, ouviu ma voz lhe dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Saulo, Saulo, por que me persegues?"
                 }
             ]
         },
@@ -43,7 +47,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Quem és, Senhor?E ele [disse] : Eu sou Jesus, a quem tu persegues."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Quem és, Senhor?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele [disse] :"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu sou Jesus, a quem tu persegues."
                 }
             ]
         },
@@ -51,7 +67,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "mas levanta-te , e entra na cidade; e [ali] te será dito o que deves fazer."
                 }
             ]
@@ -88,7 +104,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havia em Damasco um certo discípulo, de nome Ananias; e disse-lhe o Senhor em visão: Ananias!E ele respondeu: Eis-me aqui, Senhor!"
+                    "text": "E havia em Damasco um certo discípulo, de nome Ananias; e disse-lhe o Senhor em visão:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ananias!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele respondeu:"
+                },
+                {
+                    "speaker": "ananias_damascus",
+                    "text": "Eis-me aqui, Senhor!"
                 }
             ]
         },
@@ -97,7 +125,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o Senhor lhe [disse] : Levanta-te, e vai a rua chamada Direita, e pergunta na casa de Judas por um chamado Saulo, de Tarso; porque que ele ora."
+                    "text": "E o Senhor lhe [disse] :"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Levanta-te, e vai a rua chamada Direita, e pergunta na casa de Judas por um chamado Saulo, de Tarso; porque que ele ora."
                 }
             ]
         },
@@ -105,7 +137,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ele viu em visão que um homem, de nome Ananias, entrava, e sobre ele punha a mão, para que voltasse a ver."
                 }
             ]
@@ -115,7 +147,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ananias respondeu: Senhor, eu ouvi de muitos sobre este homem, quantos males ele tem feito aos teus santos em Jerusalém;"
+                    "text": "E Ananias respondeu:"
+                },
+                {
+                    "speaker": "ananias_damascus",
+                    "text": "Senhor, eu ouvi de muitos sobre este homem, quantos males ele tem feito aos teus santos em Jerusalém;"
                 }
             ]
         },
@@ -123,7 +159,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ananias_damascus",
                     "text": "E aqui ele tem poder dos chefes dos sacerdotes para prender a todos os que invocam o teu nome."
                 }
             ]
@@ -133,7 +169,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o Senhor lhe disse: Vai, porque este me é um vaso escolhido para levar meu nome diante dos gentios, e dos reis, e dos filhos de Israel;"
+                    "text": "Mas o Senhor lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai, porque este me é um vaso escolhido para levar meu nome diante dos gentios, e dos reis, e dos filhos de Israel;"
                 }
             ]
         },
@@ -141,7 +181,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque eu mostrarei a ele o quanto ele deve sofrer por causa do meu nome."
                 }
             ]
@@ -151,7 +191,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ananias foi, e entrou na casa; e pondo as mãos sobre ele, disse: Irmão Saulo, o Senhor, [que é] Jesus, aquele que apareceu a ti no caminho, me enviou para que tu voltes a ver, e sejas cheio do Espírito Santo."
+                    "text": "E Ananias foi, e entrou na casa; e pondo as mãos sobre ele, disse:"
+                },
+                {
+                    "speaker": "ananias_damascus",
+                    "text": "Irmão Saulo, o Senhor, [que é] Jesus, aquele que apareceu a ti no caminho, me enviou para que tu voltes a ver, e sejas cheio do Espírito Santo."
                 }
             ]
         },
@@ -187,7 +231,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos os que o ouviam ficavam admirados, e diziam: Não é este aquele que em Jerusalém tentava destruir aos que invocavam este nome? E [não foi] para isso [que] ele veio aqui, para os levar presos aos chefes dos sacerdotes?"
+                    "text": "E todos os que o ouviam ficavam admirados, e diziam:"
+                },
+                {
+                    "speaker": "damascus_hearers",
+                    "text": "Não é este aquele que em Jerusalém tentava destruir aos que invocavam este nome? E [não foi] para isso [que] ele veio aqui, para os levar presos aos chefes dos sacerdotes?"
                 }
             ]
         },
@@ -304,7 +352,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro lhe disse: Enéas, Jesus Cristo te cura; levanta-te, e faz tua cama. E logo ele se levantou."
+                    "text": "E Pedro lhe disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Enéas, Jesus Cristo te cura; levanta-te, e faz tua cama."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E logo ele se levantou."
                 }
             ]
         },
@@ -358,7 +414,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Pedro, pondo para fora a todas; pôs-se de joelhos, e orou; e virando-se para o corpo, disse: Tabita, levanta-te;E ela abriu seus olhos, e vendo a Pedro, sentou-se."
+                    "text": "Mas Pedro, pondo para fora a todas; pôs-se de joelhos, e orou; e virando-se para o corpo, disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Tabita, levanta-te;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela abriu seus olhos, e vendo a Pedro, sentou-se."
                 }
             ]
         },

@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele disse: Então aqueles dentre vós que podem, desçam com [igo] , e se houver alguma coisa errada neste homem, acusem-no."
+                    "text": "Ele disse:"
+                },
+                {
+                    "speaker": "festus",
+                    "text": "Então aqueles dentre vós que podem, desçam com [igo] , e se houver alguma coisa errada neste homem, acusem-no."
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele, disse em sua defesa: Eu não pequei nem contra a Lei dos judeus, nem contra o Templo, nem contra César, em coisa alguma."
+                    "text": "Ele, disse em sua defesa:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Eu não pequei nem contra a Lei dos judeus, nem contra o Templo, nem contra César, em coisa alguma."
                 }
             ]
         },
@@ -79,7 +87,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Festo, querendo agradar aos judeus, respondendo a Paulo, disse: Tu queres subir a Jerusalém e ser julgado sobre estas coisas diante de mim?"
+                    "text": "Mas Festo, querendo agradar aos judeus, respondendo a Paulo, disse:"
+                },
+                {
+                    "speaker": "festus",
+                    "text": "Tu queres subir a Jerusalém e ser julgado sobre estas coisas diante de mim?"
                 }
             ]
         },
@@ -88,7 +100,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo disse: Eu estou diante do tribunal de César, onde eu tenho que ser julgado; a nenhum dos judeus eu fiz mal, assim como também tu sabes muito bem."
+                    "text": "E Paulo disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Eu estou diante do tribunal de César, onde eu tenho que ser julgado; a nenhum dos judeus eu fiz mal, assim como também tu sabes muito bem."
                 }
             ]
         },
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque se eu fiz algum mal, ou cometi algo digno de morte, eu não recuso morrer; mas se nada há das coisas que este me acusam, ninguém pode me entregar a eles. Eu apelo a César."
                 }
             ]
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Paulo, tendo conversado com o Conselho, respondeu: Tu apelaste a César; a César irás."
+                    "text": "Então Paulo, tendo conversado com o Conselho, respondeu:"
+                },
+                {
+                    "speaker": "festus",
+                    "text": "Tu apelaste a César; a César irás."
                 }
             ]
         },
@@ -124,7 +144,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando tinham ficado ali muitos dias, Festo contou ao rei os assuntos de Paulo, dizendo: Um certo homem foi deixado [aqui] preso por Félix;"
+                    "text": "E quando tinham ficado ali muitos dias, Festo contou ao rei os assuntos de Paulo, dizendo:"
+                },
+                {
+                    "speaker": "festus",
+                    "text": "Um certo homem foi deixado [aqui] preso por Félix;"
                 }
             ]
         },
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Por causa do qual, estando eu em Jerusalém, os chefes dos sacerdotes e os anciãos dos judeus compareceram [a mim] , pedindo julgamento contra ele."
                 }
             ]
@@ -141,7 +165,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Aos quais eu respondi não ser costume dos romanos entregar a algum homem à morte, antes que o acusado tenha seus acusadores face a face, e tenha oportunidade para se defender da acusação."
                 }
             ]
@@ -150,7 +174,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Portanto, tendo eles se reunido aqui, fazendo nenhum adiamento, no [dia] seguinte, estando eu sentado no tribunal, mandei trazer ao homem."
                 }
             ]
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Do qual os acusadores estando [aqui] presentes, trouxeram como acusação nenhuma das coisas que eu suspeitava."
                 }
             ]
@@ -168,7 +192,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Mas tinham contra ele algumas questões relativas às próprias crenças deles, e de um certo morto Jesus, o qual Paulo afirmava estar vivo."
                 }
             ]
@@ -177,7 +201,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "E eu, estando em duvida sobre [como] interrogar esta causa, disse, [perguntando] se ele queria ir a Jerusalém, e lá ser julgado sobre estas coisas."
                 }
             ]
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Porém Paulo, tendo apelado para ser guardado ao interrogatório do imperador, mandei que o guardassem, até que eu o enviasse a César."
                 }
             ]
@@ -196,7 +220,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Agripa disse a Festo: Eu também queria ouvir a este homem.E ele disse: E amanhã tu o ouvirás."
+                    "text": "E Agripa disse a Festo:"
+                },
+                {
+                    "speaker": "agrippa",
+                    "text": "Eu também queria ouvir a este homem."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "festus",
+                    "text": "E amanhã tu o ouvirás."
                 }
             ]
         },
@@ -214,7 +250,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Festo disse: Rei Agripa, e todos os homens que estais presentes [aqui] conosco, vós vedes este [homem] , a quem toda a multidão dos judeus, tanto em Jerusalém como aqui, tem apelado a mim, clamando que ele não deve mais viver."
+                    "text": "E Festo disse:"
+                },
+                {
+                    "speaker": "festus",
+                    "text": "Rei Agripa, e todos os homens que estais presentes [aqui] conosco, vós vedes este [homem] , a quem toda a multidão dos judeus, tanto em Jerusalém como aqui, tem apelado a mim, clamando que ele não deve mais viver."
                 }
             ]
         },
@@ -222,7 +262,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Mas tendo eu achado nada que ele tenha feito que fosse digno de morte, e também tendo ele mesmo apelado ao imperador, eu decidi enviá-lo."
                 }
             ]
@@ -231,7 +271,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Do qual eu não tenho coisa alguma certa para escrever ao [meu] senhor; por isso que eu o trouxe diante de vós; e principalmente diante de ti, rei Agripa, para que, sendo feita a investigação, eu tenha algo para escrever."
                 }
             ]
@@ -240,7 +280,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "festus",
                     "text": "Porque não me parece razoável enviar a um prisioneiro, sem também informar as acusações contra ele."
                 }
             ]

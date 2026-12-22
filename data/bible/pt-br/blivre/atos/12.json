@@ -61,7 +61,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que veio acima um anjo do Senhor, e uma luz brilhou na prisão; e tocando em Pedro em sua lateral, despertou-o, dizendo; Levanta-te, depressa!E as correntes caíram de suas mãos."
+                    "text": "E eis que veio acima um anjo do Senhor, e uma luz brilhou na prisão; e tocando em Pedro em sua lateral, despertou-o, dizendo;"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Levanta-te, depressa!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E as correntes caíram de suas mãos."
                 }
             ]
         },
@@ -70,7 +78,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo lhe disse: Arruma-te, e amarra as tuas sandálias.E ele fez assim. E disse-lhe: Põe tua capa sobre ti, e segue-me."
+                    "text": "E o anjo lhe disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Arruma-te, e amarra as tuas sandálias."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele fez assim. E disse-lhe:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Põe tua capa sobre ti, e segue-me."
                 }
             ]
         },
@@ -97,7 +117,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tendo Pedro voltado a si, disse: Agora eu sei verdadeiramente que o Senhor enviou a seu anjo, e me livrou da mão de Herodes, e de toda a expectativa do povo dos judeus."
+                    "text": "E tendo Pedro voltado a si, disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Agora eu sei verdadeiramente que o Senhor enviou a seu anjo, e me livrou da mão de Herodes, e de toda a expectativa do povo dos judeus."
                 }
             ]
         },
@@ -133,7 +157,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe disseram: Tu estás delirando.Mas ela, insistindo que assim era. E eles diziam: É o anjo dele."
+                    "text": "E lhe disseram:"
+                },
+                {
+                    "speaker": "mary_house_believers",
+                    "text": "Tu estás delirando."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Mas ela, insistindo que assim era. E eles diziam:"
+                },
+                {
+                    "speaker": "mary_house_believers",
+                    "text": "É o anjo dele."
                 }
             ]
         },
@@ -151,7 +187,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele, fazendo-lhes gestos para que calassem, contou-lhes como o Senhor tinha lhe tirado da prisão, e disse: Anunciai isto a Tiago e aos irmãos.E tendo saído, foi para outro lugar."
+                    "text": "Mas ele, fazendo-lhes gestos para que calassem, contou-lhes como o Senhor tinha lhe tirado da prisão, e disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Anunciai isto a Tiago e aos irmãos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E tendo saído, foi para outro lugar."
                 }
             ]
         },
@@ -196,7 +240,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o povo exclamava: Voz de deus, e não de homem!"
+                    "text": "E o povo exclamava:"
+                },
+                {
+                    "speaker": "caesarea_crowd",
+                    "text": "Voz de deus, e não de homem!"
                 }
             ]
         },

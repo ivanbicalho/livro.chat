@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Declarando [-as] ,e propondo [-lhes] ,que era necessário que o Cristo morresse, e ressuscitasse dos mortos; e que ( [dizia ele] ) este Jesus é o Cristo, a quem eu vos anuncio."
+                    "text": "Declarando [-as] ,e propondo [-lhes] ,que era necessário que o Cristo morresse, e ressuscitasse dos mortos; e que ( [dizia ele] )"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "este Jesus é o Cristo, a quem eu vos anuncio."
                 }
             ]
         },
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E não os achando, puxaram a Jasão, e a alguns irmãos às maiores autoridades da cidade, clamando: Estes que tem perturbado ao mundo também vieram até aqui."
+                    "text": "E não os achando, puxaram a Jasão, e a alguns irmãos às maiores autoridades da cidade, clamando:"
+                },
+                {
+                    "speaker": "thessalonica_mob",
+                    "text": "Estes que tem perturbado ao mundo também vieram até aqui."
                 }
             ]
         },
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "thessalonica_mob",
                     "text": "Aos quais Jasão tem recolhido, e todos estes fazem contra as ordens de César, dizendo que há outro rei, [chamado] Jesus."
                 }
             ]
@@ -160,7 +168,23 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguns dos filósofos epicureus e estoicos discutiam com ele; e uns diziam: O que quer dizer este tagarela?E outros: Parece que ele é pregador de deuses estranhos.Porque ele lhes anunciava o Evangelho de Jesus e a ressurreição."
+                    "text": "E alguns dos filósofos epicureus e estoicos discutiam com ele; e uns diziam:"
+                },
+                {
+                    "speaker": "athens_mockers",
+                    "text": "O que quer dizer este tagarela?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E outros:"
+                },
+                {
+                    "speaker": "athens_philosophers",
+                    "text": "Parece que ele é pregador de deuses estranhos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porque ele lhes anunciava o Evangelho de Jesus e a ressurreição."
                 }
             ]
         },
@@ -169,7 +193,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando-o, trouxeram [-no] ao areópago, dizendo: Podemos nós saber que doutrina nova é esta que tu falas?"
+                    "text": "E tomando-o, trouxeram [-no] ao areópago, dizendo:"
+                },
+                {
+                    "speaker": "athens_philosophers",
+                    "text": "Podemos nós saber que doutrina nova é esta que tu falas?"
                 }
             ]
         },
@@ -177,7 +205,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "athens_philosophers",
                     "text": "Porque tu trazes coisas estranhas aos nossos ouvidos; então queremos saber o que isto quer dizer."
                 }
             ]
@@ -196,7 +224,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo, estando no meio do areópago, disse: Homens atenienses, eu vejo em tudo como vós sois muito religiosos;"
+                    "text": "E Paulo, estando no meio do areópago, disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Homens atenienses, eu vejo em tudo como vós sois muito religiosos;"
                 }
             ]
         },
@@ -204,7 +236,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque enquanto eu passava [pela cidade] e via vossos santuários, achei também um altar, em que estava escrito: AO DEUS DESCONHECIDO. Este a quem vós prestais devoção sem conhecer, [este é o que] eu vos anuncio;"
                 }
             ]
@@ -213,7 +245,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "O Deus que fez o mundo, e todas as coisas que nele [há] ; este, sendo Senhor do céu e da terra, não habita em tempos feitos por mãos."
                 }
             ]
@@ -222,7 +254,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E nem também é servido por mãos humanas; [como que] necessitasse de alguma coisa; [porque] ele [é que] dá a todos vida, respiração, e todas as coisas;"
                 }
             ]
@@ -231,7 +263,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E de um sangue ele fez toda nação humana, para habitarem sobre a face da terra, determinando os tempos desde antes ordenados, e o limites da morada [deles] ;"
                 }
             ]
@@ -240,7 +272,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Para que buscassem ao Senhor, se talvez pudessem apalpá-lo e encontrá-lo,apesar dele não estar longe de cada um de nós."
                 }
             ]
@@ -249,7 +281,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque nele vivemos, e nos movemos, e somos; assim como também alguns de vossos poetas disseram; porque também nós somos descendência dele."
                 }
             ]
@@ -258,7 +290,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Sendo então descendência de Deus, nós não devemos pensar que a divindade seja semelhante a ouro, ou a prata, ou a pedra esculpida por artifício e imaginação humana."
                 }
             ]
@@ -267,7 +299,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Portanto Deus, tendo desconsiderado os tempos da [vossa] ignorância, agora anuncia a todos as pessoas, em todo lugar, para que se arrependam."
                 }
             ]
@@ -276,7 +308,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque ele tem estabelecido um dia em que ele julgará ao mundo em justiça por meio do homem a quem determinou; dando certeza a todos, tendo o ressuscitado dos mortos."
                 }
             ]
@@ -286,7 +318,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao ouvirem da ressurreição dos mortos, alguns zombavam; e outros diziam: Nós ouviremos sobre isto de ti na próxima vez."
+                    "text": "E ao ouvirem da ressurreição dos mortos, alguns zombavam; e outros diziam:"
+                },
+                {
+                    "speaker": "areopagus_hearers",
+                    "text": "Nós ouviremos sobre isto de ti na próxima vez."
                 }
             ]
         },

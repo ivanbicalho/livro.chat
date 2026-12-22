@@ -88,7 +88,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "A quem eles todos davam atenção, desde o menor até o maior, diziam: Este é o grande poder de Deus."
+                    "text": "A quem eles todos davam atenção, desde o menor até o maior, diziam:"
+                },
+                {
+                    "speaker": "samaria_crowd",
+                    "text": "Este é o grande poder de Deus."
                 }
             ]
         },
@@ -169,7 +173,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Dai também a mim este poder, que sobre qualquer um em quem eu puser as mãos, receba o Espírito Santo."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "simon_magus",
+                    "text": "Dai também a mim este poder, que sobre qualquer um em quem eu puser as mãos, receba o Espírito Santo."
                 }
             ]
         },
@@ -178,7 +186,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Pedro lhe disse: Teu dinheiro seja contigo para perdição, porque pensaste que o dom de Deus [pudesse] ser obtido por meio de dinheiro."
+                    "text": "Mas Pedro lhe disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Teu dinheiro seja contigo para perdição, porque pensaste que o dom de Deus [pudesse] ser obtido por meio de dinheiro."
                 }
             ]
         },
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Tu não tens parte nem porção nesta palavra; porque teu coração não é correto diante de Deus."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Arrepende-te, pois, desta tua maldade, e ora a Deus, para que talvez este pensamento de teu coração te seja perdoado;"
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Porque eu vejo que tu estás em fel amargo, e atado em injustiça."
                 }
             ]
@@ -214,7 +226,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas respondendo Simão, disse: Orai vós por mim ao Senhor, para que nada do que dissestes venha sobre mim."
+                    "text": "Mas respondendo Simão, disse:"
+                },
+                {
+                    "speaker": "simon_magus",
+                    "text": "Orai vós por mim ao Senhor, para que nada do que dissestes venha sobre mim."
                 }
             ]
         },
@@ -232,7 +248,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um anjo do Senhor falou a Filipe, dizendo: Levanta-te, e vai para o sul, ao caminho que desce de Jerusalém para Gaza, que é deserto."
+                    "text": "E um anjo do Senhor falou a Filipe, dizendo:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Levanta-te, e vai para o sul, ao caminho que desce de Jerusalém para Gaza, que é deserto."
                 }
             ]
         },
@@ -259,7 +279,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o Espírito disse a Filipe: Aproxima-te, e ajunta-te a esta carruagem."
+                    "text": "E o Espírito disse a Filipe:"
+                },
+                {
+                    "speaker": "holy_spirit",
+                    "text": "Aproxima-te, e ajunta-te a esta carruagem."
                 }
             ]
         },
@@ -268,7 +292,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Filipe, correndo, ouviu que ele estava lendo ao profeta Isaías, e disse: Tu entendes o que estás lendo?"
+                    "text": "E Filipe, correndo, ouviu que ele estava lendo ao profeta Isaías, e disse:"
+                },
+                {
+                    "speaker": "philip_evangelist",
+                    "text": "Tu entendes o que estás lendo?"
                 }
             ]
         },
@@ -277,7 +305,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Como eu poderia, se alguém não me ensinar? E pediu a Filipe que subisse e se sentasse com ele."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "ethiopian_eunuch",
+                    "text": "Como eu poderia, se alguém não me ensinar?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E pediu a Filipe que subisse e se sentasse com ele."
                 }
             ]
         },
@@ -286,7 +322,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o lugar da Escritura que ele estava lendo era este: Como ovelha ele foi levado ao matadouro, e como um cordeiro mudo fica diante do que o tosquia, assim [também] ele não abriu sua boca."
+                    "text": "E o lugar da Escritura que ele estava lendo era este:"
+                },
+                {
+                    "speaker": "ethiopian_eunuch",
+                    "text": "Como ovelha ele foi levado ao matadouro, e como um cordeiro mudo fica diante do que o tosquia, assim [também] ele não abriu sua boca."
                 }
             ]
         },
@@ -294,7 +334,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ethiopian_eunuch",
                     "text": "Em sua humilhação foi tirado seu julgamento; e quem anunciará sua geração? Porque da terra sua vida é tirada."
                 }
             ]
@@ -304,7 +344,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo o eunuco a Filipe, disse: Eu te rogo, de quem o profeta diz isto? De si mesmo, ou de alguém outro?"
+                    "text": "E respondendo o eunuco a Filipe, disse:"
+                },
+                {
+                    "speaker": "ethiopian_eunuch",
+                    "text": "Eu te rogo, de quem o profeta diz isto? De si mesmo, ou de alguém outro?"
                 }
             ]
         },
@@ -322,7 +366,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enquanto eles iam caminhando, chegaram a uma certa [porção] de água; e o eunuco disse: Eis aqui água; o que me impede de ser batizado?"
+                    "text": "E enquanto eles iam caminhando, chegaram a uma certa [porção] de água; e o eunuco disse:"
+                },
+                {
+                    "speaker": "ethiopian_eunuch",
+                    "text": "Eis aqui água; o que me impede de ser batizado?"
                 }
             ]
         },

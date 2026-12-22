@@ -88,7 +88,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse em alta voz: Levanta-te direito sobre teus pés.E ele saltou e andou."
+                    "text": "Disse em alta voz:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Levanta-te direito sobre teus pés."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele saltou e andou."
                 }
             ]
         },
@@ -97,7 +105,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E as multidões, vendo o que Paulo tinha feito, levantaram suas vozes, dizendo em [língua] licaônica: Os deuses se fizeram semelhantes a homens, e desceram até nós."
+                    "text": "E as multidões, vendo o que Paulo tinha feito, levantaram suas vozes, dizendo em [língua] licaônica:"
+                },
+                {
+                    "speaker": "lystra_crowd",
+                    "text": "Os deuses se fizeram semelhantes a homens, e desceram até nós."
                 }
             ]
         },
@@ -133,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizendo: Homens, por que fazeis estais coisas? Também nós somos homens como vós, sujeitos às mesmas emoções; e vos anunciamos o Evangelho para que vos convertais destas vaidades para o Deus vivo, que fez o céu, a terra, o mar, e tudo quanto neles há."
+                    "text": "E dizendo:"
+                },
+                {
+                    "speaker": "paul_barnabas",
+                    "text": "Homens, por que fazeis estais coisas? Também nós somos homens como vós, sujeitos às mesmas emoções; e vos anunciamos o Evangelho para que vos convertais destas vaidades para o Deus vivo, que fez o céu, a terra, o mar, e tudo quanto neles há."
                 }
             ]
         },
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul_barnabas",
                     "text": "O qual nas gerações passadas deixou os os gentios andarem seus [próprios] caminhos."
                 }
             ]
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul_barnabas",
                     "text": "Ainda que, contudo, não tenha deixado a si mesmo sem testemunho, fazendo o bem desde o céu, dando-nos chuvas, e tempos frutíferos, [e] enchendo nossos corações de alimento e alegria."
                 }
             ]

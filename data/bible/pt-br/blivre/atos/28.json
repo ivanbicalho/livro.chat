@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando os nativos vieram o animal pendurado na mão dele, disseram uns aos outros: Certamente este homem é assassino, ao qual, tendo sobrevivido do mar, a justiça não o deixa viver."
+                    "text": "E quando os nativos vieram o animal pendurado na mão dele, disseram uns aos outros:"
+                },
+                {
+                    "speaker": "malta_natives",
+                    "text": "Certamente este homem é assassino, ao qual, tendo sobrevivido do mar, a justiça não o deixa viver."
                 }
             ]
         },
@@ -151,7 +155,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, três dias depois, Paulo chamou juntos os chefes dos judeus; e ao se reunirem, disse-lhes: Homens irmãos, tendo eu nada feito contra o povo, ou contra os costumes dos pais, [mesmo assim] eu vim preso desde Jerusalém, entregue em mãos dos romanos."
+                    "text": "E aconteceu que, três dias depois, Paulo chamou juntos os chefes dos judeus; e ao se reunirem, disse-lhes:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Homens irmãos, tendo eu nada feito contra o povo, ou contra os costumes dos pais, [mesmo assim] eu vim preso desde Jerusalém, entregue em mãos dos romanos."
                 }
             ]
         },
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Os quais, tendo me investigado, queriam [me] soltar, por não haver em mim nenhum crime de morte."
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Mas os judeus, dizendo em contrário, eu fui forçado a apelar a César; [mas] não como que eu tenha que acusar a minha nação."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Então por esta causa eu vos chamei até mim, para [vos] ver e falar; porque pela esperança de Israel eu estou agora preso nesta corrente."
                 }
             ]
@@ -187,7 +195,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas eles lhe disseram: Nós nem recebemos cartas da Judeia relacionadas a ti, nem algum dos irmãos, tendo vindo aqui, tem nos informado ou falado de ti algum mal."
+                    "text": "Mas eles lhe disseram:"
+                },
+                {
+                    "speaker": "rome_jews",
+                    "text": "Nós nem recebemos cartas da Judeia relacionadas a ti, nem algum dos irmãos, tendo vindo aqui, tem nos informado ou falado de ti algum mal."
                 }
             ]
         },
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "rome_jews",
                     "text": "Mas nós queríamos ouvir de ti o que tu pensas; porque, quanto a esta seita, conhecemos que em todo lugar [há quem] fale contra ela."
                 }
             ]
@@ -223,7 +235,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E estando discordantes entre si, despediram-se, tendo Paulo disto [esta] palavra: O Espírito Santo corretamente falou a nossos pais por meio de Isaías o profeta,"
+                    "text": "E estando discordantes entre si, despediram-se, tendo Paulo disto [esta] palavra:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "O Espírito Santo corretamente falou a nossos pais por meio de Isaías o profeta,"
                 }
             ]
         },
@@ -231,7 +247,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Dizendo: Vai a este povo, e dize: De fato ouvireis, mas de maneira nenhuma entendereis; e de fato vereis, mas de maneira nenhuma enxergareis."
                 }
             ]
@@ -240,7 +256,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque o coração deste povo está insensível, seus ouvidos ouvem com dificuldade, e seus olhos estão fechados; para que em maneira nenhuma vejam com os olhos, nem ouçam com os ouvidos, nem entendam com o coração, e se convertam, e eu os cure."
                 }
             ]
@@ -249,7 +265,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Portanto seja conhecido por vós que a salvação de Deus foi enviada aos gentios; e eles [a] ouvirão."
                 }
             ]

@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tendo eles prestado serviço ao Senhor, e jejuado, o Espirito Santo disse: Separai-me a Barnabé e a Saulo, para a obra para a qual eu os tenho chamado."
+                    "text": "E tendo eles prestado serviço ao Senhor, e jejuado, o Espirito Santo disse:"
+                },
+                {
+                    "speaker": "holy_spirit",
+                    "text": "Separai-me a Barnabé e a Saulo, para a obra para a qual eu os tenho chamado."
                 }
             ]
         },
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Ó filho do diabo, cheio de toda enganação e toda malícia, inimigo de toda justiça, não cessarás de perverter os corretos caminhos do Senhor?"
                 }
             ]
@@ -96,8 +100,12 @@
             "verse": 11,
             "segments": [
                 {
+                    "speaker": "paul",
+                    "text": "E agora, eis que a mão do Senhor [está] contra ti, e serás cego, não vendo o sol por algum tempo."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E agora, eis que a mão do Senhor [está] contra ti, e serás cego, não vendo o sol por algum tempo.E no mesmo instante caiu sobre ele um embaçamento, e trevas; e ele, andando ao redor, procurava alguém que o guiasse pela mão."
+                    "text": "E no mesmo instante caiu sobre ele um embaçamento, e trevas; e ele, andando ao redor, procurava alguém que o guiasse pela mão."
                 }
             ]
         },
@@ -133,7 +141,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois da leitura da Lei e dos profetas, os chefes da sinagoga lhes mandaram, dizendo: Homens irmãos, se em vós há [alguma] palavra de exortação ao povo, dizei."
+                    "text": "E depois da leitura da Lei e dos profetas, os chefes da sinagoga lhes mandaram, dizendo:"
+                },
+                {
+                    "speaker": "pisidia_synagogue_rulers",
+                    "text": "Homens irmãos, se em vós há [alguma] palavra de exortação ao povo, dizei."
                 }
             ]
         },
@@ -142,7 +154,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo, levantando-se e fazendo gesto com a mão, disse: Homens israelitas, e [vós] os que temeis a Deus, ouvi:"
+                    "text": "E Paulo, levantando-se e fazendo gesto com a mão, disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Homens israelitas, e [vós] os que temeis a Deus, ouvi:"
                 }
             ]
         },
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "O Deus deste povo de Israel escolheu a nossos pais, e exaltou ao povo, sendo eles estrangeiros na terra do Egito, e com o braço levantando, ele os tirou dela."
                 }
             ]
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E pelo tempo de cerca de quarenta anos, ele suportou os costumes deles no deserto."
                 }
             ]
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E tendo destruído a sete nações na terra de Canaã, repartiu-lhes as terras por sorte."
                 }
             ]
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E depois disto, cerca de quatrocentos e cinquenta anos, ele [lhes] deu juízes, até o profeta Samuel."
                 }
             ]
@@ -186,7 +202,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E depois disto, pediram a um Rei, e ele lhes deu a Saul, filho de Quis, homem da tribo de Benjamim, [durante] quarenta anos."
                 }
             ]
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E tirando a este, levantou-lhes por rei a Davi, ao qual também deu testemunho, e disse: Eu achei a Davi, [filho] de Jessé, um homem conforme o meu coração, que fará toda a minha vontade."
                 }
             ]
@@ -204,7 +220,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Da descendência deste, conforme a promessa, Deus trouxe um salvador a Israel, Jesus;"
                 }
             ]
@@ -213,7 +229,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Tendo João primeiro, antes de sua vinda, pregado o batismo de arrependimento a todo o povo de Israel."
                 }
             ]
@@ -222,7 +238,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Mas quando João cumpriu [sua] carreira, disse: Quem vós pensais que eu sou? Eu não sou o [Cristo] ,mas eis que após mim vem aquele, cujas sandálias dos pés eu não sou digno de desatar."
                 }
             ]
@@ -231,7 +247,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Homens irmãos, filhos da descendência de Abraão, e os que dentre vós temem a Deus, a vós é enviada a palavra desta salvação."
                 }
             ]
@@ -240,7 +256,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque os que habitavam em Jerusalém, e seus líderes, não conhecendo a este, ao condenarem [-no] ,cumpriram as vozes dos profetas, que são lidas todos os sábados."
                 }
             ]
@@ -249,7 +265,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E [mesmo] achando nenhum motivo para morte, pediram a Pilatos que fosse morto."
                 }
             ]
@@ -258,7 +274,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E tendo eles cumprido todas as coisas que estavam escritas sobre ele, tirando [-o] do madeiro, puseram [-no] na sepultura."
                 }
             ]
@@ -267,7 +283,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Mas Deus o ressuscitou dos mortos."
                 }
             ]
@@ -276,7 +292,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "O qual foi visto durante muitos dias pelos que haviam subido com ele da Galileia, que são suas testemunhas para com o povo."
                 }
             ]
@@ -285,7 +301,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E nós vos anunciamos o Evangelho da promessa que foi feita aos pais; ao qual Deus já nos cumpriu a nós, filhos deles, ressuscitando a Jesus."
                 }
             ]
@@ -294,7 +310,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Assim como está escrito no salmo segundo: Tu és meu Filho, hoje eu te gerei."
                 }
             ]
@@ -303,7 +319,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E [quanto a] que o ressuscitasse dos mortos, para nunca mais voltar à degradação, assim disse: Eu vos darei as fiéis beneficências de Davi."
                 }
             ]
@@ -312,7 +328,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Por isso que também em outro [salmo] ele diz: Não permitirás que teu Santo veja degradação."
                 }
             ]
@@ -321,7 +337,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque, na verdade, tendo Davi servido ao conselho de Deus, morreu, foi posto junto a seus pais, e viu degradação."
                 }
             ]
@@ -330,7 +346,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Mas aquele a quem Deus ressuscitou nenhuma degradação viu."
                 }
             ]
@@ -339,7 +355,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Seja-vos pois conhecido, homens irmãos, que por este vos é anunciado o perdão dos pecados."
                 }
             ]
@@ -348,7 +364,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "E de tudo o que pela lei de Moisés não pudestes ser justificados, neste é justificado todo aquele que crê."
                 }
             ]
@@ -357,7 +373,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Então vede, para que não venha sobre vós o que está escrito nos [livros dos] profetas:"
                 }
             ]
@@ -366,7 +382,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "[Vós] desprezadores, vede e espantai-vos, e desaparecei-vos; porque eu opero obra em vossos dias, obra na qual não crereis, se alguém vos contar."
                 }
             ]
@@ -412,7 +428,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Paulo e Barnabé, usando de ousadia, disseram: Era necessário que a palavra de Deus fosse primeiro falada a vós; mas já que a rejeitais, e não vos julgais dignos da vida eterna, eis que nós nos viramos [em direção] aos gentios."
+                    "text": "Mas Paulo e Barnabé, usando de ousadia, disseram:"
+                },
+                {
+                    "speaker": "paul_barnabas",
+                    "text": "Era necessário que a palavra de Deus fosse primeiro falada a vós; mas já que a rejeitais, e não vos julgais dignos da vida eterna, eis que nós nos viramos [em direção] aos gentios."
                 }
             ]
         },
@@ -420,7 +440,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul_barnabas",
                     "text": "Porque assim o Senhor nos mandou, [dizendo] : Eu te pus como luz para os gentios, para que tu sejas como salvação até às extremidades da terra."
                 }
             ]

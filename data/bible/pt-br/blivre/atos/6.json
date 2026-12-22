@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os doze, chamando à multidão dos discípulos, disseram: Não é bom que nós deixemos a palavra de Deus para servirmos às mesas."
+                    "text": "E os doze, chamando à multidão dos discípulos, disseram:"
+                },
+                {
+                    "speaker": "apostles",
+                    "text": "Não é bom que nós deixemos a palavra de Deus para servirmos às mesas."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "apostles",
                     "text": "Portanto, irmãos, buscai sete homens dentre vós, de quem haja [bom] testemunho, cheios do Espírito Santo e de sabedoria, aos quais constituamos sobre esta importante tarefa."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "apostles",
                     "text": "Nós, porém, perseveraremos na oração e no serviço da palavra."
                 }
             ]
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então eles subornaram a uns homens, [para que] dissessem: Nós o ouvimos falando palavras blasfemas contra Moisés e [contra] Deus."
+                    "text": "Então eles subornaram a uns homens, [para que] dissessem:"
+                },
+                {
+                    "speaker": "bribed_men",
+                    "text": "Nós o ouvimos falando palavras blasfemas contra Moisés e [contra] Deus."
                 }
             ]
         },
@@ -115,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E apresentaram falsas testemunhas, que diziam: Este homem não para de falar palavras blasfemas contra este santo lugar, e [contra] a Lei."
+                    "text": "E apresentaram falsas testemunhas, que diziam:"
+                },
+                {
+                    "speaker": "stephen_accusers",
+                    "text": "Este homem não para de falar palavras blasfemas contra este santo lugar, e [contra] a Lei."
                 }
             ]
         },
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "stephen_accusers",
                     "text": "Porque nós o ouvimos dizer que este Jesus Nazareno vai destruir este lugar, e mudar os costumes que Moisés nos entregou."
                 }
             ]

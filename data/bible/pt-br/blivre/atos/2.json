@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos estavam admirados, e se maravilhavam, dizendo uns aos outros: Ora, estes que estão falando, não são todos eles galileus?"
+                    "text": "E todos estavam admirados, e se maravilhavam, dizendo uns aos outros:"
+                },
+                {
+                    "speaker": "pentecost_crowd",
+                    "text": "Ora, estes que estão falando, não são todos eles galileus?"
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pentecost_crowd",
                     "text": "E como nós ouvimos cada um [deles] em nossa própria língua, na qual nascemos?"
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pentecost_crowd",
                     "text": "Partos, Medos, Elamitas, os habitantes da Mesopotâmia, da Judeia, Capadócia, Ponto, Ásia,"
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pentecost_crowd",
                     "text": "Frígia, Panfília, Egito e regiões da Líbia perto de Cirene, e romanos estrangeiros, tanto judeus como prosélitos,"
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "pentecost_crowd",
                     "text": "Cretenses e Árabes, os ouvimos em nossas próprias línguas eles falarem das grandezas de Deus."
                 }
             ]
@@ -106,7 +110,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos estavam admirados e confusos, dizendo uns aos outros: O que isso quer dizer?"
+                    "text": "E todos estavam admirados e confusos, dizendo uns aos outros:"
+                },
+                {
+                    "speaker": "pentecost_crowd",
+                    "text": "O que isso quer dizer?"
                 }
             ]
         },
@@ -115,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E outros, ridicularizando, diziam: Eles estão cheios de vinho doce."
+                    "text": "E outros, ridicularizando, diziam:"
+                },
+                {
+                    "speaker": "pentecost_mockers",
+                    "text": "Eles estão cheios de vinho doce."
                 }
             ]
         },
@@ -124,7 +136,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Pedro, pondo-se de pé com os onze, levantou sua voz, e lhes falou: Homens judeus, e todos os que habitais em Jerusalém, seja isto conhecido, e ouvi minhas palavras:"
+                    "text": "Mas Pedro, pondo-se de pé com os onze, levantou sua voz, e lhes falou:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Homens judeus, e todos os que habitais em Jerusalém, seja isto conhecido, e ouvi minhas palavras:"
                 }
             ]
         },
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Porque estes não estão bêbados, como vós pensais, sendo [ainda] a terceira hora do dia."
                 }
             ]
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Mas isto é o que foi dito por meio do profeta Joel:"
                 }
             ]
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E será nos últimos dias, diz Deus, que: Eu derramarei do meu Espírito sobre toda carne, e vossos filhos e filhas profetizarão, e vossos rapazes terão visões, e vossos velhos sonharão sonhos;"
                 }
             ]
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E também sobre meus servos e sobre minhas servas, naqueles dias eu derramarei do meu Espírito, e profetizarão."
                 }
             ]
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E darei milagres acima no céu, e sinais abaixo na terra; sangue, fogo, e vapor de fumaça;"
                 }
             ]
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "O sol se converterá em trevas, e a lua em sangue, antes que venha o grande e notório dia do Senhor."
                 }
             ]
@@ -186,7 +202,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E será que todo aquele que chamar ao nome do Senhor será salvo."
                 }
             ]
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Homens israelitas, ouvi estas palavras: Jesus o nazareno, homem aprovado por Deus entre vós, com maravilhas, milagres e sinais, que Deus fez por meio dele no meio de vós, assim como vós mesmos também sabeis;"
                 }
             ]
@@ -204,7 +220,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Este, sendo entregue pelo determinado conselho e conhecimento prévio de Deus, sendo tomando, pelas mãos de injustos [o] crucificastes e matastes;"
                 }
             ]
@@ -213,7 +229,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Ao qual Deus ressuscitou, tendo soltado as dores da morte; porque não era possível ele ser retido por ela;"
                 }
             ]
@@ -222,7 +238,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Porque Davi diz sobre ele: Eu sempre via ao Senhor diante de mim, porque ele está à minha direita, para que eu não seja abalado."
                 }
             ]
@@ -231,7 +247,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Por isso meu coração está contente, e minha língua se alegra, e até mesmo minha carne repousará em esperança."
                 }
             ]
@@ -240,7 +256,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Pois tu não abandonarás minha alma no Xeol, nem permitirás que o teu santo veja a degradação."
                 }
             ]
@@ -249,7 +265,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Tu tens me feito conhecer os caminhos da vida; tu me encherás de alegria com tua face."
                 }
             ]
@@ -258,7 +274,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Homens irmãos, é lícito eu vos dizer abertamente sobre o patriarca Davi, que morreu, e foi sepultado, e a sepultura dele está conosco até o dia de hoje."
                 }
             ]
@@ -267,7 +283,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Portanto, sendo ele profeta, e sabendo que Deus tinha lhe prometido com juramento que faria [a um] da sua descendência se sentar no seu trono;"
                 }
             ]
@@ -276,7 +292,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Vendo [-o] com antecedência, falou da ressurreição do Cristo, que a sua alma não foi abandonada no Xeol, nem a sua carne viu a degradação."
                 }
             ]
@@ -285,7 +301,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "A este Jesus Deus ressuscitou; do qual todos nós somos testemunhas."
                 }
             ]
@@ -294,7 +310,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Portanto, tendo sido exaltado à direita de Deus, e recebido do Pai a promessa do Espírito Santo, derramou isto que agora estais vendo e ouvindo."
                 }
             ]
@@ -303,7 +319,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Porque Davi não subiu aos céus; mas sim, ele diz: Disse o Senhor a meu Senhor: Senta-te à minha direita,"
                 }
             ]
@@ -312,7 +328,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Até que eu ponha teus inimigos por escabelo de teus pés."
                 }
             ]
@@ -321,7 +337,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Saiba então com certeza toda a casa de Israel, que Deus o fez Senhor e Cristo a este Jesus, que vós crucificastes."
                 }
             ]
@@ -331,7 +347,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles, ao ouvirem [estas coisas] , foram afligidos como que perfurados de coração, e disseram a Pedro, e aos outros apóstolos: Que faremos, homens irmãos?"
+                    "text": "E eles, ao ouvirem [estas coisas] , foram afligidos como que perfurados de coração, e disseram a Pedro, e aos outros apóstolos:"
+                },
+                {
+                    "speaker": "pentecost_crowd",
+                    "text": "Que faremos, homens irmãos?"
                 }
             ]
         },
@@ -340,7 +360,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro lhes disse: Arrependei-vos, e batize-se cada um de vós no nome de Jesus Cristo, para perdão dos pecados; e vós recebereis o dom do Espírito Santo."
+                    "text": "E Pedro lhes disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Arrependei-vos, e batize-se cada um de vós no nome de Jesus Cristo, para perdão dos pecados; e vós recebereis o dom do Espírito Santo."
                 }
             ]
         },
@@ -348,7 +372,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Porque a promessa é para vós, e para vossos filhos, e para todos que [ainda] estão longe, a tantos quantos Deus, nosso Senhor, chamar."
                 }
             ]
@@ -358,7 +382,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E com muitas outras palavras ele dava testemunho, e exortava, dizendo: Salvai-vos desta geração perversa!"
+                    "text": "E com muitas outras palavras ele dava testemunho, e exortava, dizendo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Salvai-vos desta geração perversa!"
                 }
             ]
         },

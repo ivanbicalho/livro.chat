@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele viu claramente em visão, cerca da hora nona do dia, a um anjo de Deus, que vinha a ele, e lhe dizia: Cornélio!"
+                    "text": "Ele viu claramente em visão, cerca da hora nona do dia, a um anjo de Deus, que vinha a ele, e lhe dizia:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Cornélio!"
                 }
             ]
         },
@@ -34,7 +38,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele, olhando-lhe atentamente, e muito atemorizado, disse: O que é, Senhor?E disse-lhe: Tuas orações e doações subiram à memória diante de Deus."
+                    "text": "E ele, olhando-lhe atentamente, e muito atemorizado, disse:"
+                },
+                {
+                    "speaker": "cornelius",
+                    "text": "O que é, Senhor?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Tuas orações e doações subiram à memória diante de Deus."
                 }
             ]
         },
@@ -42,7 +58,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "E agora envia homens a Jope, e manda chamar a Simão, que tem por sobrenome Pedro."
                 }
             ]
@@ -51,7 +67,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "Este está hospedado na casa de um Simão curtidor, cuja casa é junto ao mar."
                 }
             ]
@@ -115,7 +131,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio-lhe uma voz, [dizendo] : Pedro, mata e come."
+                    "text": "E veio-lhe uma voz, [dizendo] :"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Pedro, mata e come."
                 }
             ]
         },
@@ -124,7 +144,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Pedro disse: De maneira nenhuma, Senhor; porque nunca comi coisa alguma ordinária ou impura."
+                    "text": "Mas Pedro disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "De maneira nenhuma, Senhor; porque nunca comi coisa alguma ordinária ou impura."
                 }
             ]
         },
@@ -133,7 +157,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E a voz voltou a [dizer] ,pela segunda vez: O que Deus purificou, não faças tu [como se fosse] ordinário."
+                    "text": "E a voz voltou a [dizer] ,pela segunda vez:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O que Deus purificou, não faças tu [como se fosse] ordinário."
                 }
             ]
         },
@@ -169,7 +197,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E estando Pedro pensando naquela visão, o Espírito lhe disse: Eis que três homens te buscam."
+                    "text": "E estando Pedro pensando naquela visão, o Espírito lhe disse:"
+                },
+                {
+                    "speaker": "holy_spirit",
+                    "text": "Eis que três homens te buscam."
                 }
             ]
         },
@@ -177,7 +209,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "holy_spirit",
                     "text": "Então levanta-te, desce, e vai com eles, sem duvidar; porque eu os enviei."
                 }
             ]
@@ -187,7 +219,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro, tendo descido aos homens, disse: Eis que eu sou a quem buscais; qual é o motivo pelo qual estais aqui?"
+                    "text": "E Pedro, tendo descido aos homens, disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Eis que eu sou a quem buscais; qual é o motivo pelo qual estais aqui?"
                 }
             ]
         },
@@ -196,7 +232,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: Cornélio, [que é] centurião, homem justo e temente a Deus, [e] que tem [bom] testemunho de toda a nação dos judeus, foi revelado por um santo anjo para te chamar até a casa dele, e ouvir de tuas palavras."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "cornelius_messengers",
+                    "text": "Cornélio, [que é] centurião, homem justo e temente a Deus, [e] que tem [bom] testemunho de toda a nação dos judeus, foi revelado por um santo anjo para te chamar até a casa dele, e ouvir de tuas palavras."
                 }
             ]
         },
@@ -232,7 +272,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Pedro o levantou, dizendo: Levanta-te; eu mesmo também sou um ser humano."
+                    "text": "Mas Pedro o levantou, dizendo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Levanta-te; eu mesmo também sou um ser humano."
                 }
             ]
         },
@@ -250,7 +294,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Vós sabeis como não é lícito a um homem judeu juntar-se de estrangeiros, ou aproximar-se deles; mas Deus me mostrou que a ninguém chame de ordinário ou impuro."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Vós sabeis como não é lícito a um homem judeu juntar-se de estrangeiros, ou aproximar-se deles; mas Deus me mostrou que a ninguém chame de ordinário ou impuro."
                 }
             ]
         },
@@ -258,7 +306,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Portanto eu, tendo sido chamado, vim sem qualquer oposição [de minha parte] . Então eu pergunto: por que motivo me mandastes chamar?"
                 }
             ]
@@ -268,7 +316,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Cornélio disse: Há quatro dias que, até esta hora eu estava jejuando, e orava à hora nona em minha casa."
+                    "text": "E Cornélio disse:"
+                },
+                {
+                    "speaker": "cornelius",
+                    "text": "Há quatro dias que, até esta hora eu estava jejuando, e orava à hora nona em minha casa."
                 }
             ]
         },
@@ -276,7 +328,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cornelius",
                     "text": "E eis que um homem se pôs diante de mim com uma roupa brilhante, e disse: Cornélio, tura oração tem sido ouvida, e tuas doações têm sido lembradas diante de Deus."
                 }
             ]
@@ -285,7 +337,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cornelius",
                     "text": "Envia pois a Jope, e manda chamar a Simão, que tem por sobrenome Pedro; este se hospeda na casa de Simão o curtidor, junto ao mar."
                 }
             ]
@@ -294,7 +346,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "cornelius",
                     "text": "Então logo eu enviei a ti; e bem fizeste em vir até aqui; agora pois estamos todos [aqui] presentes diante de Deus, para ouvir tudo quanto Deus tem te ordenado."
                 }
             ]
@@ -304,7 +356,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro, abrindo a boca, disse: Reconheço que é verdade que Deus não faz acepção de pessoas."
+                    "text": "E Pedro, abrindo a boca, disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Reconheço que é verdade que Deus não faz acepção de pessoas."
                 }
             ]
         },
@@ -312,7 +368,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Mas sim, em toda nação, aquele que o teme, e pratica a justiça, [este] lhe é agradável."
                 }
             ]
@@ -321,7 +377,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "A palavra que Deus enviou aos filhos de Israel, anunciando o Evangelho da paz por meio de Jesus Cristo; este é o Senhor de todos."
                 }
             ]
@@ -330,7 +386,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Vós sabeis da palavra que veio por toda a Judeia, começando desde a Galileia, depois do batismo que João pregou."
                 }
             ]
@@ -339,7 +395,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "[E] sobre Jesus de Nazaré; como Deus o ungiu com o Espírito Santo, e com poder; o qual percorreu [os lugares] fazendo o bem, e curando a todos os oprimidos pelo diabo; porque Deus era com ele."
                 }
             ]
@@ -348,7 +404,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E nós somos testemunhas de todas as coisas que ele fez; tanto na terra dos judeus, como em Jerusalém; ao qual mataram, pendurando [-o] em um madeiro."
                 }
             ]
@@ -357,7 +413,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "A este Deus ressuscitou ao terceiro dia, e fez com que fosse manifesto;"
                 }
             ]
@@ -366,7 +422,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Não a todo o povo, mas sim a testemunhas determinadas por Deus com antecedência: a nós, que juntamente com ele comemos e bebemos, depois dele ter ressuscitado dos mortos."
                 }
             ]
@@ -375,7 +431,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E ele nos mandou pregar ao povo, e dar testemunho de que ele é o que foi ordenado por Deus [para ser] Juiz dos vivos e dos mortos."
                 }
             ]
@@ -384,7 +440,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "A este todos os profetas dão testemunho, de que todos os que nele crerem receberão perdão dos pecados por meio do seu nome."
                 }
             ]
@@ -420,7 +476,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Por acaso pode alguém impedir a água, para que não sejam batizados estes, que também, assim como nós, receberam o Espírito Santo?"
                 }
             ]
