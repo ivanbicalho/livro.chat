@@ -529,6 +529,15 @@ Os 12:1-11: 12:1-8 são `hosea` e 12:9-11 `god`; 12:1, 12:7-8 e 12:11 também po
 Os 13:1-3, 13:15-16: ficaram com `hosea`. Alternativa: o capítulo inteiro com `god`.
 Os 14:9: a frase final de sabedoria ficou com `hosea`. Alternativa: `narrator`.
 Os 1:2, 2:5, 2:12, 3:1, 3:3, 4:6, 5:10, 7:2, 8:10, 9:5, 9:12, 9:16, 10:5, 10:14, 11:6, 11:12, 13:8, 13:16: possíveis erros da fonte mantidos (ex.: "munto", "atrás meus amantes", "uma matagal", "como os mudam os limites", "era é fiel"). A lista pode não estar completa.
+Jl (geral): os trechos em que Deus fala em "eu" ficaram com `god`; os chamados ao povo e as frases sobre o SENHOR em terceira pessoa ficaram com `joel`. O texto quase não marca as trocas.
+Jl (perfil): o texto não descreve Joel; a aparência de `joel` é uma escolha plausível, e a data do livro é incerta.
+Jl 1:6-7, 2:1: "minha terra", "minha videira" e "meu santo monte" ficaram com `joel`, dentro da fala dele. Alternativa: `god`.
+Jl 2:13: a fala de Deus termina em "e não vossas vestes." e `joel` retoma em "Convertei-vos ao SENHOR vosso Deus". Faltava um espaço entre as duas frases na fonte e foi corrigido.
+Jl 2:17: a oração dos sacerdotes ("Poupa a teu povo, SENHOR") ficou dentro da fala de `joel`. Alternativa: um id para os sacerdotes.
+Jl 2:21-27: 2:21-24 ficaram com `joel` e 2:25-32 com `god`, embora 2:26 e 2:32 citem o SENHOR em terceira pessoa.
+Jl 3:9-13: a convocação das nações ficou com `god`; só "(Ó SENHOR, faze vir ali os teus fortes!)" em 3:11 é `joel`. Alternativa: 3:9-11 com `joel`.
+Jl 3:14-21: 3:14-16 ficaram com `joel` e 3:17-21 com `god`, embora 3:18 e 3:21 citem o SENHOR em terceira pessoa.
+Jl 1:11, 1:18, 2:5, 2:14, 3:17: possíveis erros da fonte mantidos (ex.: "pela a cevada", "dos vacas", "as topos", "de de bebida", "não mais passarão mais"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
