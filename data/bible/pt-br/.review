@@ -785,3 +785,8 @@ At 26:31: novo id `agrippa_party` para o rei, o governador, Berenice e os demais
 At 7:50, 9:4, 10:31, 12:25, 14:15, 15:7, 17:24, 18:7, 21:25, 28:4: possíveis erros da fonte mantidos (ex.: "minhão mão", "ouviu ma voz", "tura oração", "voltaram a Jerusalém" em vez de "de Jerusalém", "tempos" por "templos", "na cada de um", "se abstenham do que se abstenham", "vieram o animal"). A lista pode não estar completa.
 At 8:37, 15:34, 24:7, 28:29: versículos omitidos na fonte ("—") mantidos com o narrador.
 At (imagens): em vários avatares de grupo as pessoas de trás são simples e parecidas entre si; `jerusalem_mob`, `ephesus_craftsmen` e `caesarea_crowd` aparecem de boca aberta, gritando.
+Rm 1-16: a carta inteira, com as citações da Escritura e os interlocutores imaginados (9:19-20; 11:19), ficou com `paul`; como cada capítulo 1-15 tem um só falante, eles não passaram pela revisão independente.
+Rm 7:2, 9:26, 15:19: possíveis erros da fonte mantidos (ex.: "enquanto o ele viver", "“Vós não sois meu povo, Aí serão chamados...”" com as aspas fora do lugar, "EspíritoSanto"). A lista pode não estar completa.
+Rm 16:16: a fonte diz "igrejas de Cristo vos saúdam", com inicial minúscula; parece faltar "As" ou "Todas as"; o texto foi mantido.
+Rm 16:22: a saudação de Tércio ganhou o novo id `tertius` ("Tércio"), pois ele fala em primeira pessoa; a tabuinha de cera do avatar é suposição.
+Rm 16:24: versículo omitido na fonte ("—") mantido com o narrador, no meio da fala de Paulo.
