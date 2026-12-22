@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Asafe, para o regente, conforme “Jedutum”:Clamo a Deus com minha voz, minha voz a Deus; e ele inclinará seus ouvidos a mim."
+                    "text": "Salmo de Asafe, para o regente, conforme “Jedutum”:"
+                },
+                {
+                    "speaker": "asaph",
+                    "text": "Clamo a Deus com minha voz, minha voz a Deus; e ele inclinará seus ouvidos a mim."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "No dia da minha angústia busquei ao Senhor; minha mão estava continuamente estendida; minha alma não se deixava consolar."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Eu ficava me lembrando de Deus, e gemendo; ficava pensativo, e meu espírito desfalecia. (Selá)"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Tu mantiveste abertas as pálpebras dos meus olhos; eu estava perturbado, e não conseguia falar."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Eu ficava imaginando os dias antigos, e os anos passados."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "De noite eu me lembrava de minha canção; meditava em meu coração; e meu espírito ficava procurando [entender] ."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Será que o Senhor rejeitará para sempre? E nunca mais mostrará seu favor?"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "A sua bondade se acabou para sempre? Ele deu fim à [sua] promessa de geração em geração?"
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Deus se esqueceu de ter misericórdia? Ele encerrou suas compaixões por causa de sua ira? (Selá)"
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Então eu disse: Esta é a minha dor: os anos em que a mão do Altíssimo [agia] ."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Eu me lembrarei das obras do SENHOR; porque me lembrarei de tuas antigas maravilhas."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Meditarei em todos as tuas obras, e falarei de teus feitos."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Deus, santo [é] o teu caminho; quem é deus [tão] grande como [nosso] Deus?"
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Tu [és] o Deus que faz maravilhas; tu fizeste os povos conhecerem teu poder."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Com [teu] braço livraste teu povo, os filhos de Jacó e de José. (Selá)"
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "As águas te viram, ó Deus; as águas te viram, [e] tremeram; também os abismos foram abalados."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Grandes nuvens derramaram muitas águas; os céus fizeram barulho; e também tuas flechas correram de um lado ao outro."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "O ruído de teus trovões [estava] nos ventos; relâmpagos iluminaram ao mundo; a terra se abalou e tremou."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Pelo mar [foi] teu caminho; e tuas veredas por muitas águas; e tuas pegadas não foram conhecidas."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Guiaste a teu povo como a um rebanho, pela mão de Moisés e de Arão."
                 }
             ]

@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi, quando ele fugia da presença de seu filho Absalão:Ah SENHOR, como têm se multiplicado meus adversários! Muitos se levantam contra mim."
+                    "text": "Salmo de Davi, quando ele fugia da presença de seu filho Absalão:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Ah SENHOR, como têm se multiplicado meus adversários! Muitos se levantam contra mim."
                 }
             ]
         },
@@ -15,8 +19,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Muitos dizem de minha alma: Não há salvação para ele em Deus.(Selá)"
+                    "speaker": "david",
+                    "text": "Muitos dizem de minha alma: Não há salvação para ele em Deus. (Selá)"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porém tu, SENHOR, és escudo para mim; minha glória, e o que levanta minha cabeça."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Com minha voz eu clamei ao SENHOR; e ele me ouviu desde o monte de sua santidade. (Selá)"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eu me deitei, e dormi; acordei, porque o SENHOR me sustentava."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eu não temerei [ainda que sejam] dez mil pessoas que se ponham ao redor de mim."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Levanta-te, SENHOR, salva-me, meu Deus; pois feriste os queixos de todos meus inimigos; [e] quebraste os dentes dos maus."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "A salvação [vem] do SENHOR; sobre o teu povo seja tua bênção. (Selá)"
                 }
             ]

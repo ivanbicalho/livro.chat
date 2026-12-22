@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Asafe:Sim, certamente Deus [é] bom para Israel, para os limpos de coração."
+                    "text": "Salmo de Asafe:"
+                },
+                {
+                    "speaker": "asaph",
+                    "text": "Sim, certamente Deus [é] bom para Israel, para os limpos de coração."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Eu porém, quase que meus pés se desviaram; quase nada [faltou] para meus passos escorregarem."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Porque eu tinha inveja dos arrogantes, quando via a prosperidade dos perversos."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Porque não há problemas para eles até sua morte, e o vigor deles continua firme."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Não são tão oprimidos como o homem comum, nem são afligidos como os outros homens;"
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Por isso eles são rodeados de arrogância como um colar; estão cobertos de violência como [se fosse] um vestido."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Seus olhos incham de gordura; são excessivos os desejos do coração deles."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Eles são escarnecedores e oprimem falando mal e falando arrogantemente."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Elevam suas bocas ao céu, e suas línguas andam na terra."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Por isso seu povo volta para cá, e as águas lhes são espremidas por completo."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "E dizem: Como Deus saberia? Será que o Altíssimo tem conhecimento [disto] ?"
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Eis que estes [são] perversos, sempre estão confortáveis e aumentam seus bens."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "[Cheguei a pensar] : Certamente purifiquei meu coração e lavei minhas mãos na inocência inutilmente,"
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Porque sou afligido o dia todo, e castigado toda manhã."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Se eu tivesse dito [isto] , eu falaria dessa maneira; eis que teria decepcionado a geração de teus filhos."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Quando tentei entender, isto me pareceu trabalhoso."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Até que entrei nos santuários de Deus, [e] entendi o fim de tais pessoas."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Certamente tu os fazes escorregarem, [e] os lança em assolações."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Como eles foram assolados tão repentinamente! Eles se acabaram, [e] se consumiram de medo."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Como o sonho depois de acordar, ó Senhor, quando tu acordares desprezarás a aparência deles;"
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Porque meu coração tem se amargurado, e meus rins têm sentido dolorosas picadas."
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Então me comportei como tolo, e nada sabia; tornei-me como um animal para contigo."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Porém [agora estarei] continuamente contigo; tu tens segurado minha mão direita."
                 }
             ]
@@ -213,7 +217,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Tu me guiarás com teu conselho, e depois me receberás [em] glória."
                 }
             ]
@@ -222,7 +226,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "A quem tenho no céu [além de ti] ? E [quando estou] contigo, nada há na terra que eu deseje."
                 }
             ]
@@ -231,7 +235,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Minha carne e meu coração desfalecem; [porém] Deus [será] a rocha do meu coração e minha porção para sempre."
                 }
             ]
@@ -240,7 +244,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Porque eis que os que ficaram longe de ti perecerão; tu destróis todo infiel a ti."
                 }
             ]
@@ -249,7 +253,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asaph",
                     "text": "Mas [quanto] a mim, bom me é me aproximar de Deus; ponho minha confiança no Senhor DEUS, para que eu conte todas as tuas obras."
                 }
             ]

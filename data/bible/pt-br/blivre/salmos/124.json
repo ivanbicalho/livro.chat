@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cântico dos degraus, de Davi:Diga, Israel: O que [seria de nós] se o SENHOR não estivesse conosco?"
+                    "text": "Cântico dos degraus, de Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Diga, Israel: O que [seria de nós] se o SENHOR não estivesse conosco?"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Se o SENHOR não estivesse conosco, quando os homens se levantaram contra nós,"
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eles teriam nos devorado vivos, quando o furor deles se acendeu contra nós."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "As águas teriam nos coberto, [e] a corrente de águas teria passado por sobre nossas almas."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Águas violentas teriam passado por sobre nossas almas."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Bendito seja o SENHOR, que não nos entregou como presa aos dentes deles."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Nossa alma escapou como um pássaro da armadilha dos caçadores; a cadeia se quebrou, e nós escapamos."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Nosso socorro está no nome do SENHOR, que fez o céu e a terra."
                 }
             ]

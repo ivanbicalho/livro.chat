@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi:Disputa, SENHOR contra os meus adversários; luta contra os que lutam contra mim."
+                    "text": "Salmo de Davi:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Disputa, SENHOR contra os meus adversários; luta contra os que lutam contra mim."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Pega os [teus] pequeno e grande escudos, e levanta-te em meu socorro."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E tira a lança, e fecha [o caminho] ao encontro de meus perseguidores; dize à minha alma: Eu sou tua salvação."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Envergonhem-se, e sejam humilhados os que buscam [matar] a minha alma; tornem-se para trás, e sejam envergonhados os que planejam o mal contra mim."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Sejam como a palha perante o vento; e que o anjo do SENHOR os remova."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que o caminho deles seja escuro e escorregadio; e o anjo do SENHOR os persiga."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque sem motivo eles esconderam de mim a cova de sua rede; sem motivo eles cavaram para minha alma."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Venha sobre ele a destruição sem que ele saiba [de antemão] ; e sua rede, que ele escondeu, que o prenda; que ele, assolado, caia nela."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E minha alma se alegrará no SENHOR; ela se encherá de alegria por sua salvação."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Todos os meus ossos dirão: SENHOR, quem [é] como tu, que livras ao miserável daquele que é mais forte do que ele, e ao miserável e necessitado, daquele que o rouba?"
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Levantam-se más testemunhas; exigem de mim [coisas] que não sei."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Ele retribuem o bem com o mal, desolando a minha alma."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Mas eu, quando ficavam doentes, minha roupa [era] de saco; eu afligia a minha alma com jejuns, e minha oração voltava ao meu seio."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eu agia [para com eles] como [para] um amigo [ou] irmão meu; eu andava encurvado, como que de luto pela mãe."
                 }
             ]
@@ -132,8 +136,8 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas quando eu vacilava, eles se alegravam e se reuniam; inimigos se reuniam sem que eu soubesse; eles me despedaçavam [em palavras] ,e não se calavam."
+                    "speaker": "david",
+                    "text": "Mas quando eu vacilava, eles se alegravam e se reuniam; inimigos se reuniam sem que eu soubesse; eles me despedaçavam [em palavras] , e não se calavam."
                 }
             ]
         },
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Entre os fingidos zombadores [em] festas, eles rangiam seus dentes por causa de mim."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Senhor, até quando tu [somente] observarás? Resgata minha alma das assolações deles; minha única [vida] dos filhos dos leões."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Assim eu te louvarei na grande congregação; numa grande multidão eu celebrarei a ti."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Não se alegrem meus inimigos por causa de mim por um mau motivo, [nem] acenem com os olhos aquele que me odeiam sem motivo."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque eles não falam de paz; mas sim, planejam falsidades contra os pacíficos da terra."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E abrem suas bocas contra mim, dizendo: Ha-ha, nós vimos com nossos [próprios] olhos!"
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Tu, SENHOR, tens visto [isso] ; não fiques calado; SENHOR, não fiques longe de mim."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Levanta-te e acorda para meu direito, Deus meu, e Senhor meu, para minha causa."
                 }
             ]
@@ -213,7 +217,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Julga-me conforme a tua justiça, SENHOR meu Deus; e não deixes eles se alegrarem de mim."
                 }
             ]
@@ -222,8 +226,8 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Não digam eles em seus corações: Ahá, [vencemos] , alma nossa!nem digam: Nós já o devoramos!"
+                    "speaker": "david",
+                    "text": "Não digam eles em seus corações: Ahá, [vencemos] , alma nossa! nem digam: Nós já o devoramos!"
                 }
             ]
         },
@@ -231,7 +235,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Que eles se envergonhem, e sejam juntamente humilhados os que se alegram pelo meu mal; vistam-se de vergonha e confusão os que se engrandecem contra mim."
                 }
             ]
@@ -240,7 +244,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Cantem de alegria e sejam muito contentes os que amam a minha justiça; e continuamente digam: Seja engrandecido o SENHOR, que ama o bem-estar de seu servo."
                 }
             ]
@@ -249,7 +253,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "E minha língua falará de tua justiça, louvando a ti o dia todo."
                 }
             ]

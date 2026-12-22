@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Agradecei ao SENHOR, chamai o seu nome; anunciai suas obras entre os povos."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Cantai a ele, tocai músicas para ele; falai de todas as suas maravilhas."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Tende orgulho de seu santo nome; alegre-se o coração dos que buscam ao SENHOR."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Buscai ao SENHOR e à sua força; buscai a presença dele continuamente."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Lembrai-vos de suas maravilhas, que ele fez; de seus milagres, e dos juízos de sua boca."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Vós, [que sois da] semente de seu servo Abraão; vós, filhos de Jacó, seus escolhidos."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele é o SENHOR, nosso Deus; seus juízos [estão] em toda a terra."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele se lembra para sempre de seu pacto, da palavra que ele mandou até mil gerações;"
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "O qual ele firmou com Abraão, e de seu juramento a Isaque."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "O qual também confirmou a Jacó como estatuto, a Israel como pacto eterno."
                 }
             ]
@@ -96,8 +96,12 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Dizendo: A ti darei a terra de Canaã, a porção de vossa herança."
+                    "speaker": "psalmist",
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "A ti darei a terra de Canaã, a porção de vossa herança."
                 }
             ]
         },
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Sendo eles poucos em número; [eram] poucos, e estrangeiros nela."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E andaram de nação em nação, de um reino a outro povo."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele não permitiu a ninguém que os oprimisse; e por causa deles repreendeu a reis,"
                 }
             ]
@@ -132,8 +136,12 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Dizendo] : Não toqueis nos meus ungidos, e não façais mal a meus profetas."
+                    "speaker": "psalmist",
+                    "text": "[Dizendo] :"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não toqueis nos meus ungidos, e não façais mal a meus profetas."
                 }
             ]
         },
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E chamou a fome sobre a terra; ele interrompeu toda fonte de alimento;"
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Enviou um homem adiante deles: José, [que] foi vendido como escravo."
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Amarraram seus pés em correntes; ele foi preso com ferros;"
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Até o tempo que sua mensagem chegou, a palavra do SENHOR provou o valor que ele tinha."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "O rei mandou que ele fosse solto; o governante de povos o libertou."
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele o pôs como senhor de sua casa, e por chefe de todos os seus bens,"
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Para dar ordens a suas autoridades, e instruir a seus anciãos."
                 }
             ]
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Então Israel entrou no Egito; Jacó peregrinou na terra de Cam."
                 }
             ]
@@ -213,7 +221,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E fez seu povo crescer muito, e o fez mais poderoso que seus adversários."
                 }
             ]
@@ -222,8 +230,8 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E mudou o coração [dos outros] ,para que odiassem ao seu povo, para que tratassem mal a seus servos."
+                    "speaker": "psalmist",
+                    "text": "E mudou o coração [dos outros] , para que odiassem ao seu povo, para que tratassem mal a seus servos."
                 }
             ]
         },
@@ -231,7 +239,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "[Então] enviou seu servo Moisés, e a Arão, a quem tinha escolhido;"
                 }
             ]
@@ -240,7 +248,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "[Que] fizeram entre eles os sinais anunciados, e coisas sobrenaturais na terra de Cam."
                 }
             ]
@@ -249,7 +257,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele mandou trevas, e fez escurecer; e não foram rebeldes a sua palavra."
                 }
             ]
@@ -258,7 +266,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele transformou suas águas em sangue, e matou a seus peixes."
                 }
             ]
@@ -267,7 +275,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "A terra deles produziu rãs em abundância, [até] nos quartos de seus reis."
                 }
             ]
@@ -276,7 +284,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele falou, e vieram vários bichos [e] piolhos em todos os seus limites."
                 }
             ]
@@ -285,7 +293,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Tornou suas chuvas em saraiva; [pôs] fogo ardente em sua terra."
                 }
             ]
@@ -294,7 +302,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E feriu suas vinhas e seus figueirais; e quebrou as árvores de seus territórios."
                 }
             ]
@@ -303,7 +311,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele falou, e vieram gafanhotos, e incontáveis pulgões;"
                 }
             ]
@@ -312,7 +320,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E comeram toda a erva de sua terra; e devoraram o fruto de seus campos."
                 }
             ]
@@ -321,7 +329,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Também feriu a todos os primogênitos em sua terra; os primeiros de todas as suas forças."
                 }
             ]
@@ -330,7 +338,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E os tirou [dali] com prata e ouro; e dentre suas tribos não houve quem tropeçasse."
                 }
             ]
@@ -339,7 +347,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "[Até] o Egito se alegrou com a saída deles, porque seu temor tinha caído sobre eles."
                 }
             ]
@@ -348,7 +356,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele estendeu uma nuvem como cobertor, e um fogo para iluminar a noite."
                 }
             ]
@@ -357,7 +365,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Eles pediram, e fez vir codornizes; e os fartou com pão do céu."
                 }
             ]
@@ -366,7 +374,7 @@
             "verse": 41,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Ele abriu uma rocha, e dela saíram águas; [e] correram [como] um rio pelos lugares secos;"
                 }
             ]
@@ -375,7 +383,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque se lembrou de sua santa palavra, e de seu servo Abraão."
                 }
             ]
@@ -384,7 +392,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Então ele tirou [dali] a seu povo com alegria; e seus eleitos com celebração."
                 }
             ]
@@ -393,7 +401,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E lhes deu as terras das nações; e do trabalho das nações tomaram posse;"
                 }
             ]
@@ -402,7 +410,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Para que guardassem seus estatutos, e obedecessem a leis dele. Aleluia!"
                 }
             ]

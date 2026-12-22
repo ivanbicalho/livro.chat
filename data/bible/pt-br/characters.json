@@ -88,6 +88,10 @@
         "name": "Mulher adúltera"
     },
     {
+        "id": "afflicted_man",
+        "name": "Aflito"
+    },
+    {
         "id": "agag",
         "name": "Agague"
     },
@@ -210,6 +214,10 @@
     {
         "id": "asahel",
         "name": "Asael"
+    },
+    {
+        "id": "asaph",
+        "name": "Asafe"
     },
     {
         "id": "asaph_brothers",
@@ -660,6 +668,10 @@
         "name": "Ester"
     },
     {
+        "id": "ethan",
+        "name": "Etã"
+    },
+    {
         "id": "eve",
         "name": "Eva"
     },
@@ -850,6 +862,10 @@
     {
         "id": "hebrew_man",
         "name": "Hebreu"
+    },
+    {
+        "id": "heman",
+        "name": "Hemã"
     },
     {
         "id": "hezekiah",
@@ -1298,6 +1314,10 @@
     {
         "id": "korah_party",
         "name": "Coré e seu grupo"
+    },
+    {
+        "id": "korah_sons",
+        "name": "Filhos de Coré"
     },
     {
         "id": "laban",
@@ -1778,6 +1798,10 @@
     {
         "id": "proverbists",
         "name": "Proverbistas"
+    },
+    {
+        "id": "psalmist",
+        "name": "Salmista"
     },
     {
         "id": "queen_sheba",

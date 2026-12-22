@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Oração do aflito, quando ele se viu desfalecido, e derramou sua súplica diante do SENHOR:Ó SENHOR, ouve minha oração; e que meu clamor chegue a ti."
+                    "text": "Oração do aflito, quando ele se viu desfalecido, e derramou sua súplica diante do SENHOR:"
+                },
+                {
+                    "speaker": "afflicted_man",
+                    "text": "Ó SENHOR, ouve minha oração; e que meu clamor chegue a ti."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Não escondas de mim o teu rosto no dia da minha angústia; inclina a mim teu ouvidos; no dia em que eu clamar, apressa-te para me responder."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Porque os meus dias têm se desfeito como fumaça; e meus ossos se têm se queimado como [n] um forno."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Meu coração, tal como a erva, está tão ferido e seco, que me esqueci de comer meu pão."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Por causa da voz do meu gemido, meus ossos têm se grudado à minha carne."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Estou semelhante a uma ave no deserto, estou como uma coruja num lugar desabitado."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Fico alerta e estou como um pardal solitário sobre o telhado."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Os meus inimigos me insultam o dia todo; os que me odeiam juram [maldições] contra mim."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Porque estou comendo cinza como [se fosse] pão, e misturo minha bebida com lágrimas,"
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Por causa de tua irritação e tua ira; porque tu me levantaste e me derrubaste."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Meus dias [têm sido] como a sombra, que declina; e eu estou secando como a erva."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Porém tu, SENHOR, permaneces para sempre; e tua lembrança [continua] geração após geração."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Tu te levantarás, e terás piedade de Sião; porque chegou o tempo determinado para se apiedar dela."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Pois os teus servos se agradam de suas pedras, e sentem compaixão do pó de suas [ruínas] ."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Então as nações temerão o nome do SENHOR; e todos os reis da terra [temerão] a tua glória;"
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Quando o SENHOR edificar a Sião, [e] aparecer em sua glória;"
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "E der atenção à oração do desamparado, e não desprezar sua oração."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Isto será escrito para a geração futura; e o povo que for criado louvará ao SENHOR;"
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Porque ele olhará desde o alto de seu santuário; o SENHOR olhará desde os céus para a terra,"
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Para ouvir o gemido dos prisioneiros; para soltar aos sentenciados à morte."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Para eles anunciarem o nome do SENHOR em Sião, e seu louvor em Jerusalém."
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Quando os povos se reunirem, e os reinos, para servirem ao SENHOR."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Ele abateu minha força no caminho; abreviou os meus dias."
                 }
             ]
@@ -213,8 +217,8 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eu dizia: Meu Deus, não me leves no meio dos meus dias; teus anos são [eternos] ,geração após geração."
+                    "speaker": "afflicted_man",
+                    "text": "Eu dizia: Meu Deus, não me leves no meio dos meus dias; teus anos são [eternos] , geração após geração."
                 }
             ]
         },
@@ -222,7 +226,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Desde muito antes fundaste a terra; e os céus são obra de tuas mãos."
                 }
             ]
@@ -231,7 +235,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Eles se destruirão, porém tu permanecerás; e todos eles como vestimentas se envelhecerão; como roupas tu os mudarás, e serão mudados."
                 }
             ]
@@ -240,7 +244,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "afflicted_man",
                     "text": "Porém tu és o mesmo; e teus anos nunca se acabarão."
                 }
             ]
@@ -249,8 +253,8 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Os filhos de teus servos habitarão [seguros] ,e a semente deles será firmada perante ti."
+                    "speaker": "afflicted_man",
+                    "text": "Os filhos de teus servos habitarão [seguros] , e a semente deles será firmada perante ti."
                 }
             ]
         }

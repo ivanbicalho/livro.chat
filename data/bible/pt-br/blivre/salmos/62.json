@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi para o regente, conforme “Jedutum”:Certamente minha alma se aquieta por causa de Deus; dele [vem] minha salvação."
+                    "text": "Salmo de Davi para o regente, conforme “Jedutum”:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "Certamente minha alma se aquieta por causa de Deus; dele [vem] minha salvação."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Certamente ele [é] minha rocha, minha salvação e meu refúgio; não serei muito abalado."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Até quando atacareis um homem? Todos vós sereis mortos; [sereis] como um parede tombada e uma cerca derrubada."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Eles somente tomam conselhos sobre como lançá-lo abaixo de sua alta posição; agradam-se de mentiras; falam bem com suas bocas, mas amaldiçoam em seus interiores. (Selá)"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Tu, porém, ó minha alma, aquieta-te em Deus; porque ele [é] minha esperança."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Certamente ele [é] minha rocha, minha salvação [e] meu refúgio; não me abalarei."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Em Deus [está] minha salvação e minha glória; em Deus [está] minha força e meu refúgio."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Confiai, povo, nele em todo o tempo; derramai vosso coração diante dele; Deus [é] nosso refúgio. (Selá)"
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Pois os filhos dos seres humanos são nada; os filhos do homem são mentira; pesados juntos [são mais leves] que o vazio."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Não confieis na opressão, nem no roubo; nem sejais inúteis; quando tiverdes bens, não ponhais [neles vosso] coração."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Deus falou uma vez; eu ouvi duas vezes: que [de] Deus [vem] o poder."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Também é tua, Senhor, a bondade; pois tu pagarás a [cada] homem conforme sua obra."
                 }
             ]

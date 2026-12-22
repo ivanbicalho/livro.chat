@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Salmo de Davi, para o regente:No SENHOR eu confio; como, pois, tu dizeis à minha alma: Fugi para vossa montanha, [como] um pássaro?"
+                    "text": "Salmo de Davi, para o regente:"
+                },
+                {
+                    "speaker": "david",
+                    "text": "No SENHOR eu confio; como, pois, tu dizeis à minha alma: Fugi para vossa montanha, [como] um pássaro?"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque eis que os maus estão armando o arco; eles estão pondo suas flechas na corda, para atirarem às escuras [com elas] aos corretos de coração."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Se os fundamentos são destruídos, o que o justo pode fazer?"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "O SENHOR está em seu santo Templo, o trono do SENHOR está nos céus; seus olhos observam com atenção; suas pálpebras provam aos filhos dos homens."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "O SENHOR prova ao justo; mas sua alma odeia ao perverso e ao que ama a violência."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Sobre os perversos choverá laços, fogo e enxofre; e o pagamento para seu cálice será vento tempestuoso."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "david",
                     "text": "Porque o SENHOR [é] justo, [e] ama as justiças; seu rosto presta atenção ao [que é] correto."
                 }
             ]

@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Cântico dos degraus:Bem-aventurado todo aquele que teme ao SENHOR, [e] anda em seus caminhos."
+                    "text": "Cântico dos degraus:"
+                },
+                {
+                    "speaker": "psalmist",
+                    "text": "Bem-aventurado todo aquele que teme ao SENHOR, [e] anda em seus caminhos."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Porque comerás do trabalho de tuas mãos; tu serás bem-aventurado, e bem lhe [sucederá] ."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Tua mulher será como a videira frutífera, ao lado de tua casa; [e] teus filhos como plantas de oliveira ao redor de tua mesa."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "Eis que assim é bendito o homem que teme ao SENHOR."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "O SENHOR te abençoará desde Sião, e tu verás o bem de Jerusalém todos os dias de tua vida."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "psalmist",
                     "text": "E verás os filhos de teus filhos, [e] a paz sobre Israel."
                 }
             ]
