@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pois o capitão da guarda tomou a Jeremias, e lhe disse: O SENHOR teu Deus falou este mal contra este lugar;"
+                    "text": "Pois o capitão da guarda tomou a Jeremias, e lhe disse:"
+                },
+                {
+                    "speaker": "nebuzaradan",
+                    "text": "O SENHOR teu Deus falou este mal contra este lugar;"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nebuzaradan",
                     "text": "E o SENHOR trouxe e fez o que havia falado; porque pecastes contra o SENHOR, e não obedecestes a sua voz, por isso vos aconteceu isto."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nebuzaradan",
                     "text": "E agora, eis que soltei hoje das cadeias que estavam sobre tuas mãos. Se [parece] bom aos teus olhos vir comigo à Babilônia, vem, e eu olharei por teu bem; mas se te [parece] mau aos teus olhos vir comigo a Babilônia, não o faça; olha, toda a terra está diante de ti; onde [te parecer] melhor e mais correto aos teus olhos ir, para ali vai."
                 }
             ]
@@ -43,7 +47,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas antes de [Jeremias] ter se virado, [o capitão lhe disse mais] : Volta para Gedalias, filho de Aicã, filho de Safã, ao qual o rei da Babilônia pôs sobre todas as cidades de Judá, e habita com ele em meio do povo; ou vai aonde te [parecer] mais correto aos teus olhos ir. E deu-lhe alimento [para o caminho] , e um presente; e o despediu."
+                    "text": "Mas antes de [Jeremias] ter se virado, [o capitão lhe disse mais]:"
+                },
+                {
+                    "speaker": "nebuzaradan",
+                    "text": "Volta para Gedalias, filho de Aicã, filho de Safã, ao qual o rei da Babilônia pôs sobre todas as cidades de Judá, e habita com ele em meio do povo; ou vai aonde te [parecer] mais correto aos teus olhos ir."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E deu-lhe alimento [para o caminho], e um presente; e o despediu."
                 }
             ]
         },
@@ -70,7 +82,7 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Vieram, pois, a Gedalias em Mispá. [Eram eles] : Ismael, filho de Netanias, Joanã e Jônatas, filhos de Careá, Seraías, filho de Tanumete, os filhos de Efai, o netofatita, e Jezanias, filho do maacatita; eles e seu homens."
+                    "text": "Vieram, pois, a Gedalias em Mispá. [Eram eles]: Ismael, filho de Netanias, Joanã e Jônatas, filhos de Careá, Seraías, filho de Tanumete, os filhos de Efai, o netofatita, e Jezanias, filho do maacatita; eles e seu homens."
                 }
             ]
         },
@@ -79,7 +91,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Gedalias filho de Aicã, filho de Safã, jurou a eles e a seus homens, dizendo: Não temais servir aos caldeus; habitai na terra, e servi ao rei da Babilônia, e tereis bem."
+                    "text": "E Gedalias filho de Aicã, filho de Safã, jurou a eles e a seus homens, dizendo:"
+                },
+                {
+                    "speaker": "gedaliah",
+                    "text": "Não temais servir aos caldeus; habitai na terra, e servi ao rei da Babilônia, e tereis bem."
                 }
             ]
         },
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gedaliah",
                     "text": "E eis que eu habito em Mispá, para estar diante dos caldeus que vierem a nós; e vós, colhei o vinho, os frutos do verão, e o azeite, e [os] ponde em vossos vasos, e habitai em vossas cidades que tomastes."
                 }
             ]
@@ -124,7 +140,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe disseram: Com certeza tu sabes que Baalis, rei dos filhos de Amom, enviou a Ismael filho de Netanias, para te matar, não é verdade? Porém Gedalias filho de Aicã não creu neles."
+                    "text": "E lhe disseram:"
+                },
+                {
+                    "speaker": "johanan_commanders",
+                    "text": "Com certeza tu sabes que Baalis, rei dos filhos de Amom, enviou a Ismael filho de Netanias, para te matar, não é verdade?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém Gedalias filho de Aicã não creu neles."
                 }
             ]
         },
@@ -133,7 +157,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Joanã filho de Careá falou a Gedalias em segredo, em Mispá, dizendo: Eu irei agora, e ferirei a Ismael filho de Netanias, e ninguém saberá; por que haveria ele de te matar, e todos os judeus que se ajuntaram a ti se dispersarem, e perecerem o restante de Judá?"
+                    "text": "Então Joanã filho de Careá falou a Gedalias em segredo, em Mispá, dizendo:"
+                },
+                {
+                    "speaker": "johanan_kareah",
+                    "text": "Eu irei agora, e ferirei a Ismael filho de Netanias, e ninguém saberá; por que haveria ele de te matar, e todos os judeus que se ajuntaram a ti se dispersarem, e perecerem o restante de Judá?"
                 }
             ]
         },
@@ -142,7 +170,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Gedalias filho de Aicã disse a Joanã filho de Careá: Não faças isto, pois o que tu dizes de Ismael é falso."
+                    "text": "Mas Gedalias filho de Aicã disse a Joanã filho de Careá:"
+                },
+                {
+                    "speaker": "gedaliah",
+                    "text": "Não faças isto, pois o que tu dizes de Ismael é falso."
                 }
             ]
         }

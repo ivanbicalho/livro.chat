@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma para ti um rolo de livro, e escreve nele todas as palavras que falei a ti sobre Israel e sobre Judá, e sobre todas as nações, desde o dia que comecei a falar a ti, desde os dias de Josias até hoje."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Talvez a casa de Judá ouça todo o mal que eu penso lhes fazer; para que cada um se converta de seu mau caminho; então eu perdoarei a maldade e o pecado deles."
                 }
             ]
@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jeremias mandou a Baruque, dizendo: Eu estou preso, não posso entrar na casa de SENHOR;"
+                    "text": "E Jeremias mandou a Baruque, dizendo:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Eu estou preso, não posso entrar na casa de SENHOR;"
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Portanto entra tu, e lê do rolo que escreveste de minha boca as palavras do SENHOR aos ouvidos do povo, na casa do SENHOR, no dia do jejum; e também as lerás aos ouvidos de todo Judá, os que vêm de suas cidades."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Talvez a oração deles chegue à presença do SENHOR, e cada um se converta de seu mau caminho; porque grande é a ira e o furor que o SENHOR tem pronunciado contra este povo."
                 }
             ]
@@ -124,7 +128,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então todos os príncipes enviaram a Jeudi filho de Netanias, filho de Selemias, filho de Cusi, para que dissesse a Baruque: Toma o rolo em que leste aos ouvidos do povo, e vem. Então Baruque filho de Nerias tomou o rolo em sua mão, e veio a eles."
+                    "text": "Então todos os príncipes enviaram a Jeudi filho de Netanias, filho de Selemias, filho de Cusi, para que dissesse a Baruque:"
+                },
+                {
+                    "speaker": "jehudi",
+                    "text": "Toma o rolo em que leste aos ouvidos do povo, e vem."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Baruque filho de Nerias tomou o rolo em sua mão, e veio a eles."
                 }
             ]
         },
@@ -133,7 +145,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhe disseram: Senta-te agora, e o lê aos nossos ouvidos. E Baruque leu aos seus ouvidos."
+                    "text": "E lhe disseram:"
+                },
+                {
+                    "speaker": "jehoiakim_princes",
+                    "text": "Senta-te agora, e o lê aos nossos ouvidos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Baruque leu aos seus ouvidos."
                 }
             ]
         },
@@ -142,7 +162,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sucedeu que, quando ouviram todas aquelas palavras, cada um se voltou espantado uns aos outros, e disseram a Baruque: Sem dúvida alguma anunciaremos ao rei todas estas palavras."
+                    "text": "E sucedeu que, quando ouviram todas aquelas palavras, cada um se voltou espantado uns aos outros, e disseram a Baruque:"
+                },
+                {
+                    "speaker": "jehoiakim_princes",
+                    "text": "Sem dúvida alguma anunciaremos ao rei todas estas palavras."
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntaram a Baruque, dizendo: Conta-nos agora: como escreveste todas estas palavras? Da boca de [Jeremias] ?"
+                    "text": "E perguntaram a Baruque, dizendo:"
+                },
+                {
+                    "speaker": "jehoiakim_princes",
+                    "text": "Conta-nos agora: como escreveste todas estas palavras? Da boca de [Jeremias]?"
                 }
             ]
         },
@@ -160,7 +188,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Baruque lhes disse: Ele me ditava de sua boca todas estas palavras, e eu escrevia no livro com tinta."
+                    "text": "E Baruque lhes disse:"
+                },
+                {
+                    "speaker": "baruch",
+                    "text": "Ele me ditava de sua boca todas estas palavras, e eu escrevia no livro com tinta."
                 }
             ]
         },
@@ -169,7 +201,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então disseram os príncipes a Baruque: Vai, e esconde-te, tu e Jeremias, e ninguém saiba onde estais."
+                    "text": "Então disseram os príncipes a Baruque:"
+                },
+                {
+                    "speaker": "jehoiakim_princes",
+                    "text": "Vai, e esconde-te, tu e Jeremias, e ninguém saiba onde estais."
                 }
             ]
         },
@@ -249,7 +285,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma de novo outro rolo, e escreve nele todas as primeiras palavras que estavam no primeiro rolo, o qual queimou Jeoaquim, rei de Judá."
                 }
             ]
@@ -258,7 +294,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E dirás a Jeoaquim rei de Judá: Assim diz o SENHOR: Tu queimaste este rolo, dizendo: Por que escreveste nele, dizendo: Certamente virá o rei da Babilônia, e destruirá esta terra, e fará com que não fiquem nela homens nem animais?"
                 }
             ]
@@ -267,7 +303,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto assim diz o SENHOR quanto a Joaquim rei de Judá: Ele não terá quem se sente sobre o trono de Davi; e seu cadáver será lançado ao calor do dia e à geada da noite."
                 }
             ]
@@ -276,7 +312,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E punirei a ele, assim como sua semente e os seus servos, por sua perversidade; e trarei sobre eles, sobre os moradores de Jerusalém, e sobre os homens de Judá, todo o mal que tenho lhes dito mas não [quiseram] ouvir."
                 }
             ]

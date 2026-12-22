@@ -252,6 +252,10 @@
         "name": "Azarias, sumo sacerdote"
     },
     {
+        "id": "azariah_johanan",
+        "name": "Azarias, Joanã e os arrogantes"
+    },
+    {
         "id": "azariah_oded",
         "name": "Azarias, filho de Obede"
     },
@@ -294,6 +298,10 @@
     {
         "id": "barak",
         "name": "Baraque"
+    },
+    {
+        "id": "baruch",
+        "name": "Baruque"
     },
     {
         "id": "barzillai",
@@ -554,6 +562,10 @@
     {
         "id": "eastern_tribes",
         "name": "Rúben, Gade e a meia tribo de Manassés"
+    },
+    {
+        "id": "ebed_melech",
+        "name": "Ebede-Meleque"
     },
     {
         "id": "eglon",
@@ -852,12 +864,20 @@
         "name": "Hamor e Siquém"
     },
     {
+        "id": "hanamel",
+        "name": "Hanameel"
+    },
+    {
         "id": "hanani",
         "name": "Hanani"
     },
     {
         "id": "hanani_judah_men",
         "name": "Hanani e homens de Judá"
+    },
+    {
+        "id": "hananiah_azzur",
+        "name": "Hananias, filho de Azur"
     },
     {
         "id": "hannah",
@@ -944,6 +964,10 @@
         "name": "Judeus endividados"
     },
     {
+        "id": "irijah",
+        "name": "Jerias"
+    },
+    {
         "id": "isaac",
         "name": "Isaque"
     },
@@ -962,6 +986,10 @@
     {
         "id": "ish_bosheth",
         "name": "Is-Bosete"
+    },
+    {
+        "id": "ishmael_nethaniah",
+        "name": "Ismael, filho de Netanias"
     },
     {
         "id": "israel_assembly",
@@ -1076,6 +1104,10 @@
         "name": "Joiada e seus filhos"
     },
     {
+        "id": "jehoiakim_princes",
+        "name": "Príncipes de Jeoaquim"
+    },
+    {
         "id": "jehoram_adviser",
         "name": "Conselheiro do rei"
     },
@@ -1112,6 +1144,14 @@
         "name": "Capitães de Jeú"
     },
     {
+        "id": "jehucal_zephaniah",
+        "name": "Jucal e Sofonias"
+    },
+    {
+        "id": "jehudi",
+        "name": "Jeudi"
+    },
+    {
         "id": "jephthah",
         "name": "Jefté"
     },
@@ -1122,6 +1162,14 @@
     {
         "id": "jephthah_daughter",
         "name": "Filha de Jefté"
+    },
+    {
+        "id": "jeremiah",
+        "name": "Jeremias"
+    },
+    {
+        "id": "jeremiah_plotters",
+        "name": "Conspiradores contra Jeremias"
     },
     {
         "id": "jericho_men",
@@ -1228,6 +1276,14 @@
         "name": "Mulher de Jó"
     },
     {
+        "id": "johanan_commanders",
+        "name": "Joanã e os comandantes"
+    },
+    {
+        "id": "johanan_kareah",
+        "name": "Joanã, filho de Careá"
+    },
+    {
         "id": "john_baptist",
         "name": "João Batista"
     },
@@ -1312,6 +1368,10 @@
         "name": "Judas (não o Iscariotes)"
     },
     {
+        "id": "judeans_egypt",
+        "name": "Judeus no Egito"
+    },
+    {
         "id": "king_ammon",
         "name": "Rei dos amonitas"
     },
@@ -1358,6 +1418,10 @@
     {
         "id": "lamech_cain",
         "name": "Lameque (descendente de Caim)"
+    },
+    {
+        "id": "land_elders",
+        "name": "Anciãos da terra"
     },
     {
         "id": "law_listeners",
@@ -1608,6 +1672,14 @@
         "name": "Parente remidor"
     },
     {
+        "id": "nebuchadnezzar",
+        "name": "Nabucodonosor"
+    },
+    {
+        "id": "nebuzaradan",
+        "name": "Nabuzaradã"
+    },
+    {
         "id": "neco",
         "name": "Neco"
     },
@@ -1686,6 +1758,10 @@
     {
         "id": "oxen_messenger",
         "name": "Mensageiro dos bois"
+    },
+    {
+        "id": "pashhur_zephaniah",
+        "name": "Pasur e Sofonias"
     },
     {
         "id": "passover_crowd",
@@ -1820,6 +1896,18 @@
         "name": "Sacerdotes e levitas"
     },
     {
+        "id": "priests_prophets",
+        "name": "Sacerdotes e profetas"
+    },
+    {
+        "id": "priests_prophets_people",
+        "name": "Sacerdotes, profetas e povo"
+    },
+    {
+        "id": "princes_people_judah",
+        "name": "Príncipes e povo"
+    },
+    {
         "id": "prophet_amaziah",
         "name": "Profeta"
     },
@@ -1868,6 +1956,10 @@
         "name": "Recabe e Baaná"
     },
     {
+        "id": "rechabites",
+        "name": "Recabitas"
+    },
+    {
         "id": "rehoboam",
         "name": "Roboão"
     },
@@ -1882,6 +1974,14 @@
     {
         "id": "rehum_shimshai",
         "name": "Reum, Sinsai e companheiros"
+    },
+    {
+        "id": "remnant_judah",
+        "name": "Restante de Judá"
+    },
+    {
+        "id": "repentant_israel",
+        "name": "Israel arrependido"
     },
     {
         "id": "reuben",
@@ -2200,6 +2300,10 @@
         "name": "Cantores do Templo"
     },
     {
+        "id": "ten_men_mizpah",
+        "name": "Dez homens"
+    },
+    {
         "id": "ten_spies",
         "name": "Dez espias"
     },
@@ -2304,8 +2408,16 @@
         "name": "Zacarias, filho de Joiada"
     },
     {
+        "id": "zedekiah",
+        "name": "Zedequias"
+    },
+    {
         "id": "zedekiah_chenaanah",
         "name": "Zedequias, filho de Quenaaná"
+    },
+    {
+        "id": "zedekiah_princes",
+        "name": "Príncipes de Zedequias"
     },
     {
         "id": "zelophehad_daughters",

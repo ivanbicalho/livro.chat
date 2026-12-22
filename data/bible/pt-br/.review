@@ -444,6 +444,36 @@ Is 62:6: "Sobre os teus muros eu pus guardas" ficou com `god`, e o apelo aos que
 Is 63:1-6: o guerreiro que vem de Edom ficou com `god`; a tradição cristã também o lê como o Messias (`jesus`).
 Is (perfis): o texto não descreve o vigilante, as duas vozes de Seir nem Sião; a aparência é uma escolha plausível. `seraphim`, `seraph` e `crying_voice` são desenhos simbólicos.
 Is 1:25, 2:2, 7:15, 8:1, 10:1, 16:12, 38:8, 42:13, 43:9, 43:25, 44:23, 45:21, 51:4, 51:6, 51:11, 53:12, 59:17, 62:6, 65:5, 66:3, 66:14: possíveis erros da fonte mantidos (ex.: "Manteiga e mal", "não há ouro Deus", "cobriu-se de selo", "obre os teus muros", "sangue de proco"). A lista pode não estar completa.
+Jr (geral): a narração em primeira pessoa, as introduções ("E o SENHOR me disse:") e a fórmula "Assim diz o SENHOR:" ficam com `jeremiah`, e o oráculo com `god`. Quando Deus manda falar ("Vai e dize: Assim diz o SENHOR..."), ou o versículo abre com "Palavra que veio do SENHOR a Jeremias, dizendo:", tudo fica com `god`, até as fórmulas e as menções a "o SENHOR". Falas citadas dentro de outra fala não viram balão próprio.
+Jr (geral): 132 correções só de espaço em volta de pontuação e colchetes; nenhuma palavra mudou.
+Jr (perfis): o texto quase não descreve ninguém; idade, roupa e traços são escolhas plausíveis. Os selos dos oficiais vêm de achados de Jerusalém cuja identificação com os nomes bíblicos é provável, não certa.
+Jr 2:4-5, 2:37, 4:7, 6:11, 6:28-30, 11:16-17, 14:2-6, 22:6, 22:10, 22:28, 23:10, 23:18-20, 30:5, 30:23-24, 31:3: troca entre `jeremiah` e `god` sem marca clara no texto; decidido pela primeira pessoa e pelas menções a "o SENHOR" em terceira pessoa.
+Jr 3:21-25: a resposta do povo (3:22b-25) ficou com um id próprio, `repentant_israel`. Alternativa: `god` citando o povo.
+Jr 4:13-14, 4:29-31, 6:24, 8:14-16, 8:19-20, 9:17-19, 10:19-20: o povo ou a cidade fala sem introdução ("Ai de nós!"); ficou com o falante em volta. Alternativa: um id para o povo ou para Sião (`zion`).
+Jr 5:12-13, 6:4-5, 7:29: palavras do povo e dos atacantes citadas dentro da fala de Deus; ficaram com `god`.
+Jr 10:11: versículo em aramaico no original, dito às nações; ficou no oráculo.
+Jr 12:12-14: 12:14 tem a introdução inteira ("Assim diz o SENHOR quanto a todos os meus maus vizinhos...") com `jeremiah`, embora "meus" seja de Deus. O mesmo em 29:4.
+Jr 13:18-23, 15:11-14, 16:20, 17:11, 17:13: limites entre o profeta e Deus incertos.
+Jr 14:17-18: lamento ditado por Deus ("dize-lhes esta palavra"). Conferir se deve ser `god` ou `jeremiah`.
+Jr 18:18: `jeremiah_plotters`, os que tramam contra o profeta, com id próprio.
+Jr 19:1, 27:17, 29:20, 31:10-13, 31:21-22, 31:26, 44:30: casos de fórmula, comentário ou primeira pessoa solta dentro do oráculo.
+Jr 21:2, 37:3: a mensagem do rei fica com os enviados (`pashhur_zephaniah`, `jehucal_zephaniah`), que são quem fala.
+Jr 23:36, 23:38: citações de "Peso do SENHOR" ficam dentro da fala de Deus.
+Jr 26:8-19: grupos separados para sacerdotes e profetas, a multidão toda e os príncipes com o povo, porque o texto muda quem fala.
+Jr 26:20-23: a história do profeta Urias ficou com `narrator`. Alternativa: continuação da fala de `land_elders`.
+Jr 28:2-4, 28:11: o oráculo falso fica inteiro com `hananiah_azzur`, não com `god`.
+Jr 29:24-28: a carta de Semaías é citada dentro do oráculo. Alternativa: um id para Semaías.
+Jr 32:2-5: a pergunta de Zedequias, com o oráculo citado, fica toda com `zedekiah`.
+Jr 36:14: Jeudi dá o recado dos príncipes; ficou com `jehudi`. Alternativa: `jehoiakim_princes`.
+Jr 38:21-23, 42:13-14: palavras do povo e das mulheres citadas ficam com `jeremiah`.
+Jr 43:2: `azariah_johanan` ("Azarias, Joanã e os arrogantes") é diferente de `johanan_commanders`, porque o grupo e o primeiro a falar mudam.
+Jr 44:19: são as mulheres que falam ("nossos maridos"), mas ficou no grupo `judeans_egypt`. Alternativa: um id só para elas.
+Jr 46:7-12, 46:14-17, 47:5-7: 46:14 é `god`, porque o v. 13 o apresenta; 46:15-17 fala do SENHOR em terceira pessoa e é `jeremiah`. O clamor "Ah, espada do SENHOR!" (47:6) é `jeremiah`; alternativa: os filisteus.
+Jr 48:10, 48:29-37: 48:29 ("Temos ouvido") é `jeremiah`, como em Is 16:6; o lamento por Moabe alterna entre os dois. 48:34 é `god`; alternativa: `jeremiah`.
+Jr 49:14, 49:20-25: 49:22 é `jeremiah`, embora a mesma imagem em 48:40-41 seja `god` (lá há "assim diz o SENHOR"). Em 49:25, "minha alegria" decidiu por `god`.
+Jr 50:2-3, 50:13-17, 50:25-29, 50:34: sem marca de falante; `jeremiah` quando fala do SENHOR em terceira pessoa.
+Jr 51:5-13, 51:27-35, 51:41-43, 51:49-51: 51:41-43 é `jeremiah`, como o refrão igual de 50:23. Em 51:34-35 quem fala é Sião, citada pelo profeta; alternativa: `zion`.
+Jr 1:17, 4:6, 4:14, 6:10, 6:11, 7:20, 9:7, 13:26, 14:9, 17:5, 17:16, 17:23, 22:25, 23:14, 23:33, 23:38, 25:13, 29:19, 31:37, 33:7, 35:16, 36:10, 37:14, 38:27, 39:5, 43:5, 47:3, 49:32, 50:13, 50:31, 51:25, 51:57, 52:11: possíveis erros da fonte mantidos (ex.: "Erguei bandeia", "nós nós", "ser ser", "próem", "pático", "disse Jeremias diz"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

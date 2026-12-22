@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Azarias filho de Hosaías, e Joanã filho de Careá, e todos os homens arrogantes disseram a Jeremias: Tu falas mentira! O SENHOR nosso Deus não te enviou para dizer: Não entreis em Egito para ali peregrinar."
+                    "text": "Então Azarias filho de Hosaías, e Joanã filho de Careá, e todos os homens arrogantes disseram a Jeremias:"
+                },
+                {
+                    "speaker": "azariah_johanan",
+                    "text": "Tu falas mentira! O SENHOR nosso Deus não te enviou para dizer: Não entreis em Egito para ali peregrinar."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "azariah_johanan",
                     "text": "Mas é Baruque filho de Nerias que te incita contra nós, para nos entregar nas mãos dos caldeus, para nos matar ou nos fazer transportar cativos à Babilônia."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma em tua mão pedras grandes, e as esconde entre o barro no forno que está à porta da casa de Faraó em Tafnes, diante dos olhos de homens judeus,"
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E dize-lhes: Assim diz o SENHOR dos exércitos, Deus de Israel: Eis que eu enviarei, e tomarei a Nabucodonosor rei da Babilônia, meu servo, e porei seu trono sobre estas pedras que escondi; e ele estenderá sua tenda real sobre elas."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E ele virá, e ferirá a terra do Egito: os que [estão condenados] para a morte, à morte; os que para o cativeiro, ao cativeiro, e os que para a espada, à espada."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E acenderei fogo às casas dos deuses do Egito; e ele as queimará, e os levará cativos; e ele se vestirá da terra do Egito, tal como o pastor se veste de sua capa; e ele sairá de lá em paz."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quebrará as estátuas de Bete-Semes, que fica na terra do Egito, e queimará a fogo as casas dos deuses do Egito."
                 }
             ]

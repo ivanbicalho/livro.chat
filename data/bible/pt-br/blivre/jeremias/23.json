@@ -6,8 +6,8 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Ai dos pastores que destroem e dispersam as ovelhas de meu rebanho!,Diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Ai dos pastores que destroem e dispersam as ovelhas de meu rebanho!, Diz o SENHOR."
                 }
             ]
         },
@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto assim diz o SENHOR Deus de Israel quanto aos pastores que apascentam meu povo: Vós dispersastes minhas ovelhas, e as afugentastes, e não cuidastes delas; eis que eu cuidarei contra vós pela maldade de vossas ações,diz o SENHOR."
+                    "speaker": "jeremiah",
+                    "text": "Portanto assim diz o SENHOR Deus de Israel quanto aos pastores que apascentam meu povo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vós dispersastes minhas ovelhas, e as afugentastes, e não cuidastes delas; eis que eu cuidarei contra vós pela maldade de vossas ações, diz o SENHOR."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu mesmo recolherei o restante de minhas ovelhas de todas as terras para onde as afugentei, e as farei voltar a seus apriscos; e crescerão, e se multiplicarão."
                 }
             ]
@@ -33,8 +37,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E porei sobre elas pastores que as apascentem; e nunca mais temerão, nem se assombrarão, nem haverá falta de uma sequer,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "E porei sobre elas pastores que as apascentem; e nunca mais temerão, nem se assombrarão, nem haverá falta de uma sequer, diz o SENHOR."
                 }
             ]
         },
@@ -42,8 +46,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eis que vêm os dias,diz o SENHOR, que levantarei por Davi um justo Renovo, e sendo rei, reinará; o qual prosperará, e fará juízo e justiça na terra."
+                    "speaker": "god",
+                    "text": "Eis que vêm os dias, diz o SENHOR, que levantarei por Davi um justo Renovo, e sendo rei, reinará; o qual prosperará, e fará juízo e justiça na terra."
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Em seus dias Judá será salvo, e Israel habitará em segurança; e este será seu nome com que o chamarão: O SENHOR é nossa justiça."
                 }
             ]
@@ -60,8 +64,8 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto eis que vêm dias,diz o SENHOR, que não mais dirão: Vive o SENHOR, que fez subir os filhos de Israel da terra do Egito;"
+                    "speaker": "god",
+                    "text": "Portanto eis que vêm dias, diz o SENHOR, que não mais dirão: Vive o SENHOR, que fez subir os filhos de Israel da terra do Egito;"
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas sim: Vive o SENHOR, que fez subir e trouxe a geração da casa de Israel da terra do norte, e de todas as terras para onde eu os afugentei; e habitarão em sua terra."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Quanto aos profetas: meu coração está quebrantado em meu interior, todos os meus ossos tremem; estou como um homem bêbado, como um homem dominado pelo vinho, por causa do SENHOR, e por causa de suas santas palavras."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Pois a terra está cheia de adúlteros: e por causa da maldição a terra lamenta; as cabanas do deserto se secaram; pois o percurso deles tem sido mau, e a força deles não é correta."
                 }
             ]
@@ -96,8 +100,8 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois tanto o profeta como o sacerdote são corruptos; até em minha casa achei sua maldade,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Pois tanto o profeta como o sacerdote são corruptos; até em minha casa achei sua maldade, diz o SENHOR."
                 }
             ]
         },
@@ -105,8 +109,8 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto o caminho deles lhes será como lugares escorregadios na escuridão; serão empurrados, e nele cairão; porque eu trarei mal sobre eles [no] ano de sua punição,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Portanto o caminho deles lhes será como lugares escorregadios na escuridão; serão empurrados, e nele cairão; porque eu trarei mal sobre eles [no] ano de sua punição, diz o SENHOR."
                 }
             ]
         },
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Nos profetas de Samaria vi coisas desagradáveis: profetizavam por Baal, e faziam errar a meu povo Israel."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas nos profetas de Jerusalém tenho vejo coisas horríveis: cometem adultérios, e andam com falsidade, e fortalecem as mãos dos malfeitores, para que ninguém se converta de sua maldade. Para mim, todos eles são como Sodoma, e seus moradores como Gomorra."
                 }
             ]
@@ -132,8 +136,12 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso, assim diz o SENHOR dos exércitos sobre os profetas: Eis que eu lhes darei de comer absinto, e lhes farei beber águas envenenadas; porque dos profetas de Jerusalém a corrupção se espalhou sobre toda a terra."
+                    "speaker": "jeremiah",
+                    "text": "Por isso, assim diz o SENHOR dos exércitos sobre os profetas:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu lhes darei de comer absinto, e lhes farei beber águas envenenadas; porque dos profetas de Jerusalém a corrupção se espalhou sobre toda a terra."
                 }
             ]
         },
@@ -141,8 +149,12 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Não deis ouvidos às palavras dos profetas que profetizam para vós; eles vos iludem; falam visão de seus próprios corações, e não da boca do SENHOR."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não deis ouvidos às palavras dos profetas que profetizam para vós; eles vos iludem; falam visão de seus próprios corações, e não da boca do SENHOR."
                 }
             ]
         },
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Dizem continuamente aos que me desprezam: O SENHOR diz: Tereis paz; E a qualquer um que segue a teimosia de seu [próprio] coração, dizem: Não virá mal algum sobre vós."
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Pois quem esteve no conselho do SENHOR, e viu e ouviu sua palavra? Quem prestou atenção a sua palavra, e [a] ouviu?"
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Eis que a tempestade da ira do SENHOR já saiu; e a tempestade é violenta, que atingirá violentamente sobre a cabeça dos maus."
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Não se afastará a ira do SENHOR, enquanto não tiver executado e cumprido os pensamentos de seu coração; nos últimos dias entendereis isso claramente."
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu não enviei aqueles profetas, porém eles foram correndo; eu não lhes falei, porém eles profetizaram."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas se eles tivessem estado em meu conselho, então teriam anunciado minhas palavras a meu povo; e teriam feito com que deixassem seu mau caminho e a maldade de suas ações."
                 }
             ]
@@ -204,8 +216,8 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por acaso sou eu Deus [apenas] de perto,diz o SENHOR, e não também Deus de longe?"
+                    "speaker": "god",
+                    "text": "Por acaso sou eu Deus [apenas] de perto, diz o SENHOR, e não também Deus de longe?"
                 }
             ]
         },
@@ -213,8 +225,8 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pode alguém se esconder num esconderijo,diz o SENHOR, que eu não o veja? Por acaso não sou eu, diz o SENHOR, que encho os céus e a terra?"
+                    "speaker": "god",
+                    "text": "Pode alguém se esconder num esconderijo, diz o SENHOR, que eu não o veja? Por acaso não sou eu, diz o SENHOR, que encho os céus e a terra?"
                 }
             ]
         },
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tenho ouvido o que aqueles profetas dizem, profetizando mentiras em meu nome, dizendo: Sonhei, sonhei."
                 }
             ]
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Até quando [será isto] no coração dos profetas que profetizam mentiras, dos que profetizam o engano de seu coração?"
                 }
             ]
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Que pretendem, por meio de seus sonhos que cada um conta a seu próximo, fazer com que meu povo se esqueça de meu nome, tal como seus pais se esqueceram de meu nome por causa de Baal."
                 }
             ]
@@ -249,8 +261,8 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O profeta que tiver sonho, conte o sonho; e aquele que tiver minha palavra, conte minha palavra de forma fiel. O que a palha tem a ver com o trigo?,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "O profeta que tiver sonho, conte o sonho; e aquele que tiver minha palavra, conte minha palavra de forma fiel. O que a palha tem a ver com o trigo?, diz o SENHOR."
                 }
             ]
         },
@@ -258,8 +270,8 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por acaso não é minha palavra como o fogo?diz o SENHOR, E como um martelo que esmigalha a pedra?"
+                    "speaker": "god",
+                    "text": "Por acaso não é minha palavra como o fogo? diz o SENHOR, E como um martelo que esmigalha a pedra?"
                 }
             ]
         },
@@ -267,8 +279,8 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto eis que eu sou contra os profetas,diz o SENHOR, que furtam minhas palavras cada um de seu próximo."
+                    "speaker": "god",
+                    "text": "Portanto eis que eu sou contra os profetas, diz o SENHOR, que furtam minhas palavras cada um de seu próximo."
                 }
             ]
         },
@@ -276,8 +288,8 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eis que eu sou contra os profetas,diz o SENHOR, que usam suas línguas, e declaram: [Assim] ele disse."
+                    "speaker": "god",
+                    "text": "Eis que eu sou contra os profetas, diz o SENHOR, que usam suas línguas, e declaram: [Assim] ele disse."
                 }
             ]
         },
@@ -285,8 +297,8 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eis que eu sou contra os que profetizam sonhos mentirosos,diz o SENHOR, e os contam, e fazem meu povo errar com suas mentiras e com suas lisonjas. E eu não os enviei, nem lhes mandei; e proveito nenhum fizeram a este povo, diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Eis que eu sou contra os que profetizam sonhos mentirosos, diz o SENHOR, e os contam, e fazem meu povo errar com suas mentiras e com suas lisonjas. E eu não os enviei, nem lhes mandei; e proveito nenhum fizeram a este povo, diz o SENHOR."
                 }
             ]
         },
@@ -294,7 +306,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando este povo, ou o profeta, ou o sacerdote, te peguntar, dizendo: Qual é a revelação, a carga do SENHOR? Então tu lhes dirás: Que carga? Eu os abandonarei, diz o SENHOR."
                 }
             ]
@@ -303,7 +315,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quanto ao profeta, o sacerdote, ou alguém do povo, que disser: Carga do SENHOR; eu enviarei castigo sobre tal homem e sobre sua casa."
                 }
             ]
@@ -312,7 +324,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim direis cada um a seu próximo, e cada um a seu irmão: O que o SENHOR respondeu?, e, O que o SENHOR falou?"
                 }
             ]
@@ -321,7 +333,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E nunca mais mencionareis a carga do SENHOR; porque a palavra de cada um lhe servirá por carga; pois pervertestes as palavras do Deus vivente, do SENHOR dos exércitos, nosso Deus."
                 }
             ]
@@ -330,7 +342,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim dirás ao profeta: O que o SENHOR te respondeu? e, O que o SENHOR falou?"
                 }
             ]
@@ -339,7 +351,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas se disserdes: Carga do SENHOR; então por isso o assim diz o SENHOR: Porque dissestes esta palavra, Carga do SENHOR, tendo eu vos mandado, dizendo: Não digais “Carga do SENHOR”,"
                 }
             ]
@@ -348,7 +360,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto eis que eu esquecerei totalmente; e lançarei fora de minha presença a vós, e à cidade que dei para vós e para vossos pais;"
                 }
             ]
@@ -357,7 +369,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E porei sobre vós humilhação perpétua e vergonha eterna, que nunca será esquecida."
                 }
             ]

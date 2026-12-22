@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Ismael filho de Netanias saiu ao encontro deles desde Mispá, chorando; e sucedeu que, quando os encontrou, disse-lhes: Vinde a Gedalias, filho de Aicã."
+                    "text": "E Ismael filho de Netanias saiu ao encontro deles desde Mispá, chorando; e sucedeu que, quando os encontrou, disse-lhes:"
+                },
+                {
+                    "speaker": "ishmael_nethaniah",
+                    "text": "Vinde a Gedalias, filho de Aicã."
                 }
             ]
         },
@@ -70,7 +74,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas entre aqueles se acharam dez homens que disseram a Ismael: Não nos mates; porque temos tesouros escondidos no campo, de trigos, e cevada, azeite, e mel. E ele os deixou, e não os matou entre seus irmãos."
+                    "text": "Mas entre aqueles se acharam dez homens que disseram a Ismael:"
+                },
+                {
+                    "speaker": "ten_men_mizpah",
+                    "text": "Não nos mates; porque temos tesouros escondidos no campo, de trigos, e cevada, azeite, e mel."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele os deixou, e não os matou entre seus irmãos."
                 }
             ]
         },

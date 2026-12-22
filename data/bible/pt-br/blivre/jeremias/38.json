@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Quem ficar nesta cidade morrerá pela espada, pela fome, ou pela pestilência; mas quem sair aos caldeus viverá, pois sua alma lhe será por despojo, e viverá."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Quem ficar nesta cidade morrerá pela espada, pela fome, ou pela pestilência; mas quem sair aos caldeus viverá, pois sua alma lhe será por despojo, e viverá."
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Certamente esta cidade será entregue nas mãos do exército do rei da Babilônia, que a tomará."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Certamente esta cidade será entregue nas mãos do exército do rei da Babilônia, que a tomará."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os príncipes disseram ao rei: Morra agora este homem; porque assim ele enfraquece as mãos dos homens de guerra que restaram nesta cidade, e as mãos de todo o povo, falando-lhes tais palavras; pois este homem não busca a paz deste povo, mas sim o mal."
+                    "text": "E os príncipes disseram ao rei:"
+                },
+                {
+                    "speaker": "zedekiah_princes",
+                    "text": "Morra agora este homem; porque assim ele enfraquece as mãos dos homens de guerra que restaram nesta cidade, e as mãos de todo o povo, falando-lhes tais palavras; pois este homem não busca a paz deste povo, mas sim o mal."
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o rei Zedequias: Eis que ele está em vossas mãos; pois o rei não poderia fazer contra vós coisa alguma."
+                    "text": "E disse o rei Zedequias:"
+                },
+                {
+                    "speaker": "zedekiah",
+                    "text": "Eis que ele está em vossas mãos; pois o rei não poderia fazer contra vós coisa alguma."
                 }
             ]
         },
@@ -78,7 +94,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ebed_melech",
                     "text": "Ó rei, meu senhor o rei, estes homens fizeram o mal em tudo quanto têm feito com o profeta Jeremias, ao qual lançaram na cisterna; porque ali ele morrerá de fome, pois não há mais pão na cidade."
                 }
             ]
@@ -88,7 +104,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei mandou a Ebede-Meleque, o cuxita, dizendo: Toma sob tuas ordens trinta homens daqui, e tira ao profeta Jeremias da cisterna, antes que morra."
+                    "text": "Então o rei mandou a Ebede-Meleque, o cuxita, dizendo:"
+                },
+                {
+                    "speaker": "zedekiah",
+                    "text": "Toma sob tuas ordens trinta homens daqui, e tira ao profeta Jeremias da cisterna, antes que morra."
                 }
             ]
         },
@@ -106,7 +126,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Ebede-Meleque o cuxita a Jeremias: Põe agora esses trapos velhos, rasgados, e gastos abaixo das axilas de teus braços, por debaixo das cordas. E Jeremias assim fez."
+                    "text": "E disse Ebede-Meleque o cuxita a Jeremias:"
+                },
+                {
+                    "speaker": "ebed_melech",
+                    "text": "Põe agora esses trapos velhos, rasgados, e gastos abaixo das axilas de teus braços, por debaixo das cordas."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jeremias assim fez."
                 }
             ]
         },
@@ -124,7 +152,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei Zedequias enviou, e mandou trazer a si ao profeta Jeremias à terceira entrada que estava na casa do SENHOR. E disse o rei a Jeremias: Pergunto-te uma coisa; não me encubras nada."
+                    "text": "Então o rei Zedequias enviou, e mandou trazer a si ao profeta Jeremias à terceira entrada que estava na casa do SENHOR. E disse o rei a Jeremias:"
+                },
+                {
+                    "speaker": "zedekiah",
+                    "text": "Pergunto-te uma coisa; não me encubras nada."
                 }
             ]
         },
@@ -133,7 +165,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jeremias disse a Zedequias: Se eu te declarar, por acaso não me matarás? E se eu te aconselhar, não me darás ouvido."
+                    "text": "E Jeremias disse a Zedequias:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Se eu te declarar, por acaso não me matarás? E se eu te aconselhar, não me darás ouvido."
                 }
             ]
         },
@@ -142,7 +178,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o rei Zedequias jurou a Jeremias em segredo, dizendo: Vive o SENHOR que nos fez esta alma, que não te matarei, nem te entregarei nas mãos destes homens que buscam [tirar] tua vida."
+                    "text": "Então o rei Zedequias jurou a Jeremias em segredo, dizendo:"
+                },
+                {
+                    "speaker": "zedekiah",
+                    "text": "Vive o SENHOR que nos fez esta alma, que não te matarei, nem te entregarei nas mãos destes homens que buscam [tirar] tua vida."
                 }
             ]
         },
@@ -151,7 +191,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jeremias disse a Zedequias: Assim diz o SENHOR Deus dos exércitos, Deus de Israel: Se voluntariamente saíres aos príncipes do rei de Babilônia, então tua alma viverá, e esta cidade não será queimada a fogo; e viverás tu e tua casa;"
+                    "text": "Então Jeremias disse a Zedequias:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR Deus dos exércitos, Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Se voluntariamente saíres aos príncipes do rei de Babilônia, então tua alma viverá, e esta cidade não será queimada a fogo; e viverás tu e tua casa;"
                 }
             ]
         },
@@ -159,7 +207,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas se não saíres aos príncipes do rei de Babilônia, então esta cidade será entregue nas mãos dos caldeus, e a queimarão a fogo; e tu não escaparás de suas mãos."
                 }
             ]
@@ -169,7 +217,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o rei Zedequias a Jeremias: Eu temo por causa dos judeus que se renderam aos caldeus; que não venham a me entregar em suas mãos, e me maltratem."
+                    "text": "E disse o rei Zedequias a Jeremias:"
+                },
+                {
+                    "speaker": "zedekiah",
+                    "text": "Eu temo por causa dos judeus que se renderam aos caldeus; que não venham a me entregar em suas mãos, e me maltratem."
                 }
             ]
         },
@@ -178,7 +230,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jeremias: Não te entregarão. Ouve, por favor, a voz do SENHOR que eu te falo, e terás bem, e tua alma viverá."
+                    "text": "E disse Jeremias:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Não te entregarão. Ouve, por favor, a voz do SENHOR que eu te falo, e terás bem, e tua alma viverá."
                 }
             ]
         },
@@ -186,7 +242,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Mas se tu não quiseres sair, esta é a palavra que o SENHOR me mostrou:"
                 }
             ]
@@ -195,7 +251,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Eis que todas as mulheres que restaram na casa do rei de Judá serão levadas aos príncipes do rei da Babilônia; e elas mesmas dirão: Os teus amigos te enganaram, e prevaleceram contra ti; teus pés se atolaram na lama, e eles se viraram para trás."
                 }
             ]
@@ -204,7 +260,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Assim todas as tuas mulheres e teus filhos serão levados aos caldeus, e tu não escaparás de suas mãos; ao contrário, pela mão do rei da Babilônia serás preso, e esta cidade será queimada a fogo."
                 }
             ]
@@ -214,7 +270,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Zedequias disse a Jeremias: Ninguém saiba estas palavras, e então não morrerás."
+                    "text": "Então Zedequias disse a Jeremias:"
+                },
+                {
+                    "speaker": "zedekiah",
+                    "text": "Ninguém saiba estas palavras, e então não morrerás."
                 }
             ]
         },
@@ -222,7 +282,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zedekiah",
                     "text": "E se os príncipes ouvirem que eu falei contigo, vierem a ti, e te disserem: Declara-nos agora o que falaste com o rei; não nos escondas, e não te mataremos; [dize] também o que o rei te falou."
                 }
             ]
@@ -231,7 +291,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zedekiah",
                     "text": "Então tu lhes dirás: Supliquei ao rei que não me fizesse voltar a casa de Jônatas para eu não morrer ali."
                 }
             ]

@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim diz o SENHOR dos exércitos, Deus de Israel: Vós vistes todo o mal que eu trouxe sobre Jerusalém e sobre todas as cidades de Judá; e eis que hoje elas estão desoladas, e ninguém nelas habita;"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por causa da maldade deles, que fizeram para me irritar, indo oferecer incenso, [e] servindo a outros deuses que nunca conheceram, nem eles, nem vós, nem vossos pais."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E enviei até vós todos os meus servos, os profetas, persistindo em enviá-los, dizendo: Não façais, pois, esta coisa abominável, e eu odeio."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém não obedeceram, nem inclinaram seus ouvidos para se converterem de sua maldade, para não oferecer incenso a outros deuses."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso se derramou minha indignação e minha ira, e acendeu-se nas cidades de Judá e nas ruas de Jerusalém, e tornaram-se em desolação e em destruição tal como está hoje."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora pois, assim diz o SENHOR dos exércitos, Deus de Israel: Por que fazeis tão grande mal contra vossas almas, para serdes eliminados homem e mulher, criança e bebê de peito, do meio de Judá, sem que vos sobre um restante sequer;"
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Irritando-me com as obras de vossas mãos, oferecendo incenso a outros deuses na terra do Egito, para onde entrastes para morar; de modo que sereis eliminados, e servireis de maldição e de humilhação entre todas as nações da terra?"
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso já vos esquecestes das maldades de vossos pais, das maldades dos reis de Judá, das maldades de suas mulheres, e das vossas [próprias] maldades, e das maldades de vossas mulheres, que foram feitas na terra de Judá e nas ruas de Jerusalém?"
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Até hoje não se contristaram, nem temeram, nem andaram em minha lei, nem em meus estatutos que pus diante de vós e diante de vossos pais."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto assim diz o SENHOR dos exércitos, Deus de Israel: Eis que eu dirijo meu rosto a vós para o mal, e para destruir a todo Judá."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tomarei os restantes de Judá que dirigiram seus rostos para entrarem na terra do Egito para ali morar, e na terra do Egito serão todos consumidos; cairão a espada, e serão consumidos pela fome; desde o menor até o maior, pela espada e pela fome morrerão. E servirão de maldição e de espanto; de amaldiçoamento e de humilhação."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois castigarei aos que moram na terra do Egito, tal como castiguei a Jerusalém, com espada, fome e pestilência."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "De maneira que, dos restantes de Judá que entraram na terra do Egito para morar ali, não haverá quem escape, nem quem reste vivo, para voltar à terra de Judá, da qual eles anseiam para voltar a habitar lá; pois não voltarão, a não ser alguns fugitivos."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judeans_egypt",
                     "text": "Quanto a palavra que tu nos falaste em nome do SENHOR, não daremos ouvidos a ti;"
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judeans_egypt",
                     "text": "Em vez disso certamente faremos toda a palavra que saiu de nossa boca, para oferecer incenso à rainha dos céus, e para lhe apresentar ofertas de bebidas, tal como temos feito, nós e nossos pais, nossos reis e nossos príncipes, nas cidades de Judá, e nas ruas de Jerusalém, quando nos fartávamos de pão, vivíamos bem, e não víamos calamidade alguma."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judeans_egypt",
                     "text": "Mas desde que cessamos de oferecer incenso à rainha do céus, e de derramar ofertas de bebidas, tivemos falta de tudo, e fomos consumidos pela espada e pela fome."
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "judeans_egypt",
                     "text": "E quando oferecemos incenso à rainha do céus, e lhe derramamos ofertas de bebidas, por acaso nós lhe fizemos bolos para lhe prestar culto, e lhe derramamos ofertas de bebidas, sem nossos maridos?"
                 }
             ]
@@ -186,7 +186,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Por acaso não se lembrou o SENHOR, e não veio a sua mente o incenso que oferecestes nas cidades de Judá, e nas praças de Jerusalém, vós e vossos pais, vossos reis e vossos príncipes, e o povo da terra?"
                 }
             ]
@@ -195,7 +195,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "De tal maneira que o SENHOR não podia mais aguentar, por causa da maldade de vossas ações, por causa das abominações que fizestes; por isso vossa terra se tornou em desolação, em espanto, e em maldição, até não restar morador, tal como hoje está."
                 }
             ]
@@ -204,7 +204,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Pois oferecestes incenso e pecastes contra o SENHOR, e não obedecestes à voz do SENHOR, nem andastes em seu lei, seus estatutos, e seus testemunhos; por isso veio sobre vós este mal, tal como há hoje."
                 }
             ]
@@ -214,7 +214,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais Jeremias a todo o povo, e a todas as mulheres: Ouvi a palavra do SENHOR, todos vós de Judá, que estais na terra do Egito:"
+                    "text": "Disse mais Jeremias a todo o povo, e a todas as mulheres:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Ouvi a palavra do SENHOR, todos vós de Judá, que estais na terra do Egito:"
                 }
             ]
         },
@@ -222,8 +226,12 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos, Deus de Israel, dizendo: Vós e vossas mulheres não somente falastes por vossas bocas, mas também com vossas mãos o cumpristes, dizendo: Certamente faremos nossos votos que fizemos, de oferecer incensos à rainha dos céus, e lhe apresentar ofertas de bebidas; Com certeza confirmastes vossos votos, e com certeza cumpristes vossos votos."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR dos exércitos, Deus de Israel, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vós e vossas mulheres não somente falastes por vossas bocas, mas também com vossas mãos o cumpristes, dizendo: Certamente faremos nossos votos que fizemos, de oferecer incensos à rainha dos céus, e lhe apresentar ofertas de bebidas; Com certeza confirmastes vossos votos, e com certeza cumpristes vossos votos."
                 }
             ]
         },
@@ -231,8 +239,12 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto ouvi a palavra do SENHOR, todos vós de Judá que habitais na terra do Egito: Eis que juro por meu grande nome, diz o SENHOR, que nunca mais meu nome será chamado pela boca homem algum de Judá, em toda a terra do Egito, dizendo: Vive o Senhor DEUS."
+                    "speaker": "jeremiah",
+                    "text": "Portanto ouvi a palavra do SENHOR, todos vós de Judá que habitais na terra do Egito:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que juro por meu grande nome, diz o SENHOR, que nunca mais meu nome será chamado pela boca homem algum de Judá, em toda a terra do Egito, dizendo: Vive o Senhor DEUS."
                 }
             ]
         },
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eu os observarei para o mal, e não para o bem; e todos os homens de Judá que estão na terra do Egito serão consumidos pela espada e pela fome, até que se acabem por completo."
                 }
             ]
@@ -249,7 +261,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os que escaparem do espada voltarão da terra do Egito para a terra de Judá, poucos em número; e todo o restante de Judá, que entrou em Egito para ali morar, saberá qual palavra se confirmará, se a minha ou a sua."
                 }
             ]
@@ -258,7 +270,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E isto tereis por sinal, diz o SENHOR, de que neste lugar eu vos castigo, para que saibais que certamente minhas palavras se confirmarão contra vós para o mal."
                 }
             ]
@@ -267,8 +279,12 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Eis que eu entregarei ao Faraó Ofra, rei do Egito, nas mãos de seus inimigos, e nas mão dos que buscam sua morte, assim como entreguei a Zedequias rei de Judá nas mãos de Nabucodonosor rei de Babilônia, seu inimigo, e que buscava sua morte."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu entregarei ao Faraó Ofra, rei do Egito, nas mãos de seus inimigos, e nas mão dos que buscam sua morte, assim como entreguei a Zedequias rei de Judá nas mãos de Nabucodonosor rei de Babilônia, seu inimigo, e que buscava sua morte."
                 }
             ]
         }

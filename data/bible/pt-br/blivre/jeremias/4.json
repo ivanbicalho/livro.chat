@@ -6,8 +6,8 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Se te converteres, ó Israel,diz o SENHOR, converte-te a mim; e se tirares tuas abominações de diante de mim, não andarás mais sem rumo."
+                    "speaker": "god",
+                    "text": "Se te converteres, ó Israel, diz o SENHOR, converte-te a mim; e se tirares tuas abominações de diante de mim, não andarás mais sem rumo."
                 }
             ]
         },
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E jurarás, dizendo, Vive o SENHOR, com verdade, com juízo, e com justiça; e nele as nações se bendirão, e nele se orgulharão."
                 }
             ]
@@ -24,8 +24,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim diz o SENHOR aos homens de Judá e de Jerusalém: Fazei lavoura para vós, e não semeeis sobre espinhos."
+                    "speaker": "jeremiah",
+                    "text": "Porque assim diz o SENHOR aos homens de Judá e de Jerusalém:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Fazei lavoura para vós, e não semeeis sobre espinhos."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Circuncidai-vos ao SENHOR, e tirai os prepúcios de vosso coração, ó homens de Judá e moradores de Jerusalém; para que minha ira não venha a sair como fogo, e se incendeie, e não haja quem apague, pela maldade de vossas obras."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Anunciai em Judá, e fazei ouvir em Jerusalém, e dizei: Tocai trombeta na terra. Clamai em alta voz, e dizei: Ajuntai-vos, e entremos nas cidades fortes."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Erguei bandeia para Sião, retirai-vos, não vos detenhais; porque eu trago um mal do norte, e grande destruição."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "O leão já subiu de seu refúgio, e o destruidor de nações já se partiu; ele saiu de seu lugar para pôr tua terra em assolação; tuas cidades serão destruídas, de modo que não haja [nelas] morador."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Por isso vesti-vos de saco, lamentai e uivai; porque o ardor da ira do SENHOR não se desviou de nós."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será naquele dia, diz o SENHOR, que o coração do rei e o coração dos príncipes desfalecerão; os sacerdotes ficarão pasmos, e os profetas se maravilharão."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Então eu disse: Ah, Senhor DEUS! Verdadeiramente enganaste grandemente a este povo e a Jerusalém, dizendo: Tereis paz; porém a espada chega até a alma."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Naquele tempo se dirá a este povo e a Jerusalém: Um vento seco dos lugares altos do deserto [veio] ao caminho da filha do meu povo; não para padejar, nem para limpar;"
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Um vento forte demais para estas coisas virá de mim; agora também eu pronunciarei juízos contra eles."
                 }
             ]
@@ -114,8 +118,8 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eis que ele virá subindo como as nuvens, e suas carruagens como o redemoinho de vento; seus cavalos serão mais velozes que as águias;Ai de nós, porque somos assolados!"
+                    "speaker": "jeremiah",
+                    "text": "Eis que ele virá subindo como as nuvens, e suas carruagens como o redemoinho de vento; seus cavalos serão mais velozes que as águias; Ai de nós, porque somos assolados!"
                 }
             ]
         },
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Lava teu coração da maldade para que sejas salva; ó Jerusalém! Até quando deixarás os teus meus pensamentos permanecerem em meio a ti?"
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Porque uma voz se anuncia desde Dã, e fala de calamidade desde o monte de Efraim:"
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Disto mencionai às nações: eis aqui! Proclamai contra Jerusalém: Guardas vêm de uma terra remota, e levantam sua voz contra as cidades de Judá."
                 }
             ]
@@ -150,8 +154,8 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Como guardas dos campos, assim eles estão ao redor contra ela; pois ela se rebelou contra mim,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Como guardas dos campos, assim eles estão ao redor contra ela; pois ela se rebelou contra mim, diz o SENHOR."
                 }
             ]
         },
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Teu caminho e teus atos te causaram estas coisas; esta é tua maldade, tão amarga, que chega ao teu coração."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ai minhas entranhas, minhas entranhas! Estou com grandes dores nas paredes do meu coração; meu coração se inquieta, não consigo me calar; porque tu, ó alma minha, ouves o som da trombeta, o clamor da guerra."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Destruição sobre destruição se anuncia, pois toda a terra já está arruinada; de repente foram destruídas minhas tendas, num instante minhas cortinas."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Até quando verei a bandeira, [e] ouvirei a voz da trombeta?"
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "De fato meu povo está louco, já não me conhecem; são filhos tolos, sem entendimento; são “sábios” para fazer o mal, mas para fazer o bem nada sabem."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Vi a terra, e eis que estava sem forma e vazia; e [vi] os céus, e não tinham sua luz."
                 }
             ]
@@ -213,7 +217,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Vi os montes, e eis que estavam tremendo; e todos os morros se sacudiam."
                 }
             ]
@@ -222,7 +226,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Vi, e eis que nenhum homem havia; e todas as aves do céu tinham fugido."
                 }
             ]
@@ -231,7 +235,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Vi, e eis que a terra fértil [tinha se tornado] um deserto, e todas as suas cidades foram derrubadas, por causa do SENHOR, por causa do ardor de sua ira."
                 }
             ]
@@ -240,8 +244,12 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim diz o SENHOR: Toda esta terra será assolada; porém não [a] destruirei por completo."
+                    "speaker": "jeremiah",
+                    "text": "Porque assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Toda esta terra será assolada; porém não [a] destruirei por completo."
                 }
             ]
         },
@@ -249,7 +257,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isto a terra lamentará, e os céus acima se tornarão negros; porque [assim] falei, [assim] o propus, e não me arrependerei, nem desviarei disso."
                 }
             ]
@@ -258,7 +266,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Do ruído dos cavaleiros e dos flecheiros, [os moradores de] todas as cidades fugirão; entrarão nos bosques, e subirão em penhascos; todas as cidades ficarão abandonadas, e não haverá nelas morador algum."
                 }
             ]
@@ -267,7 +275,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E que farás tu, ó assolada? Ainda que te vistas de vermelho, ainda que te adornes com ornamentos de ouro, ainda que pintes teus olhos, em vão te enfeitarias; os [teus] amantes te desprezam, [e] buscarão [matar] a tua alma."
                 }
             ]
@@ -276,8 +284,8 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque ouço uma voz, como de mulher que está de parto, uma angústia como de parto de primeiro filho; é a voz da filha de Sião, que lamenta e estende suas mãos, [dizendo] : Ai de mim agora! Pois minha alma desmaia por causa dos assassinos."
+                    "speaker": "jeremiah",
+                    "text": "Porque ouço uma voz, como de mulher que está de parto, uma angústia como de parto de primeiro filho; é a voz da filha de Sião, que lamenta e estende suas mãos, [dizendo]: Ai de mim agora! Pois minha alma desmaia por causa dos assassinos."
                 }
             ]
         }

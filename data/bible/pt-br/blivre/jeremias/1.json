@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Veio, pois, a palavra do SENHOR a mim, dizendo:"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Antes que te formasse no ventre eu te conheci, e antes que saísses do útero eu te santifiquei, te dei por profeta às nações."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E eu disse: Ah! Senhor DEUS! Eis que não sei falar, pois sou um menino."
                 }
             ]
@@ -60,8 +60,12 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porém o SENHOR me disse: Não digas: sou menino; porque a todos a quem eu te enviar tu irás, e falarás tudo quanto eu te mandar."
+                    "speaker": "jeremiah",
+                    "text": "Porém o SENHOR me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não digas: sou menino; porque a todos a quem eu te enviar tu irás, e falarás tudo quanto eu te mandar."
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não temas diante deles, porque estou contigo para te livrar, diz o SENHOR."
                 }
             ]
@@ -78,8 +82,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então o SENHOR estendeu sua mão, e tocou em minha boca. E o SENHOR me disse: Eis que tenho posto minhas palavras em tua boca."
+                    "speaker": "jeremiah",
+                    "text": "Então o SENHOR estendeu sua mão, e tocou em minha boca. E o SENHOR me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que tenho posto minhas palavras em tua boca."
                 }
             ]
         },
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Olha que eu te pus neste dia sobre nações e sobre reinos, para arrancar e para derrubar, e para destruir e para arruinar, e para edificar e para plantar."
                 }
             ]
@@ -96,8 +104,16 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E a palavra do SENHOR veio a mim, dizendo: O que tu vês, Jeremias? E eu disse: Vejo uma vara de amendoeira."
+                    "speaker": "jeremiah",
+                    "text": "E a palavra do SENHOR veio a mim, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O que tu vês, Jeremias?"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "E eu disse: Vejo uma vara de amendoeira."
                 }
             ]
         },
@@ -105,8 +121,12 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E disse-me o SENHOR: Viste bem; porque eu apresso minha palavra para cumpri-la."
+                    "speaker": "jeremiah",
+                    "text": "E disse-me o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Viste bem; porque eu apresso minha palavra para cumpri-la."
                 }
             ]
         },
@@ -114,8 +134,16 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E veio a mim palavra do SENHOR segunda vez, dizendo: O que tu vês? E eu disse: Vejo uma panela fervente; e sua face está voltada para o norte."
+                    "speaker": "jeremiah",
+                    "text": "E veio a mim palavra do SENHOR segunda vez, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O que tu vês?"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "E eu disse: Vejo uma panela fervente; e sua face está voltada para o norte."
                 }
             ]
         },
@@ -123,8 +151,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então o SENHOR me disse: Do norte o mal será solto sobre todos os moradores desta terra."
+                    "speaker": "jeremiah",
+                    "text": "Então o SENHOR me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Do norte o mal será solto sobre todos os moradores desta terra."
                 }
             ]
         },
@@ -132,8 +164,8 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque eis que eu convoco todas as famílias dos reinos do norte,diz o SENHOR; e virão, e cada um porá seu trono à entrada das portas de Jerusalém, e junto a todos seus muros ao redor, e em todas as cidades de Judá."
+                    "speaker": "god",
+                    "text": "Porque eis que eu convoco todas as famílias dos reinos do norte, diz o SENHOR; e virão, e cada um porá seu trono à entrada das portas de Jerusalém, e junto a todos seus muros ao redor, e em todas as cidades de Judá."
                 }
             ]
         },
@@ -141,7 +173,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E pronunciarei meus juízos contra eles por causa de toda a sua maldade, pois me deixaram, e queimaram incenso a deuses estranhos, e se encurvaram a objetos de suas [próprias] mãos."
                 }
             ]
@@ -150,7 +182,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu pois, prepara tua roupa, e te levanta-te; e fala-lhes tudo quanto eu te mandar; não tenhas medo diante deles, para que eu não te faça ter medo diante deles."
                 }
             ]
@@ -159,7 +191,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque eis que eu te ponho hoje como cidade fortificada, e como coluna de ferro, e como muro de bronze contra toda esta terra; contra os reis de Judá, seus príncipes, seus sacerdotes, e contra o povo desta terra."
                 }
             ]
@@ -168,7 +200,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E lutarão contra ti, mas não te vencerão; porque eu sou contigo, diz o SENHOR, para te livrar."
                 }
             ]

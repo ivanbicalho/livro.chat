@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "nebuchadnezzar",
                     "text": "Toma-o, olha por ele, e não lhe faças mal algum; mas faças com ele como ele te disser."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vai, e fala a Ebede-Meleque o cuxita, dizendo: Assim diz o SENHOR dos exércitos, Deus de Israel: Eis que trarei minhas palavras sobre esta cidade para o mal, e não para o bem; e serão naquele dia perante tua presença."
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém naquele dia eu te livrarei, diz o SENHOR, e não serás entregue nas mãos dos homens a quem tu temes."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois certamente te livrarei, e não cairás à espada, mas sim que terás tua alma como despojo, porque confiaste em mim, diz o SENHOR."
                 }
             ]
