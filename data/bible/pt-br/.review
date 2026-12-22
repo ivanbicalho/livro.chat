@@ -790,3 +790,8 @@ Rm 7:2, 9:26, 15:19: possíveis erros da fonte mantidos (ex.: "enquanto o ele vi
 Rm 16:16: a fonte diz "igrejas de Cristo vos saúdam", com inicial minúscula; parece faltar "As" ou "Todas as"; o texto foi mantido.
 Rm 16:22: a saudação de Tércio ganhou o novo id `tertius` ("Tércio"), pois ele fala em primeira pessoa; a tabuinha de cera do avatar é suposição.
 Rm 16:24: versículo omitido na fonte ("—") mantido com o narrador, no meio da fala de Paulo.
+1Co 2-16: a carta, com as citações da Escritura, os lemas dos coríntios (6:12; 10:23) e as falas imaginadas (3:4; 12:15-21; 15:35), ficou com `paul`; os capítulos 2-10 e 12-15 têm um só falante e não passaram pela revisão independente.
+1Co 2:9, 9:20, 10:15, 15:6, 15:17, 16:2, 16:19, 16:20: possíveis erros da fonte mantidos (ex.: "e não subiram que ao coração", "jugai vós", "de uma fez", "vossa fé é vá", "à pate", "vos saúdam-vos", "uns as outros"). A lista pode não estar completa.
+1Co 11:24-25: as palavras de Jesus na ceia ficaram dentro da fala de Paulo, como as outras citações nas cartas; alternativa: `jesus`.
+1Co 13:10: a nota do tradutor "[Ou: perfeito]" ficou dentro da fala de Paulo, por estar no meio da frase.
+1Co 16:24: a nota final "[A primeira Carta aos Coríntios foi escrita de Filipos...]" ficou com o narrador, por não ser fala de Paulo (16:8 diz Éfeso); alternativa: deixar com `paul`.
