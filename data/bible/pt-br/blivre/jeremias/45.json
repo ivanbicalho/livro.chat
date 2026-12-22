@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Assim diz o SENHOR Deus de Israel, quanto a ti, Baruque:"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu disseste: Ai de mim agora! Pois o SENHOR me acrescentou tristeza sobre minha dor; já estou cansado de meu gemido, e não acho descanso."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim lhe dirás: Assim diz o SENHOR: Eis que o que edifiquei eu destruo; e o que plantei eu arranco, até toda esta terra."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tu buscarias para ti grandezas? Não [as] busques; porque eis que eu trago o mal sobre toda carne, diz o SENHOR, mas conservarei tua vida em todos os lugares para onde fores."
                 }
             ]

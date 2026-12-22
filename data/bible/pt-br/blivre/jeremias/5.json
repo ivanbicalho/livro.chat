@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Correi pelas ruas de Jerusalém, e olhai agora, e informai-vos, e buscai em suas praças, [para ver] se achais algum homem, se há alguém que faça juízo, que busque a verdade; e eu a perdoarei."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E ainda que digam: Vive o SENHOR; contudo juram falsamente."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ah SENHOR, por acaso teus olhos não [enxergam] a verdade? Tu os feriste, mas não lhes doeu; tu os consumiste, mas não aceitaram receber correção; endureceram seus rostos mais que rocha; não quiseram se converter."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Eu porém disse: Certamente eles são pobres; enlouqueceram, pois não conhecem o caminho do SENHOR, o juízo de seu Deus."
                 }
             ]
@@ -42,8 +42,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Irei aos grandes, e falarei com eles; porque eles conhecem o caminho do SENHOR, o juízo de seu Deus.Porém eles também quebraram o jugo; [também] romperam as amarras."
+                    "speaker": "jeremiah",
+                    "text": "Irei aos grandes, e falarei com eles; porque eles conhecem o caminho do SENHOR, o juízo de seu Deus. Porém eles também quebraram o jugo; [também] romperam as amarras."
                 }
             ]
         },
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Por isso um leão do bosque os ferirá; um lobo do deserto os destruirá; um leopardo vigiará sobre suas cidades; qualquer um que delas sair, será despedaçado; pois suas transgressões se multiplicaram, foram numerosas suas infidelidades."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Como te perdoaria por isto? Teus filhos me deixaram, e juram pelo que não é Deus. Eu os saciei, porém eles adulteraram, e se aglomeraram em casa de prostitutas."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "[Como] cavalos bem alimentados, levantam-se pela manhã; cada um relinchava à mulher de seu próximo."
                 }
             ]
@@ -78,8 +78,8 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Não teria eu de fazer visitação sobre isto?diz o SENHOR. De uma nação como esta não vingaria minha alma?"
+                    "speaker": "god",
+                    "text": "Não teria eu de fazer visitação sobre isto? diz o SENHOR. De uma nação como esta não vingaria minha alma?"
                 }
             ]
         },
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Subi seus muros, e destruí; mas não destruais por completo. Tirai os ramos de seus muros, porque não pertencem ao SENHOR."
                 }
             ]
@@ -96,8 +96,8 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois a casa de Israel e a casa de Judá traíram enganosamente contra mim,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Pois a casa de Israel e a casa de Judá traíram enganosamente contra mim, diz o SENHOR."
                 }
             ]
         },
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Negaram ao SENHOR, e disseram: Não é ele; não virá mal sobre nós; não veremos espada, nem fome;"
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "e até os profetas serão [como] o vento, pois a palavra não está neles; assim acontecerá a eles mesmos."
                 }
             ]
@@ -123,8 +123,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto assim diz o SENHOR Deus dos exércitos: Visto que falastes esta palavra, eis que tornarei minhas palavras em tua boca em fogo, e a este povo será lenha; e [o fogo] os consumirá."
+                    "speaker": "jeremiah",
+                    "text": "Portanto assim diz o SENHOR Deus dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Visto que falastes esta palavra, eis que tornarei minhas palavras em tua boca em fogo, e a este povo será lenha; e [o fogo] os consumirá."
                 }
             ]
         },
@@ -132,8 +136,8 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eis que trarei sobre vós uma nação de longe, ó casa de Israel,diz o SENHOR; uma nação forte, nação bastante antiga; uma nação cuja língua não saberás, e o que falarem não entenderás."
+                    "speaker": "god",
+                    "text": "Eis que trarei sobre vós uma nação de longe, ó casa de Israel, diz o SENHOR; uma nação forte, nação bastante antiga; uma nação cuja língua não saberás, e o que falarem não entenderás."
                 }
             ]
         },
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Sua aljava é como uma sepultura aberta; todos eles são poderosos."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E comerão tua colheita e teu pão, que teus filhos e tuas filhas comeriam; comerão tuas ovelhas e tuas vacas, comerão tuas vides e tuas figueiras; e derrubarão por meio da espada tuas cidades fortes em que confias."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém naqueles dias, diz o SENHOR, não vos acabarei por completo."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que quando disserdes: Por que o SENHOR nosso Deus fez conosco todas estas coisas? Então lhes dirás: Assim como vós me abandonastes e servistes a deuses estrangeiros em vossa terra, assim também servireis a estrangeiros numa terra que não é vossa."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Anunciai isto na casa de Jacó, e fazei com que isto se ouça em Judá, dizendo:"
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ouvi agora isto, ó povo tolo e insensato, que têm olhos e não veem, que têm ouvidos e não ouvem:"
                 }
             ]
@@ -195,8 +199,8 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por acaso não me temereis?diz o SENHOR; Não vos assombrareis perante mim, que pus a areia por limite ao mar por ordenança eterna, a qual não passará? Ainda que se levantarem suas ondas, mas elas não prevalecerão; ainda que bramem, não a passarão."
+                    "speaker": "god",
+                    "text": "Por acaso não me temereis? diz o SENHOR; Não vos assombrareis perante mim, que pus a areia por limite ao mar por ordenança eterna, a qual não passará? Ainda que se levantarem suas ondas, mas elas não prevalecerão; ainda que bramem, não a passarão."
                 }
             ]
         },
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém este povo tem coração teimoso e rebelde; viraram-se, e se foram."
                 }
             ]
@@ -213,7 +217,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Nem sequer dizem em seu coração: Temamos agora ao SENHOR nosso Deus, que dá chuva temporã e tardia em seu tempo; os tempos estabelecidos da ceifa ele nos guarda."
                 }
             ]
@@ -222,7 +226,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vossas perversidades têm desviado estas coisas; e vossos pecados afastaram de vós o bem."
                 }
             ]
@@ -231,7 +235,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque foram achados perversos em meu povo; eles espiavam como quem põe laços; puseram armadilhas para prenderem homens."
                 }
             ]
@@ -240,7 +244,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Como uma gaiola cheia de pássaros, assim estão suas casas cheias de engano: assim eles se fizeram grandes e ricos."
                 }
             ]
@@ -249,7 +253,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eles se engordaram e ficaram lustrosos, e ultrapassaram os limites das obras do mal; não julgam causa nenhuma, [nem sequer] a causa do órfão; porém fizeram-se prósperos; nem julgam o direito dos necessitados."
                 }
             ]
@@ -258,7 +262,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso eu não [os] puniria por causa disto? Diz o SENHOR; e de tal nação não se vingará minha alma?"
                 }
             ]
@@ -267,7 +271,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Uma coisa espantosa e horrível está sendo feita na terra:"
                 }
             ]
@@ -276,7 +280,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Os profetas profetizam falsamente, e os sacerdotes exercem liderança por suas próprias mãos; e meu povo assim o quer. Mas o que fareis quando isto chegar ao fim?"
                 }
             ]

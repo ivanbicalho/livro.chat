@@ -7,7 +7,7 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "No princípio do reinado de Jeoaquim ,filho de Josias, rei de Judá, veio do SENHOR esta palavra a Jeremias, dizendo:"
+                    "text": "No princípio do reinado de Jeoaquim, filho de Josias, rei de Judá, veio do SENHOR esta palavra a Jeremias, dizendo:"
                 }
             ]
         },
@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim me disse o SENHOR: Faz para ti amarras e jugos, e os põe sobre teu pescoço;"
+                    "speaker": "jeremiah",
+                    "text": "Assim me disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Faz para ti amarras e jugos, e os põe sobre teu pescoço;"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E envia-os ao rei de Edom, ao rei de Moabe, ao rei dos filhos de Amom, ao rei de Tiro, e ao rei de Sidom, pelas mãos dos mensageiros que vêm a Jerusalém a Zedequias, rei de Judá."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E manda-lhes que digam a seus senhores: Assim diz o SENHOR dos exércitos, Deus de Israel: Assim direis a vossos senhores:"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu fiz a terra, o homem, e os animais que estão sobre a face da terra, com meu grande poder e com meu braço estendido, e a dou a quem for do meu agrado."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E agora dei todas estas terras na mão de Nabucodonosor, rei de Babilônia, meu servo, e até mesmo os animais do campo eu lhe dei, para que o sirvam."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E todas as nações servirão a ele, a seu filho, e ao filho de seu filho, até que também venha o tempo de sua própria terra; então servirá a muitas nações e grandes reis."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que a nação e o reino que não servir a Nabucodonosor, rei da Babilônia, e que não puser seu pescoço sob do jugo do rei de Babilônia, então com espada, com fome e com pestilência castigarei tal nação, diz o SENHOR, até que eu os consuma por meio de sua mão."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E vós não deis ouvidos a vossos profetas, nem a vossos adivinhos, nem a vossos sonhos, nem a vossos videntes, nem a vossos encantadores, que vos falam, dizendo: Não servireis ao rei da Babilônia."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois eles vos profetizam mentiras, para vos afastardes de vossa terra, e para que eu vos afugente, e pereçais."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas a nação que pôr seu pescoço sob o jugo do rei da Babilônia, e o servir, a essa eu deixarei ficar em seu terra, e a cultivará, e nela habitará diz o SENHOR."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E falei também a Zedequias, rei de Judá, conforme todas estas palavras, dizendo: Ponde vossos pescoços sob o jugo do rei da Babilônia, e servi a ele e a seu povo; então vivereis."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Por que morreríeis, tu e teu povo, pela espada, pela fome, pela pestilência, tal como disse o SENHOR sobre a nação que não servir ao rei da Babilônia?"
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Não escuteis as palavras dos profetas que vos falam, dizendo: Não servireis ao rei da Babilônia; pois eles vos profetizam mentiras."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois eu não os enviei, diz o SENHOR, e eles profetizam falsamente em meu nome, para que eu vos afugente, e pereçais, vós e os profetas que vos profetizam."
                 }
             ]
@@ -141,8 +145,12 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Também falei aos sacerdotes e a todo este povo, dizendo: Assim diz o SENHOR: Não escuteis as palavras de vossos profetas, que vos profetizam, dizendo: Eis que os vasos da casa do SENHOR voltarão da Babilônia em breve. Pois eles vos profetizam mentiras."
+                    "speaker": "jeremiah",
+                    "text": "Também falei aos sacerdotes e a todo este povo, dizendo: Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não escuteis as palavras de vossos profetas, que vos profetizam, dizendo: Eis que os vasos da casa do SENHOR voltarão da Babilônia em breve. Pois eles vos profetizam mentiras."
                 }
             ]
         },
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Não escuteis a eles; servi ao rei de Babilônia, e então vivereis; por que se tornaria esta cidade em deserto?"
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Porém se eles são profetas, e se a palavra do SENHOR é com eles, orem agora ao SENHOR dos exércitos, que os objetos de valor que restaram na casa do SENHOR, na casa do rei de Judá, e em Jerusalém, não vão para a Babilônia."
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Porque assim diz o SENHOR dos exércitos quanto às colunas, ao mar, às bases, e ao restante dos objetos de valor que restaram nesta cidade,"
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Que Nabucodonosor, rei da Babilônia, não tomou, quando levou cativo de Jerusalém a Babilônia a Jeconias, filho de Jeoaquim, rei de Judá, e a todos os nobres de Judá e de Jerusalém;"
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Assim pois diz o SENHOR dos exércitos, Deus de Israel, quanto aos objetos de valor que restaram [na] casa do SENHOR, e [na] casa do rei de Judá, e [em] Jerusalém:"
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Para a Babilônia serão levados, e ali ficarão até o dia em que eu os punirei, diz o SENHOR; então depois eu os farei subir, e os restituirei a este lugar."
                 }
             ]

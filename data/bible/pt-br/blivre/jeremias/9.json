@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ah, se minha cabeça se tornasse em águas, e meus olhos em um manancial de águas! Então eu choraria dia e noite pelos mortos da filha de meu povo."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ah, se houvesse para mim no deserto uma hospedaria para caminhantes! Então eu deixaria o meu povo, e me afastaria deles; pois todos eles são adúlteros, são um bando de traiçoeiros."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eles estendem suas línguas, como [se] lhes fossem arcos, para atirarem mentira; e se fortaleceram na terra, mas não por meio da verdade; porque se avançam de mal em mal, e não me conhecem, diz o SENHOR."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Guardai-vos cada um de seu amigo, nem em irmão algum tende confiança: porque todo irmão só faz enganar, e todo amigo anda com falsidades."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E cada um engana a seu amigo, e não falam a verdade; ensinaram sua língua a falar mentira, e agem perversamente até se cansarem."
                 }
             ]
@@ -51,8 +51,8 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Tua habitação é em meio ao engano; por meio do engano se negam a me conhecer,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Tua habitação é em meio ao engano; por meio do engano se negam a me conhecer, diz o SENHOR."
                 }
             ]
         },
@@ -60,8 +60,12 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto assim diz o SENHOR dos exércitos: Eis que que eu os fundirei, e os provarei; pois de que [outra maneira] agiria eu com a filha de meu povo?"
+                    "speaker": "jeremiah",
+                    "text": "Portanto assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que que eu os fundirei, e os provarei; pois de que [outra maneira] agiria eu com a filha de meu povo?"
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A língua deles é uma flecha mortífera, que fala engano; com sua boca fala paz com seu próximo, mas em seu interior lhe arma ciladas."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso eu não os puniria por estas coisas? Diz o SENHOR. Por acaso minha alma não se vingaria de tal nação?"
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Sobre os montes levantarei choro e pranto, e lamentação as moradas do deserto; porque foram desoladas até não haver quem [por ali] passe, nem [ali] se ouve bramido de gado; desde as aves do céu e até os animais da terra fugiram, e foram embora."
                 }
             ]
@@ -96,8 +100,8 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E tornarei Jerusalém em amontoados [de pedras] ,para morada de chacais; e tornarei as cidades de Judá em ruínas, de modo que não haja morador."
+                    "speaker": "god",
+                    "text": "E tornarei Jerusalém em amontoados [de pedras], para morada de chacais; e tornarei as cidades de Judá em ruínas, de modo que não haja morador."
                 }
             ]
         },
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Quem é homem sábio, que entenda isto? E a quem falou a boca do SENHOR, para que possa anunciá-lo? Por que razão a terra pereceu, queimada como deserto, de modo que não há quem [nela] passe?"
                 }
             ]
@@ -114,8 +118,12 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E disse o SENHOR: Foi porque abandonaram minha lei, que dei diante deles, nem deram ouvidos a minha voz, nem caminharam conforme a ela;"
+                    "speaker": "jeremiah",
+                    "text": "E disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Foi porque abandonaram minha lei, que dei diante deles, nem deram ouvidos a minha voz, nem caminharam conforme a ela;"
                 }
             ]
         },
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ao invés disso, eles seguiram atrás da teimosia de seu coração, e atrás dos Baalins, que seus pais lhes ensinaram."
                 }
             ]
@@ -132,8 +140,12 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso assim diz o SENHOR dos exércitos, Deus de Israel: Eis que a este povo eu lhes darei de comer absinto, e lhes darei de beber água de fel."
+                    "speaker": "jeremiah",
+                    "text": "Por isso assim diz o SENHOR dos exércitos, Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que a este povo eu lhes darei de comer absinto, e lhes darei de beber água de fel."
                 }
             ]
         },
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os espalharei entre nações que nem eles, nem seus pais conheceram; e mandarei espada atrás deles, até que eu os acabe."
                 }
             ]
@@ -150,8 +162,12 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Considerai, e chamai carpideiras, que venham; e enviai as mais hábeis, que venham:"
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Considerai, e chamai carpideiras, que venham; e enviai as mais hábeis, que venham:"
                 }
             ]
         },
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E se apressem, e levantem pranto sobre nós, e desfaçam-se nossos olhos em lágrimas, e nossas pálpebras se destilem em águas."
                 }
             ]
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Porque uma voz de pranto foi ouvida de Sião: Como fomos destruídos! Nós nos tornamos muito envergonhados, por termos deixado a terra, por nossas moradas terem sido arruinadas."
                 }
             ]
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ouvi pois, vós mulheres, a palavra do SENHOR, e vossos ouvidos recebam a palavra de sua boca; e ensinai pranto a vossas filhas, e cada uma lamentação a sua companheira."
                 }
             ]
@@ -186,7 +202,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Porque a morte subiu a nossas janelas, [e] entrou em nossos palácios; para arrancar os meninos das ruas, os rapazes das praças."
                 }
             ]
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fala: Assim disse o SENHOR: Os cadáveres dos homens cairão como esterco sobre a face do campo, e como espigas de cereal atrás do ceifeiro, que não há quem as recolha."
                 }
             ]
@@ -204,8 +220,12 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Não se orgulhe o sábio em sua sabedoria, nem o valente se orgulhe em sua valentia, nem o rico se orgulhe em suas riquezas."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não se orgulhe o sábio em sua sabedoria, nem o valente se orgulhe em sua valentia, nem o rico se orgulhe em suas riquezas."
                 }
             ]
         },
@@ -213,8 +233,8 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas aquele que se orgulhar, orgulhe-se nisto: em me entender e me conhecer, que eu sou o SENHOR, que faço bondade, juízo, e justiça na terra; porque destas coisas eu me agrado,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Mas aquele que se orgulhar, orgulhe-se nisto: em me entender e me conhecer, que eu sou o SENHOR, que faço bondade, juízo, e justiça na terra; porque destas coisas eu me agrado, diz o SENHOR."
                 }
             ]
         },
@@ -222,7 +242,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que vêm dias, diz o SENHOR, em que castigarei todo circunciso e todo incircunciso:"
                 }
             ]
@@ -231,7 +251,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A Egito, a Judá, a Edom, aos filhos de Amom e de Moabe, e a todos os dos cantos mais distantes, que moram no deserto; pois todas as nações são incircuncisas; mas toda a casa de Israel é incircuncisa no coração."
                 }
             ]

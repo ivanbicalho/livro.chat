@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E aconteceu no mesmo ano, no princípio do reinado de Zedequias, rei de Judá, no quarto ano, no quinto mês, que Hananias, filho de Azur, profeta que era de Gibeom, falou para mim na casa do SENHOR diante dos sacerdotes e de todo o povo, dizendo:"
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hananiah_azzur",
                     "text": "Assim fala o SENHOR dos exércitos, Deus de Israel, dizendo: Quebrarei o jugo do rei da Babilônia."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hananiah_azzur",
                     "text": "Dentro do tempo de dois anos, trarei de volta a este lugar todos os objetos de valor da casa do SENHOR, que Nabucodonosor, rei da Babilônia, tomou deste lugar para os levar à Babilônia;"
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hananiah_azzur",
                     "text": "E eu trarei de volta a este lugar a Jeconias filho de Jeoaquim, rei de Judá, e a todos os levados cativos de Judá que entraram na Babilônia, diz o SENHOR; pois quebrarei o jugo do rei da Babilônia."
                 }
             ]
@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse, pois, o profeta Jeremias: Amém! Assim o faça o SENHOR! Que o SENHOR confirme as tuas palavras, com que profetizaste; para que os objetos de valor da casa do SENHOR, e sejam trazidos de volta todos os cativos da Babilônia para este lugar."
+                    "text": "Disse, pois, o profeta Jeremias:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Amém! Assim o faça o SENHOR! Que o SENHOR confirme as tuas palavras, com que profetizaste; para que os objetos de valor da casa do SENHOR, e sejam trazidos de volta todos os cativos da Babilônia para este lugar."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Porém ouve agora esta palavra, que eu falo aos teus ouvidos e aos ouvidos de todo o povo:"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Os profetas que foram antes de mim e antes de ti, desde os tempos antigos, profetizaram contra muitas terras e grandes reinos, guerra, aflição, e pestilência."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "O profeta que profetizar paz, quando suceder a palavra daquele profeta, será reconhecido tal profeta, que o SENHOR verdadeiramente o enviou."
                 }
             ]
@@ -97,7 +101,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falou Hananias diante dos olhos de todo o povo, dizendo: Assim diz o SENHOR: Desta maneira quebrarei o jugo de Nabucodonosor, rei da Babilônia, dentro do tempo de dois anos, de sobre o pescoço de todas as nações. E Jeremias saiu dali."
+                    "text": "E falou Hananias diante dos olhos de todo o povo, dizendo:"
+                },
+                {
+                    "speaker": "hananiah_azzur",
+                    "text": "Assim diz o SENHOR: Desta maneira quebrarei o jugo de Nabucodonosor, rei da Babilônia, dentro do tempo de dois anos, de sobre o pescoço de todas as nações."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jeremias saiu dali."
                 }
             ]
         },
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vai, e fala a Hananias, dizendo: Assim diz o SENHOR: Jugos de madeira quebraste, mas farás em seu lugar jugos de ferro."
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque assim diz o SENHOR dos exércitos, Deus de Israel: Jugo de ferro pus sobre o pescoço de todas estas nações, para que sirvam a Nabucodonosor rei da Babilônia, e a ele servirão; e até os animais do campo eu lhe dei."
                 }
             ]
@@ -133,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o profeta Jeremias ao profeta Hananias: Agora ouve, Hananias: o SENHOR não te enviou, porém tu fizeste este povo confiar em mentiras."
+                    "text": "E disse o profeta Jeremias ao profeta Hananias:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Agora ouve, Hananias: o SENHOR não te enviou, porém tu fizeste este povo confiar em mentiras."
                 }
             ]
         },
@@ -141,8 +157,12 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso assim diz o SENHOR: Eis que eu te expulso de sobre a face da terra; morrerás neste ano, porque falaste rebelião contra o SENHOR."
+                    "speaker": "jeremiah",
+                    "text": "Por isso assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu te expulso de sobre a face da terra; morrerás neste ano, porque falaste rebelião contra o SENHOR."
                 }
             ]
         },

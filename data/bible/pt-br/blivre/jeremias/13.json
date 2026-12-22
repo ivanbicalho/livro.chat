@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim me disse o SENHOR: Vai, e compra para ti um cinto de linho, e o põe sobre teus lombos; e não o metas em água."
+                    "speaker": "jeremiah",
+                    "text": "Assim me disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Vai, e compra para ti um cinto de linho, e o põe sobre teus lombos; e não o metas em água."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E comprei o cinto conforme à palavra do SENHOR, e o pus sobre meus lombos."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E veio a mim a palavra do SENHOR pela segunda vez, dizendo:"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma o cinto que compraste, que está sobre teus lombos, levanta-te, e vai ao Eufrates, e ali o escondes na fenda de uma rocha."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Então eu fui, e o escondi em Eufrates, como o SENHOR tinha me mandado."
                 }
             ]
@@ -51,8 +55,12 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E sucedeu, que ao fim de muitos dias, o SENHOR me disse: Levanta-te, vai ao Eufrates, e toma dali o cinto que ali te mandei esconder."
+                    "speaker": "jeremiah",
+                    "text": "E sucedeu, que ao fim de muitos dias, o SENHOR me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te, vai ao Eufrates, e toma dali o cinto que ali te mandei esconder."
                 }
             ]
         },
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Então fui ao Eufrates, cavei, e tomei o cinto do lugar de onde o havia escondido; e eis que o cinto tinha se apodrecido; para nada mais prestava."
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Então veio a mim palavra do SENHOR, dizendo:"
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim diz o SENHOR: assim farei apodrecer a arrogância de Judá, e a grande arrogância de Jerusalém,"
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Este povo maligno, que recusa ouvir minhas palavras, que caminha conforme a teimosia de seu coração, e segue atrás de deuses estrangeiros para lhes servir, e para se encurvar a eles; e tal será como este cinto, que para nenhuma coisa presta."
                 }
             ]
@@ -96,8 +104,8 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim como o cinto está junto aos lombos do homem, assim fiz juntar a mim toda a casa de Israel e toda a casa de Judá,diz o SENHOR, para que me fossem por povo e por nome, e por louvor e por glória; porém não [quiseram] escutar."
+                    "speaker": "god",
+                    "text": "Porque assim como o cinto está junto aos lombos do homem, assim fiz juntar a mim toda a casa de Israel e toda a casa de Judá, diz o SENHOR, para que me fossem por povo e por nome, e por louvor e por glória; porém não [quiseram] escutar."
                 }
             ]
         },
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso dize-lhes esta palavra: Assim diz o SENHOR, Deus de Israel: Todo odre se encherá de vinho. E te dirão: Por acaso nós não sabemos muito bem que todo odre se encherá de vinho?"
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Então dize-lhes: Assim diz o SENHOR: Eis que eu encherei de embriaguez todos os moradores desta terra, e aos reis que se sentam sobre o trono de Davi, e aos sacerdotes e aos profetas, e a todos os moradores de Jerusalém;"
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu os despedaçarei um contra o outro, e juntamente os pais com os filhos, diz o SENHOR; não perdoarei, nem pouparei, nem terei compaixão; nada me impedirá de destruí-los."
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Escutai e ouvi: não sejais arrogantes, pois o SENHOR falou."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Dai glória ao SENHOR vosso Deus, antes que ele faça escurecer, e antes que vossos pés tropecem nos montes no meio da escuridão, e espereis luz, e ele a torne em sombra de morte e cause trevas."
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Mas se não ouvirdes isto, minha alma chorará em segredo por causa de [vossa] arrogância; e chorando amargamente, meus olhos se desfarão em lágrimas, porque o rebanho do SENHOR foi levado cativo."
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Dize ao rei e à rainha-mãe: Humilhai-vos, sentai-vos rebaixados; porque a coroa de vossa glória já caiu de vossas cabeças."
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "As cidades do Negueve estão fechadas, e ninguém há que [as] abra; toda Judá foi levada, ela foi levada cativa por completo."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Levantai vossos olhos, e vede os que vêm do norte; onde está o rebanho que te foi dado, a ovelhas de tua glória?"
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "O que dirás quando ele te punir? Pois tu os ensinaste a serem príncipes e cabeça sobre ti. Por acaso as dores não te tomarão, como uma mulher em parto?"
                 }
             ]
@@ -195,8 +203,8 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E quando disseres em teu coração: Por que estas coisas me aconteceram? [A resposta é] : Foi pela grandeza de tua maldade que tuas roupas foram descobertas, e foste violentada."
+                    "speaker": "jeremiah",
+                    "text": "E quando disseres em teu coração: Por que estas coisas me aconteceram? [A resposta é]: Foi pela grandeza de tua maldade que tuas roupas foram descobertas, e foste violentada."
                 }
             ]
         },
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Pode o negro mudar a sua pele, ou o leopardo suas manchas? Assim também podeis vós fazer o bem, sendo tão acostumados a praticar o mal?"
                 }
             ]
@@ -213,7 +221,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto eu os espalharei como os restos de palha que passam com o vento do deserto."
                 }
             ]
@@ -222,7 +230,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Isto é o que terás, a porção de tuas medidas que te reservo, diz o SENHOR; pois tu te esqueceste de mim, e confiaste na mentira."
                 }
             ]
@@ -231,7 +239,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Asim também eu descobrirei também tuas roupas até sobre teu rosto, e tua desonra ficará à mostra;"
                 }
             ]
@@ -240,7 +248,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu vi as tuas abominações: teus adultérios, teus relinchos, a maldade de tua prostituição sobre os morros no campo. Ai de ti, Jerusalém! Até quando continuarás sem te purificares?"
                 }
             ]

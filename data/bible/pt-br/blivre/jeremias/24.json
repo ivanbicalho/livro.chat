@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "O SENHOR me mostrou, e eis dois cestos de figos postos diante do templo do SENHOR, depois de Nabucodonosor, rei da Babilônia, haver levado cativo a Jeconias, filho de Jeoaquim, rei de Judá, e aos príncipes de Judá, e aos carpinteiros e ferreiros de Jerusalém, e os ter trazido à Babilônia."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Um cesto [tinha] figos muito bons, como os primeiros figos a ficarem maduros; e a outra cesta tinha figos muito ruins, que não podiam ser comidos de tão ruins."
                 }
             ]
@@ -24,8 +24,16 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E disse-me o SENHOR: O que tu vês, Jeremias? E eu disse: Figos: os figos bons, muito bons; e os ruins, muito ruins, que de tão ruins não podem ser comidos."
+                    "speaker": "jeremiah",
+                    "text": "E disse-me o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O que tu vês, Jeremias?"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "E eu disse: Figos: os figos bons, muito bons; e os ruins, muito ruins, que de tão ruins não podem ser comidos."
                 }
             ]
         },
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Então veio a mim palavra do SENHOR, dizendo:"
                 }
             ]
@@ -42,8 +50,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR Deus de Israel: Tal como a estes bons figos, assim [também] conhecerei aos levados de Judá cativos, aos quais mandei embora deste lugar à terra de Caldeus, para o bem [deles] ."
+                    "speaker": "god",
+                    "text": "Assim diz o SENHOR Deus de Israel: Tal como a estes bons figos, assim [também] conhecerei aos levados de Judá cativos, aos quais mandei embora deste lugar à terra de Caldeus, para o bem [deles]."
                 }
             ]
         },
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E porei meus olhos sobre eles para o bem, e os farei voltar a esta terra; eu os edificarei, e não os destruirei; eu os plantarei, e não os arrancarei."
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E lhes darei coração para que me conheçam, que eu sou o SENHOR; e eles serão meu povo, e eu lhes serei seu Deus; porque se converterão a mim de todo seu coração."
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tal como os figos ruins, que de tão ruins não podem ser comidos, assim diz o SENHOR, assim [também] farei a Zedequias rei de Judá, e a seus príncipes, e ao resto de Jerusalém que restarem nesta terra, e aos que habitam na terra do Egito."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os farei de motivo de horror para o mal a todos os reinos da terra; de insulto, de ditado, de ridículo, e de maldição a todos os lugares para onde eu os expulsei."
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E enviarei entre eles espada, fome, e pestilência, até que sejam eliminados de sobre a terra que dei a eles e a seus pais."
                 }
             ]

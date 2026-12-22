@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Disse-me, porém, o SENHOR: Ainda que Moisés e Samuel se pusessem diante de mim, minha boa vontade não seria com este povo. Lança-os de diante de mim, e saiam."
+                    "speaker": "jeremiah",
+                    "text": "Disse-me, porém, o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ainda que Moisés e Samuel se pusessem diante de mim, minha boa vontade não seria com este povo. Lança-os de diante de mim, e saiam."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que, quando te perguntarem: Para onde sairemos? Tu lhes dirás: Assim diz o SENHOR: Os que são para a morte, para a morte; e os que são para a espada, para a espada; e os que são para a fome, para a fome; e os que são para o cativeiro, para o cativeiro."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois eu lhes darei quatro tipos de castigos, diz o SENHOR: espada para matar, cães para despedaçar, e aves do céu e animais da terra para devorar e para destruir."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E farei deles que sejam motivo de horror a todos os reinos da terra, por causa de Manassés filho de Ezequias rei de Judá, pelo que ele fez em Jerusalém."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois quem terá compaixão de ti, ó Jerusalém? Ou quem se entristecerá por tua causa? Ou quem se desviaria para perguntar se estás bem?"
                 }
             ]
@@ -51,8 +55,8 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Tu me deixaste, diz o SENHOR, voltaste para trás [de mim] ; por isso estenderei minha mão contra ti, e te destruirei; já estou cansado de sentir pena."
+                    "speaker": "god",
+                    "text": "Tu me deixaste, diz o SENHOR, voltaste para trás [de mim]; por isso estenderei minha mão contra ti, e te destruirei; já estou cansado de sentir pena."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu os padejarei com pá até as portas da terra, [e os] deixarei sem filhos; destruirei meu povo, pois não voltaram atrás de seus caminhos."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Suas viúvas se multiplicaram mais que a areia dos mares; eu lhes trouxe sobre a mãe dos rapazes um destruidor ao meio dia; sobre ela eu fiz cair de angústia e terrores."
                 }
             ]
@@ -78,8 +82,8 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Enfraqueceu-se a que teve sete filhos; a sua alma perdeu o fôlego; seu sol se lhe pôs, sendo ainda de dia; envergonhou-se, e ficou humilhada; e os que dela restarem, eu os entregarei a espada diante de seus inimigos,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Enfraqueceu-se a que teve sete filhos; a sua alma perdeu o fôlego; seu sol se lhe pôs, sendo ainda de dia; envergonhou-se, e ficou humilhada; e os que dela restarem, eu os entregarei a espada diante de seus inimigos, diz o SENHOR."
                 }
             ]
         },
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ai de mim, minha mãe, que me geraste homem de brigas e homem de confrontos a toda a terra! Nunca lhes emprestei a juros, nem deles emprestado; e [mesmo assim] todos eles me amaldiçoam."
                 }
             ]
@@ -96,8 +100,12 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Disse o SENHOR: Certamente eu te livrarei para o bem; certamente intervirei por ti no tempo do mal, e no tempo de angústia, por causa do inimigo."
+                    "speaker": "jeremiah",
+                    "text": "Disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Certamente eu te livrarei para o bem; certamente intervirei por ti no tempo do mal, e no tempo de angústia, por causa do inimigo."
                 }
             ]
         },
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pode, por acaso o ferro [comum] quebrar o ferro do norte, ou o bronze?"
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tuas riquezas e teus tesouros darei ao despojo por preço nenhum, por todos os teus pecados, e em todos os teus limites;"
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E [te] levarei com teus inimigos a uma terra que não conheces; porque fogo se acendeu em minha ira, que arderá sobre vós."
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Tu sabes, ó SENHOR; lembra-te de mim, visita-me, e vinga-me de meus perseguidores. Na lentidão de tua ira não me elimines; tu sabes que é por causa de ti que sofro insultos."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Achando-se tuas palavras, logo eu as comi; e tua palavra me foi por prazer e por alegria a meu coração; pois me chamo pelo teu nome, ó SENHOR Deus dos exércitos."
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Não me sentei em companhia de zombadores, nem [com eles] me alegrei; por causa de tua mão, eu me sentei sozinho, pois me encheste de indignação."
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Por que minha dor é contínua, e minha ferida intratável, que não permite cura? Por acaso serias tu para mim como uma ilusão, como águas que não se pode confiar?"
                 }
             ]
@@ -168,8 +176,12 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto assim diz o SENHOR: Se te converteres, eu te restaurarei, e diante de mim estarás; e se tirares o que é de precioso ao invés do vil, serás como minha boca. Convertam-se eles a ti, e tu não te convertas a eles."
+                    "speaker": "jeremiah",
+                    "text": "Portanto assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Se te converteres, eu te restaurarei, e diante de mim estarás; e se tirares o que é de precioso ao invés do vil, serás como minha boca. Convertam-se eles a ti, e tu não te convertas a eles."
                 }
             ]
         },
@@ -177,8 +189,8 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois eu te porei para este povo [para seres] como um forte muro de bronze; e lutarão contra ti, mas não te vencerão; pois eu estou contigo para te guardar e te livrar,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Pois eu te porei para este povo [para seres] como um forte muro de bronze; e lutarão contra ti, mas não te vencerão; pois eu estou contigo para te guardar e te livrar, diz o SENHOR."
                 }
             ]
         },
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eu te livrarei da mão dos maus, e te resgatarei da mão dos terríveis."
                 }
             ]

@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Sobre os filhos de Amom.Assim diz o SENHOR: Por acaso Israel não tem filhos, nem tem herdeiro? Por que, pois, Malcã tomou posse de Gade, e seu povo habitou em suas cidades?"
+                    "text": "Sobre os filhos de Amom."
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por acaso Israel não tem filhos, nem tem herdeiro? Por que, pois, Malcã tomou posse de Gade, e seu povo habitou em suas cidades?"
                 }
             ]
         },
@@ -15,8 +23,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto eis que vêm dias,diz o SENHOR, em que farei ouvir em Rabá dos filhos de Amom clamor de guerra; e se tornará em um amontoado de ruínas, e suas vilas serão queimadas a fogo; e Israel tomará posse daqueles que tinham lhes tomado, disse o SENHOR."
+                    "speaker": "god",
+                    "text": "Portanto eis que vêm dias, diz o SENHOR, em que farei ouvir em Rabá dos filhos de Amom clamor de guerra; e se tornará em um amontoado de ruínas, e suas vilas serão queimadas a fogo; e Israel tomará posse daqueles que tinham lhes tomado, disse o SENHOR."
                 }
             ]
         },
@@ -24,7 +32,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Uiva, ó Hesbom, porque Ai é destruída; clamai, ó filhas de Rabá, vesti-vos de sacos, lamentai, e rodeai pelas cercas, porque Malcã irá em cativeiro, seus sacerdotes e juntamente seus príncipes."
                 }
             ]
@@ -33,8 +41,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por que te orgulhas dos vales? Teu vale se desfez, ó filha rebelde, que confia em seus tesouros, [dizendo] : Quem virá contra mim?"
+                    "speaker": "god",
+                    "text": "Por que te orgulhas dos vales? Teu vale se desfez, ó filha rebelde, que confia em seus tesouros, [dizendo]: Quem virá contra mim?"
                 }
             ]
         },
@@ -42,8 +50,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eis que trago medo sobre ti,diz o Senhor o SENHOR dos exércitos, de todos os que estão ao redor de ti; e sereis forçados a fugir, cada um por si, e não haverá quem consiga reunir os que andam sem rumo."
+                    "speaker": "god",
+                    "text": "Eis que trago medo sobre ti, diz o Senhor o SENHOR dos exércitos, de todos os que estão ao redor de ti; e sereis forçados a fugir, cada um por si, e não haverá quem consiga reunir os que andam sem rumo."
                 }
             ]
         },
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas depois disso restaurarei os filhos de Amom de seu infortúnio, diz o SENHOR."
                 }
             ]
@@ -61,7 +69,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Sobre Edom.Assim diz o SENHOR dos exércitos: Por acaso não há mais sabedoria em Temã? Pereceu o conselho dos prudentes? Estragou-se sua sabedoria?"
+                    "text": "Sobre Edom."
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por acaso não há mais sabedoria em Temã? Pereceu o conselho dos prudentes? Estragou-se sua sabedoria?"
                 }
             ]
         },
@@ -69,7 +85,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fugi, voltai-vos, escondei-vos em profundezas para habitar, ó moradores de Dedã; porque trarei sobre ele a calamidade de Esaú no tempo [em que] eu o punir."
                 }
             ]
@@ -78,7 +94,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se recolhedores de uva viessem contra ti, por acaso não deixarão sobras? Se ladrões de noite [viessem] não te danificariam [apenas] o que achassem suficiente?"
                 }
             ]
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas eu despirei a Esaú, descobrirei seus esconderijos, e não poderá se esconder; será destruída sua descendência, e também seus irmãos e seus vizinhos; e deixará de existir."
                 }
             ]
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Deixa teus órfãos, eu os criarei; e em mim confiarão tuas viúvas."
                 }
             ]
@@ -105,8 +121,12 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois assim diz o SENHOR: Eis que os que não estavam condenados a beberem do cálice, certamente o beberão; e ficarias tu impune por completo? Não ficarás impune, e certamente beberás."
+                    "speaker": "jeremiah",
+                    "text": "Pois assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que os que não estavam condenados a beberem do cálice, certamente o beberão; e ficarias tu impune por completo? Não ficarás impune, e certamente beberás."
                 }
             ]
         },
@@ -114,8 +134,8 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois jurei por mim mesmo,diz o SENHOR, que Bozra se tornará em espanto, humilhação, deserto e maldição; e todas as suas cidades se tornarão desolações perpétuas."
+                    "speaker": "god",
+                    "text": "Pois jurei por mim mesmo, diz o SENHOR, que Bozra se tornará em espanto, humilhação, deserto e maldição; e todas as suas cidades se tornarão desolações perpétuas."
                 }
             ]
         },
@@ -123,8 +143,8 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Ouvi uma notícia do SENHOR que um mensageiro foi às nações, [para dizer] : Juntai-vos, e vinde contra ela, e levantai-vos para a guerra."
+                    "speaker": "jeremiah",
+                    "text": "Ouvi uma notícia do SENHOR que um mensageiro foi às nações, [para dizer]: Juntai-vos, e vinde contra ela, e levantai-vos para a guerra."
                 }
             ]
         },
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque eis te fiz pequeno entre as nações, desprezado entre os homens."
                 }
             ]
@@ -141,8 +161,8 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O terror que tu causas te enganou, assim como a arrogância de teu coração; tu que habitas nas cavernas das rochas, que tens a altura dos montes; ainda que levantes teu ninho como a águia, de lá eu te derrubarei,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "O terror que tu causas te enganou, assim como a arrogância de teu coração; tu que habitas nas cavernas das rochas, que tens a altura dos montes; ainda que levantes teu ninho como a águia, de lá eu te derrubarei, diz o SENHOR."
                 }
             ]
         },
@@ -150,7 +170,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim Edom servirá de espanto; todo aquele que passar por ela se espantará, e assoviará por causa de todas as suas pragas."
                 }
             ]
@@ -159,8 +179,8 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Tal como a destruição de Sodoma e de Gomorra, e de suas cidades vizinhas,diz o SENHOR, ninguém habitará ali, nem filho de homem morará nela."
+                    "speaker": "god",
+                    "text": "Tal como a destruição de Sodoma e de Gomorra, e de suas cidades vizinhas, diz o SENHOR, ninguém habitará ali, nem filho de homem morará nela."
                 }
             ]
         },
@@ -168,7 +188,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que será como o leão que sobe da mata do Jordão contra a morada do forte; porque repentinamente o farei correr dela, e ordenarei contra ela a quem eu escolher; pois quem é semelhante a mim? E quem manda em mim? E quem é o pastor que pode subsistir diante de mim?"
                 }
             ]
@@ -177,7 +197,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Portanto ouvi o conselho do SENHOR, que ele determinou sobre Edom; e seus pensamentos, que decidiu sobre os moradores de Temã: Certamente os menores do rebanho os arrastarão, e destruirão suas moradas com eles."
                 }
             ]
@@ -186,7 +206,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "A terra treme do estrondo da queda deles; e o grito de sua voz foi ouvida até no mar Vermelho."
                 }
             ]
@@ -195,7 +215,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Eis que como águia subirá e voará, e estenderá suas asas sobre Bozra; e o coração dos guerreiros de Edom será naquele dia como o coração de mulher em dores de parto."
                 }
             ]
@@ -205,7 +225,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Sobre Damasco. Envergonharam-se Hamate e Arpade, porque ouviram más notícias; derreteram-se em mar de angústia, não podem se sossegar."
+                    "text": "Sobre Damasco."
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Envergonharam-se Hamate e Arpade, porque ouviram más notícias; derreteram-se em mar de angústia, não podem se sossegar."
                 }
             ]
         },
@@ -213,7 +237,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Enfraquecida está Damasco; virou-se para fugir, e foi tomada de medo; angústia e dores a tomaram, como de mulher que está de parto."
                 }
             ]
@@ -222,7 +246,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Como não foi abandonada a famosa cidade, a cidade de minha alegria?"
                 }
             ]
@@ -231,8 +255,8 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso seus rapazes cairão em suas ruas, e todos os homens de guerra serão mortos naquele dia,diz o SENHOR dos exércitos."
+                    "speaker": "god",
+                    "text": "Por isso seus rapazes cairão em suas ruas, e todos os homens de guerra serão mortos naquele dia, diz o SENHOR dos exércitos."
                 }
             ]
         },
@@ -240,7 +264,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E acenderei fogo no muro de Damasco, que consumirá as casas de Ben-Hadade."
                 }
             ]
@@ -250,7 +274,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Sobre Quedar e dos reinos de Hazor, os quais Nabucodonosor, rei da Babilônia, feriu.Assim diz o SENHOR: Levantai-vos, subi contra Quedar, e destruí os filhos de oriente."
+                    "text": "Sobre Quedar e dos reinos de Hazor, os quais Nabucodonosor, rei da Babilônia, feriu."
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levantai-vos, subi contra Quedar, e destruí os filhos de oriente."
                 }
             ]
         },
@@ -258,7 +290,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tomarão suas tendas e seu gados; suas cortinas, e todos os seus vasos; e seus camelos, levarão para si; e lhes gritarão: O medo está ao redor."
                 }
             ]
@@ -267,7 +299,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fugi, afastai-vos para muito longe, buscai profundezas para habitar, ó moradores de Hazor, diz o SENHOR; porque Nabucodonosor, rei da Babilônia, tomou conselho contra vós, e pensou um plano contra vós."
                 }
             ]
@@ -276,8 +308,8 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Levantai-vos, subi contra uma nação tranquila, que habita em segurança,diz o SENHOR, que nem têm portas nem ferrolhos, que vivem sozinhos."
+                    "speaker": "god",
+                    "text": "Levantai-vos, subi contra uma nação tranquila, que habita em segurança, diz o SENHOR, que nem têm portas nem ferrolhos, que vivem sozinhos."
                 }
             ]
         },
@@ -285,8 +317,8 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E seus serão camelos para presa, e a multidão de seus gados para despojo; e os espalharei por todos os lados, até os cantos mais distantes; e por todos os lados lhes trarei sua ruína,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "E seus serão camelos para presa, e a multidão de seus gados para despojo; e os espalharei por todos os lados, até os cantos mais distantes; e por todos os lados lhes trarei sua ruína, diz o SENHOR."
                 }
             ]
         },
@@ -294,7 +326,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E Hazor se tornará uma morada de chacais, desolada para sempre; ninguém habitará ali, nem filho de homem morará nela."
                 }
             ]
@@ -312,7 +344,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim diz o SENHOR dos exércitos: Eis que quebrarei o arco de Elão, o principal de seu poder."
                 }
             ]
@@ -321,7 +353,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E trarei sobre Elão os quatro ventos dos quatro cantos do céu, e os espalharei por todos estes ventos; não haverá nação para onde não venham exilados de Elão."
                 }
             ]
@@ -330,8 +362,8 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E farei com que Elão tenha medo diante de seus inimigos, e diante dos que buscam [tirar] sua vida; e trarei o mal sobre eles, o furor de minha ira,diz o SENHOR; e mandarei a espada atrás deles, até que os acabe por completo."
+                    "speaker": "god",
+                    "text": "E farei com que Elão tenha medo diante de seus inimigos, e diante dos que buscam [tirar] sua vida; e trarei o mal sobre eles, o furor de minha ira, diz o SENHOR; e mandarei a espada atrás deles, até que os acabe por completo."
                 }
             ]
         },
@@ -339,8 +371,8 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E porei meu trono em Elão, e destruirei dali o rei e os príncipes,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "E porei meu trono em Elão, e destruirei dali o rei e os príncipes, diz o SENHOR."
                 }
             ]
         },
@@ -348,7 +380,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas será nos últimos dias, que restaurarei Elão de seu infortúnio, diz o SENHOR."
                 }
             ]

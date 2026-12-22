@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Desde o ano treze de Josias, filho de Amom, rei de Judá, até este dia, isto é, há vinte e três anos, tem vindo a mim a palavra do SENHOR; e eu tenho vos falado, insistentemente vos falando; porém vós não escutastes."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E o SENHOR enviou a vós todos seus servos os profetas, insistentemente os enviando; porém vos não escutastes, nem inclinastes vossos ouvidos para escutar,"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Quando diziam: Convertei-vos agora, cada um de seu mau caminho, e da maldade de vossas ações, e habitai na terra que o SENHOR deu a vós e a vossos pais para todo o sempre;"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E não segui deuses estrangeiros, para os servirdes e encurvardes a eles, nem me provoqueis à ira com a obra de vossas mãos; para que eu não vos faça mal."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém vós não me destes ouvidos, diz o SENHOR, para me provocardes à ira com a obra de vossas mãos, para o vosso mal."
                 }
             ]
@@ -69,8 +69,12 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Portanto assim diz o SENHOR dos exércitos: Visto quanto não tendes ouvido minhas palavras,"
+                    "speaker": "jeremiah",
+                    "text": "Portanto assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Visto quanto não tendes ouvido minhas palavras,"
                 }
             ]
         },
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eu enviarei, e tomarei a todas as famílias do norte, diz o SENHOR, e a Nabucodonosor rei de Babilônia, meu servo, e os trarei contra esta terra, e contra seus moradores, e contra todas estas nações ao redor; e os destruirei, e os farei de espanto, assovio, e de desolações perpétuas."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E eliminarei dentre eles a voz de júbilo e voz de alegria, voz de noivo e voz de noiva, o ruído das pedras de moer, e a luz de lâmpada."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E toda esta terra se tornará em desolação, [e] em espanto; e estas nações servirão ao rei da Babilônia [por] setenta anos."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que, quando os setenta anos forem completados, punirei ao rei da Babilônia e àquela nação por sua maldade, diz o SENHOR, assim como a terra dos Caldeus; e a tornarei em desolações para sempre."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E trarei sobre aquela terra todas as minhas palavras que falado contra ela: tudo o que está escrito neste livro, que Jeremias profetizou contra todas as nações."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque também deles se servirão muitas nações e grandes reis; assim lhes pagarei conforme seus feitos, conforme a obra de suas mãos."
                 }
             ]
@@ -132,8 +136,12 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim me disse o SENHOR Deus de Israel: Toma de minha mão este copo de vinho do [meu] furor, e dá de beber dele a todas as nações às quais eu te envio."
+                    "speaker": "jeremiah",
+                    "text": "Porque assim me disse o SENHOR Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Toma de minha mão este copo de vinho do [meu] furor, e dá de beber dele a todas as nações às quais eu te envio."
                 }
             ]
         },
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E beberão, tremerão, e enlouquecerão, por causa da espada que eu envio entre eles."
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E eu tomei o copo da mão do SENHOR, e dei de beber a todas as nações às quais o SENHOR tinha me enviado:"
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "A Jerusalém, às cidades de Judá; e a seus reis e seus príncipes, para torná-los em desolação, em espanto, em assovio, e em maldição, tal como é hoje;"
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "A Faraó rei do Egito, e a seus servos, seus príncipes, e a todo o seu povo;"
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E a todas os [povos ali] misturados; e a todos os reis da terra de Uz, e a todos os reis da terra dos filisteus, e a Asquelom, Gaza, e Ecrom; e aos restantes de Asdode;"
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "A Edom, Moabe, e aos filhos de Amom;"
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E a todos os reis de Tiro, e a todos os reis da Sidom, e aos reis dos litorais que estão além do mar;"
                 }
             ]
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E a Dedã, e Tema, e Buz, e a todos os dos cantos mais distantes."
                 }
             ]
@@ -213,7 +221,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E a todos os reis de Arábia, e a todos os reis dos povos misturados que habitam no deserto;"
                 }
             ]
@@ -222,7 +230,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E a todos os reis de Zinri, e a todos os reis de Elão, e a todos os reis de Média;"
                 }
             ]
@@ -231,7 +239,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E a todos os reis do norte, os de perto e os de longe, tanto uns como os outros; e a todos os reinos da terra que estão sobre a face da terra; e o rei de Sesaque beberá depois deles."
                 }
             ]
@@ -240,7 +248,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois tu lhes dirás: Assim diz o SENHOR dos exércitos, Deus de Israel: Bebei, e embriagai-vos, vomitai, caí, e não vos levanteis, por causa da espada que eu envio entre vós."
                 }
             ]
@@ -249,7 +257,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que, se não querem tomar o copo de tua mão para beber, então tu lhes dirás: Assim diz o SENHOR dos exércitos: Certamente bebereis;"
                 }
             ]
@@ -258,7 +266,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois eis que na cidade que se chama pelo meu nome eu começo a castigar; e vós ficaríeis impunes? Não ficareis impunes, porque eu estou chamando espada contra todos os moradores da terra, diz o SENHOR dos exércitos."
                 }
             ]
@@ -267,7 +275,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu, pois, profetizarás a eles todas estas palavras, e lhes dirás: O SENHOR bramará desde o alto, e levantará sua voz a sua santa morada; bramará intensamente sobre sua morada; dará forte grito, tal como os que pisam as uvas, contra todos os moradores da terra."
                 }
             ]
@@ -276,7 +284,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Chegará o estrondo até o extremo da terra; porque o SENHOR disputa com as nações; entrará em juízo com todos; [e] entregará os perversos à espada, diz o SENHOR."
                 }
             ]
@@ -285,8 +293,12 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Eis que a calamidade sai de nação em nação, e uma grande tempestade se levantará desde os confins da terra."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que a calamidade sai de nação em nação, e uma grande tempestade se levantará desde os confins da terra."
                 }
             ]
         },
@@ -294,7 +306,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E os mortos pelo SENHOR naquele dia serão desde um extremo da terra até o outro extremo; não serão lamentados, nem recolhidos, nem sepultados; serão como esterco sobre a face da terra."
                 }
             ]
@@ -303,8 +315,8 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Uivai, pastores, e clamai; e revolvei-vos [na cinza] , líderes do rebanho; porque já se cumpriram vossos dias para serdes mortos; e sereis dispersos e caireis como um vaso precioso."
+                    "speaker": "jeremiah",
+                    "text": "Uivai, pastores, e clamai; e revolvei-vos [na cinza], líderes do rebanho; porque já se cumpriram vossos dias para serdes mortos; e sereis dispersos e caireis como um vaso precioso."
                 }
             ]
         },
@@ -312,7 +324,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E não haverá meio de fuga para os pastores, nem escape para os líderes do rebanho."
                 }
             ]
@@ -321,7 +333,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Haverá voz do grito dos pastores, e uivo dos lideres do rebanho; porque o SENHOR assolou os seus pastos."
                 }
             ]
@@ -330,7 +342,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E as pastagens quietas serão devastadas por causa do furor da ira do SENHOR."
                 }
             ]
@@ -339,7 +351,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ele deixou seu abrigo tal como filhote de leão; pois assolada foi a terra deles, pelo furor do opressor, e pelo furor de sua ira."
                 }
             ]

@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém o rei Zedequias mandou a Jucal filho de Selemias, e a Sofonias filho de Maaseias sacerdote, para que dissessem ao profeta Jeremias: Roga agora por nós ao SENHOR nosso Deus."
+                    "text": "Porém o rei Zedequias mandou a Jucal filho de Selemias, e a Sofonias filho de Maaseias sacerdote, para que dissessem ao profeta Jeremias:"
+                },
+                {
+                    "speaker": "jehucal_zephaniah",
+                    "text": "Roga agora por nós ao SENHOR nosso Deus."
                 }
             ]
         },
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim diz o SENHOR Deus de Israel: Assim direis ao rei de Judá, que vos enviou a mim para me perguntar: Eis que o exército de Faraó que saiu para vosso socorro voltará a sua terra, ao Egito."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os caldeus voltarão, e lutarão contra esta cidade; e a tomarão, e a queimarão a fogo."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim diz o SENHOR: Não enganeis vossas almas, dizendo: Sem dúvida os caldeus irão embora de nós; pois não irão."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque mesmo se ferísseis todo o exército dos caldeus que lutam contra vós, e restassem deles [apenas] homens feridos, ainda assim cada um se levantaria em sua tenda, e queimaria esta cidade a fogo."
                 }
             ]
@@ -115,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém quando ele chegou à porta de Benjamim, estava ali um capitão dos da guarda, cujo nome era Jerias, filho de Selemias, filho de Hananias; o qual prendeu ao profeta Jeremias, dizendo: Estás te rendendo aos caldeus."
+                    "text": "Porém quando ele chegou à porta de Benjamim, estava ali um capitão dos da guarda, cujo nome era Jerias, filho de Selemias, filho de Hananias; o qual prendeu ao profeta Jeremias, dizendo:"
+                },
+                {
+                    "speaker": "irijah",
+                    "text": "Estás te rendendo aos caldeus."
                 }
             ]
         },
@@ -124,7 +132,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse Jeremias diz: Não é verdade; eu não estou me rendendo aos caldeus. Porém ele não lhe deu ouvidos; em vez disso, Jerias prendeu a Jeremias, e o levou aos príncipes."
+                    "text": "E disse Jeremias diz:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Não é verdade; eu não estou me rendendo aos caldeus."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém ele não lhe deu ouvidos; em vez disso, Jerias prendeu a Jeremias, e o levou aos príncipes."
                 }
             ]
         },
@@ -151,7 +167,27 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O rei Zedequias enviou, e mandou trazê-lo; e o rei lhe perguntou em sua casa em segredo, e disse: Há [alguma] palavra do SENHOR? E Jeremias disse: Há. E ele disse: Na mão do rei da Babilônia serás entregue."
+                    "text": "O rei Zedequias enviou, e mandou trazê-lo; e o rei lhe perguntou em sua casa em segredo, e disse:"
+                },
+                {
+                    "speaker": "zedekiah",
+                    "text": "Há [alguma] palavra do SENHOR?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Jeremias disse:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Há."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Na mão do rei da Babilônia serás entregue."
                 }
             ]
         },
@@ -160,7 +196,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse mais Jeremias ao rei Zedequias: Em que pequei contra ti, contra teus servos, e contra este povo, para que me pusésseis no cárcere?"
+                    "text": "Disse mais Jeremias ao rei Zedequias:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "Em que pequei contra ti, contra teus servos, e contra este povo, para que me pusésseis no cárcere?"
                 }
             ]
         },
@@ -168,7 +208,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E onde estão vossos profetas que vos profetizavam, dizendo: Não virá o rei da Babilônia contra vós, nem contra esta terra?"
                 }
             ]
@@ -177,7 +217,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Agora pois, ouve, por favor, ó rei, meu senhor: chegue, por favor, minha súplica diante de ti, e não me deixes voltar à casa do escriba Jônatas, para que eu não morra ali."
                 }
             ]

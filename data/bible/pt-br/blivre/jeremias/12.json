@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Justo és tu, SENHOR, mesmo quando eu discuto contigo; falarei, porém, de juízos contigo. Por que o caminho dos perversos prospera, e todos os que agem enganosamente têm boa vida?"
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Tu os plantaste, e firmaram raízes; eles progridem, e dão fruto; tu estás perto de suas bocas, porém longe de seus sentimentos."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Mas tu, SENHOR, me conheces; tu me vês, e provas o meu coração para contigo. Arranca-os como a ovelhas para o matadouro, e reserva-os para o dia da matança."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Até quando lamentará a terra, e a erva de todo o campo ficará seca? Pela maldade dos que nela habitam, os animais e as aves perecem; porque dizem: Ele não verá ele nosso fim."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se ao correres com os que estão a pé, eles te cansam, como competirás com os cavalos? E se [somente] em terra de paz te sentes seguro, como agirás tu nos matagais junto ao Jordão?"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque até teus irmãos e a casa de teu pai passaram a agir traiçoeiramente contra ti, até eles gritaram atrás de ti. Não creias neles, quando te falarem coisas boas."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Deixei minha casa, abandonei minha herança, entreguei a amada de minha alma nas mãos de seus inimigos."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Minha herança se tornou para mim como um leão na floresta: ela levantou sua voz contra mim; por isso que eu a odeio."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não é minha herança para mim uma ave de rapina de muitas cores? Não estão contra ela aves de rapina ao redor? Vinde, ajuntai-vos, todas os animais do campo, vinde para devorá-la."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Muitos pastores destruíram minha vinha, pisaram meu campo; tornaram meu campo desejado em um deserto devastado."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tornaram-no em desolação, e lamenta a mim, desolado; toda a terra está desolada, porque ninguém há que pense [nisso] no coração."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Sobre todos os lugares altos do deserto vieram destruidores; porque a espada do SENHOR devora desde um extremo da terra até o outro extremo; não haverá paz para nenhuma carne."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Semearam trigo, e ceifarão espinhos; cansaram-se, mas não tiveram proveito algum. Envergonhai-vos de vossos frutos, por causa da ardente ira do SENHOR."
                 }
             ]
@@ -123,8 +123,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR quanto a todos os meus maus vizinhos, que tocam a minha herança, a qual dei por herança a meu povo Israel: Eis que eu os arrancarei de sua terra, e arrancarei a casa de Judá do meio deles."
+                    "speaker": "jeremiah",
+                    "text": "Assim diz o SENHOR quanto a todos os meus maus vizinhos, que tocam a minha herança, a qual dei por herança a meu povo Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu os arrancarei de sua terra, e arrancarei a casa de Judá do meio deles."
                 }
             ]
         },
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que, depois de os arrancar, voltarei, terei compaixão deles, e os farei voltar cada um à sua herança, e cada um à sua terra."
                 }
             ]
@@ -141,8 +145,8 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E será que, se cuidadosamente aprenderem os caminhos de meu povo, para jurar em meu nome, [dizendo] : Vive o SENHOR, assim como ensinaram a meu povo a jurar por Baal; eles serão edificados em meio do meu povo."
+                    "speaker": "god",
+                    "text": "E será que, se cuidadosamente aprenderem os caminhos de meu povo, para jurar em meu nome, [dizendo]: Vive o SENHOR, assim como ensinaram a meu povo a jurar por Baal; eles serão edificados em meio do meu povo."
                 }
             ]
         },
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém, se não quiserem ouvir, arrancarei à tal nação por completo, e a destruirei, diz o SENHOR."
                 }
             ]

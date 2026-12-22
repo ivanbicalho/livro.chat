@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E foi no dia seguinte que Pasur tirou a Jeremias do tronco. Disse-lhe então Jeremias: O SENHOR não chama teu nome Pasur, mas sim “Terror por todos os lados”."
+                    "text": "E foi no dia seguinte que Pasur tirou a Jeremias do tronco. Disse-lhe então Jeremias:"
+                },
+                {
+                    "speaker": "jeremiah",
+                    "text": "O SENHOR não chama teu nome Pasur, mas sim “Terror por todos os lados”."
                 }
             ]
         },
@@ -33,8 +37,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim diz o SENHOR: Eis que eu farei de ti um terror a ti mesmo, e a todos os teus amigos; e cairão pelo espada de seus inimigos, e teus olhos o verão; e a todo Judá entregarei na mão do rei da Babilônia, e os levará cativos a Babilônia, e os ferirá à espada."
+                    "speaker": "jeremiah",
+                    "text": "Porque assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu farei de ti um terror a ti mesmo, e a todos os teus amigos; e cairão pelo espada de seus inimigos, e teus olhos o verão; e a todo Judá entregarei na mão do rei da Babilônia, e os levará cativos a Babilônia, e os ferirá à espada."
                 }
             ]
         },
@@ -42,7 +50,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Entregarei também toda a riqueza desta cidade, e todo seu trabalho, e todas suas coisas preciosas; e entregarei todos os tesouros dos reis de Judá nas mãos de seus inimigos, e os saquearão, e os tomarão, e os levarão a Babilônia."
                 }
             ]
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tu, Pasur, e todos os moradores de tua casa ireis ao cativeiro, e entrarás na Babilônia, e ali morrerás; e ali serás sepultado, tu, e todos os teus amigos, aos quais profetizaste falsamente."
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Persuadiste-me, ó SENHOR, e eu fiquei persuadido; mais forte foste que eu, e prevaleceste; sirvo de escárnio o dia todo; cada deles zomba de mim."
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Pois desde que falo, grito; eu clamo violência e destruição; pois a palavra do SENHOR tem me servido de insulto e zombaria o dia todo."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Então eu disse: Não me lembrarei dele, nem falarei mais em seu nome; porém [ela] foi em meu coração como um fogo ardente contido em meus ossos; resisti até me cansar, mas não pude."
                 }
             ]
@@ -87,8 +95,8 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque ouço a murmuração de muitos, temor por todos os lados: Anunciai, e anunciaremos. Todos os meus amigos observam meu manquejar, [dizendo] : Talvez se enganará; então prevaleceremos contra ele, e nos vingaremos dele."
+                    "speaker": "jeremiah",
+                    "text": "Porque ouço a murmuração de muitos, temor por todos os lados: Anunciai, e anunciaremos. Todos os meus amigos observam meu manquejar, [dizendo]: Talvez se enganará; então prevaleceremos contra ele, e nos vingaremos dele."
                 }
             ]
         },
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Mas o SENHOR está comigo como temível guerreiro; por isso meus perseguidores tropeçarão, e não prevalecerão; eles serão muito envergonhados, por não terem agido prudentemente; [terão] humilhação perpétua, que jamais será esquecida."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Tu, SENHOR dos exércitos, que examinas o justo, que vês os sentimentos e pensamentos, faz-me ver a tua vingança sobre eles; pois a ti revelei a minha causa."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Cantai ao SENHOR, louvai ao SENHOR; pois ele livra a alma do necessitado da mão dos malfeitores."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Maldito seja o dia em que nasci! O dia em que minha mãe me teve não seja bendito!"
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Maldito seja o homem que deu as novas a meu pai, dizendo, Um filho macho te nasceu, trazendo-lhe assim muita alegria."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "E seja tal homem como as cidades que o SENHOR assolou sem se arrepender; e ouça gritos de manhã, e clamores ao meio dia;"
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Por ele não ter me matado no ventre, de modo que minha mãe teria sido minha sepultura, e o ventre uma gravidez perpétua."
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Para que saí do ventre? Para ver trabalho e dor, e meus dias serem gastos com vergonha?"
                 }
             ]

@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Preparai os escudos maior e o menor, e vinde à guerra."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Selai os cavalos, e subi, vós os cavaleiros, e apresentai-vos com capacetes; limpai as lanças, vesti-vos de couraças."
                 }
             ]
@@ -42,8 +42,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por que razão vejo os medrosos tornando atrás? E seus guerreiros são abatidos, e vão fugindo, sem olharem para trás; o terror está por todos os lados,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Por que razão vejo os medrosos tornando atrás? E seus guerreiros são abatidos, e vão fugindo, sem olharem para trás; o terror está por todos os lados, diz o SENHOR."
                 }
             ]
         },
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não fuja o ligeiro, nem escape o guerreiro; para o norte, junto à margem do rio do Eufrates, tropeçaram e caíram."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Quem é este que sobe como o Nilo, cujas águas se movem como rios?"
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "O Egito vem subindo como o Nilo, e [suas] águas se agitam como rios, e disse: Subirei, [e] cobrirei a terra; destruirei a cidade, e os que nela habitam."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Subi, cavalos, e rangei, carruagens; e saiam os guerreiros; os de Cuxe e os de Pute que tomam escudo, e os de Lude que tomam e encurvam o arco."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Porém esse dia pertence ao Senhor DEUS dos exércitos, o dia de vingança, para ele se vingar de seus adversários; e a espada devorará, se fartará, e se embriagará do sangue deles; pois o Senhor DEUS dos exércitos tem [para si] um sacrifício na terra do norte, junto ao rio Eufrates."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Sobe a Gileade, e toma bálsamo, ó virgem filha do Egito; em vão multiplicas os remédios, [pois] não há cura para ti."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "As nações ouviram da tua vergonha, e teu clamor encheu a terra: pois um guerreiro tropeçou contra [outro] guerreiro, e ambos juntamente caíram."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Anunciai no Egito, e declarai em Migdol; declarai também em Nofe e em Tafnes; dizei: Firma uma posição, e prepara-te; pois a espada está para devorar o que há ao redor de ti."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Por que teus guerreiros foram derrubados? Não puderam ficar de pé, pois o SENHOR os empurrou."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ele multiplicou os que tropeçaram; caíram cada um sobre o outro, e disseram: Levanta-te e voltemo-nos a nosso povo, e à terra de nosso nascimento, por causa da espada opressora."
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jeremiah",
                     "text": "Ali gritarão: O Faraó rei do Egito, é [apenas] um barulho; ele deixou passar o tempo determinado."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vivo eu, diz o Rei, cujo nome é EU-SOU dos exércitos, que como o Tabor entre os montes, e como o Carmelo no mar, assim ele virá."
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Faz para ti a bagagem para a ida ao cativeiro, ó moradora, filha do Egito; porque Nofe se tornará em desolação, e será devastada até não haver ali morador."
                 }
             ]
@@ -177,7 +177,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "O Egito é uma bezerra formosa; mas a mosca carniceira vem do norte."
                 }
             ]
@@ -186,7 +186,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Até seus soldados mercenários em meio dela são como bezerros cevados; porém também eles se virarão para trás, e juntamente fugirão; eles não permanecerão em postos, porque o dia de sua ruína, o tempo de sua punição, veio sobre eles."
                 }
             ]
@@ -195,7 +195,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Seu ruído sairá como de serpente; pois [seus inimigos] virão com poder; a ela virão com machados, como se fossem cortadores de lenha."
                 }
             ]
@@ -204,8 +204,8 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Cortarão o seu bosque,diz o SENHOR, ainda que não possam ser contados; porque são mais que gafanhotos, não se pode enumerá- los."
+                    "speaker": "god",
+                    "text": "Cortarão o seu bosque, diz o SENHOR, ainda que não possam ser contados; porque são mais que gafanhotos, não se pode enumerá- los."
                 }
             ]
         },
@@ -213,7 +213,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A filha do Egito será envergonhada; entregue será nas mãos do povo do norte."
                 }
             ]
@@ -222,8 +222,12 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Diz o SENHOR dos exércitos, Deus de Israel: Eis que eu punirei a Amom de Nô, a Faraó e ao Egito; a seus deuses e a seus reis; tanto a Faraó como aos que nele confiam."
+                    "speaker": "jeremiah",
+                    "text": "Diz o SENHOR dos exércitos, Deus de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que eu punirei a Amom de Nô, a Faraó e ao Egito; a seus deuses e a seus reis; tanto a Faraó como aos que nele confiam."
                 }
             ]
         },
@@ -231,8 +235,8 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E os entregarei nas mãos dos que buscam [tirar] sua vida, e nas mãos de Nabucodonosor rei de Babilônia, e nas mãos de seus servos; porém depois será habitada como nos dias anteriores,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "E os entregarei nas mãos dos que buscam [tirar] sua vida, e nas mãos de Nabucodonosor rei de Babilônia, e nas mãos de seus servos; porém depois será habitada como nos dias anteriores, diz o SENHOR."
                 }
             ]
         },
@@ -240,7 +244,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas tu não temas, meu servo Jacó, nem te espantes, ó Israel; porque eis que te salvarei desde [as terras] de longe, e teus descendentes da terra de seu cativeiro. E Jacó voltará, descansará, e viverá em paz; e não haverá quem o atemorize."
                 }
             ]
@@ -249,8 +253,8 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Tu, meu servo Jacó, não temas,diz o SENHOR; pois eu estou contigo; porque destruirei por completo todas as nações entre as quais eu te lancei; porem a ti não destruirei por completo, mas te castigarei com moderação, e não te deixarei impune."
+                    "speaker": "god",
+                    "text": "Tu, meu servo Jacó, não temas, diz o SENHOR; pois eu estou contigo; porque destruirei por completo todas as nações entre as quais eu te lancei; porem a ti não destruirei por completo, mas te castigarei com moderação, e não te deixarei impune."
                 }
             ]
         }
