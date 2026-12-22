@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E chegando o sábado, começou a ensinar na sinagoga; e muitos, quando o ouviram, espantavam-se, dizendo: De onde lhe [vem] estas coisas? E que sabedoria é esta que lhe foi dada? E tais maravilhas feitas por suas mãos?"
+                    "text": "E chegando o sábado, começou a ensinar na sinagoga; e muitos, quando o ouviram, espantavam-se, dizendo:"
+                },
+                {
+                    "speaker": "people_nazareth",
+                    "text": "De onde lhe [vem] estas coisas? E que sabedoria é esta que lhe foi dada? E tais maravilhas feitas por suas mãos?"
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
+                    "speaker": "people_nazareth",
+                    "text": "Não é este o carpinteiro, filho de Maria, e irmão de Tiago, de José, de Judas, e de Simão? E não estão aqui as suas irmãs conosco?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Não é este o carpinteiro, filho de Maria, e irmão de Tiago, de José, de Judas, e de Simão? E não estão aqui as suas irmãs conosco? E ofenderam-se nele."
+                    "text": "E ofenderam-se nele."
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes dizia: Todo profeta tem honra, menos em sua terra, entre os parentes, e em sua própria casa."
+                    "text": "E Jesus lhes dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Todo profeta tem honra, menos em sua terra, entre os parentes, e em sua própria casa."
                 }
             ]
         },
@@ -88,7 +100,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia-lhes: Onde quer que entrardes em alguma casa, ficai ali até que dali saiais."
+                    "text": "E dizia-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Onde quer que entrardes em alguma casa, ficai ali até que dali saiais."
                 }
             ]
         },
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E todos os que não vos receberem, nem vos ouvirem, quando sairdes dali, sacudi o pó que estiver debaixo de vossos pés, em testemunho contra eles."
                 }
             ]
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O rei Herodes ouviu falar disso (porque o nome de [Jesus] já era notório). E diziam: João Batista ressuscitou dos mortos, e por isso estas maravilhas operam nele."
+                    "text": "O rei Herodes ouviu falar disso (porque o nome de [Jesus] já era notório). E diziam:"
+                },
+                {
+                    "speaker": "rumor_people",
+                    "text": "João Batista ressuscitou dos mortos, e por isso estas maravilhas operam nele."
                 }
             ]
         },
@@ -133,7 +153,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Outros diziam: É Elias; e outros diziam: É profeta, como algum dos profetas."
+                    "text": "Outros diziam:"
+                },
+                {
+                    "speaker": "rumor_people",
+                    "text": "É Elias;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "e outros diziam:"
+                },
+                {
+                    "speaker": "rumor_people",
+                    "text": "É profeta, como algum dos profetas."
                 }
             ]
         },
@@ -142,7 +174,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando, porém, Herodes ouviu falar disso, falou: Ele é João, de quem cortei a cabeça. Ele ressuscitou ."
+                    "text": "Quando, porém, Herodes ouviu falar disso, falou:"
+                },
+                {
+                    "speaker": "herod_antipas",
+                    "text": "Ele é João, de quem cortei a cabeça. Ele ressuscitou ."
                 }
             ]
         },
@@ -160,7 +196,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pois João dizia a Herodes: Não te é lícito possuir a mulher do teu irmão."
+                    "text": "Pois João dizia a Herodes:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Não te é lícito possuir a mulher do teu irmão."
                 }
             ]
         },
@@ -196,7 +236,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então a filha dessa Herodias entrou dançando, e agradou a Herodes e aos que estavam sentados com ele. O rei disse à garota: Pede-me quanto quiseres, que eu darei a ti."
+                    "text": "Então a filha dessa Herodias entrou dançando, e agradou a Herodes e aos que estavam sentados com ele. O rei disse à garota:"
+                },
+                {
+                    "speaker": "herod_antipas",
+                    "text": "Pede-me quanto quiseres, que eu darei a ti."
                 }
             ]
         },
@@ -205,7 +249,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E jurou a ela: Tudo o que me pedirdes te darei, até a metade do meu reino."
+                    "text": "E jurou a ela:"
+                },
+                {
+                    "speaker": "herod_antipas",
+                    "text": "Tudo o que me pedirdes te darei, até a metade do meu reino."
                 }
             ]
         },
@@ -214,7 +262,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ela saiu, e perguntou à sua mãe: Que pedirei? E ela respondeu: A cabeça de João Batista."
+                    "text": "Então ela saiu, e perguntou à sua mãe:"
+                },
+                {
+                    "speaker": "herodias_daughter",
+                    "text": "Que pedirei?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela respondeu:"
+                },
+                {
+                    "speaker": "herodias",
+                    "text": "A cabeça de João Batista."
                 }
             ]
         },
@@ -223,7 +283,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E entrando ela logo apressadamente ao rei, pediu, dizendo: Quero que imediatamente me dês num prato a cabeça de João Batista."
+                    "text": "E entrando ela logo apressadamente ao rei, pediu, dizendo:"
+                },
+                {
+                    "speaker": "herodias_daughter",
+                    "text": "Quero que imediatamente me dês num prato a cabeça de João Batista."
                 }
             ]
         },
@@ -277,7 +341,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Vinde vós à parte a um lugar deserto, e descansai um pouco; pois havia muitos que iam e vinham, e não tinham tempo para comer."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vinde vós à parte a um lugar deserto, e descansai um pouco;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "pois havia muitos que iam e vinham, e não tinham tempo para comer."
                 }
             ]
         },
@@ -313,7 +385,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando já era tarde, os seus discípulos vieram a ele, e disseram: O lugar é deserto, e a hora já é tarde."
+                    "text": "E quando já era tarde, os seus discípulos vieram a ele, e disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "O lugar é deserto, e a hora já é tarde."
                 }
             ]
         },
@@ -321,7 +397,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "disciples",
                     "text": "Despede-os, para eles irem aos campos e aldeias circunvizinhos, e comprarem comida."
                 }
             ]
@@ -331,7 +407,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele respondeu: Dai-lhes vós mesmos de comer. E eles lhe responderam: Iremos, e compraremos duzentos denários de pão, para lhes darmos de comer?"
+                    "text": "Mas ele respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Dai-lhes vós mesmos de comer."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles lhe responderam:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Iremos, e compraremos duzentos denários de pão, para lhes darmos de comer?"
                 }
             ]
         },
@@ -340,7 +428,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Quantos pães tendes? Ide ver. Quando souberam, disseram: Cinco, e dois peixes."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quantos pães tendes? Ide ver."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Quando souberam, disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Cinco, e dois peixes."
                 }
             ]
         },
@@ -448,7 +548,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "pois todos o viam, e ficaram perturbados. Então logo falou com eles, dizendo: Tende coragem! Sou eu, não tenhais medo."
+                    "text": "pois todos o viam, e ficaram perturbados. Então logo falou com eles, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tende coragem! Sou eu, não tenhais medo."
                 }
             ]
         },

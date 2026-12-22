@@ -666,6 +666,34 @@ Mt 27:47, 27:49: "alguns" e "os outros" junto à cruz usam o mesmo id `cross_bys
 Mt 27:63: "chefes dos sacerdotes e fariseus" usa o id `council` (Jo 7 e 11), o mesmo grupo.
 Mt 28:5: novo id `tomb_angel`, separado de `tomb_angels` (Jo 20, dois anjos).
 Mt 1:19, 5:31, 6:19, 14:4, 18:33, 19:16, 22:8, 23:5, 23:13, 24:17, 25:34, 26:9, 27:12, 27:27: possíveis erros da fonte mantidos (ex.: "Não te lícito", "sevo colega", "alguém se aproximou-se", "Então o Rei dirá o rei", "Poisisso", "miltar", aspas não fechadas, parêntese solto). A lista pode não estar completa.
+Mc 1:24: a fala do homem com espírito imundo ficou com o novo id `synagogue_demoniac` (o homem); alternativa: um id próprio para o espírito.
+Mc 1:37: "disseram-lhe" usa o novo id `simon_companions` (Simão e os que estavam com ele); alternativa: `disciples`.
+Mc 2:10: "(disse ao paralítico)" ficou com o narrador, separado da fala de Jesus.
+Mc 2:16: "os escribas dos fariseus" usa o mesmo id `scribes` dos escribas de 2:6; alternativa: id novo.
+Mc 2:18: quem pergunta não é identificado; novo id `fasting_questioners`; alternativa: id para os discípulos de João e dos fariseus.
+Mc 3:11: novo id `unclean_spirits` para os espíritos imundos, com avatar simbólico (vulto de sombra).
+Mc 3:21: "porque diziam" foi atribuído aos familiares (`jesus_family`); alternativa: gente em geral.
+Mc 3:22, 3:30: novo id `jerusalem_scribes`, separado de `scribes` (Mt 9, Mc 2).
+Mc 3:32: o aviso sobre a família de Jesus ficou com `multitudes`; em Mt 12:47 é `crowd_voice`, porque lá é uma só pessoa.
+Mc 5:7-12: o homem e os demônios falam pelo mesmo id novo `legion` (retrato do homem); alternativa: ids separados.
+Mc 5:8: "Sai deste homem, espírito imundo" ficou com o narrador, por ser lembrança entre parênteses; alternativa: bolha de Jesus.
+Mc 6:14-15: as três opiniões sobre Jesus usam o mesmo id novo `rumor_people`; alternativa: um id para cada grupo.
+Mc 7:16, 9:44, 9:46, 11:26, 15:28: versículos omitidos na fonte ("—") ficaram com o narrador; talvez o site possa mostrá-los de outro jeito.
+Mc 7:19: "(Assim, ele declarou como limpas todas as comidas)" ficou com o narrador, como comentário do evangelista.
+Mc 7:28: a mulher siro-fenícia usa `canaanite_woman` ("Mulher cananeia", Mt 15), a mesma pessoa; o nome mostrado não aparece em Marcos.
+Mc 9:11: os que perguntam são só Pedro, Tiago e João, mas ficou `disciples`, como em Mt 17:10.
+Mc 9:38: novo id `john_apostle` para João falando sozinho; o id `john` fica para o autor das cartas (convenção da skill); se convier tratar como a mesma pessoa, unir depois.
+Mc 10:17, 10:20: usa `rich_young_man` (Mt 19), embora Marcos não diga que era jovem.
+Mc 10:49: "chamaram ao cego" ficou com o novo id `jericho_crowd`; alternativa: `disciples`.
+Mc 11:27-33: a delegação inclui os escribas, mas usa `chief_priests_elders`, como em Mt 21:23.
+Mc 12:28-33: novo id `wise_scribe`, separado de `law_expert` (Mt 22), porque aqui o escriba é elogiado.
+Mc 13:14: "(quem lê, entenda)" ficou dentro da fala de Jesus, como em Mt 24:15; alternativa: narrador.
+Mc 14:65: "Profetiza" ficou com `sanhedrin`, como em Mt 26:68; alternativa: um id para os que zombam.
+Mc 14:72: a lembrança das palavras de Jesus ficou com o narrador, como em Mt 26:75.
+Mc 14: as aspas em volta das falas foram retiradas (inclusive as repetidas ou não fechadas da fonte, 14:42, 14:58 e 14:70).
+Mc 15:39: novo id `centurion_cross`, separado de `centurion_guards` (Mt 27, centurião e guardas juntos).
+Mc 16:6-7: novo id `tomb_young_man` ("rapaz"), separado de `tomb_angel` (Mt 28).
+Mc 1:22, 3:21, 7:13, 8:23, 12:37, 13:5, 14:16, 15:46, 16:7: possíveis erros da fonte mantidos (ex.: "temautoridade", "stá", "é so eu filho", "Jesus, , começou", "osdiscípulos", "rolouuma"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

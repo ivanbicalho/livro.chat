@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E gritou em alta voz: Que tenho eu contigo Jesus, Filho do Deus Altíssimo? Imploro-te por Deus que não me atormentes."
+                    "text": "E gritou em alta voz:"
+                },
+                {
+                    "speaker": "legion",
+                    "text": "Que tenho eu contigo Jesus, Filho do Deus Altíssimo? Imploro-te por Deus que não me atormentes."
                 }
             ]
         },
@@ -79,7 +83,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então perguntou-lhe: Qual é o teu nome? E respondeu: Legião é o meu nome, porque somos muitos."
+                    "text": "Então perguntou-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Qual é o teu nome?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E respondeu:"
+                },
+                {
+                    "speaker": "legion",
+                    "text": "Legião é o meu nome, porque somos muitos."
                 }
             ]
         },
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [aqueles demônios] rogaram-lhe, dizendo: Manda-nos para aqueles porcos, para que entremos neles."
+                    "text": "E [aqueles demônios] rogaram-lhe, dizendo:"
+                },
+                {
+                    "speaker": "legion",
+                    "text": "Manda-nos para aqueles porcos, para que entremos neles."
                 }
             ]
         },
@@ -169,7 +189,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus ] se recusou, porém lhe disse: Vai para a tua casa, aos teus, e anuncia-lhes quão grandes coisas o Senhor fez contigo, e [como] teve misericórdia de ti."
+                    "text": "[Jesus ] se recusou, porém lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai para a tua casa, aos teus, e anuncia-lhes quão grandes coisas o Senhor fez contigo, e [como] teve misericórdia de ti."
                 }
             ]
         },
@@ -205,7 +229,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E implorava-lhe muito, dizendo: Minha filhinha está a ponto de morrer. [Rogo-te] que venhas pôr as mãos sobre ela, para que seja curada, e viva."
+                    "text": "E implorava-lhe muito, dizendo:"
+                },
+                {
+                    "speaker": "jairus",
+                    "text": "Minha filhinha está a ponto de morrer. [Rogo-te] que venhas pôr as mãos sobre ela, para que seja curada, e viva."
                 }
             ]
         },
@@ -250,7 +278,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pois dizia: Se tão somente tocar as suas roupas, serei curada."
+                    "text": "Pois dizia:"
+                },
+                {
+                    "speaker": "bleeding_woman",
+                    "text": "Se tão somente tocar as suas roupas, serei curada."
                 }
             ]
         },
@@ -268,7 +300,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus logo notou em si o poder que dele havia saído. Então virou-se na multidão, e perguntou: Quem tocou as minhas roupas?"
+                    "text": "Jesus logo notou em si o poder que dele havia saído. Então virou-se na multidão, e perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem tocou as minhas roupas?"
                 }
             ]
         },
@@ -277,7 +313,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seus discípulos lhe disseram: Eis que a multidão te aperta, e perguntas: Quem me tocou?"
+                    "text": "E seus discípulos lhe disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Eis que a multidão te aperta, e perguntas: Quem me tocou?"
                 }
             ]
         },
@@ -304,7 +344,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: Filha, a tua fé te salvou. Vai em paz, e estejas curada deste teu flagelo."
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Filha, a tua fé te salvou. Vai em paz, e estejas curada deste teu flagelo."
                 }
             ]
         },
@@ -313,7 +357,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Estando ele ainda falando, alguns vieram [da casa] do líder de sinagoga, e disseram: A tua filha já morreu; por que ainda estás incomodando o Mestre?"
+                    "text": "Estando ele ainda falando, alguns vieram [da casa] do líder de sinagoga, e disseram:"
+                },
+                {
+                    "speaker": "jairus_household",
+                    "text": "A tua filha já morreu; por que ainda estás incomodando o Mestre?"
                 }
             ]
         },
@@ -322,7 +370,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus, não dando atenção a essa palavra que havia sido falada, disse ao líder de sinagoga: Não temas; crê somente."
+                    "text": "Mas Jesus, não dando atenção a essa palavra que havia sido falada, disse ao líder de sinagoga:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não temas; crê somente."
                 }
             ]
         },
@@ -349,7 +401,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ao entrar, disse-lhes: Por que fazeis alvoroço e chorais? A menina não morreu, mas está dormindo."
+                    "text": "E ao entrar, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que fazeis alvoroço e chorais? A menina não morreu, mas está dormindo."
                 }
             ]
         },
@@ -367,7 +423,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele pegou a mão da menina, e lhe disse: “Talita cumi”, (que significa: “Menina, eu te digo, levanta-te”)."
+                    "text": "Ele pegou a mão da menina, e lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Talita cumi,"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "(que significa: “Menina, eu te digo, levanta-te”)."
                 }
             ]
         },

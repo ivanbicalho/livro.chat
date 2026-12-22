@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E diziam umas às outras: Quem rolará para nós a pedra da porta do sepulcro?"
+                    "text": "E diziam umas às outras:"
+                },
+                {
+                    "speaker": "tomb_women",
+                    "text": "Quem rolará para nós a pedra da porta do sepulcro?"
                 }
             ]
         },
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele lhes disse: Não vos espanteis. Vós buscais a Jesus Nazareno crucificado. Ele já ressuscitou, não está aqui. Eis aqui o lugar onde o puseram."
+                    "text": "Mas ele lhes disse:"
+                },
+                {
+                    "speaker": "tomb_young_man",
+                    "text": "Não vos espanteis. Vós buscais a Jesus Nazareno crucificado. Ele já ressuscitou, não está aqui. Eis aqui o lugar onde o puseram."
                 }
             ]
         },
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tomb_young_man",
                     "text": "Porém ide, dizei a seus discípulos e a Pedro, que ele vai adiante de para a Galileia; ali o vereis, como ele vos disse."
                 }
             ]
@@ -133,7 +141,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Ide por todo o mundo, pregai o Evangelho a toda criatura."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ide por todo o mundo, pregai o Evangelho a toda criatura."
                 }
             ]
         },
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem crer e for batizado será salvo; mas quem não crer será condenado."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E estes sinais seguirão aos que crerem: em meu nome expulsarão demônios; falarão novas línguas;"
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "pegarão serpentes com as mãos; e se beberem algo mortífero, não lhes fará dano algum; porão as mãos sobre os enfermos, e sararão."
                 }
             ]

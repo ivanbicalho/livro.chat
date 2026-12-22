@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele lhes respondeu: O que Moisés vos mandou?"
+                    "text": "Mas ele lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que Moisés vos mandou?"
                 }
             ]
         },
@@ -34,7 +38,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles disseram: Moisés permitiu escrever carta de divórcio, e deixá-la."
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "pharisees",
+                    "text": "Moisés permitiu escrever carta de divórcio, e deixá-la."
                 }
             ]
         },
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes respondeu: Foi pela dureza dos vossos corações que ele vos escreveu este mandamento."
+                    "text": "E Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Foi pela dureza dos vossos corações que ele vos escreveu este mandamento."
                 }
             ]
         },
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém, desde o princípio da criação, macho e fêmea ele os fez."
                 }
             ]
@@ -60,7 +72,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por isso, deixará o homem a seu pai e a [sua] mãe."
                 }
             ]
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E os dois serão uma [só] carne; assim, já não são dois, mas sim uma [só] carne."
                 }
             ]
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, o que Deus juntou, não separe o homem."
                 }
             ]
@@ -97,7 +109,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Qualquer um que deixar a sua mulher, e se casar com outra, adultera contra ela."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Qualquer um que deixar a sua mulher, e se casar com outra, adultera contra ela."
                 }
             ]
         },
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se ela deixar o seu marido, e se casar com outro, adultera."
                 }
             ]
@@ -124,7 +140,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus, vendo, indignou-se, e lhe disse: Deixai vir as crianças a mim, e não as impeçais; porque delas é o Reino de Deus."
+                    "text": "Porém Jesus, vendo, indignou-se, e lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Deixai vir as crianças a mim, e não as impeçais; porque delas é o Reino de Deus."
                 }
             ]
         },
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo, que qualquer um que não receber o Reino de Deus como criança, em maneira nenhuma nele entrará."
                 }
             ]
@@ -151,7 +171,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ele saiu para caminhar, um [homem] correu até ele; e pondo-se de joelhos diante dele, perguntou-lhe: Bom Mestre, que farei para herdar a vida eterna?"
+                    "text": "E quando ele saiu para caminhar, um [homem] correu até ele; e pondo-se de joelhos diante dele, perguntou-lhe:"
+                },
+                {
+                    "speaker": "rich_young_man",
+                    "text": "Bom Mestre, que farei para herdar a vida eterna?"
                 }
             ]
         },
@@ -160,7 +184,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: Por que me chamas bom? Ninguém é bom, a não ser um: Deus."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que me chamas bom? Ninguém é bom, a não ser um: Deus."
                 }
             ]
         },
@@ -168,7 +196,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Sabes os mandamentos: Não adulterarás; não matarás; não furtarás; não darás falso testemunho; não serás enganador; honra o teu pai e a [tua] mãe."
                 }
             ]
@@ -178,7 +206,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém ele lhe respondeu: Mestre, tudo isto guardei desde a minha juventude."
+                    "text": "Porém ele lhe respondeu:"
+                },
+                {
+                    "speaker": "rich_young_man",
+                    "text": "Mestre, tudo isto guardei desde a minha juventude."
                 }
             ]
         },
@@ -187,7 +219,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E olhando Jesus para ele, amou-o, e disse-lhe: Uma coisa te falta: vai, vende tudo quanto tens, e dá aos pobres; e terás um tesouro no céu; e vem, segue-me, toma [tua] cruz."
+                    "text": "E olhando Jesus para ele, amou-o, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Uma coisa te falta: vai, vende tudo quanto tens, e dá aos pobres; e terás um tesouro no céu; e vem, segue-me, toma [tua] cruz."
                 }
             ]
         },
@@ -205,7 +241,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Jesus olhando ao redor, disse a seus discípulos: Como é difícil aos que têm riquezas entrar no Reino de Deus!"
+                    "text": "Então Jesus olhando ao redor, disse a seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Como é difícil aos que têm riquezas entrar no Reino de Deus!"
                 }
             ]
         },
@@ -214,7 +254,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os discípulos se espantaram destas suas palavras; mas Jesus, voltando a responder, disse-lhes: Filhos, como é difícil entrar no Reino de Deus!"
+                    "text": "E os discípulos se espantaram destas suas palavras; mas Jesus, voltando a responder, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Filhos, como é difícil entrar no Reino de Deus!"
                 }
             ]
         },
@@ -222,7 +266,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mais fácil é passar um camelo pelo olho de uma agulha, do que entrar um rico no Reino de Deus."
                 }
             ]
@@ -232,7 +276,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles se espantavam ainda mais, dizendo uns para os outros: Quem, pois, poderá se salvar?"
+                    "text": "E eles se espantavam ainda mais, dizendo uns para os outros:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Quem, pois, poderá se salvar?"
                 }
             ]
         },
@@ -241,7 +289,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém, olhando Jesus para eles, disse: Para os seres humanos, é impossível; mas para Deus, não; porque para Deus tudo é possível."
+                    "text": "Porém, olhando Jesus para eles, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Para os seres humanos, é impossível; mas para Deus, não; porque para Deus tudo é possível."
                 }
             ]
         },
@@ -250,7 +302,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro começou a lhe dizer: Eis que nós deixamos tudo, e te seguimos."
+                    "text": "E Pedro começou a lhe dizer:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Eis que nós deixamos tudo, e te seguimos."
                 }
             ]
         },
@@ -259,7 +315,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus respondeu: Em verdade vos digo, que não há ninguém que tenha deixado casa, ou irmãos, ou irmãs, ou mãe, ou pai, ou filhos, ou campos, por amor de mim e do Evangelho,"
+                    "text": "Jesus respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade vos digo, que não há ninguém que tenha deixado casa, ou irmãos, ou irmãs, ou mãe, ou pai, ou filhos, ou campos, por amor de mim e do Evangelho,"
                 }
             ]
         },
@@ -267,7 +327,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "que não receba cem vezes tanto, agora neste tempo, casas, e irmãos, e irmãs, e mães, e filhos, e campos, com perseguições; e a vida eterna, no tempo que virá."
                 }
             ]
@@ -276,7 +336,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém muitos primeiros serão últimos, e últimos, primeiros."
                 }
             ]
@@ -294,7 +354,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eis que subimos a Jerusalém, e o Filho do homem será entregue aos chefes dos sacerdotes, e aos escribas; e o condenarão à morte, e o entregarão aos gentios."
                 }
             ]
@@ -303,7 +363,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E escarnecerão dele, e cuspirão nele, e o açoitarão, e o matarão; e três dias depois ressuscitará."
                 }
             ]
@@ -313,7 +373,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vieram a ele Tiago e João, filhos de Zebedeu, dizendo-lhe: Mestre, queríamos que nos fizesses o que pedirmos."
+                    "text": "E vieram a ele Tiago e João, filhos de Zebedeu, dizendo-lhe:"
+                },
+                {
+                    "speaker": "james_john",
+                    "text": "Mestre, queríamos que nos fizesses o que pedirmos."
                 }
             ]
         },
@@ -322,7 +386,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: O que quereis que eu vos faça?"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que quereis que eu vos faça?"
                 }
             ]
         },
@@ -331,7 +399,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Concede-nos que em tua glória nos sentemos, um à tua direita, e outro à tua esquerda?"
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "james_john",
+                    "text": "Concede-nos que em tua glória nos sentemos, um à tua direita, e outro à tua esquerda?"
                 }
             ]
         },
@@ -340,7 +412,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus lhes disse: Não sabeis o que pedis; podeis vós beber o copo que eu bebo, ou ser batizados com o batismo com que eu sou batizado?"
+                    "text": "Mas Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não sabeis o que pedis; podeis vós beber o copo que eu bebo, ou ser batizados com o batismo com que eu sou batizado?"
                 }
             ]
         },
@@ -349,7 +425,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe disseram: Podemos. Porém Jesus lhes disse: Em verdade, o copo que eu bebo, bebereis; e com o batismo com que eu sou batizado, sereis batizados."
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "james_john",
+                    "text": "Podemos."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Porém Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade, o copo que eu bebo, bebereis; e com o batismo com que eu sou batizado, sereis batizados."
                 }
             ]
         },
@@ -357,7 +445,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas sentar-se à minha direita, ou à minha esquerda, não é meu concedê-lo, mas sim, para aqueles a quem está preparado."
                 }
             ]
@@ -376,7 +464,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus, chamando-os a si, disse-lhes: Já sabeis que os que são vistos como governadores dos gentios, agem como senhores deles; e os grandes usam de autoridade sobre eles."
+                    "text": "Mas Jesus, chamando-os a si, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Já sabeis que os que são vistos como governadores dos gentios, agem como senhores deles; e os grandes usam de autoridade sobre eles."
                 }
             ]
         },
@@ -384,7 +476,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas entre vós não será assim; antes qualquer que entre vós quiser ser grande, será vosso servidor."
                 }
             ]
@@ -393,7 +485,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E qualquer que de vós quiser ser o primeiro, será servo de todos."
                 }
             ]
@@ -402,7 +494,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque também não veio o Filho do homem para ser servido, mas para servir, e dar sua vida em resgate por muitos."
                 }
             ]
@@ -421,7 +513,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ouvindo que era Jesus o nazareno, começou a clamar, e a dizer: Jesus, Filho de Davi! Tem misericórdia de mim!"
+                    "text": "E ouvindo que era Jesus o nazareno, começou a clamar, e a dizer:"
+                },
+                {
+                    "speaker": "bartimaeus",
+                    "text": "Jesus, Filho de Davi! Tem misericórdia de mim!"
                 }
             ]
         },
@@ -430,7 +526,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E muitos o repreendiam, para que se calasse; mas ele clamava ainda mais: Filho de Davi! Tem misericórdia de mim!"
+                    "text": "E muitos o repreendiam, para que se calasse; mas ele clamava ainda mais:"
+                },
+                {
+                    "speaker": "bartimaeus",
+                    "text": "Filho de Davi! Tem misericórdia de mim!"
                 }
             ]
         },
@@ -439,7 +539,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus parou, e disse:chamai-o. Então chamaram ao cego, dizendo-lhe: Tem bom ânimo, levanta-te, ele está te chamando."
+                    "text": "Jesus parou, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "chamai-o."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então chamaram ao cego, dizendo-lhe:"
+                },
+                {
+                    "speaker": "jericho_crowd",
+                    "text": "Tem bom ânimo, levanta-te, ele está te chamando."
                 }
             ]
         },
@@ -457,7 +569,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus, lhe perguntou: Que queres que eu te faça? E o cego lhe disse: Mestre, que eu veja."
+                    "text": "Jesus, lhe perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que queres que eu te faça?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o cego lhe disse:"
+                },
+                {
+                    "speaker": "bartimaeus",
+                    "text": "Mestre, que eu veja."
                 }
             ]
         },
@@ -466,7 +590,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhe disse: Vai; a tua fé te salvou. E logo consegiu ver. Então seguiu [Jesus] pelo caminho."
+                    "text": "Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai; a tua fé te salvou."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E logo consegiu ver. Então seguiu [Jesus] pelo caminho."
                 }
             ]
         }

@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Tenho compaixão da multidão, porque já há três dias que estão comigo, e não têm o que comer."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se eu os deixar ir sem comer para suas casas desmaiarão no caminho; e alguns deles vieram de longe."
                 }
             ]
@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os seus discípulos lhe responderam: De onde poderá alguém saciar estes de pão aqui no deserto?"
+                    "text": "Os seus discípulos lhe responderam:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "De onde poderá alguém saciar estes de pão aqui no deserto?"
                 }
             ]
         },
@@ -43,7 +47,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] lhes perguntou: Quantos pães tendes? E eles disseram: Sete."
+                    "text": "[Jesus] lhes perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quantos pães tendes?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Sete."
                 }
             ]
         },
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele, suspirando profundamente em seu espírito, disse: Por que esta geração pede um sinal? Em verdade vos digo, que não se dará sinal a esta geração."
+                    "text": "E ele, suspirando profundamente em seu espírito, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que esta geração pede um sinal? Em verdade vos digo, que não se dará sinal a esta geração."
                 }
             ]
         },
@@ -133,7 +153,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [Jesus] lhes deu a seguinte ordem: Prestai atenção: tende cuidado com o fermento dos fariseus e o fermento de Herodes."
+                    "text": "E [Jesus] lhes deu a seguinte ordem:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Prestai atenção: tende cuidado com o fermento dos fariseus e o fermento de Herodes."
                 }
             ]
         },
@@ -151,7 +175,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[ Jesus ] soube e lhes disse: Por que indagais que não tendes pão? Não percebeis ainda, nem entendeis? Tendes o vosso coração endurecido?"
+                    "text": "[ Jesus ] soube e lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que indagais que não tendes pão? Não percebeis ainda, nem entendeis? Tendes o vosso coração endurecido?"
                 }
             ]
         },
@@ -159,7 +187,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Tendes olhos, e não vedes? Tendes ouvidos, e não ouvis?"
                 }
             ]
@@ -168,8 +196,16 @@
             "verse": 19,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "E não vos lembrais de, quando parti os cinco pães entre os cinco mil, quantos cestos cheios de pedaços levantastes?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "E não vos lembrais de, quando parti os cinco pães entre os cinco mil, quantos cestos cheios de pedaços levantastes?Responderam-lhe: Doze."
+                    "text": "Responderam-lhe:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Doze."
                 }
             ]
         },
@@ -177,8 +213,16 @@
             "verse": 20,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Quando [parti] os sete entre os quatro mil, quantas cestas cheias de pedaços levantastes?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Quando [parti] os sete entre os quatro mil, quantas cestas cheias de pedaços levantastes? Eles disseram: Sete."
+                    "text": "Eles disseram:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "Sete."
                 }
             ]
         },
@@ -187,7 +231,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele lhes perguntou: Ainda não entendeis?"
+                    "text": "Ele lhes perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ainda não entendeis?"
                 }
             ]
         },
@@ -205,7 +253,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele tomou o cego pela mão e o tirou para fora da aldeia. Depois cuspiu nos olhos dele e, pondo as mãos encima dele, perguntou-lhe : Tu vês alguma coisa?."
+                    "text": "Ele tomou o cego pela mão e o tirou para fora da aldeia. Depois cuspiu nos olhos dele e, pondo as mãos encima dele, perguntou-lhe :"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tu vês alguma coisa?."
                 }
             ]
         },
@@ -214,7 +266,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele levantou os olhos e disse: Vejo as pessoas; pois vejo como árvores que andam."
+                    "text": "Ele levantou os olhos e disse:"
+                },
+                {
+                    "speaker": "bethsaida_blind_man",
+                    "text": "Vejo as pessoas; pois vejo como árvores que andam."
                 }
             ]
         },
@@ -232,7 +288,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o mandou para sua casa, dizendo: Não entres na aldeia."
+                    "text": "Então o mandou para sua casa, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não entres na aldeia."
                 }
             ]
         },
@@ -241,7 +301,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus saiu com os seus discípulos para as aldeias de Cesareia de Filipe; e no caminho perguntou a seus discípulos: Quem as pessoas dizem que eu sou?"
+                    "text": "Jesus saiu com os seus discípulos para as aldeias de Cesareia de Filipe; e no caminho perguntou a seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quem as pessoas dizem que eu sou?"
                 }
             ]
         },
@@ -250,7 +314,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Eles responderam: João Batista, e outros, Elias; e outros, algum dos profetas."
+                    "text": "Eles responderam:"
+                },
+                {
+                    "speaker": "disciples",
+                    "text": "João Batista, e outros, Elias; e outros, algum dos profetas."
                 }
             ]
         },
@@ -259,7 +327,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes perguntou: E vós, quem dizeis que eu sou? Pedro lhe respondeu: Tu és o Cristo."
+                    "text": "E ele lhes perguntou:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "E vós, quem dizeis que eu sou?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Pedro lhe respondeu:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Tu és o Cristo."
                 }
             ]
         },
@@ -295,7 +375,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas [Jesus] virou-se e, olhando para os seus discípulos, repreendeu Pedro, dizendo: Sai de diante de mim, satanás! Pois tu não compreendes as coisas de Deus, mas sim as humanas."
+                    "text": "Mas [Jesus] virou-se e, olhando para os seus discípulos, repreendeu Pedro, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Sai de diante de mim, satanás! Pois tu não compreendes as coisas de Deus, mas sim as humanas."
                 }
             ]
         },
@@ -304,7 +388,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então chamou a si a multidão com os seus discípulos, e disse-lhes: Se alguém quiser me seguir, negue a si mesmo, tome a sua cruz, e siga-me;"
+                    "text": "Então chamou a si a multidão com os seus discípulos, e disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Se alguém quiser me seguir, negue a si mesmo, tome a sua cruz, e siga-me;"
                 }
             ]
         },
@@ -312,7 +400,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "pois quem quiser salvar a sua vida, a perderá; mas quem perder a sua vida por causa de mim e do Evangelho, esse a salvará."
                 }
             ]
@@ -321,7 +409,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois que proveito teria alguém, se ganhasse o mundo todo, e perdesse a sua alma?"
                 }
             ]
@@ -330,7 +418,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ou que daria alguém em resgate de sua alma?"
                 }
             ]
@@ -339,7 +427,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque todo aquele que se envergonhar de mim e de minhas palavras nesta geração adúltera e pecadora, também o Filho do homem, quando vier na glória de seu Pai com os santos anjos, envergonhar-se-á dele."
                 }
             ]

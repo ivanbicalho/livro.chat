@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele pregava assim: Após mim vem aquele que é mais forte do que eu. A ele não sou digno de me abaixar para desatar a tira das suas sandálias."
+                    "text": "Ele pregava assim:"
+                },
+                {
+                    "speaker": "john_baptist",
+                    "text": "Após mim vem aquele que é mais forte do que eu. A ele não sou digno de me abaixar para desatar a tira das suas sandálias."
                 }
             ]
         },
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john_baptist",
                     "text": "Eu tenho vos batizado com água, porém ele vos batizará com Espírito Santo."
                 }
             ]
@@ -97,7 +101,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E veio uma voz dos céus: Tu és meu Filho amado, em ti me agrado."
+                    "text": "E veio uma voz dos céus:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tu és meu Filho amado, em ti me agrado."
                 }
             ]
         },
@@ -133,7 +141,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "e dizendo: O tempo se cumpriu, e o Reino de Deus está perto; arrependei-vos, e crede no Evangelho."
+                    "text": "e dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O tempo se cumpriu, e o Reino de Deus está perto; arrependei-vos, e crede no Evangelho."
                 }
             ]
         },
@@ -151,7 +163,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhes disse: Vinde após mim, e farei serdes pescadores de gente."
+                    "text": "Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vinde após mim, e farei serdes pescadores de gente."
                 }
             ]
         },
@@ -214,7 +230,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo: Ah, que temos contigo, Jesus Nazareno? Vieste para nos destruir? Bem sei quem és: o Santo de Deus."
+                    "text": "dizendo:"
+                },
+                {
+                    "speaker": "synagogue_demoniac",
+                    "text": "Ah, que temos contigo, Jesus Nazareno? Vieste para nos destruir? Bem sei quem és: o Santo de Deus."
                 }
             ]
         },
@@ -223,7 +243,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus o repreendeu, dizendo: Cala-te, e sai dele."
+                    "text": "Jesus o repreendeu, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Cala-te, e sai dele."
                 }
             ]
         },
@@ -241,7 +265,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Assim todos ficaram admirados, e perguntavam entre si: Que é isto? Que novo ensinamento com autoridade! Ele ordena até aos espíritos imundos, e eles lhe obedecem!"
+                    "text": "Assim todos ficaram admirados, e perguntavam entre si:"
+                },
+                {
+                    "speaker": "synagogue_people",
+                    "text": "Que é isto? Que novo ensinamento com autoridade! Ele ordena até aos espíritos imundos, e eles lhe obedecem!"
                 }
             ]
         },
@@ -331,7 +359,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando o acharam, disseram-lhe: Todos estão te procurando."
+                    "text": "Quando o acharam, disseram-lhe:"
+                },
+                {
+                    "speaker": "simon_companions",
+                    "text": "Todos estão te procurando."
                 }
             ]
         },
@@ -340,7 +372,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "[Jesus] lhes respondeu: Vamos para as aldeias vizinhas, para que eu também pregue ali, pois vim para isso."
+                    "text": "[Jesus] lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vamos para as aldeias vizinhas, para que eu também pregue ali, pois vim para isso."
                 }
             ]
         },
@@ -358,7 +394,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Um leproso aproximou-se dele, rogando-lhe, pondo-se de joelhos , e dizendo-lhe: Se quiseres, tu podes limpar-me."
+                    "text": "Um leproso aproximou-se dele, rogando-lhe, pondo-se de joelhos , e dizendo-lhe:"
+                },
+                {
+                    "speaker": "leper",
+                    "text": "Se quiseres, tu podes limpar-me."
                 }
             ]
         },
@@ -367,7 +407,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [ Jesus ] , movido de compaixão, estendeu a mão, tocou-o, e disse-lhe: Quero; sê limpo."
+                    "text": "E [ Jesus ] , movido de compaixão, estendeu a mão, tocou-o, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quero; sê limpo."
                 }
             ]
         },
@@ -394,7 +438,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "dizendo-lhe: Cuidado, não digas nada a ninguém. Mas vai, mostra-te ao Sacerdote, e oferece por teres ficado limpo o que Moisés mandou, para lhes servir de testemunho."
+                    "text": "dizendo-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Cuidado, não digas nada a ninguém. Mas vai, mostra-te ao Sacerdote, e oferece por teres ficado limpo o que Moisés mandou, para lhes servir de testemunho."
                 }
             ]
         },
