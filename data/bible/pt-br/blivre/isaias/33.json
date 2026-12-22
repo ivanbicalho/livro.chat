@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ai de ti, assolador, que não foste assolado, e que enganas sem ter sido enganado! Quando terminares de assolar, tu é que serás assolado; quando terminares de enganar, então te enganarão."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ó SENHOR, tem misericórdia de nós! Em ti temos esperança. Que tu sejas nossa força nas madrugadas, e nossa salvação no tempo de aflição."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ao som do ruído estrondoso, fugirão; quando tu te levantas, as nações se dispersam."
                 }
             ]
@@ -33,8 +33,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então, [nações] ,vossos despojos serão colhidos tal como os insetos colhem; tal como os gafanhotos saltam, assim saltarão."
+                    "speaker": "isaiah",
+                    "text": "Então, [nações], vossos despojos serão colhidos tal como os insetos colhem; tal como os gafanhotos saltam, assim saltarão."
                 }
             ]
         },
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Exaltado é o SENHOR, pois habita nas alturas; ele encheu a Sião de juízo e justiça."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ele é a segurança de teus tempos, e a fonte de tua salvação, sabedoria e conhecimento; o temor ao SENHOR é seu tesouro."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Eis que os embaixadores deles estão gritando de fora; os mensageiros de paz estão chorando amargamente."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "As estradas estão vazias, não há quem passe pelos caminhos; o pacto foi desfeito, cidades foram desprezadas, ninguém é considerado importante."
                 }
             ]
@@ -78,8 +78,8 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "A terra lamenta e se definha; o Líbano se envergonha e se seca; Sarom se tornou com um deserto; e Basã e Carmelo foram sacudidos, [tiradas suas folhas] ."
+                    "speaker": "isaiah",
+                    "text": "A terra lamenta e se definha; o Líbano se envergonha e se seca; Sarom se tornou com um deserto; e Basã e Carmelo foram sacudidos, [tiradas suas folhas]."
                 }
             ]
         },
@@ -87,8 +87,8 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Agora eu me levantarei,diz o SENHOR; agora me elevarei; agora serei exaltado."
+                    "speaker": "god",
+                    "text": "Agora eu me levantarei, diz o SENHOR; agora me elevarei; agora serei exaltado."
                 }
             ]
         },
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Concebestes palha, gerais restos de cascas; vosso sopro vos consumirá [como] o fogo."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os povos serão [como] incêndios de cal; tal como espinhos cortados, eles se queimarão no fogo."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vós que estais longe, ouvi o que eu tenho feito; e vós que estais perto, conhecei o meu poder."
                 }
             ]
@@ -123,8 +123,8 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Os pecadores em Sião estão assombrados; o tremor tomou os perversos; [eles dizem] : Quem dentre nós pode conviver com o fogo consumidor? Quem dentre nós pode conviver com as labaredas eternas?"
+                    "speaker": "isaiah",
+                    "text": "Os pecadores em Sião estão assombrados; o tremor tomou os perversos; [eles dizem]: Quem dentre nós pode conviver com o fogo consumidor? Quem dentre nós pode conviver com as labaredas eternas?"
                 }
             ]
         },
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "O que anda em justiça, e que fala o que é correto; que rejeita o ganho [proveniente] de opressões, que com suas mãos faz o gesto de “não” aos subornos, que tapa seus ouvidos para não ouvir sobre [crimes de] sangue, e fecha seus olhos para não ver o mal."
                 }
             ]
@@ -141,7 +141,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Este morará nas alturas; fortalezas de rochas serão seu abrigo; ele será provido de pão, [e] suas águas serão garantidas."
                 }
             ]
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Teus olhos verão o rei em sua formosura; [e] verão uma terra que [se estende] até longe."
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Teu coração pensará sobre o assombro, dizendo: Onde está o escriba? Onde está o tesoureiro? Onde está o que contava as torres?"
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Não verás [mais] aquele povo atrevido, povo de fala tão profunda, que não se pode compreender, de língua tão estranha, que não se pode entender."
                 }
             ]
@@ -177,7 +177,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Olhai para Sião, a cidade de nossas solenidades; teus olhos verão Jerusalém, morada tranquila, tenda que não será derrubada, cujas estacas nunca serão arrancadas, e nenhuma de suas cordas se arrebentará."
                 }
             ]
@@ -186,7 +186,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Mas ali o SENHOR será grandioso para nós: ele será um lugar de rios [e] correntes largas; nenhum barco a remo passará por eles, nem navio grande navegará por eles."
                 }
             ]
@@ -195,7 +195,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Pois o SENHOR é nosso juiz; o SENHOR é nosso legislador; o SENHOR é nosso Rei, ele nos salvará."
                 }
             ]
@@ -204,7 +204,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Tuas cordas se afrouxaram; não puderam manter firme o seu mastro, nem estenderam a vela; então uma grande quantidade de despojos será repartida; [até] os aleijados tomarão despojos."
                 }
             ]
@@ -213,7 +213,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E nenhum morador dirá: Estou enfermo; [porque] o povo que nela habitar será perdoado de [sua] perversidade."
                 }
             ]

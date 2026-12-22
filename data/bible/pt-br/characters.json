@@ -456,6 +456,10 @@
         "name": "Artesãos do santuário"
     },
     {
+        "id": "crying_voice",
+        "name": "Voz que clama"
+    },
+    {
         "id": "cupbearer",
         "name": "Chefe dos copeiros"
     },
@@ -950,6 +954,10 @@
     {
         "id": "isaiah",
         "name": "Isaías"
+    },
+    {
+        "id": "isaiah_watchman",
+        "name": "Vigilante da torre"
     },
     {
         "id": "ish_bosheth",
@@ -2008,12 +2016,28 @@
         "name": "Mulher sedutora"
     },
     {
+        "id": "seir_caller",
+        "name": "Voz de Seir"
+    },
+    {
+        "id": "seir_watchman",
+        "name": "Guarda"
+    },
+    {
         "id": "sennacherib",
         "name": "Senaqueribe"
     },
     {
         "id": "sennacherib_servants",
         "name": "Servos de Senaqueribe"
+    },
+    {
+        "id": "seraph",
+        "name": "Serafim"
+    },
+    {
+        "id": "seraphim",
+        "name": "Serafins"
     },
     {
         "id": "serpent",
@@ -2298,6 +2322,10 @@
     {
         "id": "ziba",
         "name": "Ziba"
+    },
+    {
+        "id": "zion",
+        "name": "Sião"
     },
     {
         "id": "ziphites",

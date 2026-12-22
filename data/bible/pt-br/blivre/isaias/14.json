@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porque o SENHOR terá piedade de Jacó, e ainda escolherá a Israel, e os porá em sua terra; e estrangeiros se juntarão a eles, e se apegarão à casa de Jacó."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E os povos os receberão, e os levarão a seus lugares, e a casa de Israel terá posse deles como servos e servas, na terra do SENHOR; e capturarão aos que tinham lhes capturado, e dominarão sobre seus opressores."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E será que, no dia em que o SENHOR te der descanso de teu trabalho e de teu tormento, e da dura escravidão que te escravizaram,"
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Então levantarás estas palavras de escárnio contra o rei da Babilônia, e dirás: [Vede] como foi o fim do opressor, como a cidade dourada se acabou!"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "O SENHOR quebrou o bastão dos perversos, o cetro dos que dominavam,"
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Que feria aos povos com furor com golpes sem fim, que com ira dominava as nações, perseguindo sem compaixão."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "A terra descansa, já está sossegada; gritam de prazer com alegria."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Até os pinheiros se alegram por causa de ti, e os cedros do Líbano, dizendo: Desde que caíste, ninguém mais sobe contra nós para nos cortar."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "O Xeol desde as profundezas se agitou por causa de ti, para sair ao teu encontro em tua chegada; por causa de ti ele despertou os mortos, todos os líderes da terra, e fez levantar de seus tronos todos os reis das nações."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Todos eles responderão e te dirão: Tu te enfraqueceste como nós, e te tornaste semelhante a nós."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Tua soberba foi derrubada ao Xeol, assim como o som de tuas harpas; larvas se espalharão por debaixo de ti, e vermes te cobrirão."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Como caíste do céu, ó “luminoso”, filho do amanhecer! Cortado foste até a terra, tu que enfraquecias as nações!"
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E dizias em teu coração: Subirei ao céu; levantarei o meu trono acima das estrelas de Deus, e me sentarei no monte da congregação, nas regiões distantes do norte."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Subirei sobre as alturas das nuvens, e serei semelhante ao Altíssimo!"
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porém tu serás derrubado ao Xeol, às profundezas da cova."
                 }
             ]
@@ -141,8 +141,8 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Os que te olharem prestarão atenção em ti, pensarão, [e dirão] : É este o homem que abalava a terra, e fazia os reinos tremerem?"
+                    "speaker": "isaiah",
+                    "text": "Os que te olharem prestarão atenção em ti, pensarão, [e dirão]: É este o homem que abalava a terra, e fazia os reinos tremerem?"
                 }
             ]
         },
@@ -150,7 +150,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Que fazia do mundo como um deserto, e arruinava suas cidades? Que nunca soltava seus prisioneiros para [suas] casas?"
                 }
             ]
@@ -159,7 +159,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Todos os reis das nações, eles todos, jazem com honra, cada um em sua própria casa."
                 }
             ]
@@ -168,7 +168,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porém tu és lançado de tua sepultura, como um ramo repugnante, [como] as roupas dos que foram mortos, traspassados à espada; [como] os que descem às pedras da cova, como um corpo pisoteado."
                 }
             ]
@@ -177,7 +177,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Não se juntará a eles na sepultura, porque destruíste tua terra, [e] mataste a teu povo; a semente dos malignos não será nomeada para sempre."
                 }
             ]
@@ -186,7 +186,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Preparai a matança para seus filhos por causa da maldade de seus pais; para que não se levantem, e tomem posse da terra, e encham a face do mundo de cidades."
                 }
             ]
@@ -195,8 +195,8 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque me levantarei contra eles,diz o SENHOR dos exércitos; e cortarei para eliminar da Babilônia o nome e os restantes, o filho e o neto, diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Porque me levantarei contra eles, diz o SENHOR dos exércitos; e cortarei para eliminar da Babilônia o nome e os restantes, o filho e o neto, diz o SENHOR."
                 }
             ]
         },
@@ -204,8 +204,8 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eu a porei como propriedade de corujas, e poças d´água; e a varrerei com a vassoura da destruição,diz o SENHOR dos exércitos."
+                    "speaker": "god",
+                    "text": "E eu a porei como propriedade de corujas, e poças d´água; e a varrerei com a vassoura da destruição, diz o SENHOR dos exércitos."
                 }
             ]
         },
@@ -213,8 +213,12 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "O SENHOR dos exércitos jurou, dizendo: Com certeza acontecerá assim como pensei, e será comprido assim como determinei."
+                    "speaker": "isaiah",
+                    "text": "O SENHOR dos exércitos jurou, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Com certeza acontecerá assim como pensei, e será comprido assim como determinei."
                 }
             ]
         },
@@ -222,7 +226,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Quebrarei a Assíria em minha terra, e em minhas montanhas eu a esmagarei; para que seu jugo se afaste deles, e sua carga seja tirada de seus ombros."
                 }
             ]
@@ -231,7 +235,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Este é o plano determinado para toda a terra; e esta é a mão que está estendida sobre todas as nações."
                 }
             ]
@@ -240,7 +244,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Pois o SENHOR dos exércitos já determinou; quem invalidará? E sua mão já está estendida; quem [a] retrocederá?"
                 }
             ]
@@ -258,7 +262,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não te alegres, ó tu, Filisteia inteira, por ter sido quebrada a vara que te feria; porque da raiz da cobra sairá uma víbora, e seu fruto será uma venenosa serpente voadora."
                 }
             ]
@@ -267,7 +271,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E os mais pobres serão apascentados, e os necessitados deitarão em segurança; porém farei tua raiz morrer de fome, e ela matará teus sobreviventes."
                 }
             ]
@@ -276,7 +280,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Uiva, ó porta! Grita, ó cidade! Tu, Filisteia inteira, estás a ser derretida; porque do norte vem fumaça, e não há solitário em seus batalhões."
                 }
             ]
@@ -285,7 +289,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Que, pois, se responderá aos mensageiros d [aquela] nação? Que o SENHOR fundou a Sião, e que nela os oprimidos de seu povo terão refúgio."
                 }
             ]

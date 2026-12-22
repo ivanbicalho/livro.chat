@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Desce, e senta-te no pó da terra, ó virgem filha da Babilônia; senta-te no chão; já não há [mais] trono, ó filha dos caldeus; pois nunca mais serás chamada de tenra e delicada."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma as pedras de moer, e mói farinha; descobre o teu véu, expõe as pernas, descobre as coxas, [e] passa os rios."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tua nudez será descoberta, e tua vergonha será vista; tomarei vingança, e a ninguém pouparei."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "O nome de nosso Redentor é o SENHOR dos exércitos, o Santo de Israel!"
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Senta-te calada, e entra nas trevas, ó filha dos caldeus; porque nunca mais serás chamada de senhora dos reinos."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tive muita ira contra meu povo; profanei minha herança, e os entreguei em tuas mãos; [porém] tu não lhes foste misericordiosa, [e até] sobre os velhos puseste teu jugo muito pesado."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E dizias: Serei senhora para sempre; Até agora não pensaste estas coisas em teu coração, nem te lembraste do fim que elas teriam."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora, pois, ouve isto, ó amante dos prazeres, que habitas tão segura, que dizes em teu coração: Somente eu, e ninguém mais; não ficarei viúva, nem saberei como é perder um filho."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém ambas estas coisas virão sobre ti, em um momento no mesmo dia: perda de filhos e viuvez; em completa totalidade virão sobre ti, por causa de tuas muitas feitiçarias, por causa da abundância de teus muitos encantamentos."
                 }
             ]
@@ -87,8 +87,8 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois confiaste em tua maldade, [e] disseste: Ninguém me vê.Tua sabedoria e teu conhecimento, esses te fizeram desviar, e disseste em teu coração: Somente eu, e ninguém mais."
+                    "speaker": "god",
+                    "text": "Pois confiaste em tua maldade, [e] disseste: Ninguém me vê. Tua sabedoria e teu conhecimento, esses te fizeram desviar, e disseste em teu coração: Somente eu, e ninguém mais."
                 }
             ]
         },
@@ -96,8 +96,8 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então virá sobre ti um mal do qual não saberás a origem, e destruição cairá sobre ti, a qual não poderás solucionar; porque virá sobre ti de repente [tão] tempestuosa assolação, que não poderás reconhecer [com antecedência] ."
+                    "speaker": "god",
+                    "text": "Então virá sobre ti um mal do qual não saberás a origem, e destruição cairá sobre ti, a qual não poderás solucionar; porque virá sobre ti de repente [tão] tempestuosa assolação, que não poderás reconhecer [com antecedência]."
                 }
             ]
         },
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fica [ainda] com teus encantamentos, e com as tuas muitas feitiçarias, em que trabalhaste desde a tua juventude; para [ver se] talvez ter algum proveito, ou quem sabe provoques algum medo."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu te cansaste com tantos conselhos que recebeste; levantem-se, pois, agora, os que observam o céu, os que contemplam as estrelas, os adivinhos das luas novas; e salvem-te daquilo que virá sobre ti."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eles serão como a palha: o fogo os queimará, não poderão livrar suas vidas do poder das chamas; [essas] não serão brasas para se aquecer, [nem] fogo para [meramente] se sentar perto."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim serão para ti aqueles com quem trabalhaste, aqueles com quem fizeste negócios desde a tua juventude. Cada um [deles] andará sem rumo em seu [próprio] caminho; ninguém te salvará."
                 }
             ]

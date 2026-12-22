@@ -7,7 +7,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naqueles dias Ezequias ficou doente, perto de morrer. E veio até ele Isaías, filho de Amoz, e lhe disse: Assim diz o SENHOR: Põe em ordem a tua casa, porque morrerás, e não viverás."
+                    "text": "Naqueles dias Ezequias ficou doente, perto de morrer. E veio até ele Isaías, filho de Amoz, e lhe disse:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Põe em ordem a tua casa, porque morrerás, e não viverás."
                 }
             ]
         },
@@ -25,7 +33,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse: Ó SENHOR, lembra-te, eu te peço, de que andei diante de ti com fidelidade e com coração íntegro, e fiz o que era agradável aos teus olhos! E Ezequias chorou com muito lamento."
+                    "text": "E disse:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Ó SENHOR, lembra-te, eu te peço, de que andei diante de ti com fidelidade e com coração íntegro, e fiz o que era agradável aos teus olhos!"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E Ezequias chorou com muito lamento."
                 }
             ]
         },
@@ -42,8 +58,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Vai, e diz a Ezequias: Assim diz o SENHOR, o Deus de teu pai Davi: Eu ouvi tua oração, [e] vi tuas lágrimas. Eis que acrescento quinze anos aos teus dias [de vida] ."
+                    "speaker": "god",
+                    "text": "Vai, e diz a Ezequias: Assim diz o SENHOR, o Deus de teu pai Davi: Eu ouvi tua oração, [e] vi tuas lágrimas. Eis que acrescento quinze anos aos teus dias [de vida]."
                 }
             ]
         },
@@ -51,7 +67,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E das mãos do rei da Assíria eu livrarei a ti, e a esta cidade; e defenderei esta cidade."
                 }
             ]
@@ -60,7 +76,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E isto te será por sinal da parte do SENHOR, de que o SENHOR cumprirá esta palavra que falou:"
                 }
             ]
@@ -69,8 +85,12 @@
             "verse": 8,
             "segments": [
                 {
+                    "speaker": "god",
+                    "text": "Eis que voltarei voltar a sombra dos degraus nos quais o sol desceu na escadaria de Acaz; dez degraus atrás."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Eis que voltarei voltar a sombra dos degraus nos quais o sol desceu na escadaria de Acaz; dez degraus atrás.Assim voltou o sol dez degraus, pelos degraus que já tinha descido."
+                    "text": "Assim voltou o sol dez degraus, pelos degraus que já tinha descido."
                 }
             ]
         },
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Disse eu: No meio da minha vida, irei às portas do Xeol; privado estou do resto dos meus anos."
                 }
             ]
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Eu disse: Não verei [mais] ao SENHOR, o SENHOR na terra dos viventes; não mais olharei aos homens com os que habitam o mundo."
                 }
             ]
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Minha morada foi removida e tirada de mim, como uma tenda de pastor; enrolei minha vida como um tecelão; ele me cortará fora do tear; desde o dia até a noite tu me acabarás."
                 }
             ]
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Fiquei esperando até a manhã; como um leão ele quebrou todos os meus ossos; desde o dia até a noite tu me acabarás."
                 }
             ]
@@ -123,7 +143,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Como o grou, [ou] a andorinha, assim eu fazia barulho; [e] gemia como uma pomba; ao alto eu levantava meus olhos. Ó SENHOR, estou oprimido! Sê tu minha segurança!"
                 }
             ]
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Que direi? Tal como ele me falou, assim fez; passarei lentamente por todos os meus anos, por causa da amargura de minha alma."
                 }
             ]
@@ -141,7 +161,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Ó Senhor, por estas coisas é que se vive, e em todas elas está a vida de meu espírito. Então cura-me, e deixa-me viver."
                 }
             ]
@@ -150,7 +170,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Eis que para meu [próprio] bem tive grande amargura; tu, porém, com amor livraste minha alma da cova do perecimento; porque lançaste para trás de ti todos os meus pecados."
                 }
             ]
@@ -159,7 +179,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "Porque o Xeol não te louvará, [nem] a morte te glorificará; nem esperarão em tua fidelidade os que descem a cova."
                 }
             ]
@@ -168,7 +188,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "O vivente, o vivente, esse é o que te louvará, tal como hoje eu faço; o pai ensinará aos filhos tua fidelidade."
                 }
             ]
@@ -177,7 +197,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "hezekiah",
                     "text": "O SENHOR tem me salvado! Por isso tocaremos canções com instrumentos de cordas todos os dias de nossa vida na casa do SENHOR!"
                 }
             ]
@@ -187,7 +207,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Pois Isaías havia dito: Tomem uma pasta de figos, e passem-na sobre a inflamação, que ele sarará."
+                    "text": "Pois Isaías havia dito:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Tomem uma pasta de figos, e passem-na sobre a inflamação, que ele sarará."
                 }
             ]
         },
@@ -196,7 +220,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ezequias também tinha dito: Qual será o sinal de que subirei à casa do SENHOR?"
+                    "text": "Ezequias também tinha dito:"
+                },
+                {
+                    "speaker": "hezekiah",
+                    "text": "Qual será o sinal de que subirei à casa do SENHOR?"
                 }
             ]
         }

@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ouvi isto, casa de Jacó, que vos chamais pelo nome de Israel, e saístes das águas de Judá; que jurais pelo nome do SENHOR, e fazeis menção do Deus de Israel, [porém] não em verdade, nem em justiça."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E até da santa cidade se chamam; e confiam no Deus de Israel; EU-SOU dos exércitos é o seu nome."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "As coisas passadas desde antes anunciei, procederam da minha boca, e eu as declarei publicamente; rapidamente eu as fiz, e elas aconteceram."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque eu sabia que tu eras obstinado, e teu pescoço era um nervo de ferro, e tua testa de bronze."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso eu anunciei a ti com antecedência, [e] te declarei antes que acontecesse, para que não viesses a dizer: Meu ídolo fez estas coisas, ou minha imagem de escultura ou imagem de fundição, [foi ela que] isso ordenou."
                 }
             ]
@@ -51,8 +51,8 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Já tens escutado. Olha bem para tudo isto: por acaso vós não diríeis [que isto é verdade] ? A partir de agora eu te faço ouvir coisas novas, ocultas, e que nunca [antes] soubeste."
+                    "speaker": "god",
+                    "text": "Já tens escutado. Olha bem para tudo isto: por acaso vós não diríeis [que isto é verdade]? A partir de agora eu te faço ouvir coisas novas, ocultas, e que nunca [antes] soubeste."
                 }
             ]
         },
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Agora foram criadas, e não antes; e antes de hoje não as ouvistes; para que não viesses a dizer: Eis que eu já as sabia."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu não [as] ouviste, nem [as] soubeste, nem também teu ouvido havia sido aberto antes; porque eu sabia que agirias enganosamente, e que foste chamado de transgressor desde o ventre."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por causa do meu nome adiarei a minha ira, e por louvor a mim me conterei para contigo, para que eu não venha a te eliminar."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eu te purifiquei, porém não como a prata; eu te escolhi na fornalha da aflição."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por causa de mim, por causa de mim eu o farei; pois como permitiria [meu nome] ser profanado? E minha glória não darei a outro."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ouvi-me, ó Jacó, e tu, ó Israel, por mim chamado; eu sou o mesmo; eu sou o primeiro, eu também sou o último."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Também minha mão fundou a terra, e minha mão direita estendeu os céus; quando eu os chamo, [logo] eles juntamente aparecem."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ajuntai-vos, todos vós, e ouvi, quem [há] dentre eles, anunciou estas coisas? O SENHOR o amou, [e] executará sua vontade contra a Babilônia, e seu braço será [contra] os caldeus."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu, eu mesmo tenho dito; também eu já o chamei. Eu o farei vir, e ele prosperará [em] seu caminho."
                 }
             ]
@@ -141,8 +141,12 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Achegai-vos a mim, ouvi isto: não falei em oculto desde o princípio; [ao contrário] ,desde o tempo em que aquilo se fez, ali eu estava; e agora o Senhor DEUS me enviou, e seu Espírito."
+                    "speaker": "god",
+                    "text": "Achegai-vos a mim, ouvi isto: não falei em oculto desde o princípio; [ao contrário], desde o tempo em que aquilo se fez, ali eu estava;"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "e agora o Senhor DEUS me enviou, e seu Espírito."
                 }
             ]
         },
@@ -150,8 +154,12 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR, teu Redentor, o Santo de Israel: Eu sou o SENHOR teu Deus, que te ensina o que é proveitoso, [e] te guia pelo caminho que deves andar."
+                    "speaker": "isaiah",
+                    "text": "Assim diz o SENHOR, teu Redentor, o Santo de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu sou o SENHOR teu Deus, que te ensina o que é proveitoso, [e] te guia pelo caminho que deves andar."
                 }
             ]
         },
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ah, se tu tivesses me dado ouvidos a meus mandamentos! Então tua paz teria sido como um rio, e tua justiça como as ondas do mar."
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Também tua semente teria sido como a areia, e os que procedem do teu corpo, como suas pedrinhas, cujo nome nunca seria cortado, nem destruído de minha face."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Saí da Babilônia, fugi dos caldeus; declarai com voz de júbilo, anunciai, [e] levai isto até o fim da terra; dizei: O SENHOR resgatou a seu servo Jacó!"
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E não tinham sede, [quando] ele os levava pelos desertos; fez correr para eles água da rocha; e quando ele fendia as rochas, águas manavam delas."
                 }
             ]
@@ -195,8 +203,8 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Porém] para os perversos não haverá paz,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "[Porém] para os perversos não haverá paz, diz o SENHOR."
                 }
             ]
         }

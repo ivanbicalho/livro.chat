@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porém agora assim diz o SENHOR, o teu Criador, ó Jacó, e o teu Formador, ó Israel: Não temas, porque eu te resgatei; chamei a ti por teu nome; tu és meu."
+                    "speaker": "isaiah",
+                    "text": "Porém agora assim diz o SENHOR, o teu Criador, ó Jacó, e o teu Formador, ó Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Não temas, porque eu te resgatei; chamei a ti por teu nome; tu és meu."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Quando passares pelas águas, estarei contigo; e [ao passares] pelos rios, eles não te submergirão; quando passares pelo fogo, não te queimarás, nem a chamas arderão em ti."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque eu sou o SENHOR teu Deus, o Santo de Israel, teu Salvador; dei ao Egito, a Cuxe, e a Seba como teu resgate, em teu lugar."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Visto que foste precioso em meus olhos, [assim] foste glorificado, e eu te amei; por isso dei homens em troca de ti, e povos em troca de tua alma."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não temas, pois estou contigo; eu trarei tua semente desde o oriente, e te ajuntarei desde o ocidente."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Direi ao norte: Dá!, E ao sul: Não retenhas! Trazei meus filhos de longe, e minhas filhas desde os confins da terra;"
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Todos os chamados do meu nome, e os que criei para minha gloria; eu os formei; sim, eu os fiz."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Trazei ao povo cego, que tem olhos; e aos surdos, que tem ouvidos."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Todas as nações se reúnam, e os povos se ajuntem. Quem deles isto isto anuncia, e nos faz ouvir as coisas do passado? Mostrem suas testemunhas, para que se justifiquem, e se ouça, e se diga: É verdade."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vós sois minhas testemunhas (diz o SENHOR); e meu servo, a quem escolhi; para que saibais, e creiais em mim, e entendais que eu sou o próprio, e [que] antes de mim nenhum Deus se formou, e depois de minha nenhum haverá."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu, eu sou o SENHOR; e fora de mim não há salvador."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu anunciei, eu salvei, e eu fiz ouvir, e deus estrangeiro não houve entre vós, e vós sois minhas testemunhas, (diz o SENHOR), que eu sou Deus."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E desde antes de haver dia, eu o sou; e ninguém há que possa livrar das minhas mãos. Eu estou agindo, quem pode impedir?"
                 }
             ]
@@ -123,8 +127,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR o teu Redentor, o Santo de Israel: Por causa de vós eu enviei [inimigos] a Babilônia, e a todos eu os fiz descerem [como] fugitivos, inclusive os Caldeus, nos navios em que se orgulhavam."
+                    "speaker": "isaiah",
+                    "text": "Assim diz o SENHOR o teu Redentor, o Santo de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Por causa de vós eu enviei [inimigos] a Babilônia, e a todos eu os fiz descerem [como] fugitivos, inclusive os Caldeus, nos navios em que se orgulhavam."
                 }
             ]
         },
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu sou o SENHOR, vosso Santo; o Criador de Israel, o vosso Rei."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Assim diz o SENHOR, aquele que preparou no mar um caminho, e nas águas impetuosas uma vereda;"
                 }
             ]
@@ -150,7 +158,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Aquele que trouxe carruagens e cavalos, exército e forças; [todos] juntamente caíram, e não mais se levantaram; estão extintos, foram apagados como um pavio:"
                 }
             ]
@@ -159,7 +167,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não vos lembreis das coisas passadas, nem considereis as antigas;"
                 }
             ]
@@ -168,7 +176,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que farei uma coisa nova, agora surgirá; por acaso não a reconhecereis? Pois porei um caminho no deserto, [e] rios na terra vazia."
                 }
             ]
@@ -177,7 +185,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Os animais do campo me honrarão; os chacais e os filhotes de avestruz; porque porei águas no deserto, rios na terra vazia, para dar de beber a meu povo, meu escolhido."
                 }
             ]
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Este povo formei para mim, eles declararão louvor a mim."
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém tu não me invocaste, ó Jacó; pois te cansaste de mim, ó Israel."
                 }
             ]
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não me trouxeste o gado miúdo de teus holocaustos, nem me honraste [com] teus sacrifícios; eu não vos oprimi com ofertas, nem te cansei com incenso."
                 }
             ]
@@ -213,7 +221,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não me compraste com dinheiro cana aromática, nem me saciaste com a gordura de teus sacrifícios; mas me oprimiste com teus pecados, [e] me cansaste com tuas maldades."
                 }
             ]
@@ -222,7 +230,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu, eu sou o que anulo tuas transgressões por causa de mim; e te teus pecados eu não me lembro."
                 }
             ]
@@ -231,8 +239,8 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Faze-me lembrar, entremos em juízo juntos; mostra [teus argumentos] ,para que possas te justificar."
+                    "speaker": "god",
+                    "text": "Faze-me lembrar, entremos em juízo juntos; mostra [teus argumentos], para que possas te justificar."
                 }
             ]
         },
@@ -240,7 +248,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Teu primeiro pai pecou; e teus intérpretes transgrediram contra mim."
                 }
             ]
@@ -249,7 +257,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso profanei os líderes do santuário, e entreguei Jacó à desgraça, e Israel à humilhação."
                 }
             ]

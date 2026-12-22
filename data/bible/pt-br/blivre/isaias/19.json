@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Revelação sobre o Egito: Eis que o SENHOR vem montado numa veloz nuvem, e ele virá ao Egito; e os ídolos do Egito tremerão perante sua presença; e o coração dos egípcios se derreterá dentro de si;"
+                    "text": "Revelação sobre o Egito:"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "Eis que o SENHOR vem montado numa veloz nuvem, e ele virá ao Egito; e os ídolos do Egito tremerão perante sua presença; e o coração dos egípcios se derreterá dentro de si;"
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque instigarei egípcios contra egípcios, e cada um lutará contra seu irmão, e cada um contra seu próximo; cidade contra cidade, reino contra reino."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E o espírito dos egípcios se esvaziará dentro de si, e destruirei seu conselho; então eles perguntarão ao ídolos, encantadores, adivinhos que consultam espíritos de mortos, e feiticeiros."
                 }
             ]
@@ -33,8 +37,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E entregarei os egípcios nas mãos de um duro senhor, e um rei rigoroso dominará sobre eles,diz o SENHOR dos exércitos."
+                    "speaker": "god",
+                    "text": "E entregarei os egípcios nas mãos de um duro senhor, e um rei rigoroso dominará sobre eles, diz o SENHOR dos exércitos."
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E as águas do mar se acabarão; e o rio se esvaziará e se secará."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E os rios terão mau cheiro; os canais do Egito serão esvaziados e se secarão; as canas e os juncos murcharão."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "A relva junto ao rio, junto às margens dos rio, e todas as plantações junto ao rio se secarão, serão removidas, e se perderão."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E os pescadores gemerão e todos os que lançam anzol no rio lamentarão; e os que estendem rede sobre as águas perderão o ânimo."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E ficarão envergonhados os que trabalham com linho fino e os que tecem panos brancos."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Os fundamentos serão quebrados, e os empregados sentirão aflição na alma."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Na verdade, os príncipes de Zoã são uns tolos; o conselho dos “sábios” de Faraó se tornou imprudente. Como é que dizeis a Faraó: Sou filho de sábios, sou descendente dos antigos reis?"
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Onde estão agora os teus sábios? Avisem-te, pois, e informem o que o SENHOR dos exércitos determinou contra o Egito."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Os príncipes de Zoã se tornaram tolos, os príncipes de Nofe estão enganados; e o Egito será levado ao erro pelos [que são] pedra de esquina de suas tribos."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "O SENHOR derramou um espírito de confusão em seu interior, e levaram o Egito a errar em toda a sua obra, tal como o bêbado que se revolve em seu vômito."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E não haverá obra alguma que a cabeça ou a cauda, o ramo ou o junco, possa fazer para proveito do Egito."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Naquele dia os egípcios serão como mulheres; e tremerão e temerão por causa do mover da mão do SENHOR dos exércitos, que moverá contra eles."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E a terra de Judá será um assombro ao egípcios; todo aquele que dela lhe mencionarem, terá medo dentro de si, por causa da determinação do SENHOR dos exércitos, que determinou contra eles."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Naquele dia haverá cinco cidades na terra do Egito que falem a língua de Canaã e prestem juramento ao SENHOR dos exércitos; uma delas será chamada Cidade da Destruição."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Naquele dia haverá um altar ao SENHOR no meio do Egito, e uma coluna ao SENHOR junto a sua fronteira."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E isso servirá como sinal e como testemunho ao SENHOR dos exércitos na terra do Egito; pois clamarão ao SENHOR por causa de seus opressores, e ele lhes mandará um salvador e defensor que os livre."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E o SENHOR se fará conhecido no Egito, e os egípcios conhecerão ao SENHOR naquele dia; e eles o servirão [com] sacrifícios e ofertas, e farão votos ao SENHOR, e [os] cumprirão."
                 }
             ]
@@ -195,7 +199,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E o SENHOR ferirá aos egípcios: ferirá mas [os] curará; e eles se converterão ao SENHOR, e ele aceitará suas orações, e os curará."
                 }
             ]
@@ -204,7 +208,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Naquele dia haverá uma estrada do Egito à Assíria; e os assírios virão ao Egito, e os egípcios à Assíria; e os egípcios prestarão culto junto com os assírios."
                 }
             ]
@@ -213,7 +217,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Naquele dia Israel será o terceiro entre o Egito e a Assíria, uma bênção no meio da terra;"
                 }
             ]
@@ -222,8 +226,12 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque o SENHOR dos exércitos os abençoará, dizendo: Bendito seja o meu povo do Egito, e a Assíria, obra de minhas mãos, e Israel, minha herança."
+                    "speaker": "isaiah",
+                    "text": "Porque o SENHOR dos exércitos os abençoará, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Bendito seja o meu povo do Egito, e a Assíria, obra de minhas mãos, e Israel, minha herança."
                 }
             ]
         }

@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ai dos que descem ao Egito em busca de ajuda, e põem sua esperança em cavalos, e confiam em carruagens, por serem muitas, e em cavaleiros, por serem fortes; e não dão atenção ao Santo de Israel, nem buscam ao SENHOR."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porém ele é sábio também; ele fará vir o mal, e não volta atrás em suas palavras; ele se levantará contra a casa dos malfeitores, e contra a ajuda dos que praticam perversidade."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Pois os egípcios não são Deus, mas sim, homens; seus cavalos são carne, e não espírito; e o SENHOR estenderá sua mão, e fará tropeçar o que ajuda, e cair o ajudado; e todos juntos serão consumidos."
                 }
             ]
@@ -33,8 +33,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim me disse o SENHOR: Tal como o leão e o filhote de leão rugem sobre sua presa, ainda que contra ele seja chamada uma multidão de pastores; ele não se espanta por suas vozes, nem se intimida por seu grande número; assim também o SENHOR dos exércitos descerá para lutar sobre o monte de Sião, e sobre o seu morro."
+                    "speaker": "isaiah",
+                    "text": "Porque assim me disse o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tal como o leão e o filhote de leão rugem sobre sua presa, ainda que contra ele seja chamada uma multidão de pastores; ele não se espanta por suas vozes, nem se intimida por seu grande número; assim também o SENHOR dos exércitos descerá para lutar sobre o monte de Sião, e sobre o seu morro."
                 }
             ]
         },
@@ -42,8 +46,8 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Tal como as aves voam [ao redor de seu ninho] ,assim o SENHOR dos exércitos protegerá a Jerusalém; por sua proteção ele a livrará, e por sua passagem ele a salvará."
+                    "speaker": "god",
+                    "text": "Tal como as aves voam [ao redor de seu ninho], assim o SENHOR dos exércitos protegerá a Jerusalém; por sua proteção ele a livrará, e por sua passagem ele a salvará."
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Convertei-vos a aquele [contra quem] os filhos de Israel se rebelaram tão profundamente."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porque naquele dia cada um rejeitará seus ídolos de prata, e seus ídolos de ouro, que vossas mãos fizeram para vós pecardes."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a Assíria cairá pela espada, mas não de homem; uma espada que não é humana a consumirá; e ela fugirá da espada, e seus rapazes serão submetidos a trabalhos forçados."
                 }
             ]
@@ -78,8 +82,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Sua rocha se enfraquecerá de medo, e seus príncipes terão pavor da bandeira; [isto] diz o SENHOR, cujo fogo está em Sião, e sua fornalha em Jerusalém."
+                    "speaker": "god",
+                    "text": "Sua rocha se enfraquecerá de medo, e seus príncipes terão pavor da bandeira;"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "[isto] diz o SENHOR, cujo fogo está em Sião, e sua fornalha em Jerusalém."
                 }
             ]
         }

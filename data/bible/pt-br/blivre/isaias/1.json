@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Ouvi, ó céus; e escutai tu, terra, porque o SENHOR está falando: Eu criei filhos, e os fiz crescerem; porém eles se rebelaram contra mim."
+                    "speaker": "isaiah",
+                    "text": "Ouvi, ó céus; e escutai tu, terra, porque o SENHOR está falando:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu criei filhos, e os fiz crescerem; porém eles se rebelaram contra mim."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "O boi conhece a seu dono, e o jumento [sabe] a manjedoura de seu possuidor; [mas] Israel não conhece, meu povo não entende."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ai da nação pecadora, do povo cheio de perversidade, semente de malfeitores, de filhos corruptos! Abandonaram ao SENHOR, provocaram a ira ao Santo de Israel, [dele] se afastaram."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Para que seríeis espancados ainda mais? Vós vos rebelaríeis mais ainda. Toda a cabeça está enferma, e todo o coração fraco."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Desde a planta do pé até a cabeça, não há nele coisa sã. [Só há] feridas, inchaços e chagas podres, sem terem sido espremidas, feito curativos ou aliviadas com azeite."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Vossa terra é uma ruína; vossas cidades foram queimadas; vossa terra os estranhos devastaram diante de vossa presença, e está arruinada como que destruída por estranhos."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E a filha de Sião ficou como uma cabana na vinha, como um barraco no pepinal, como uma cidade cercada."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Se o SENHOR dos exércitos não tivesse nos deixado alguns sobreviventes, teríamos sido como Sodoma, seríamos semelhantes aos de Gomorra."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Ouvi a palavra do SENHOR, vós líderes de Sodoma! Ouvi a Lei do nosso Deus, vós povo de Gomorra!:"
                 }
             ]
@@ -96,8 +100,8 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Para que me [serve] tantos sacrifícios vossos?,diz o SENHOR; Já estou farto de sacrifícios de queima de carneiros, e da gordura de animais cevados. Não me alegro com o sangue de bezerros, nem com o de cordeiros ou bodes."
+                    "speaker": "god",
+                    "text": "Para que me [serve] tantos sacrifícios vossos?, diz o SENHOR; Já estou farto de sacrifícios de queima de carneiros, e da gordura de animais cevados. Não me alegro com o sangue de bezerros, nem com o de cordeiros ou bodes."
                 }
             ]
         },
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Quando vindes a aparecer perante minha face, quem vos pediu isso de vossas mãos, de pisardes em meus pátios?"
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não tragais mais ofertas inúteis; [vosso] incenso para mim é abominação; não aguento [mais] as luas novas, os sábados, e as chamadas para o povo se reunir; [todas estas] se tornaram reuniões malignas."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Vossas luas novas e vossas solenidades, minha alma as odeia e elas me perturbam; estou cansado de [as] suportar."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso quando estendeis vossas mãos, escondo meus olhos de vós; até quando fazeis muitas orações, eu não [vos] ouço; [porque] vossas mãos estão cheias de sangue."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Lavai-vos! Purificai-vos! Tirai a maldade de vossas atitudes perante meus olhos; parai de fazer maldades."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Aprendei a fazer o bem; procurai o que é justo; ajudai ao oprimido; fazei justiça ao órfão; defendei a causa da viúva."
                 }
             ]
@@ -159,8 +163,8 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Vinde, então, e façamos as contas,diz o SENHOR: ainda que vossos pecados sejam como a escarlate, eles ficarão brancos como a neve; ainda que sejam vermelhos como o carmesim, eles se tornarão como a lã."
+                    "speaker": "god",
+                    "text": "Vinde, então, e façamos as contas, diz o SENHOR: ainda que vossos pecados sejam como a escarlate, eles ficarão brancos como a neve; ainda que sejam vermelhos como o carmesim, eles se tornarão como a lã."
                 }
             ]
         },
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se quiserdes e ouvirdes, comereis o que é bom da terra."
                 }
             ]
@@ -177,8 +181,12 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porém se recusardes e fordes rebeldes, sereis devorados pela espada;pois [foi assim que] a boca do SENHOR falou."
+                    "speaker": "god",
+                    "text": "Porém se recusardes e fordes rebeldes, sereis devorados pela espada;"
+                },
+                {
+                    "speaker": "isaiah",
+                    "text": "pois [foi assim que] a boca do SENHOR falou."
                 }
             ]
         },
@@ -186,7 +194,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Como a cidade fiel se tornou uma prostituta! Ela estava cheia de juízo, justiça habitava nela; porém agora homicidas."
                 }
             ]
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Tua prata se tornou em escórias; teu vinho se misturou com água."
                 }
             ]
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Teus príncipes são rebeldes, e companheiros de ladrões; cada um deles ama os subornos, e perseguem recompensas; não fazem justiça ao órfão, e não chega perante eles a causa das viúvas."
                 }
             ]
@@ -213,8 +221,12 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Por isso diz o Senhor DEUS dos exércitos, o Poderoso de Israel: Ah, tomarei satisfações quanto aos meus adversários, e me vingarei de meus inimigos."
+                    "speaker": "isaiah",
+                    "text": "Por isso diz o Senhor DEUS dos exércitos, o Poderoso de Israel:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ah, tomarei satisfações quanto aos meus adversários, e me vingarei de meus inimigos."
                 }
             ]
         },
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E tornarei minha minha mão contra ti, e purificarei por completo tuas escórias; e tirarei toda a tua impureza."
                 }
             ]
@@ -231,7 +243,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E restituirei a teus juízes, como da primeira vez, e a teus conselheiros, como no princípio; e depois disso te chamarão cidade da justiça, cidade fiel."
                 }
             ]
@@ -240,7 +252,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Sião será resgatada por meio do juízo; e os que retornarem a ela, por meio da justiça."
                 }
             ]
@@ -249,7 +261,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Mas para os transgressores e pecadores, serão juntamente quebrados; e os que deixarem ao SENHOR serão consumidos."
                 }
             ]
@@ -258,7 +270,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porque pelos carvalhos que cobiçastes serão confundidos; e pelos bosques que escolhestes sereis envergonhados;"
                 }
             ]
@@ -267,7 +279,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "Porque sereis como o carvalho ao qual suas folhas caem, e como o bosque que não tem água."
                 }
             ]
@@ -276,7 +288,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "isaiah",
                     "text": "E o forte se tornará em estopa, e sua obra, em faísca; e ambos serão juntamente queimados, e não haverá quem [os] apague."
                 }
             ]
