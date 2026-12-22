@@ -556,6 +556,12 @@ Ob 1:1: depois de "Assim diz o Senhor DEUS quanto a Edom:", "Temos ouvido notíc
 Ob 1:15-18: ficaram com `god`, incluindo "o dia do SENHOR" (v. 15) e o fecho "porque o SENHOR falou" (v. 18), como em Jl 3:8. Alternativa: o fecho com `obadiah_prophet`.
 Ob 1:19-21: ficaram com `obadiah_prophet`, depois da fórmula que fecha o oráculo no v. 18. Alternativa: `god` nos v. 19-20.
 Ob 1:3, 1:4: possíveis erros da fonte mantidos ("em teu alta morada", "derrubarei,diz").
+Jn 1:6: novo id `jonah_captain` para o capitão do navio, separado da tripulação (`jonah_sailors`).
+Jn 1:7-14: os marinheiros ganharam o novo id coletivo `jonah_sailors`, também para "cada um a seu companheiro" (v. 7) e a oração do v. 14.
+Jn 1:8, 1:9, 3:8: possíveis erros da fonte mantidos ("por que nos este mal nos [veio]", "Deus dos céu", "convertam- se").
+Jn 1:11, 4:9: a fonte junta duas frases sem espaço ("aquiete?Porque", "planta?E"); a divisão em bolhas as separou, sem mudar palavras.
+Jn 3:7-9: o decreto "por mandado do rei e de seus maiorais" ficou com o novo id coletivo `nineveh_king_nobles`, com o rei vestido de saco no avatar. Alternativa: um id só para o rei, ou narrador (arauto).
+Jn 4 (imagem): a planta foi desenhada como mamoneira; outros a identificam com uma cabaceira.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
