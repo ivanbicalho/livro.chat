@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Visão de Obadias. Assim diz o Senhor DEUS quanto a Edom: Temos ouvido notícias do SENHOR, e mensageiro foi enviado entre as nações; levantai-vos, e nos levantaremos em batalha contra ela."
+                    "text": "Visão de Obadias."
+                },
+                {
+                    "speaker": "obadiah_prophet",
+                    "text": "Assim diz o Senhor DEUS quanto a Edom: Temos ouvido notícias do SENHOR, e mensageiro foi enviado entre as nações; levantai-vos, e nos levantaremos em batalha contra ela."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eu te faço pequeno entre as nações; tu és muito desprezado."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "A arrogância de teu coração te enganou, tu que habitas nas fendas das rochas, em teu alta morada; que dizes em teu coração: Quem me derrubará ao chão?"
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se te elevares como a águia, e se puseres teu ninho entre as estrelas, dali eu te derrubarei,diz o SENHOR."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Se ladrões viessem a ti, ou assaltantes de noite, não furtariam [apenas] o que lhes bastasse? Se vindimadores viessem a ti, por acaso eles não deixariam algumas sobras? [Porém tu] , como estás arrasado!"
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Como Esaú foi saqueado! Como seus tesouros foram tomados!"
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Todos os teus aliados te moveram até as fronteiras; os que têm acordo de paz contigo te enganaram, prevaleceram contra ti; [os que comem] do teu pão porão armadilha para ti, (nele não há entendimento)."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não será naquele dia,diz o SENHOR, que farei perecer os sábios de Edom, e o entendimento da montanha de Esaú?"
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E teus guerreiros, ó Temã, ficarão atemorizados; para que cada um da montanha de Esaú seja exterminado pela matança."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por causa da violência feita a teu irmão Jacó, a vergonha te cobrirá; e serás exterminado para sempre."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "No dia em que estavas diante [dele] , no dia em que estrangeiros levavam cativo seu exército, e estranhos entravam por suas portas e repartiam a posse de Jerusalém, tu também eras como um deles."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois tu não devias olhar com prazer para o dia de teu irmão, o dia em que ele foi exilado; não devias te alegrar dos filhos de Judá no dia da ruína deles, nem falar com arrogância no dia da angústia;"
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Nem devias ter entrado pela porta de meu povo no dia de sua calamidade; não devias ter olhado seu mal no dia de sua calamidade, nem ter roubado seus bens no dia de sua calamidade."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Nem devias ter ficado parado nas encruzilhadas, para exterminar os que dela escapassem; nem devias ter entregue os sobreviventes no dia da angústia."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque perto está o dia do SENHOR sobre todas as nações; como tu fizeste, assim se fará a ti; o pagamento devido voltará sobre tua cabeça."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois tal como vós bebestes no meu santo monte, assim também todas as nações beberão continuamente; beberão, e engolirão, e serão como se nunca tivessem existido."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas no monte de Sião haverá livramento, e ele voltará a ser santo; e a casa de Jacó tomará posse de suas propriedades."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a casa de Jacó será fogo, a casa de José será chama, e os da casa de Esaú serão palha; e se incendiarão contra eles, e os consumirão, de modo que não haverá sobrevivente na casa de Esaú, porque o SENHOR falou."
                 }
             ]
@@ -168,7 +172,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah_prophet",
                     "text": "E os do Negueve possuirão a montanha de Esaú, e os da planície [tomarão posse da terra dos] filisteus; possuirão também os campos de Efraim, e os campos de Samaria; e Benjamim [tomará posse de] Gileade."
                 }
             ]
@@ -177,7 +181,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah_prophet",
                     "text": "E os cativos deste exército dos filhos de Israel [possuirão] o que era dos cananeus até Sarepta; e os cativos de Jerusalém, que estão em Sefarade, possuirão as cidades do Negueve."
                 }
             ]
@@ -186,7 +190,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "obadiah_prophet",
                     "text": "E salvadores se levantarão no monte de Sião, para julgarem ao monte de Esaú; e o reino pertencerá ao SENHOR."
                 }
             ]
