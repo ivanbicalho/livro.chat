@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim fala o SENHOR dos exércitos: Este povo diz: O tempo não chegou, o tempo da casa do SENHOR ser reconstruída."
+                    "speaker": "haggai",
+                    "text": "Assim fala o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Este povo diz: O tempo não chegou, o tempo da casa do SENHOR ser reconstruída."
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por acaso é para vós tempo de morar em vossas casas com telhado, e esta casa ficar deserta?"
                 }
             ]
@@ -42,8 +46,12 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Pois assim diz o SENHOR dos exércitos: Considerai vossos caminhos."
+                    "speaker": "haggai",
+                    "text": "Pois assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Considerai vossos caminhos."
                 }
             ]
         },
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Semeais muito, mas colheis pouco; comeis, mas não vos fartais; bebeis, mas não vos satisfazeis; vós vos vestis, mas não vos aqueceis; e o assalariado recebe seu salário em bolsa furada."
                 }
             ]
@@ -60,8 +68,12 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Considerai vossos caminhos."
+                    "speaker": "haggai",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Considerai vossos caminhos."
                 }
             ]
         },
@@ -69,8 +81,8 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Subi vós à montanha, trazei madeira, e reconstruí a casa; e dela me agradarei, e serei glorificado,diz o SENHOR."
+                    "speaker": "god",
+                    "text": "Subi vós à montanha, trazei madeira, e reconstruí a casa; e dela me agradarei, e serei glorificado, diz o SENHOR."
                 }
             ]
         },
@@ -78,8 +90,8 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Esperastes por muito, e alcançastes pouco; e quando o trouxestes para casa, eu soprei nisso. Por que isto?,diz o SENHOR dos exércitos. Porque minha casa está deserta, e cada um de vós corre para sua própria casa."
+                    "speaker": "god",
+                    "text": "Esperastes por muito, e alcançastes pouco; e quando o trouxestes para casa, eu soprei nisso. Por que isto?, diz o SENHOR dos exércitos. Porque minha casa está deserta, e cada um de vós corre para sua própria casa."
                 }
             ]
         },
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso que os céus detêm o orvalho de vós, e a terra detém seus frutos."
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E chamei a seca sobre a terra, sobre os montes, sobre o trigo, sobre o suco de uva, sobre o azeite, e sobre tudo o que a terra produz, e sobre os homens sobre e os animais, e sobre todo trabalho manual."
                 }
             ]
@@ -115,7 +127,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Ageu, mensageiro do SENHOR, falou mensagem do SENHOR ao povo, dizendo: Eu estou convosco, diz o SENHOR."
+                    "text": "Então Ageu, mensageiro do SENHOR, falou mensagem do SENHOR ao povo, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu estou convosco, diz o SENHOR."
                 }
             ]
         },
