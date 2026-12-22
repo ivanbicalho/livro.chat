@@ -115,7 +115,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o anjo lhe disse: Zacarias, não temas, pois a tua oração foi ouvida. E Isabel, tua mulher, dará à luz um filho, e lhe porás o nome de João."
+                    "text": "Mas o anjo lhe disse:"
+                },
+                {
+                    "speaker": "gabriel",
+                    "text": "Zacarias, não temas, pois a tua oração foi ouvida. E Isabel, tua mulher, dará à luz um filho, e lhe porás o nome de João."
                 }
             ]
         },
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "E terás prazer e alegria, e muitos se alegrarão do seu nascimento;"
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "pois ele será grande diante do Senhor, e não beberá vinho nem bebida alcoólica, e será cheio do Espírito Santo, já desde o ventre da sua mãe."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "E converterá muitos dos filhos de Israel ao Senhor seu Deus."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "E irá adiante dele no espírito e virtude de Elias, para converter os corações dos pais aos filhos, e os rebeldes à prudência dos justos; a fim de preparar um povo pronto ao Senhor."
                 }
             ]
@@ -160,7 +164,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Zacarias disse ao anjo: Como terei certeza disso? Pois sou velho, e a minha mulher de idade avançada."
+                    "text": "Então Zacarias disse ao anjo:"
+                },
+                {
+                    "speaker": "zechariah_priest",
+                    "text": "Como terei certeza disso? Pois sou velho, e a minha mulher de idade avançada."
                 }
             ]
         },
@@ -169,7 +177,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O anjo lhe respondeu: Eu sou Gabriel, que fico presente diante de Deus, e fui enviado para te falar e te dar estas boas notícias."
+                    "text": "O anjo lhe respondeu:"
+                },
+                {
+                    "speaker": "gabriel",
+                    "text": "Eu sou Gabriel, que fico presente diante de Deus, e fui enviado para te falar e te dar estas boas notícias."
                 }
             ]
         },
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "Eis que ficarás mudo, e não poderás falar até o dia em que essas coisas aconteçam, porque não creste nas minhas palavras, que se cumprirão no devido tempo."
                 }
             ]
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elizabeth",
                     "text": "Pois isto o Senhor me fez nos dias em que ele [me] observou, para acabar a minha humilhação entre as pessoas."
                 }
             ]
@@ -250,7 +262,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O anjo entrou onde ela estava, e disse: Alegra-te, agraciada; o Senhor [é] contigo."
+                    "text": "O anjo entrou onde ela estava, e disse:"
+                },
+                {
+                    "speaker": "gabriel",
+                    "text": "Alegra-te, agraciada; o Senhor [é] contigo."
                 }
             ]
         },
@@ -268,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o anjo lhe disse: Maria, não temas, porque encontraste graça diante de Deus."
+                    "text": "Então o anjo lhe disse:"
+                },
+                {
+                    "speaker": "gabriel",
+                    "text": "Maria, não temas, porque encontraste graça diante de Deus."
                 }
             ]
         },
@@ -276,7 +296,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "E eis que em teu ventre conceberás, darás à luz um filho, e chamarás o seu nome de Jesus."
                 }
             ]
@@ -285,7 +305,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "Ele será grande, e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu ancestral."
                 }
             ]
@@ -294,7 +314,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "E reinará eternamente na casa de Jacó; o seu reino não terá fim."
                 }
             ]
@@ -304,7 +324,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Maria disse ao anjo: Como será isso? Pois não conheço intimamente homem algum."
+                    "text": "Maria disse ao anjo:"
+                },
+                {
+                    "speaker": "mary",
+                    "text": "Como será isso? Pois não conheço intimamente homem algum."
                 }
             ]
         },
@@ -313,7 +337,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "O anjo lhe respondeu: O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso o Santo que nascerá será chamado Filho de Deus."
+                    "text": "O anjo lhe respondeu:"
+                },
+                {
+                    "speaker": "gabriel",
+                    "text": "O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso o Santo que nascerá será chamado Filho de Deus."
                 }
             ]
         },
@@ -321,7 +349,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "E eis que Isabel, tua prima, também está grávida de um filho na sua velhice; e este é o sexto mês para a que era chamada de estéril."
                 }
             ]
@@ -330,7 +358,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gabriel",
                     "text": "Pois para Deus nada será impossível."
                 }
             ]
@@ -340,7 +368,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Maria disse: Eis aqui a serva do Senhor; cumpra-se em mim conforme a tua palavra. E o anjo ausentou-se dela."
+                    "text": "Então Maria disse:"
+                },
+                {
+                    "speaker": "mary",
+                    "text": "Eis aqui a serva do Senhor; cumpra-se em mim conforme a tua palavra."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E o anjo ausentou-se dela."
                 }
             ]
         },
@@ -376,7 +412,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então exclamou em alta voz: Bendita [és] tu entre as mulheres, e bendito [é] o fruto do teu ventre!"
+                    "text": "Então exclamou em alta voz:"
+                },
+                {
+                    "speaker": "elizabeth",
+                    "text": "Bendita [és] tu entre as mulheres, e bendito [é] o fruto do teu ventre!"
                 }
             ]
         },
@@ -384,7 +424,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elizabeth",
                     "text": "Como me acontece isto, que a mãe de meu Senhor venha a mim?"
                 }
             ]
@@ -393,7 +433,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elizabeth",
                     "text": "Pois eis que, quando a voz do teu cumprimento chegou aos meus ouvidos, a criança saltou de alegria no meu ventre."
                 }
             ]
@@ -402,7 +442,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "elizabeth",
                     "text": "E bendita é a que creu, pois as coisas que da parte do Senhor lhe foram ditas se cumprirão."
                 }
             ]
@@ -412,7 +452,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Maria disse: A minha alma engrandece ao Senhor,"
+                    "text": "Então Maria disse:"
+                },
+                {
+                    "speaker": "mary",
+                    "text": "A minha alma engrandece ao Senhor,"
                 }
             ]
         },
@@ -420,7 +464,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "e o meu espírito se alegra em Deus meu Salvador."
                 }
             ]
@@ -429,7 +473,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "Porque ele observou a humilde condição da sua serva; pois eis que desde agora todas as gerações me chamarão bendita."
                 }
             ]
@@ -438,7 +482,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "Pois o Poderoso me fez grandes coisas; e santo [é] o seu nome."
                 }
             ]
@@ -447,7 +491,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "E a sua misericórdia é de geração em geração sobre os que o temem."
                 }
             ]
@@ -456,7 +500,7 @@
             "verse": 51,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "Com o seu braço manifestou poder; dispersou os soberbos no pensamento dos seus corações."
                 }
             ]
@@ -465,7 +509,7 @@
             "verse": 52,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "Derrubou os poderosos dos tronos, e elevou os humildes."
                 }
             ]
@@ -474,7 +518,7 @@
             "verse": 53,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "Encheu de bens aos famintos, e despediu vazios os ricos."
                 }
             ]
@@ -483,7 +527,7 @@
             "verse": 54,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "Auxiliou ao seu servo Israel, lembrando-se da [sua] misericórdia,"
                 }
             ]
@@ -492,7 +536,7 @@
             "verse": 55,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "mary",
                     "text": "como falou aos nossos ancestrais, a Abraão, e à sua descendência, para sempre."
                 }
             ]
@@ -538,7 +582,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sua mãe respondeu: Não, porém será chamado João."
+                    "text": "E sua mãe respondeu:"
+                },
+                {
+                    "speaker": "elizabeth",
+                    "text": "Não, porém será chamado João."
                 }
             ]
         },
@@ -547,7 +595,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disseram-lhe: Ninguém há entre os teus parentes que se chame deste nome."
+                    "text": "E disseram-lhe:"
+                },
+                {
+                    "speaker": "elizabeth_relatives",
+                    "text": "Ninguém há entre os teus parentes que se chame deste nome."
                 }
             ]
         },
@@ -565,7 +617,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele pediu uma tábua, e escreveu: O seu nome é João. E todos se surpeenderam."
+                    "text": "Ele pediu uma tábua, e escreveu:"
+                },
+                {
+                    "speaker": "zechariah_priest",
+                    "text": "O seu nome é João."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E todos se surpeenderam."
                 }
             ]
         },
@@ -592,7 +652,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos os que ouviam, guardavam em seus corações, dizendo: Quem será este menino? Pois também a mão do Senhor estava com ele."
+                    "text": "E todos os que ouviam, guardavam em seus corações, dizendo:"
+                },
+                {
+                    "speaker": "judea_neighbors",
+                    "text": "Quem será este menino?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Pois também a mão do Senhor estava com ele."
                 }
             ]
         },
@@ -609,7 +677,7 @@
             "verse": 68,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "Bendito [seja] o Senhor Deus de Israel, porque visitou e redimiu o seu povo."
                 }
             ]
@@ -618,7 +686,7 @@
             "verse": 69,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "E nos levantou uma poderosa salvação na casa de seu servo Davi,"
                 }
             ]
@@ -627,7 +695,7 @@
             "verse": 70,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "como falou pela boca dos seus santos profetas, desde o princípio do mundo;"
                 }
             ]
@@ -636,7 +704,7 @@
             "verse": 71,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "Que [nos] livraria dos nossos inimigos e da mão de todos os que nos odeiam,"
                 }
             ]
@@ -645,7 +713,7 @@
             "verse": 72,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "para manifestar misericórdia aos nossos ancestrais, e se lembrar do seu santo pacto,"
                 }
             ]
@@ -654,7 +722,7 @@
             "verse": 73,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "do juramento que fez a Abraão, nosso ancestral;"
                 }
             ]
@@ -663,7 +731,7 @@
             "verse": 74,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "de nos conceder que, libertos da mão dos inimigos, o serviríamos sem temor,"
                 }
             ]
@@ -672,7 +740,7 @@
             "verse": 75,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "em santidade e justiça diante dele, todos os nossos dias."
                 }
             ]
@@ -681,7 +749,7 @@
             "verse": 76,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "E tu, menino, serás chamado profeta do Altíssimo; porque irás adiante da face do Senhor, para preparar os seus caminhos,"
                 }
             ]
@@ -690,7 +758,7 @@
             "verse": 77,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "para dar a seu povo conhecimento da salvação, na remissão de seus pecados;"
                 }
             ]
@@ -699,7 +767,7 @@
             "verse": 78,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "por causa da profunda misericórdia do nosso Deus, pela qual o raiar da manhã nos visitará;"
                 }
             ]
@@ -708,7 +776,7 @@
             "verse": 79,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_priest",
                     "text": "para iluminar os que estão sentados nas trevas e sombra de morte; a fim de guiar os nossos pés pelo caminho da paz."
                 }
             ]

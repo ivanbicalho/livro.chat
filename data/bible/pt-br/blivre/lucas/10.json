@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhes dizia: “A colheita verdadeiramente é grande, mas os trabalhadores são poucos; portanto rogai ao Senhor da colheita para que ele envie trabalhadores para a sua colheita."
+                    "text": "E lhes dizia:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A colheita verdadeiramente é grande, mas os trabalhadores são poucos; portanto rogai ao Senhor da colheita para que ele envie trabalhadores para a sua colheita."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ide; eis que eu vos mando como cordeiros no meio dos lobos."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Não leveis bolsa, nem sacola, nem sandálias; e a ninguém saudeis pelo caminho."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E em qualquer casa que entrardes, dizei primeiro: Paz [seja] nesta casa."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se ali houver algum filho da paz, a vossa paz repousará sobre ele; e se não, ela voltará para vós mesmos."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ficai na mesma casa, comendo e bebendo do que eles vos derem; pois o trabalhador é digno do seu salário. Não vos mudeis de casa em casa."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E em qualquer cidade que entrardes, e vos receberem, comei do que puserem diante de vós."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E curai os enfermos que nela houver, e dizei-lhes: Chegado é para vós o reino de Deus."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas em qualquer cidade em que entrardes e não vos receberem, saí pelas ruas, e dizei:"
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Até o pó da vossa cidade que ficou em nós, sacudimos sobre vós; porém disto sabeis, que o reino de Deus é chegado até vós."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eu vos digo, que mais tolerável será naquele dia para Sodoma, do que para aquela cidade."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ai de ti, Corazim! Ai de ti, Betsaida! Porque se em Tiro e em Sidom tivessem sido feitas as maravilhas que foram feitas entre vós, há muito tempo que teriam se arrependido em saco e em cinza."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto, para Tiro e Sidom será mais tolerável no juízo, do que para vós."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E tu, Cafarnaum, que [pensas ] estar elevada ao céu, até o Xeol serás derrubada!"
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem vos ouve, ouve a mim; e quem vos rejeita, rejeita a mim; e quem me rejeita, rejeita aquele que me enviou."
                 }
             ]
@@ -151,7 +155,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os setenta voltaram com alegria, dizendo: Senhor, até os demônios se sujeitam a nós por teu nome."
+                    "text": "E os setenta voltaram com alegria, dizendo:"
+                },
+                {
+                    "speaker": "seventy_disciples",
+                    "text": "Senhor, até os demônios se sujeitam a nós por teu nome."
                 }
             ]
         },
@@ -160,7 +168,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Eu vi a Satanás, que caía do céu como um raio."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu vi a Satanás, que caía do céu como um raio."
                 }
             ]
         },
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eis que vos dou poder para pisar sobre serpentes e escorpiões, e sobre toda a força do inimigo, e nada vos fará dano nenhum."
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas não vos alegreis de que os espíritos se sujeitem a vós; em vez disso, alegrai-vos por vossos nomes estarem escritos nos céus."
                 }
             ]
@@ -187,7 +199,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Naquela hora Jesus se alegrou em espírito, e disse: Graças te dou, o Pai, Senhor do céu e da terra; porque tu escondeste estas coisas aos sábios e instruídos, e as revelaste às crianças. Sim, Pai, porque assim lhe agradou diante de ti."
+                    "text": "Naquela hora Jesus se alegrou em espírito, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Graças te dou, o Pai, Senhor do céu e da terra; porque tu escondeste estas coisas aos sábios e instruídos, e as revelaste às crianças. Sim, Pai, porque assim lhe agradou diante de ti."
                 }
             ]
         },
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Todas as coisas me foram entregues pelo meu Pai; e ninguém sabe quem é o Filho, a não ser o Pai; nem quem é o Pai, a não ser o Filho, e a quem o Filho o quiser revelar."
                 }
             ]
@@ -205,7 +221,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E virando-se para seus discípulos, disse [-lhes] à parte: Bem-aventurados os olhos que veem o que vós vedes."
+                    "text": "E virando-se para seus discípulos, disse [-lhes] à parte:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Bem-aventurados os olhos que veem o que vós vedes."
                 }
             ]
         },
@@ -213,7 +233,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque vos digo, que muitos profetas e reis desejaram ver o que vós vedes, e não o viram; o ouvir o que vós ouvis, e não o ouviram."
                 }
             ]
@@ -223,7 +243,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eis que um certo estudioso da Lei se levantou, tentando-o, e dizendo: Mestre, o que devo fazer para ter para herdar a vida eterna?"
+                    "text": "E eis que um certo estudioso da Lei se levantou, tentando-o, e dizendo:"
+                },
+                {
+                    "speaker": "law_scholar",
+                    "text": "Mestre, o que devo fazer para ter para herdar a vida eterna?"
                 }
             ]
         },
@@ -232,7 +256,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhe disse: O que está escrito na Lei? Como tu [a] lês?"
+                    "text": "E ele lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que está escrito na Lei? Como tu [a] lês?"
                 }
             ]
         },
@@ -241,7 +269,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo ele, disse: Amarás ao Senhor teu Deus de todo teu coração, e de toda tua alma, e de todas tuas forças, e de todo teu entendimento; e [amarás] a teu próximo como a ti mesmo."
+                    "text": "E respondendo ele, disse:"
+                },
+                {
+                    "speaker": "law_scholar",
+                    "text": "Amarás ao Senhor teu Deus de todo teu coração, e de toda tua alma, e de todas tuas forças, e de todo teu entendimento; e [amarás] a teu próximo como a ti mesmo."
                 }
             ]
         },
@@ -250,7 +282,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhe: Respondeste bem; faze isso, e viverás."
+                    "text": "E disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Respondeste bem; faze isso, e viverás."
                 }
             ]
         },
@@ -259,7 +295,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele, querendo se justificar, disse a Jesus: E quem é o meu próximo?"
+                    "text": "Mas ele, querendo se justificar, disse a Jesus:"
+                },
+                {
+                    "speaker": "law_scholar",
+                    "text": "E quem é o meu próximo?"
                 }
             ]
         },
@@ -268,7 +308,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo Jesus, disse: Um homem descia de Jerusalém a Jericó, e foi atacado por assaltantes, que também tiraram suas roupas, espancaram-no, e se foram, deixando-o meio morto."
+                    "text": "E respondendo Jesus, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Um homem descia de Jerusalém a Jericó, e foi atacado por assaltantes, que também tiraram suas roupas, espancaram-no, e se foram, deixando-o meio morto."
                 }
             ]
         },
@@ -276,7 +320,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E por acaso descia um certo sacerdote pelo mesmo caminho, e vendo-o, passou longe [dele] ."
                 }
             ]
@@ -285,7 +329,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E semelhantemente também um levita, chegando junto a aquele lugar, veio, e vendo-o, passou longe [dele]"
                 }
             ]
@@ -294,7 +338,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém um certo samaritano, que ia pelo caminho, veio junto a ele, e vendo-o, teve compaixão [dele] ."
                 }
             ]
@@ -303,7 +347,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E chegando-se, amarrou-lhe [um curativo] nas feridas, pondo-lhe nelas azeite e vinho; e pondo-o sobre o animal que o transportava, levou-o para uma hospedaria, e cuidou dele."
                 }
             ]
@@ -312,7 +356,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E partindo-se no outro dia, tirou dois dinheiros, e os deu para o hospedeiro; e disse-lhe: Cuide dele; e tudo o que gastares a mais, eu te pagarei quando voltar."
                 }
             ]
@@ -321,7 +365,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Quem, pois, destes três te parece que foi o próximo daquele que foi atacado por assaltantes?"
                 }
             ]
@@ -331,7 +375,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele disse: Aquele que agiu tendo misericórdia com ele.Então Jesus lhe disse: Vai, e faze da mesma maneira."
+                    "text": "Ele disse:"
+                },
+                {
+                    "speaker": "law_scholar",
+                    "text": "Aquele que agiu tendo misericórdia com ele."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "Então Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai, e faze da mesma maneira."
                 }
             ]
         },
@@ -358,7 +414,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Marta, porém, ficava muito ocupada com muitos serviços; e ela, vindo, disse: Senhor, não te importas que minha irmã me deixe sozinha para servir? Dize a ela, pois, que me ajude."
+                    "text": "Marta, porém, ficava muito ocupada com muitos serviços; e ela, vindo, disse:"
+                },
+                {
+                    "speaker": "martha",
+                    "text": "Senhor, não te importas que minha irmã me deixe sozinha para servir? Dize a ela, pois, que me ajude."
                 }
             ]
         },
@@ -367,7 +427,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo Jesus, disse-lhe: Marta, Marta, [tu és] preocupada com muitas coisas, e perturbada por elas;"
+                    "text": "E respondendo Jesus, disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Marta, Marta, [tu és] preocupada com muitas coisas, e perturbada por elas;"
                 }
             ]
         },
@@ -375,7 +439,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas [somente] uma coisa é necessária. E Maria escolheu a parte boa, a qual não lhe será tirada."
                 }
             ]

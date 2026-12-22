@@ -43,7 +43,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E estando elas com muito medo, e abaixando o rosto para o chão, eles lhes disseram: Por que buscam entre os mortos aquele que vive?"
+                    "text": "E estando elas com muito medo, e abaixando o rosto para o chão, eles lhes disseram:"
+                },
+                {
+                    "speaker": "tomb_angels",
+                    "text": "Por que buscam entre os mortos aquele que vive?"
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tomb_angels",
                     "text": "Ele não está aqui, mas já ressuscitou. Lembrai-vos de como ele vos falou, quando ainda estava na Galileia,"
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "tomb_angels",
                     "text": "Dizendo: É necessário que o Filho do homem seja entregue nas mãos de homens pecadores, e [que] seja crucificado, e ressuscite ao terceiro dia."
                 }
             ]
@@ -151,7 +155,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Que conversas são essas, que vós discutis enquanto andam, e ficais tristes?"
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que conversas são essas, que vós discutis enquanto andam, e ficais tristes?"
                 }
             ]
         },
@@ -160,7 +168,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um [deles] ,cujo nome era Cleofas, respondendo-o, disse-lhe: És tu o único viajante em Jerusalém que não sabe as coisas que nela tem acontecido nestes dias?"
+                    "text": "E um [deles] ,cujo nome era Cleofas, respondendo-o, disse-lhe:"
+                },
+                {
+                    "speaker": "cleopas",
+                    "text": "És tu o único viajante em Jerusalém que não sabe as coisas que nela tem acontecido nestes dias?"
                 }
             ]
         },
@@ -169,7 +181,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Quais?E eles lhe disseram: As sobre Jesus de Nazaré, a qual foi um homem profeta, poderoso em obras e em palavras, diante de Deus, e de todo o povo."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quais?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "emmaus_disciples",
+                    "text": "As sobre Jesus de Nazaré, a qual foi um homem profeta, poderoso em obras e em palavras, diante de Deus, e de todo o povo."
                 }
             ]
         },
@@ -177,7 +201,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "emmaus_disciples",
                     "text": "E como os chefes dos sacerdotes, e nossos líderes o entregaram à condenação de morte, e o crucificaram."
                 }
             ]
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "emmaus_disciples",
                     "text": "E nós esperávamos que ele fosse aquele que libertar a Israel; porém além de tudo isto, hoje é o terceiro dia desde que estas coisas aconteceram."
                 }
             ]
@@ -195,7 +219,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "emmaus_disciples",
                     "text": "Ainda que também algumas mulheres dentre nós nos deixaram surpresos, as quais de madrugada foram ao sepulcro;"
                 }
             ]
@@ -204,7 +228,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "emmaus_disciples",
                     "text": "E não achando seu corpo, vieram, dizendo que também tinham visto uma aparição de anjos, que disseram que ele vive."
                 }
             ]
@@ -213,7 +237,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "emmaus_disciples",
                     "text": "E alguns do que estão conosco foram ao sepulcro, e [o] acharam assim como as mulheres tinham dito; porém não o viram."
                 }
             ]
@@ -223,7 +247,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Ó tolos, e que demoram no coração para crerem em tudo o que os profetas falaram!"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ó tolos, e que demoram no coração para crerem em tudo o que os profetas falaram!"
                 }
             ]
         },
@@ -231,7 +259,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Por acaso não era necessário que o Cristo sofresse estas coisas, e [então] entrar em sua glória?"
                 }
             ]
@@ -259,7 +287,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles lhe rogaram, dizendo: Fica conosco, porque já é tarde, e o dia está entardecendo;E ele entrou para ficar com eles."
+                    "text": "E eles lhe rogaram, dizendo:"
+                },
+                {
+                    "speaker": "emmaus_disciples",
+                    "text": "Fica conosco, porque já é tarde, e o dia está entardecendo;"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele entrou para ficar com eles."
                 }
             ]
         },
@@ -286,7 +322,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E diziam um ao outro: Por acaso não estava nosso coração ardendo em nós, quando ele falava conosco pelo caminho, e quando nos desvendava as Escrituras?"
+                    "text": "E diziam um ao outro:"
+                },
+                {
+                    "speaker": "emmaus_disciples",
+                    "text": "Por acaso não estava nosso coração ardendo em nós, quando ele falava conosco pelo caminho, e quando nos desvendava as Escrituras?"
                 }
             ]
         },
@@ -304,7 +344,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Que diziam: Verdadeiramente o Senhor ressuscitou, e já apareceu a Simão."
+                    "text": "Que diziam:"
+                },
+                {
+                    "speaker": "eleven_companions",
+                    "text": "Verdadeiramente o Senhor ressuscitou, e já apareceu a Simão."
                 }
             ]
         },
@@ -322,7 +366,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E enquanto eles falavam disto, o próprio Jesus se pôs no meio deles, e lhes disse: Paz [seja] convosco."
+                    "text": "E enquanto eles falavam disto, o próprio Jesus se pôs no meio deles, e lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Paz [seja] convosco."
                 }
             ]
         },
@@ -340,7 +388,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Por que estais perturbados, e por que sobem dúvidas em vossos corações?"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que estais perturbados, e por que sobem dúvidas em vossos corações?"
                 }
             ]
         },
@@ -348,7 +400,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vede minhas mãos, e os meus pés, que sou em mesmo. Tocai-me, e vede, porque um espírito não tem carne nem ossos, como vós vedes que eu tenho."
                 }
             ]
@@ -367,7 +419,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles, não crendo ainda, por causa da alegria, e maravilhados, [Jesus] disse-lhes: Tendes aqui alguma coisa para comer?"
+                    "text": "E eles, não crendo ainda, por causa da alegria, e maravilhados, [Jesus] disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tendes aqui alguma coisa para comer?"
                 }
             ]
         },
@@ -394,7 +450,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Estas são as palavras que eu vos disse, enquanto ainda estava convosco, que era necessário que se cumprissem todas as coisas que estão escritas sobre mim na Lei de Moisés, [nos] profetas, e [nos] Salmos."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Estas são as palavras que eu vos disse, enquanto ainda estava convosco, que era necessário que se cumprissem todas as coisas que estão escritas sobre mim na Lei de Moisés, [nos] profetas, e [nos] Salmos."
                 }
             ]
         },
@@ -412,7 +472,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Assim está escrito, que o Cristo sofresse, e que ao terceiro dia ressuscitasse dos mortos;"
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Assim está escrito, que o Cristo sofresse, e que ao terceiro dia ressuscitasse dos mortos;"
                 }
             ]
         },
@@ -420,7 +484,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E que em seu nome fosse pregado arrependimento e perdão de pecados em todas as nações, começando de Jerusalém."
                 }
             ]
@@ -429,7 +493,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E destas coisas vós sois testemunhas."
                 }
             ]
@@ -438,7 +502,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E eis que eu envio a promessa de meu Pai sobre vós; porém ficai vós na cidade de Jerusalém, até que vos seja dado poder do alto."
                 }
             ]

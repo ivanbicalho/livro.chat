@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Havia um certo juiz em uma cidade, que não temia a Deus, nem respeitava pessoa alguma."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Havia um certo juiz em uma cidade, que não temia a Deus, nem respeitava pessoa alguma."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Havia também naquela mesma cidade uma certa viúva, e vinha até ele, dizendo: Faze-me justiça com meu adversário."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E por um [certo] tempo ele não quis; mas depois disto, disse para si: Ainda que eu não tema a Deus, nem respeite pessoa alguma,"
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém, porque esta viúva me incomoda, eu lhe farei justiça, para que ela pare de vir me chatear."
                 }
             ]
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse o Senhor: Ouvi o que diz o juiz injusto."
+                    "text": "E disse o Senhor:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ouvi o que diz o juiz injusto."
                 }
             ]
         },
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E Deus não fará justiça para seus escolhidos, que clamam a ele de dia e de noite? Demorará com eles?"
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Digo-vos que depressa lhes fará justiça. Porém, quando o Filho do homem vier, por acaso ele achará fé na terra?"
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Dois homens subiram ao Templo para orar, um fariseu, e o outro publicano."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O fariseu, estando de pé, orava consigo desta maneira: Ó Deus, eu te agradeço, porque não sou como os outros homens, ladrões, injustos e adúlteros; nem [sou] como este publicano."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Jejuo duas vezes por semana, [e] dou dízimo de tudo quanto possuo."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o publicano, estando em pé de longe, nem mesmo queria levantar os olhos ao céu, mas batia em seu peito, dizendo: Ó Deus, tem misericórdia de mim, [que sou] pecador."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Digo-vos que este desceu mais justificado à sua casa do que aquele outro; porque qualquer que a si mesmo se exalta, será humilhado; e qualquer que a si mesmo se humilha, será exaltado."
                 }
             ]
@@ -142,7 +150,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus, chamando-lhes para si, disse: Deixai as crianças virem a mim, e não as impeçais; porque das tais é o Reino de Deus."
+                    "text": "Mas Jesus, chamando-lhes para si, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Deixai as crianças virem a mim, e não as impeçais; porque das tais é o Reino de Deus."
                 }
             ]
         },
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo, que qualquer que não receber o Reino de Deus como criança, não entrará nele."
                 }
             ]
@@ -160,7 +172,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um certo líder lhe perguntou, dizendo: Bom mestre, o que tenho que fazer para herdar a vida eterna?"
+                    "text": "E um certo líder lhe perguntou, dizendo:"
+                },
+                {
+                    "speaker": "rich_young_man",
+                    "text": "Bom mestre, o que tenho que fazer para herdar a vida eterna?"
                 }
             ]
         },
@@ -169,7 +185,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: Por que me chamas de bom? Ninguém [é] bom, a não ser um: Deus."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que me chamas de bom? Ninguém [é] bom, a não ser um: Deus."
                 }
             ]
         },
@@ -177,7 +197,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Tu sabes os mandamentos: não adulterarás, não matarás, não furtarás, não darás falso testemunho, honra a teu pai e a tua mãe."
                 }
             ]
@@ -187,7 +207,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Todas estas coisas tenho guardado desde minha juventude."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "rich_young_man",
+                    "text": "Todas estas coisas tenho guardado desde minha juventude."
                 }
             ]
         },
@@ -196,7 +220,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus, ouvindo isto, disse-lhe: Ainda uma coisa te falta: vende tudo quanto tens, e reparte-o entre os pobres, e terás um tesouro no céu; e vem, segue-me."
+                    "text": "Porém Jesus, ouvindo isto, disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ainda uma coisa te falta: vende tudo quanto tens, e reparte-o entre os pobres, e terás um tesouro no céu; e vem, segue-me."
                 }
             ]
         },
@@ -214,7 +242,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vendo Jesus que ele tinha ficado muito triste, disse: Como é difícil os que têm [muitos] bens entrarem no Reino de Deus!"
+                    "text": "E vendo Jesus que ele tinha ficado muito triste, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Como é difícil os que têm [muitos] bens entrarem no Reino de Deus!"
                 }
             ]
         },
@@ -222,7 +254,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque é mais fácil um camelo entrar pelo olho de uma agulha do que um rico entrar no Reino de Deus."
                 }
             ]
@@ -232,7 +264,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os que ouviram [isto] ,disseram: Quem então pode se salvar?"
+                    "text": "E os que ouviram [isto] ,disseram:"
+                },
+                {
+                    "speaker": "wondering_hearers",
+                    "text": "Quem então pode se salvar?"
                 }
             ]
         },
@@ -241,7 +277,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: As coisas que são impossíveis para os seres humanos são possíveis para Deus."
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "As coisas que são impossíveis para os seres humanos são possíveis para Deus."
                 }
             ]
         },
@@ -250,7 +290,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro disse: Eis que deixamos tudo, e temos te seguido."
+                    "text": "E Pedro disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Eis que deixamos tudo, e temos te seguido."
                 }
             ]
         },
@@ -259,7 +303,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Em verdade vos digo, que há ninguém que, tenha deixado casa, ou pais, ou irmãos, ou mulher, ou filhos,"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Em verdade vos digo, que há ninguém que, tenha deixado casa, ou pais, ou irmãos, ou mulher, ou filhos,"
                 }
             ]
         },
@@ -267,7 +315,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Que não venha a receber de volta muito mais nestes tempos, e nos tempos vindouros [receba] a vida eterna."
                 }
             ]
@@ -277,7 +325,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tomando consigo aos doze, disse-lhes: Eis que estamos subindo a Jerusalém, e se cumprirá no Filho do homem tudo o que [está] escrito pelos profetas."
+                    "text": "E tomando consigo aos doze, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eis que estamos subindo a Jerusalém, e se cumprirá no Filho do homem tudo o que [está] escrito pelos profetas."
                 }
             ]
         },
@@ -285,7 +337,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque ele será entregue aos gentios, e escarnecido, injuriado e cuspido."
                 }
             ]
@@ -294,7 +346,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E [depois de] açoitá-lo, o matarão; e ao terceiro dia ressuscitará."
                 }
             ]
@@ -340,7 +392,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então clamou, dizendo: Jesus, Filho de Davi, tem misericórdia de mim!"
+                    "text": "Então clamou, dizendo:"
+                },
+                {
+                    "speaker": "jericho_beggar",
+                    "text": "Jesus, Filho de Davi, tem misericórdia de mim!"
                 }
             ]
         },
@@ -349,7 +405,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os que estavam mais a frente o repreendiam, para que calasse; porém ele clamava ainda mais: Filho de Davi, tem misericórdia de mim!"
+                    "text": "E os que estavam mais a frente o repreendiam, para que calasse; porém ele clamava ainda mais:"
+                },
+                {
+                    "speaker": "jericho_beggar",
+                    "text": "Filho de Davi, tem misericórdia de mim!"
                 }
             ]
         },
@@ -367,7 +427,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Que queres que eu te faça?E ele disse: Senhor, que eu veja."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Que queres que eu te faça?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "jericho_beggar",
+                    "text": "Senhor, que eu veja."
                 }
             ]
         },
@@ -376,7 +448,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhe disse: Vê, tua fé te salvou."
+                    "text": "E Jesus lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vê, tua fé te salvou."
                 }
             ]
         },

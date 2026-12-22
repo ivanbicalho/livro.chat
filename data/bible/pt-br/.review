@@ -694,6 +694,40 @@ Mc 14: as aspas em volta das falas foram retiradas (inclusive as repetidas ou n�
 Mc 15:39: novo id `centurion_cross`, separado de `centurion_guards` (Mt 27, centurião e guardas juntos).
 Mc 16:6-7: novo id `tomb_young_man` ("rapaz"), separado de `tomb_angel` (Mt 28).
 Mc 1:22, 3:21, 7:13, 8:23, 12:37, 13:5, 14:16, 15:46, 16:7: possíveis erros da fonte mantidos (ex.: "temautoridade", "stá", "é so eu filho", "Jesus, , começou", "osdiscípulos", "rolouuma"). A lista pode não estar completa.
+Lc 1:1-4: o prólogo de Lucas a Teófilo, em primeira pessoa, ficou com o narrador; alternativa: um id `luke`.
+Lc 1:13, 1:28: o anjo usa o id `gabriel`, já que o texto diz seu nome (1:19, 1:26); novo id `zechariah_priest` para Zacarias, pai de João.
+Lc 1:61, 1:66: novos ids `elizabeth_relatives` e `judea_neighbors` para os parentes e para o povo da região.
+Lc 1:63: "O seu nome é João", escrito na tábua, ficou como fala de Zacarias; alternativa: narrador.
+Lc 2:49: novo id `young_jesus` ("Jesus menino") para Jesus aos doze anos, como `young_samuel`; alternativa: `jesus`.
+Lc 4:18-19: a leitura de Isaías ficou com Jesus, que lê em voz alta na sinagoga; alternativa: narrador, porque o versículo 17 só diz "estava escrito".
+Lc 4:34, 4:36, 4:41: usam os ids criados em Marcos (`synagogue_demoniac`, `synagogue_people`, `unclean_spirits`).
+Lc 5:33: "eles lhe disseram" foi atribuído a `pharisees_scribes` (5:30); alternativa: `fasting_questioners` (Mc 2:18).
+Lc 7:6-8: a mensagem levada pelos amigos ficou com `centurion_capernaum`, pois são palavras dele em primeira pessoa; alternativa: um id para os amigos.
+Lc 7:19-20: em 7:19 a pergunta é de João Batista; em 7:20 é dos seus discípulos, que a repetem.
+Lc 7:29-30: ficou com o narrador; alternativa: continuação da fala de Jesus.
+Lc 8:20: o aviso "Tua mãe e teus irmãos estão fora" ficou com o narrador, por ser impessoal; em Mt 12:47 e Mc 3:32 tem bolha própria.
+Lc 8:28, 8:30: o homem de Gerasa usa o id `legion` de Marcos 5.
+Lc 9:12, 9:13, 17:5: "os doze" e "os apóstolos" usam o id `disciples`; alternativa: um id próprio.
+Lc 9:57, 9:59, 9:61: novos ids `road_follower`, `burying_man` e `farewell_man`; em Mateus 8 os dois primeiros são `scribe_follower` e `disciple_burying`.
+Lc 10:25-37: novo id `law_scholar`, separado de `law_expert` (Mt 22), por ser outra cena.
+Lc 13:31: os fariseus que avisam sobre Herodes usam o id geral `pharisees`; alternativa: id novo.
+Lc 14:11: parece faltar "será humilhado" na fonte, o que muda o sentido ("qualquer que exaltar a si mesmo, e aquele que humilhar a si mesmo, será exaltado"); mantido como está. Conferir com a Bíblia Livre publicada.
+Lc 18:18-21: usa `rich_young_man` (Mt 19), embora Lucas o chame de "líder".
+Lc 18:26: "os que ouviram" usa o novo id `wondering_hearers`; em Mateus e Marcos são os discípulos.
+Lc 18:36: "O que era aquilo?" ficou com o narrador, por ser pergunta indireta.
+Lc 18:38-41: novo id `jericho_beggar`; alternativa: `bartimaeus` (Mc 10), se for a mesma pessoa.
+Lc 20:2-6: usa `chief_priests_elders` (Mt 21), embora aqui os escribas também estejam presentes.
+Lc 20:21-24: novo id `priests_spies`, separado de `spies` (Nm 13) e de `pharisees_herodians` (Mt 22).
+Lc 21:7: quem pergunta não é identificado; ficou com `temple_admirers`, os "alguns" de 21:5; alternativa: discípulos.
+Lc 22:58-59: novos ids `courtyard_man` e `courtyard_accuser` para os dois homens que reconhecem Pedro.
+Lc 22:61: a lembrança das palavras de Jesus ficou com o narrador, como em Mt 26:75 e Mc 14:72.
+Lc 22:67-23:5: os acusadores diante de Pilatos usam o id `sanhedrin`, o mesmo conselho.
+Lc 23:39-43: novos ids `mocking_criminal` e `repentant_criminal` para os dois malfeitores.
+Lc 23:47: usa `centurion_cross` (Mc 15), o mesmo centurião.
+Lc 24:5-7: os dois homens de roupas luminosas usam `tomb_angels` (Jo 20), porque 24:23 fala em anjos.
+Lc 24:18-32: Cleofas falando sozinho é `cleopas`; os dois juntos são `emmaus_disciples`.
+Lc 7-9: as aspas em volta das falas foram retiradas, inclusive as não fechadas na fonte (3:7 e 10:2 também).
+Lc 1:2, 1:24, 3:11, 4:25, 9:40, 10:21, 11:8, 17:36, 18:29, 21:18, 23:17, 24:21, 24:39: possíveis erros da fonte ou versículos omitidos ("—") mantidos (ex.: "das palavra", "reparta com o não tem", "hava", "exupulsassem", "que há ninguém", "parecerá", "sou em mesmo"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

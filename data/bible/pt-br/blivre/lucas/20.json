@@ -16,7 +16,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E falaram-lhe, dizendo: Dize-nos, com que autoridade fazes estas coisas? Ou quem é o que te deu esta autoridade?"
+                    "text": "E falaram-lhe, dizendo:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Dize-nos, com que autoridade fazes estas coisas? Ou quem é o que te deu esta autoridade?"
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo ele, disse-lhes: Também eu vos perguntarei algo, e dizei-me:"
+                    "text": "E respondendo ele, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Também eu vos perguntarei algo, e dizei-me:"
                 }
             ]
         },
@@ -33,7 +41,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O batismo de João era do céu, ou dos homens?"
                 }
             ]
@@ -43,7 +51,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles discutiam entre si, dizendo: Se dissermos: Do céu, ele nos dirá: Por que, então, vós não [o] crestes?"
+                    "text": "E eles discutiam entre si, dizendo:"
+                },
+                {
+                    "speaker": "chief_priests_elders",
+                    "text": "Se dissermos: Do céu, ele nos dirá: Por que, então, vós não [o] crestes?"
                 }
             ]
         },
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "chief_priests_elders",
                     "text": "E se dissermos: Dos homens, todo o povo nos apedrejará; pois estão convencidos de que João era profeta."
                 }
             ]
@@ -70,7 +82,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Jesus lhes disse: Nem eu vos direi com que autoridade eu faço estas coisas."
+                    "text": "E Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Nem eu vos direi com que autoridade eu faço estas coisas."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E começou a dizer ao povo esta parábola: Um certo homem plantou uma vinha, e a arrendou a [uns] lavradores, e viajou para outro país por muito tempo."
+                    "text": "E começou a dizer ao povo esta parábola:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Um certo homem plantou uma vinha, e a arrendou a [uns] lavradores, e viajou para outro país por muito tempo."
                 }
             ]
         },
@@ -87,7 +107,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E certo tempo [depois] mandou um servo aos lavradores, para que lhe dessem do fruto da vinha; mas os lavradores, espancando-o, mandaram [-no] sem coisa alguma."
                 }
             ]
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E voltou a mandar outro servo; mas eles, espancando e humilhando também [a ele] ,o mandaram sem nada."
                 }
             ]
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E voltou a mandar ao terceiro; mas eles, ferindo também a este, [o] expulsaram."
                 }
             ]
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o senhor da vinha disse: Que farei? Mandarei a meu filho amado; talvez quando o verem, [o] respeitarão."
                 }
             ]
@@ -123,7 +143,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas os lavradores, vendo-o, discutiram entre si, dizendo: Este é o herdeiro; vamos matá-lo, para que a herança venha a ser nossa."
                 }
             ]
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E expulsando-o da vinha, [o] mataram. O que, então, lhes fará o senhor da vinha?"
                 }
             ]
@@ -141,8 +161,16 @@
             "verse": 16,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Virá, e destruirá a estes lavradores, e dará a vinha a outros."
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Virá, e destruirá a estes lavradores, e dará a vinha a outros.E eles, ouvindo isto, disseram: Que [isto] nunca aconteça!"
+                    "text": "E eles, ouvindo isto, disseram:"
+                },
+                {
+                    "speaker": "temple_people",
+                    "text": "Que [isto] nunca aconteça!"
                 }
             ]
         },
@@ -151,7 +179,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas [Jesus] ,olhando para eles, disse: Por que, então, isto está escrito: A pedra que os construtores rejeitaram, essa foi posta como a principal da esquina?"
+                    "text": "Mas [Jesus] ,olhando para eles, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Por que, então, isto está escrito: A pedra que os construtores rejeitaram, essa foi posta como a principal da esquina?"
                 }
             ]
         },
@@ -159,7 +191,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Todo aquele que cair sobre aquela pedra, se quebrará em pedaços; e aquele sobre quem ela cair, se fará pó."
                 }
             ]
@@ -187,7 +219,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E perguntaram-lhe, dizendo: Mestre, nós sabemos que falas e ensinas corretamente, e que não te importas com as aparências, mas na verdade tu ensinas o caminho de Deus."
+                    "text": "E perguntaram-lhe, dizendo:"
+                },
+                {
+                    "speaker": "priests_spies",
+                    "text": "Mestre, nós sabemos que falas e ensinas corretamente, e que não te importas com as aparências, mas na verdade tu ensinas o caminho de Deus."
                 }
             ]
         },
@@ -195,7 +231,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "priests_spies",
                     "text": "É lícito para nós dar tributo a César, ou não?"
                 }
             ]
@@ -213,8 +249,16 @@
             "verse": 24,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Mostrai-me uma moeda; ela tem a imagem e a inscrição de quem?"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Mostrai-me uma moeda; ela tem a imagem e a inscrição de quem?E eles, respondendo, disseram: De César."
+                    "text": "E eles, respondendo, disseram:"
+                },
+                {
+                    "speaker": "priests_spies",
+                    "text": "De César."
                 }
             ]
         },
@@ -223,7 +267,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então lhes disse: Dai pois a César o que [é] de César, e a Deus o que [é] de Deus."
+                    "text": "Então lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Dai pois a César o que [é] de César, e a Deus o que [é] de Deus."
                 }
             ]
         },
@@ -250,7 +298,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Mestre, Moisés nos escreveu, que se o irmão de alguém morrer, tendo mulher, e morrer sem filhos, o irmão deve tomar a mulher, e gerar descendência a seu irmão."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "sadducees",
+                    "text": "Mestre, Moisés nos escreveu, que se o irmão de alguém morrer, tendo mulher, e morrer sem filhos, o irmão deve tomar a mulher, e gerar descendência a seu irmão."
                 }
             ]
         },
@@ -258,7 +310,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "Houve, pois, sete irmãos, e o primeiro tomou mulher, e morreu sem filhos."
                 }
             ]
@@ -267,7 +319,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "E o segundo,"
                 }
             ]
@@ -276,7 +328,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "E o terceiro a tomou, e assim também os sete, e não deixaram filhos, e morreram."
                 }
             ]
@@ -285,7 +337,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "E por fim, depois de todos, morreu também a mulher."
                 }
             ]
@@ -294,7 +346,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sadducees",
                     "text": "Na ressurreição, pois, ela será mulher de qual deles? Pois os sete a tiveram por mulher."
                 }
             ]
@@ -304,7 +356,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E respondendo Jesus, disse-lhes: Os filhos destes tempos se casam, e se dão em casamento."
+                    "text": "E respondendo Jesus, disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Os filhos destes tempos se casam, e se dão em casamento."
                 }
             ]
         },
@@ -312,7 +368,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas os que forem considerados dignos de alcançarem aqueles tempos futuros, e da ressurreição dos mortos, nem se casarão, nem se darão em casamento."
                 }
             ]
@@ -321,7 +377,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque já não podem mais morrer; pois são iguais aos anjos; e são filhos de Deus, pois são filhos da ressurreição."
                 }
             ]
@@ -330,7 +386,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E até Moisés mostrou, junto à sarça, que os mortos ressuscitam, quando ele chama ao Senhor de Deus de Abraão, e Deus de Isaque, e Deus de Jacó."
                 }
             ]
@@ -339,7 +395,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Ora, ele não é Deus de mortos, mas de vivos; pois todos vivem por causa dele."
                 }
             ]
@@ -349,7 +405,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguns dos escribas, respondendo, disseram: Mestre, bem disseste."
+                    "text": "E alguns dos escribas, respondendo, disseram:"
+                },
+                {
+                    "speaker": "approving_scribes",
+                    "text": "Mestre, bem disseste."
                 }
             ]
         },
@@ -367,7 +427,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Como dizem que o Cristo é filho de Davi?"
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Como dizem que o Cristo é filho de Davi?"
                 }
             ]
         },
@@ -375,7 +439,7 @@
             "verse": 42,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois o próprio Davi diz no livro dos Salmos: Disse o Senhor a meu Senhor: Senta-te à minha direita,"
                 }
             ]
@@ -384,7 +448,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Até que eu ponha teus inimigos por escabelo de teus pés."
                 }
             ]
@@ -393,7 +457,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Se Davi o chama de Senhor, como, então, é seu filho?"
                 }
             ]
@@ -411,7 +475,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Tomai cuidado com os escribas, que querem andar roupas compridas, e amam as saudações nas praças, e as primeiras cadeiras nas sinagogas, e os primeiros assentos nos jantares."
                 }
             ]
@@ -420,7 +484,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Que devoram as casas das viúvas, e fingem fazer longas orações. Estes receberão mais grave condenação."
                 }
             ]

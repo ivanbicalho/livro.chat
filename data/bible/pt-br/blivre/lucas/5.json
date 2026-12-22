@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando acabou de falar, disse a Simão: Vai à água profunda, e lançai as vossas redes para pescar."
+                    "text": "Quando acabou de falar, disse a Simão:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Vai à água profunda, e lançai as vossas redes para pescar."
                 }
             ]
         },
@@ -43,7 +47,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Simão respondeu: Mestre, trabalhamos toda a noite, mas nada pegamos; mas pela tua palavra lançarei as redes."
+                    "text": "Simão respondeu:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Mestre, trabalhamos toda a noite, mas nada pegamos; mas pela tua palavra lançarei as redes."
                 }
             ]
         },
@@ -70,7 +78,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Simão Pedro viu[isso] , prostrou-se aos pés de Jesus, dizendo: Afasta-te de mim, Senhor, porque sou um homem pecador."
+                    "text": "Quando Simão Pedro viu[isso] , prostrou-se aos pés de Jesus, dizendo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Afasta-te de mim, Senhor, porque sou um homem pecador."
                 }
             ]
         },
@@ -88,7 +100,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E semelhantemente, também, Tiago e João, filhos de Zebedeu, que eram colegas de Simão. E Jesus disse a Simão: Não temas, de agora em diante pescarás gente."
+                    "text": "E semelhantemente, também, Tiago e João, filhos de Zebedeu, que eram colegas de Simão. E Jesus disse a Simão:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não temas, de agora em diante pescarás gente."
                 }
             ]
         },
@@ -106,7 +122,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, quando ele estava numa daquelas cidades, eis que um homem cheio de lepra viu Jesus; então prostrou-se sobre o rosto, e lhe rogou, dizendo: Senhor, se quiseres, podes me tornar limpo."
+                    "text": "E aconteceu que, quando ele estava numa daquelas cidades, eis que um homem cheio de lepra viu Jesus; então prostrou-se sobre o rosto, e lhe rogou, dizendo:"
+                },
+                {
+                    "speaker": "leper",
+                    "text": "Senhor, se quiseres, podes me tornar limpo."
                 }
             ]
         },
@@ -115,7 +135,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele estendeu a mão, e o tocou, dizendo: Quero; sê limpo. E logo a lepra desapareceu dele."
+                    "text": "Ele estendeu a mão, e o tocou, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quero; sê limpo."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E logo a lepra desapareceu dele."
                 }
             ]
         },
@@ -124,7 +152,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E mandou-lhe que não o dissesse a ninguém: Mas vai, mostra-te ao sacerdote, e oferece por tua purificação, como Moisés mandou, para lhes dar testemunho."
+                    "text": "E mandou-lhe que não o dissesse a ninguém:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Mas vai, mostra-te ao sacerdote, e oferece por tua purificação, como Moisés mandou, para lhes dar testemunho."
                 }
             ]
         },
@@ -178,7 +210,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele viu a fé deles, e disse: Homem, teus pecados são perdoados."
+                    "text": "Ele viu a fé deles, e disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Homem, teus pecados são perdoados."
                 }
             ]
         },
@@ -187,7 +223,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os escribas e os fariseus começaram a questionar, dizendo: Quem é este que fala blasfêmias? Quem pode perdoar pecados, senão só Deus?"
+                    "text": "E os escribas e os fariseus começaram a questionar, dizendo:"
+                },
+                {
+                    "speaker": "pharisees_scribes",
+                    "text": "Quem é este que fala blasfêmias? Quem pode perdoar pecados, senão só Deus?"
                 }
             ]
         },
@@ -196,7 +236,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém Jesus, conhecendo os seus pensamentos, respondeu-lhes: O que pensais em vossos corações?"
+                    "text": "Porém Jesus, conhecendo os seus pensamentos, respondeu-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "O que pensais em vossos corações?"
                 }
             ]
         },
@@ -204,7 +248,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O que é mais fácil? Dizer: Teus pecados são perdoados? Ou dizer: Levanta-te, e anda?"
                 }
             ]
@@ -213,8 +257,16 @@
             "verse": 24,
             "segments": [
                 {
+                    "speaker": "jesus",
+                    "text": "Para que saibais que o Filho do homem tem poder sobre a terra para perdoar pecados,"
+                },
+                {
                     "speaker": "narrator",
-                    "text": "Para que saibais que o Filho do homem tem poder sobre a terra para perdoar pecados, (disse ao paralítico:) Eu te digo, levanta-te, toma o teu leito, e vai para a tua casa."
+                    "text": "(disse ao paralítico:)"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Eu te digo, levanta-te, toma o teu leito, e vai para a tua casa."
                 }
             ]
         },
@@ -232,7 +284,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E todos ficaram admirados, e glorificaram a Deus; e ficaram cheios de temor, dizendo: Hoje vimos maravilhas!"
+                    "text": "E todos ficaram admirados, e glorificaram a Deus; e ficaram cheios de temor, dizendo:"
+                },
+                {
+                    "speaker": "multitudes",
+                    "text": "Hoje vimos maravilhas!"
                 }
             ]
         },
@@ -241,7 +297,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Depois destas coisas, ele saiu; e viu um publicano, chamado Levi, sentado na coletoria de tributos, e disse-lhe: Segue-me."
+                    "text": "Depois destas coisas, ele saiu; e viu um publicano, chamado Levi, sentado na coletoria de tributos, e disse-lhe:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Segue-me."
                 }
             ]
         },
@@ -268,7 +328,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E seus fariseus e escribas murmuravam contra os seus discípulos, dizendo: Por que comeis e bebeis com publicanos e pecadores?"
+                    "text": "E seus fariseus e escribas murmuravam contra os seus discípulos, dizendo:"
+                },
+                {
+                    "speaker": "pharisees_scribes",
+                    "text": "Por que comeis e bebeis com publicanos e pecadores?"
                 }
             ]
         },
@@ -277,7 +341,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Jesus lhes respondeu: Os que estão sãos não precisam de médico, mas sim os que estão doentes."
+                    "text": "Jesus lhes respondeu:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Os que estão sãos não precisam de médico, mas sim os que estão doentes."
                 }
             ]
         },
@@ -285,7 +353,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu não vim para chamar os justos, mas sim, os pecadores, ao arrependimento."
                 }
             ]
@@ -295,7 +363,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então eles lhe disseram: Os discípulos de João jejuam muitas vezes, e fazem orações, como também os dos fariseus, mas os teus comem e bebem."
+                    "text": "Então eles lhe disseram:"
+                },
+                {
+                    "speaker": "pharisees_scribes",
+                    "text": "Os discípulos de João jejuam muitas vezes, e fazem orações, como também os dos fariseus, mas os teus comem e bebem."
                 }
             ]
         },
@@ -304,7 +376,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Jesus lhes disse: Podeis vós fazer jejuar os convidados do casamento, enquanto o noivo está com eles?"
+                    "text": "Mas Jesus lhes disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Podeis vós fazer jejuar os convidados do casamento, enquanto o noivo está com eles?"
                 }
             ]
         },
@@ -312,7 +388,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém virão dias em que o esposo lhes será tirado; então naqueles dias jejuarão."
                 }
             ]
@@ -322,7 +398,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E dizia-lhes também uma parábola: Ninguém tira remendo de pano novo para pô-lo em roupa velha; de outra maneira, romperá o novo, e o remendo do novo não será adequado ao velho."
+                    "text": "E dizia-lhes também uma parábola:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Ninguém tira remendo de pano novo para pô-lo em roupa velha; de outra maneira, romperá o novo, e o remendo do novo não será adequado ao velho."
                 }
             ]
         },
@@ -330,7 +410,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ninguém põe vinho novo em odres velhos; de outra maneira, o vinho novo romperá os odres, e se derramará, e os odres são destruídos."
                 }
             ]
@@ -339,7 +419,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas o vinho novo deve ser posto em odres novos."
                 }
             ]
@@ -348,7 +428,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ninguém que beber do velho quer o novo; porque diz: O velho é melhor."
                 }
             ]

@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Juntando-se, entretanto, muitos milhares da multidão, tanto que se atropelavam uns aos outros, começou a dizer primeiramente a seus discípulos: Guardai-vos do fermento dos fariseus, que é hipocrisia."
+                    "text": "Juntando-se, entretanto, muitos milhares da multidão, tanto que se atropelavam uns aos outros, começou a dizer primeiramente a seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Guardai-vos do fermento dos fariseus, que é hipocrisia."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E nada há encoberto que não haja de ser descoberto; nem oculto que não haja de ser sabido."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Portanto tudo o que dissestes nas trevas, será ouvido na luz; e o que falastes ao ouvido nos quartos, será pregado sobre os telhados."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E digo-vos, amigos meus, não temais aos que matam o corpo, e depois não têm mais o que possam fazer."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas eu vos mostrarei a quem deveis temer; temei a aquele, que depois de matar, [também] tem poder para lançar no inferno; sim, a este temei."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Não se vendem cinco passarinhos por duas pequenas moedas? E nem um deles está esquecido diante de Deus."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E até os cabelos de vossa cabeça estão todos contados; não temais, pois; mais valeis vós que muitos passarinhos."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E vos digo que todo aquele que me confessar diante dos seres humanos, também o Filho do homem o confessará diante dos anjos de Deus."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas quem me negar diante dos seres humanos será negado diante dos anjos de Deus."
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E a todo aquele que disser [alguma] palavra contra o Filho do homem, lhe será perdoado, mas ao que blasfemar contra o Espírito Santo, não lhe será perdoado."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando vos trouxerem às sinagogas, aos magistrados e autoridades, não estejais ansiosos, como, ou que, em [vossa] defesa deveis dizer, ou que deveis falar."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque na mesma hora o Espírito Santo vos ensinará o que deveis falar."
                 }
             ]
@@ -115,7 +119,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E um da multidão lhe disse: Mestre, dize a meu irmão que reparta a herança comigo."
+                    "text": "E um da multidão lhe disse:"
+                },
+                {
+                    "speaker": "inheritance_man",
+                    "text": "Mestre, dize a meu irmão que reparta a herança comigo."
                 }
             ]
         },
@@ -124,7 +132,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ele lhe disse: Homem, quem me pôs por juiz, ou repartidor sobre vós?"
+                    "text": "Mas ele lhe disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Homem, quem me pôs por juiz, ou repartidor sobre vós?"
                 }
             ]
         },
@@ -133,7 +145,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse-lhes: Olhai, e tomai cuidado com a ganância; porque a vida de alguém não consiste na abundância dos bens que possui."
+                    "text": "E disse-lhes:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Olhai, e tomai cuidado com a ganância; porque a vida de alguém não consiste na abundância dos bens que possui."
                 }
             ]
         },
@@ -142,7 +158,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E propôs-lhes uma parábola, dizendo: A terra de um homem rico tinha frutificado bem."
+                    "text": "E propôs-lhes uma parábola, dizendo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "A terra de um homem rico tinha frutificado bem."
                 }
             ]
         },
@@ -150,7 +170,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ele questionava a si mesmo, dizendo: Que farei? Porque não tenho onde juntar meus frutos."
                 }
             ]
@@ -159,7 +179,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E disse: Farei isto: derrubarei meus celeiros, e construirei maiores, e ali juntarei toda esta minha colheita, e estes meus bens."
                 }
             ]
@@ -168,7 +188,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E direi à minha alma: Alma, muitos bens tens guardados, para muitos anos; descansa, come, bebe, alegra-te!"
                 }
             ]
@@ -177,7 +197,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém Deus lhe disse: Louco, esta noite te pedirão tua alma; e o que tens preparado, de quem será?"
                 }
             ]
@@ -186,7 +206,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Assim [é] o que junta tesouros para si, mas não é rico em Deus."
                 }
             ]
@@ -196,7 +216,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E disse a seus discípulos: Portanto vos digo, não estejais ansiosos por vossa vida, que comereis; nem pelo corpo, que vestireis."
+                    "text": "E disse a seus discípulos:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Portanto vos digo, não estejais ansiosos por vossa vida, que comereis; nem pelo corpo, que vestireis."
                 }
             ]
         },
@@ -204,7 +228,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mais é a vida que o alimento, e [mais] o corpo que o vestido."
                 }
             ]
@@ -213,7 +237,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Considerai os corvos, que nem semeiam, nem ceifam; nem tem armazém, nem celeiro; e Deus os alimenta."
                 }
             ]
@@ -222,7 +246,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quem de vós pode, com sua ansiedade, acrescentar um côvado à sua altura?"
                 }
             ]
@@ -231,7 +255,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois, se não podeis nem mesmo com algo pequeno, por que estais ansiosos com o resto?"
                 }
             ]
@@ -240,7 +264,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Considerai os lírios, como crescem; não trabalham, nem fiam; e digo-vos, que nem mesmo Salomão, em toda sua glória, [chegou] a se vestir como um deles."
                 }
             ]
@@ -249,7 +273,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E se assim Deus veste a erva, que hoje está no campo, e amanhá é lançada no forno, quanto mais [vestirá] a vós, homens de pouca fé?"
                 }
             ]
@@ -258,7 +282,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vós, pois, não pergunteis que comereis, ou que bebereis; e não andeis preocupados."
                 }
             ]
@@ -267,7 +291,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque todas estas coisas, os gentios do mundo as buscam; mas vosso Pai sabe que necessitais destas coisas."
                 }
             ]
@@ -276,7 +300,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas buscai o Reino de Deus, e todas estas coisas vos serão acrescentadas."
                 }
             ]
@@ -285,7 +309,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Não temas, ó pequeno rebanho; porque vosso Pai se agradou de dar a vós o Reino."
                 }
             ]
@@ -294,7 +318,7 @@
             "verse": 33,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vendei o que tendes, e daí esmola. Fazei para vós bolsas que não se envelheçam; tesouro nos céus que nunca se deprecia; onde ladrão não chega, nem a traça destrói."
                 }
             ]
@@ -303,7 +327,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque aonde estiver vosso tesouro, ali estará também vosso coração."
                 }
             ]
@@ -312,7 +336,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Estejam devidamente vestidos vossos quadris, e acesas as lâmpadas."
                 }
             ]
@@ -321,7 +345,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E sede vós semelhantes às pessoas que esperam a seu senhor quando voltar do casamento; para que quando ele vier, e bater, logo possam lhe abrir."
                 }
             ]
@@ -330,7 +354,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Bem-aventurados aqueles servos, os quais, quando o Senhor vier, [os] achar vigiando; em verdade vos digo que ele se vestirá, e os fará se sentarem [à mesa] ,e chegando-se, os servirá."
                 }
             ]
@@ -339,7 +363,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E ainda que venha à segunda vigília; e [que] venha a terceira vigília, e assim [os] achar, bem-aventurados são tais servos."
                 }
             ]
@@ -348,7 +372,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Isto, porém, sabei: que se o chefe da casa soubesse à que hora o ladrão viria, ele não deixaria sua casa sofrer dano."
                 }
             ]
@@ -357,7 +381,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vós, pois, também estejais prontos; porque o Filho do homem virá à hora que não imaginais."
                 }
             ]
@@ -367,7 +391,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro lhe disse: Senhor, dizes tu esta parábola para nós, ou também para todos?"
+                    "text": "E Pedro lhe disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Senhor, dizes tu esta parábola para nós, ou também para todos?"
                 }
             ]
         },
@@ -376,7 +404,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o Senhor disse: Qual é, pois, o mordomo fiel e prudente, a quem [seu] senhor puser sobre seus servos, para que [lhes] dê alimento no tempo certo?"
+                    "text": "E o Senhor disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Qual é, pois, o mordomo fiel e prudente, a quem [seu] senhor puser sobre seus servos, para que [lhes] dê alimento no tempo certo?"
                 }
             ]
         },
@@ -384,7 +416,7 @@
             "verse": 43,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Bem-aventurado aquele servo ao qual, quando seu senhor vier, o achar fazendo assim."
                 }
             ]
@@ -393,7 +425,7 @@
             "verse": 44,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Em verdade vos digo, que o porá sobre todos os seus bens."
                 }
             ]
@@ -402,7 +434,7 @@
             "verse": 45,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas se aquele servo disser em seu coração: Meu senhor está demorando para vir; e começar a espancar aos servos e servas, e a comer, e a beber, e a se embebedar,"
                 }
             ]
@@ -411,7 +443,7 @@
             "verse": 46,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Virá o senhor daquele servo, no dia em que ele não espera, e na hora que ele não sabe; e será partido em dois, e porá sua porção com os incrédulos."
                 }
             ]
@@ -420,7 +452,7 @@
             "verse": 47,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E o servo que sabia a vontade de seu senhor, e não se preparou, nem fez conforme a sua vontade, será muito espancado."
                 }
             ]
@@ -429,7 +461,7 @@
             "verse": 48,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Mas o que não sabia, e fez [coisas] dignas de pancadas, será pouco espancado. E a qualquer que muito for dado, muito se lhe pedirá, e ao que muito se confiou, muito mais lhe será exigido."
                 }
             ]
@@ -438,7 +470,7 @@
             "verse": 49,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu vim para lançar fogo na terra; e o que mais posso querer, se já está aceso?"
                 }
             ]
@@ -447,7 +479,7 @@
             "verse": 50,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porém há um batismo que tenho que ser batizado; e como me angustio até que se venha a cumprir!"
                 }
             ]
@@ -456,7 +488,7 @@
             "verse": 51,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Vós pensais que vim para dar paz à terra? Não, eu vos digo; mas antes [vim para trazer] divisão."
                 }
             ]
@@ -465,7 +497,7 @@
             "verse": 52,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque daqui em diante cinco estarão divididos em uma casa; três contra dois, e dois contra três."
                 }
             ]
@@ -474,7 +506,7 @@
             "verse": 53,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "O pai estará dividido contra o filho, e o filho contra o pai; a mãe contra a filha, e a filha contra a mãe; a sogra contra sua nora, e a nora contra sua sogra."
                 }
             ]
@@ -484,7 +516,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele dizia também para as multidões: Quando vedes a nuvem que vem do ocidente, logo dizeis: Lá vem chuva; E assim acontece."
+                    "text": "E ele dizia também para as multidões:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Quando vedes a nuvem que vem do ocidente, logo dizeis: Lá vem chuva; E assim acontece."
                 }
             ]
         },
@@ -492,7 +528,7 @@
             "verse": 55,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E quando venta do sul, dizeis: Haverá calor; E assim acontece."
                 }
             ]
@@ -501,7 +537,7 @@
             "verse": 56,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Hipócritas! Sabeis entender a aparência da terra e do céu; e como não entendeis este tempo?"
                 }
             ]
@@ -510,7 +546,7 @@
             "verse": 57,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "E por que também não julgais por vós mesmos o que é justo?"
                 }
             ]
@@ -519,7 +555,7 @@
             "verse": 58,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Pois quando fores com teu adversário à autoridade, procura te livrares dele no caminho, para que ele não venha a te levar ao juiz, e o juiz te entregue ao oficial de justiça, e o oficial de justiça te lance na prisão."
                 }
             ]
@@ -528,7 +564,7 @@
             "verse": 59,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Eu te digo que não sairás dali enquanto não pagares até a última moeda."
                 }
             ]

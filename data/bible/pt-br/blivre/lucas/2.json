@@ -88,7 +88,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o anjo lhes disse: Não temais; pois eis que vos dou notícias de grande alegria, que será para todo o povo:"
+                    "text": "E o anjo lhes disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Não temais; pois eis que vos dou notícias de grande alegria, que será para todo o povo:"
                 }
             ]
         },
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "que hoje na cidade de Davi vos nasceu o Salvador, que é Cristo, o Senhor."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "E isto vos será por sinal: achareis o menino envolto em panos, deitado numa manjedoura."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "heavenly_host",
                     "text": "Glória nas alturas a Deus, paz na terra aos seres humanos de quem ele se agrada."
                 }
             ]
@@ -133,7 +137,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E aconteceu que, quando os anjos se ausentaram deles para o céu, os pastores disseram uns aos outros: Vamos, pois, até Belém, e vejamos isso que aconteceu, e o Senhor nos informou."
+                    "text": "E aconteceu que, quando os anjos se ausentaram deles para o céu, os pastores disseram uns aos outros:"
+                },
+                {
+                    "speaker": "shepherds",
+                    "text": "Vamos, pois, até Belém, e vejamos isso que aconteceu, e o Senhor nos informou."
                 }
             ]
         },
@@ -258,7 +266,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "simeon",
                     "text": "Agora, Senhor, despedes o teu servo em paz, conforme a tua palavra,"
                 }
             ]
@@ -267,7 +275,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "simeon",
                     "text": "pois os meus olhos viram a tua salvação,"
                 }
             ]
@@ -276,7 +284,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "simeon",
                     "text": "a qual preparaste diante de todos os povos;"
                 }
             ]
@@ -285,7 +293,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "simeon",
                     "text": "Luz para iluminar as gentios, e para a glória do teu povo Israel."
                 }
             ]
@@ -304,7 +312,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Simeão os abençoou, e disse a Maria, sua mãe: Eis que este é posto para queda e levantamento de muitos em Israel; e para sinal que terá oposição,"
+                    "text": "Simeão os abençoou, e disse a Maria, sua mãe:"
+                },
+                {
+                    "speaker": "simeon",
+                    "text": "Eis que este é posto para queda e levantamento de muitos em Israel; e para sinal que terá oposição,"
                 }
             ]
         },
@@ -312,7 +324,7 @@
             "verse": 35,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "simeon",
                     "text": "(também uma espada atravessará a tua própria alma) para que os pensamentos de muitos corações se manifestem."
                 }
             ]
@@ -430,7 +442,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando eles o viram, ficarm surpresos. E sua mãe lhe disse: Filho, por que fizeste assim conosco? Eis que teu pai e eu com ansiedade te procurávamos."
+                    "text": "Quando eles o viram, ficarm surpresos. E sua mãe lhe disse:"
+                },
+                {
+                    "speaker": "mary",
+                    "text": "Filho, por que fizeste assim conosco? Eis que teu pai e eu com ansiedade te procurávamos."
                 }
             ]
         },
@@ -439,7 +455,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Ele lhes disse: Por que me procuráveis? Não sabeis que devo estar nos negócios de meu Pai?"
+                    "text": "Ele lhes disse:"
+                },
+                {
+                    "speaker": "young_jesus",
+                    "text": "Por que me procuráveis? Não sabeis que devo estar nos negócios de meu Pai?"
                 }
             ]
         },
