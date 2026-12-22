@@ -474,6 +474,13 @@ Jr 49:14, 49:20-25: 49:22 é `jeremiah`, embora a mesma imagem em 48:40-41 seja 
 Jr 50:2-3, 50:13-17, 50:25-29, 50:34: sem marca de falante; `jeremiah` quando fala do SENHOR em terceira pessoa.
 Jr 51:5-13, 51:27-35, 51:41-43, 51:49-51: 51:41-43 é `jeremiah`, como o refrão igual de 50:23. Em 51:34-35 quem fala é Sião, citada pelo profeta; alternativa: `zion`.
 Jr 1:17, 4:6, 4:14, 6:10, 6:11, 7:20, 9:7, 13:26, 14:9, 17:5, 17:16, 17:23, 22:25, 23:14, 23:33, 23:38, 25:13, 29:19, 31:37, 33:7, 35:16, 36:10, 37:14, 38:27, 39:5, 43:5, 47:3, 49:32, 50:13, 50:31, 51:25, 51:57, 52:11: possíveis erros da fonte mantidos (ex.: "Erguei bandeia", "nós nós", "ser ser", "próem", "pático", "disse Jeremias diz"). A lista pode não estar completa.
+Lm (geral): o texto não diz quem fala; a tradição atribui o livro a Jeremias. A voz do poema ficou com o novo id `lamentations_poet` ("Poeta de Lamentações"), como os salmos sem autor ficaram com `psalmist`. Alternativa: `jeremiah`.
+Lm 1:9b, 1:11b-16, 1:18-22, 2:20-22: a cidade fala em primeira pessoa; ficou com `zion`. 1:17 fala dela em terceira pessoa e ficou com o poeta. Em 2:20-22 a cidade atende ao pedido de 2:18-19 para clamar; alternativa: o poeta.
+Lm 2:12, 2:15-16, 3:42, 3:57, 4:15, 4:20: falas citadas (as crianças, os que passam, os inimigos, Deus) ficaram com o poeta.
+Lm 3:1: "Eu sou o homem que viu a aflição" ficou com o mesmo poeta. Alternativa: um id próprio.
+Lm 3:40-47, 4:17-20, 5:1-22: oração em "nós"; ficou com o poeta, que fala com o povo. Alternativa: um grupo do povo de Jerusalém.
+Lm (perfis): o retrato do poeta é uma escolha plausível, diferente do de Jeremias de propósito.
+Lm 1:12, 1:14, 1:19, 1:20, 2:9, 2:22, 3:6, 3:36, 3:61, 4:4, 5:12, 5:21: possíveis erros da fonte mantidos (ex.: "nas suas mãos daqueles", "desfilhou [-me]", "sua rei", "do ira", "já morrera", "renova o nossos dias", parêntese solto em 3:36). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
