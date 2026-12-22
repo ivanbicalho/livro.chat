@@ -481,6 +481,20 @@ Lm 3:1: "Eu sou o homem que viu a aflição" ficou com o mesmo poeta. Alternativ
 Lm 3:40-47, 4:17-20, 5:1-22: oração em "nós"; ficou com o poeta, que fala com o povo. Alternativa: um grupo do povo de Jerusalém.
 Lm (perfis): o retrato do poeta é uma escolha plausível, diferente do de Jeremias de propósito.
 Lm 1:12, 1:14, 1:19, 1:20, 2:9, 2:22, 3:6, 3:36, 3:61, 4:4, 5:12, 5:21: possíveis erros da fonte mantidos (ex.: "nas suas mãos daqueles", "desfilhou [-me]", "sua rei", "do ira", "já morrera", "renova o nossos dias", parêntese solto em 3:36). A lista pode não estar completa.
+Ez (geral): a narração em primeira pessoa e as introduções ("E veio a mim a palavra do SENHOR, dizendo:", "E disse-me:") ficaram com `ezekiel`, e a fala que segue com `god`, até as fórmulas "Assim diz o Senhor DEUS", porque é Deus quem dita a mensagem. Falas citadas dentro do oráculo não viram balão próprio.
+Ez (geral): 78 versículos tiveram correções só de espaço em volta de pontuação e colchetes; em 47:6, 47:8, 47:12, 47:13 e 47:23 saíram as aspas em volta das falas. Nenhuma palavra mudou.
+Ez (perfis): o texto quase não descreve ninguém; as aparências são escolhas plausíveis. O estojo de escriba de `linen_man` é uma reconstrução livre, sem fonte segura. `rumbling_voice` é um desenho simbólico.
+Ez 1:2-3: falam de Ezequiel em terceira pessoa; ficaram com `narrator`.
+Ez 3:12: "Bendita seja a glória do SENHOR" ganhou o id `rumbling_voice`, porque o texto não diz quem fala. Alternativa: os seres viventes.
+Ez 3:24, 11:2, 11:5: o sujeito de "disse-me" é o Espírito, mas a fala ficou com `god`. Alternativa: um id para o Espírito.
+Ez 9:11: `linen_man` responde. Alternativa: `angel`.
+Ez 19:14: "Esta é a lamentação, e para lamentação servirá" ficou com `ezekiel`, como nota final. Alternativas: `god` ou `narrator`.
+Ez 20:29, 21:10, 23:43: frases que poderiam ser comentário do profeta ("seu nome foi chamado Bamá...", "Por acaso nos alegraremos?", "Então eu disse à envelhecida...") ficaram com `god`.
+Ez 24:20-24: Ezequiel responde ao povo. 24:21 e 24:24 são `god`; 24:22-23 é `ezekiel`, porque o "eu" de "fareis como eu fiz" é ele (24:17-18). Mudado depois da revisão independente. Alternativa: tudo com `god` ou tudo com `ezekiel`.
+Ez 40-47: o homem que mede é `measuring_man`; quando a fala é de Deus em primeira pessoa ou o texto diz "o SENHOR me disse", é `god`.
+Ez 43:13-18: as medidas do altar ficaram com `god`, seguindo "esta é a lei do templo"; alternativa: `ezekiel`. Em 43:18 "ele me disse" pode ser o homem que mede.
+Ez 47:13: "Assim diz o Senhor DEUS:" ficou com `ezekiel`, porque vem logo depois da fala do homem que mede.
+Ez 1:20, 1:23, 1:28, 3:10, 3:11, 4:17, 5:9, 5:14, 6:9, 7:20, 8:4, 9:1, 9:4, 10:9, 10:12, 11:15, 12:22, 15:2, 15:8, 16:29, 17:18, 17:23, 17:24, 18:19, 18:26, 19:8, 19:14, 20:8, 20:28, 21:18, 22:2, 22:10, 22:28, 23:45, 24:14, 26:21, 28:2, 32:4, 32:7, 33:7, 33:13, 33:24, 38:20, 39:27, 43:1, 43:18, 45:4, 46:13, 47:9: possíveis erros da fonte mantidos (ex.: "a a glória", "de de Deus", "todas todas", "tonarei", "Quando eu ao justo", "estes rio"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

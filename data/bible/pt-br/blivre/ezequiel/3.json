@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Depois me disse: Filho do homem, come o que achares; come este rolo, vai, e fala à casa de Israel."
+                    "speaker": "ezekiel",
+                    "text": "Depois me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Filho do homem, come o que achares; come este rolo, vai, e fala à casa de Israel."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Então abri minha boca, e me fez comer aquele rolo."
                 }
             ]
@@ -24,8 +28,16 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E disse-me: Filho do homem, faze com que teu ventre coma, e enche tuas entranhas deste rolo que eu te dou. Então o comi, e foi em minha boca doce como o mel."
+                    "speaker": "ezekiel",
+                    "text": "E disse-me:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Filho do homem, faze com que teu ventre coma, e enche tuas entranhas deste rolo que eu te dou."
+                },
+                {
+                    "speaker": "ezekiel",
+                    "text": "Então o comi, e foi em minha boca doce como o mel."
                 }
             ]
         },
@@ -33,8 +45,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E disse-me: Filho do homem, vai, entra na casa de Israel, e fala-lhes com minhas palavras."
+                    "speaker": "ezekiel",
+                    "text": "E disse-me:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Filho do homem, vai, entra na casa de Israel, e fala-lhes com minhas palavras."
                 }
             ]
         },
@@ -42,7 +58,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois tu não és enviado a um povo de fala estranha nem de língua difícil, mas sim à casa de Israel."
                 }
             ]
@@ -51,7 +67,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Nem a muitos povos de fala estranha nem de língua difícil, cujas palavras não podes entender; se eu a eles te enviasse, eles te dariam ouvidos."
                 }
             ]
@@ -60,7 +76,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém a casa de Israel não quererá te ouvir, pois não querem ouvir a mim; pois toda a casa de Israel é obstinada de testa e dura de coração."
                 }
             ]
@@ -69,7 +85,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eis que eu fiz teu rosto forte contra os rostos deles, e tua testa forte contra a testa deles."
                 }
             ]
@@ -78,7 +94,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Fiz tua testa como o diamante, mais forte que a pederneira; não os temas, nem te espantes da presença deles, ainda que sejam uma casa rebelde."
                 }
             ]
@@ -87,8 +103,12 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Disse-me mais: Filho do homem, toma em teu coração todas a minhas palavras que te falarei, e ouve com os teus ouvidos."
+                    "speaker": "ezekiel",
+                    "text": "Disse-me mais:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Filho do homem, toma em teu coração todas a minhas palavras que te falarei, e ouve com os teus ouvidos."
                 }
             ]
         },
@@ -96,7 +116,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Então vai, e chega aos do cativos, aos filhos de teu povo, e tu lhes falarás e lhes dirás: Assim diz o Senhor DEUS; quer ouçam, quer deixem de ouvir."
                 }
             ]
@@ -105,8 +125,12 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então o Espírito me levantou, e ouvi detrás de mim uma voz de grande estrondo, [que dizia] : Bendita seja a glória do SENHOR desde o seu lugar."
+                    "speaker": "ezekiel",
+                    "text": "Então o Espírito me levantou, e ouvi detrás de mim uma voz de grande estrondo, [que dizia]:"
+                },
+                {
+                    "speaker": "rumbling_voice",
+                    "text": "Bendita seja a glória do SENHOR desde o seu lugar."
                 }
             ]
         },
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "[Ouvi] também o som das asas dos animais, que tocavam umas às outras, e o som das rodas em frente deles, e som de grande estrondo."
                 }
             ]
@@ -123,7 +147,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Assim o Espírito me levantou, e me tomou; e fui com amargura, pela indignação de meu espírito; mas a mão do SENHOR era forte sobre mim."
                 }
             ]
@@ -132,7 +156,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E vim aos do cativeiro, a Tel-Abibe, que moravam junto ao rio de Quebar, e eu morava onde eles moravam; e ali permaneci sete dias atônito entre eles."
                 }
             ]
@@ -141,7 +165,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E aconteceu que, ao fim de sete dias, veio a mim a palavra do SENHOR, dizendo:"
                 }
             ]
@@ -150,7 +174,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Filho do homem, eu te pus por vigia sobre a casa de Israel; portanto tu ouvirás a palavra de minha boca, e os alertarás de minha parte."
                 }
             ]
@@ -159,7 +183,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Quando eu disser ao perverso: ‘Certamente morrerás’, e tu não o alertares, nem falares para alertar ao perverso acerca do seu caminho perverso, a fim de o conservar em vida, aquele perverso morrerá na sua maldade, porém demandarei o sangue dele da tua mão."
                 }
             ]
@@ -168,7 +192,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas se tu alertares ao perverso, e ele não se converter de sua perversidade, e de seu perverso caminho, ele morrerá por sua maldade, e tu terás livrado tua alma."
                 }
             ]
@@ -177,7 +201,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Semelhantemente, quando o justo se desviar de sua justiça, e fizer maldade, e eu puser [algum] tropeço diante dele, ele morrerá, porque tu não o alertaste; por seu pecado morrerá, e suas justiças que havia feito não serão lembradas; mas demandarei o sangue dele da tua mão."
                 }
             ]
@@ -186,7 +210,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porém se tu alertares ao justo, para que o justo não peque, e ele não pecar, certamente viverá, porque foi alertado; e tu terás livrado tua alma."
                 }
             ]
@@ -195,8 +219,12 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E a mão do SENHOR estava ali sobre mim; e disse-me: Levanta-te, e sai ao vale; e ali falarei contigo."
+                    "speaker": "ezekiel",
+                    "text": "E a mão do SENHOR estava ali sobre mim; e disse-me:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te, e sai ao vale; e ali falarei contigo."
                 }
             ]
         },
@@ -204,7 +232,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Então eu me levantei, e saí ao vale; e eis que a glória do SENHOR estava ali, como a glória que vi junto ao rio de Quebar; e caí sobre meu rosto."
                 }
             ]
@@ -213,8 +241,12 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então o Espírito entrou em mim, e fez-me ficar de pé; e falou comigo, e disse-me: Entra, e fecha-te dentro de tua casa."
+                    "speaker": "ezekiel",
+                    "text": "Então o Espírito entrou em mim, e fez-me ficar de pé; e falou comigo, e disse-me:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Entra, e fecha-te dentro de tua casa."
                 }
             ]
         },
@@ -222,7 +254,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois tu, ó filho do homem, eis que porão cordas sobre ti, e com elas te amarrarão, por isso não sairás entre eles."
                 }
             ]
@@ -231,7 +263,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E farei com que tua língua se apegue ao teu céu da boca, e ficarás mudo, e não lhes servirás de repreensor; pois são uma casa rebelde"
                 }
             ]
@@ -240,8 +272,8 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas quando eu falar contigo, abrirei a tua boca, e lhes dirás: Assim diz o Senhor DEUS; quem ouvir, ouça; e quem deixar [de ouvir] ,deixe; pois são uma casa rebelde."
+                    "speaker": "god",
+                    "text": "Mas quando eu falar contigo, abrirei a tua boca, e lhes dirás: Assim diz o Senhor DEUS; quem ouvir, ouça; e quem deixar [de ouvir], deixe; pois são uma casa rebelde."
                 }
             ]
         }

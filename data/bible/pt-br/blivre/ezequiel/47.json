@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Depois disto ele me fez voltar à entrada da casa; e eis que águas saíam de debaixo do umbral da casa para o oriente, pois a fachada da casa estava para o oriente; e as águas desciam de debaixo, desde o lado direito da casa, do lado sul do altar."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E ele me tirou [pelo] caminho da porta do norte, e me fez rodear pelo caminho de fora, até a porta externa, pelo caminho voltado ao oriente; e eis que águas corriam do lado direito."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E quando aquele homem saiu para o oriente, tinha em sua mão um cordel de medir; ele mediu mil côvados, e me fez passar pelas águas, que [chegavam] aos tornozelos."
                 }
             ]
@@ -33,8 +33,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E mediu mil [côvados] , e me fez passar pelas águas, que [chegavam] aos joelhos. Mediu [mais] mil, e me fez passar pelas águas, que [chegavam] à cintura."
+                    "speaker": "ezekiel",
+                    "text": "E mediu mil [côvados], e me fez passar pelas águas, que [chegavam] aos joelhos. Mediu [mais] mil, e me fez passar pelas águas, que [chegavam] à cintura."
                 }
             ]
         },
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E mediu [mais] mil, e já era um rio que eu não podia passar, porque as águas eram tão profundas que o rio não se podia atravessar a pé, somente a nado."
                 }
             ]
@@ -51,8 +51,16 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então me disse: “Viste [isto] , filho do homem?” Depois ele me levou e trouxe-me de volta à margem do rio."
+                    "speaker": "ezekiel",
+                    "text": "Então me disse:"
+                },
+                {
+                    "speaker": "measuring_man",
+                    "text": "Viste [isto], filho do homem?"
+                },
+                {
+                    "speaker": "ezekiel",
+                    "text": "Depois ele me levou e trouxe-me de volta à margem do rio."
                 }
             ]
         },
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Quando voltei, eis que na margem do rio havia muitíssimas árvores, de um lado e do outro."
                 }
             ]
@@ -69,8 +77,12 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então me disse: “Estas águas saem para a região do oriente, descem à planície, e entram no mar; e quando chegarem ao mar, tornarão saudáveis as águas."
+                    "speaker": "ezekiel",
+                    "text": "Então me disse:"
+                },
+                {
+                    "speaker": "measuring_man",
+                    "text": "Estas águas saem para a região do oriente, descem à planície, e entram no mar; e quando chegarem ao mar, tornarão saudáveis as águas."
                 }
             ]
         },
@@ -78,7 +90,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "measuring_man",
                     "text": "E será que toda alma vivente que se move por onde quer que estes rio passar, viverá; e haverá muitíssimos peixes por ali terem passado estas águas, e ficarão saudáveis; e tudo viverá por onde quer que este este rio passar."
                 }
             ]
@@ -87,7 +99,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "measuring_man",
                     "text": "Será também que pescadores estarão junto a ele; desde En-Gedi até En-Eglaim haverá [lugares para] se estender redes; seus peixes serão segundo suas espécies, como os peixes do grande mar, em muitíssima quantidade."
                 }
             ]
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "measuring_man",
                     "text": "Porém seus charcos e seus pântanos não ficarão saudáveis; estarão salgados."
                 }
             ]
@@ -105,8 +117,8 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E junto do rio, em suas margens de um lado e do outro, crescerá toda árvore de comer; sua folha nunca cairá, nem seu fruto faltará; em [todos os] seus meses produzirá frutos, porque suas águas saem do santuário; e seu fruto servirá de alimento, e sua folha de remédio.”"
+                    "speaker": "measuring_man",
+                    "text": "E junto do rio, em suas margens de um lado e do outro, crescerá toda árvore de comer; sua folha nunca cairá, nem seu fruto faltará; em [todos os] seus meses produzirá frutos, porque suas águas saem do santuário; e seu fruto servirá de alimento, e sua folha de remédio."
                 }
             ]
         },
@@ -114,8 +126,12 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o Senhor DEUS: “Este é o limite em que tomareis a terra em herança segundo as doze tribos de Israel: José [terá] duas partes."
+                    "speaker": "ezekiel",
+                    "text": "Assim diz o Senhor DEUS:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Este é o limite em que tomareis a terra em herança segundo as doze tribos de Israel: José [terá] duas partes."
                 }
             ]
         },
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E a herdareis igualmente, um como o outro; [terra] a qual jurei de mão levantada que daria aos vossos pais; portanto esta terra será a vossa herança."
                 }
             ]
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E este será o limite da terra para o lado norte: desde o mar Grande, a caminho de Hetlom, e indo por Lebo-Hamate até Zedade;"
                 }
             ]
@@ -141,7 +157,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Berota, Sibraim (que está entre o limite de Damasco e o limite de Hamate); Hazer-Haticom, que está junto ao limite de Haurã."
                 }
             ]
@@ -150,7 +166,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E o limite será do mar [até] Haser-Enom, ao limite de Damasco ao norte, e ao limite de Hamate; [este será] o lado norte."
                 }
             ]
@@ -159,7 +175,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ao lado do oriente, passando entre Haurã e Damasco, e entre Gileade e a terra de Israel, junto ao Jordão; medireis desde o limite até do mar do oriente; [este será] o lado do oriente."
                 }
             ]
@@ -168,7 +184,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E ao lado sul, ao sul, será desde Tamar até as águas de Meribá-Cades, indo ao longo do ribeiro até o grande mar; e [este será] o lado sul, ao sul."
                 }
             ]
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E o lado do ocidente será o grande mar, desde o limite até Lebo-Hamate; este será o lado do ocidente."
                 }
             ]
@@ -186,7 +202,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Repartireis, pois, esta terra entre vós, segundo as tribos de Israel."
                 }
             ]
@@ -195,7 +211,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será que a sorteareis em herança para vós, e para os estrangeiros que peregrinam entre vós, que tiverem gerado filhos entre vós; e vos serão como nativos entre os filhos de Israel; repartirão herança convosco, entre as tribos de Israel."
                 }
             ]
@@ -204,8 +220,8 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E será que na tribo onde o estrangeiro peregrinar, ali [lhe] dareis sua herança”, diz o Senhor DEUS."
+                    "speaker": "god",
+                    "text": "E será que na tribo onde o estrangeiro peregrinar, ali [lhe] dareis sua herança, diz o Senhor DEUS."
                 }
             ]
         }

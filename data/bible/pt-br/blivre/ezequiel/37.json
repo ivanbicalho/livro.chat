@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "A mão do SENHOR veio sobre mim, e me tirou por meio do Espírito do SENHOR, e me pôs no meio de um vale que estava cheio de ossos."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E me fez passar perto deles ao redor; e eis que havia muitos sobre a face do vale, e eis que estavam sequíssimos."
                 }
             ]
@@ -24,8 +24,16 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E perguntou-me: Filho do homem, por acaso viverão estes ossos? E eu respondi: Senhor DEUS, tu [o] sabes."
+                    "speaker": "ezekiel",
+                    "text": "E perguntou-me:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Filho do homem, por acaso viverão estes ossos?"
+                },
+                {
+                    "speaker": "ezekiel",
+                    "text": "E eu respondi: Senhor DEUS, tu [o] sabes."
                 }
             ]
         },
@@ -33,8 +41,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então disse-me: Profetiza sobre estes ossos, e dize-lhes: Ossos secos, ouvi a palavra do SENHOR."
+                    "speaker": "ezekiel",
+                    "text": "Então disse-me:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Profetiza sobre estes ossos, e dize-lhes: Ossos secos, ouvi a palavra do SENHOR."
                 }
             ]
         },
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim diz o Senhor DEUS a estes ossos: Eis que eu farei entrar espírito em vós, e vivereis."
                 }
             ]
@@ -51,7 +63,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E porei nervos sobre vós, farei subir carne sobre vós, cobrirei de pele sobre vós, porei espírito em vós, e vivereis; e sabereis que eu sou o SENHOR."
                 }
             ]
@@ -60,7 +72,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "Então profetizei como havia me sido mandado; e houve um ruído enquanto eu profetizava, e eis [que se fez] um tremor, e os ossos se aproximaram, cada osso a seu osso."
                 }
             ]
@@ -69,7 +81,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E olhei, e eis que [havia] nervos sobre eles, e a carne subiu, e a pele cobriu por cima deles; porém não havia espírito neles."
                 }
             ]
@@ -78,8 +90,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então me disse: Profetiza ao espírito, profetiza, ó filho do homem, e dize ao espírito: Assim diz o Senhor DEUS: Vem dos quatro ventos, ó espírito, e sopra sobre estes mortos, para que vivam."
+                    "speaker": "ezekiel",
+                    "text": "Então me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Profetiza ao espírito, profetiza, ó filho do homem, e dize ao espírito: Assim diz o Senhor DEUS: Vem dos quatro ventos, ó espírito, e sopra sobre estes mortos, para que vivam."
                 }
             ]
         },
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E profetizei como havia me sido mandado; então o espírito entrou neles, e viveram, e se puseram de pé, um exército extremamente grande."
                 }
             ]
@@ -96,8 +112,12 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então me disse: Filho do homem, estes ossos são toda a casa de Israel. Eis que eles dizem: Nossos ossos se secaram, e nossa esperança pereceu; fomos exterminados."
+                    "speaker": "ezekiel",
+                    "text": "Então me disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Filho do homem, estes ossos são toda a casa de Israel. Eis que eles dizem: Nossos ossos se secaram, e nossa esperança pereceu; fomos exterminados."
                 }
             ]
         },
@@ -105,7 +125,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Portanto profetiza, e dize-lhes: Assim diz o Senhor DEUS: Eis que eu abrirei vossos sepulturas, ó povo meu, e vos farei subir de vossas sepulturas, e vos trarei à terra de Israel."
                 }
             ]
@@ -114,7 +134,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E sabereis que eu sou o SENHOR, quando eu abrir vossas sepulturas, e vos fizer subir de vossas sepulturas, ó povo meu."
                 }
             ]
@@ -123,7 +143,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E porei meu espírito em vós, e vivereis, e vos porei em vossa terra; e sabereis que eu, o SENHOR, falei e fiz, diz o SENHOR."
                 }
             ]
@@ -132,7 +152,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ezekiel",
                     "text": "E veio a mim a palavra do SENHOR, dizendo:"
                 }
             ]
@@ -141,7 +161,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu, pois, ó filho do homem, toma para ti agora uma vara de madeira, e escreve nela: A Judá, e aos filhos de Israel, seus companheiros. Toma para ti depois outra vara de madeira, e escreve nela: A José, vara de Efraim, e a toda a casa de Israel, seus companheiros."
                 }
             ]
@@ -150,7 +170,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E junta-as um à outra, para que sejam um para ti como uma só vara de madeira; e serão uma em tua mão."
                 }
             ]
@@ -159,7 +179,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E quando te falarem os filhos de teu povo, dizendo: Por acaso não nos explicarás que tu [queres dizer] com isso?"
                 }
             ]
@@ -168,7 +188,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "[Então] tu lhes dirás: Assim diz o Senhor DEUS: Eis que eu tomo a vara de José que esteve na mão de Efraim, e das tribos de Israel seus companheiros, e os juntarei com ele à vara de Judá, e as farei uma só vara, e serão uma minha mão."
                 }
             ]
@@ -177,7 +197,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E as varas sobre as quais houverdes escrito estarão em tua mão diante dos olhos deles;"
                 }
             ]
@@ -186,7 +206,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Dize-lhes, pois: Assim diz o Senhor DEUS: Eis que eu tomarei os filhos de Israel dentre as nações para onde foram, e os ajuntarei desde os arredores e os trarei à sua [própria] terra;"
                 }
             ]
@@ -195,7 +215,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E deles farei uma nação na terra, nos montes de Israel; e um único rei será rei deles todos; e nunca mais serão duas nações, nem nunca mais serão divididos em dois reinos;"
                 }
             ]
@@ -204,7 +224,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E nunca mais se contaminarão com seus ídolos, nem com suas abominações, nem com qualquer de suas transgressões; e os livrarei de todas as suas habitações em que pecaram, e os purificarei; assim eles serão meu povo, e eu serei o Deus deles."
                 }
             ]
@@ -213,7 +233,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E meu servo Davi será rei sobre eles, e todos eles terão um [só] pastor; e andarão em meus juízos, guardarão meus estatutos, e os praticarão."
                 }
             ]
@@ -222,7 +242,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E habitarão na terra que dei a meu servo Jacó, na qual vossos pais habitaram; e nela habitarão eles, seus filhos, e os filhos de seus filhos para sempre; e meu servo Davi será o príncipe deles eternamente."
                 }
             ]
@@ -231,7 +251,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E farei com eles um pacto de paz; será um pacto perpétuo com eles; e os porei, e os multiplicarei, e porei meu santuário no meio deles para sempre."
                 }
             ]
@@ -240,7 +260,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E com eles estará meu tabernáculo; serei o Deus deles, e ele serão meu povo."
                 }
             ]
@@ -249,7 +269,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E as nações saberão que eu, o SENHOR, santifico a Israel, quando meu santuário estiver no meio deles para sempre."
                 }
             ]
