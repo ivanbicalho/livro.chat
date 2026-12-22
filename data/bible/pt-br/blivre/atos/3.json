@@ -34,7 +34,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro, olhando fixamente para ele, junto com João, disse: Olha para nós."
+                    "text": "E Pedro, olhando fixamente para ele, junto com João, disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Olha para nós."
                 }
             ]
         },
@@ -52,7 +56,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro disse: Prata e ouro eu não tenho; mas o que eu tenho, isso eu te dou: no nome de Jesus Cristo, o nazareno, levanta-te, e anda!"
+                    "text": "E Pedro disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Prata e ouro eu não tenho; mas o que eu tenho, isso eu te dou: no nome de Jesus Cristo, o nazareno, levanta-te, e anda!"
                 }
             ]
         },
@@ -106,7 +114,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Quando Pedro viu [isso] , respondeu ao povo: “Homens israelitas, por que vos maravilhais disto? Ou por que vós olhais tão atentamente para nós, como se por nosso próprio poder ou devoção divina o tivéssemos feito andar?"
+                    "text": "Quando Pedro viu [isso] , respondeu ao povo:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Homens israelitas, por que vos maravilhais disto? Ou por que vós olhais tão atentamente para nós, como se por nosso próprio poder ou devoção divina o tivéssemos feito andar?"
                 }
             ]
         },
@@ -114,7 +126,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "O Deus de Abraão, e de Isaque, e de Jacó, o Deus de nossos pais, glorificou a seu filho Jesus, ao qual vós entregastes, e diante do rosto de Pilatos o negastes, [mesmo] ele julgando que fosse solto."
                 }
             ]
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Mas vós negastes ao santo e justo, e pedistes que um homem assassino fosse vos dado."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E vós matastes ao Príncipe da vida, ao qual Deus ressuscitou dos mortos, do que nós somos testemunhas."
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E pela fé em seu nome, o nome dele deu firmeza a este, que vedes e conheceis; e a fé que é por meio dele deu a este perfeita saúde na presença de todos vós."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E agora, irmãos, eu sei que vós fizestes [isso] por ignorância, assim como também vossos líderes."
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Mas Deus cumpriu assim o que já antes pela boca de todos os seus profetas ele tinha anunciado, que o Cristo tinha de sofrer."
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Arrependei-vos, pois, e convertei-vos, para que vosso pecados sejam apagados, quando vierem os tempos do refrigério da presença do Senhor."
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E ele enviar a Jesus Cristo, que já vos foi designado anteriormente."
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Ao qual convém que o céu receba até os tempos da restauração de todas as coisas, que Deus falou pela boca de todos os seus santos profetas, desde o princípio."
                 }
             ]
@@ -195,7 +207,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Porque Moisés disse aos [nossos] pais: O Senhor, vosso Deus, levantará dentre vossos irmãos um profeta como eu; a ele ouvireis em tudo o que ele vos falar."
                 }
             ]
@@ -204,7 +216,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E será que toda pessoa que não ouvir este profeta será exterminada do povo."
                 }
             ]
@@ -213,7 +225,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E também todos os profetas, desde Samuel e os posteriores, todos os que falaram, também anunciaram com antecedência destes dias."
                 }
             ]
@@ -222,7 +234,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Vós sois os filhos dos profetas e do pacto que Deus estabeleceu com nossos pais, dizendo a Abraão: E em tua semente serão abençoadas todas as famílias da terra."
                 }
             ]
@@ -231,8 +243,8 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Deus, ao ressuscitar seu filho Jesus, primeiro o enviou a vós, para que [nisto] vos abençoasse: afastando cada um de vós de vossas maldades”."
+                    "speaker": "peter",
+                    "text": "Deus, ao ressuscitar seu filho Jesus, primeiro o enviou a vós, para que [nisto] vos abençoasse: afastando cada um de vós de vossas maldades."
                 }
             ]
         }

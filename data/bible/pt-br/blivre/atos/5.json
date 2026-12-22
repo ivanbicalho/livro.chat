@@ -25,7 +25,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro disse: Ananias, por que Satanás encheu teu coração, para que mentisses ao Espírito Santo, e escondesses [parte] do valor da propriedade?"
+                    "text": "E Pedro disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Ananias, por que Satanás encheu teu coração, para que mentisses ao Espírito Santo, e escondesses [parte] do valor da propriedade?"
                 }
             ]
         },
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "[Se] mantivesses [tua propriedade] , ela não seria mantida contigo? E, tendo sido vendida, [o dinheiro da venda] não estava em teu poder? Por que decidiste [isto] em teu coração? Não mentiste aos seres humanos, mas sim a Deus."
                 }
             ]
@@ -70,7 +74,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro disse a ela: Dize-me, vendestes por [aquele] tanto aquela propriedade?E ela disse: Sim, por [aquele] tanto."
+                    "text": "E Pedro disse a ela:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Dize-me, vendestes por [aquele] tanto aquela propriedade?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela disse:"
+                },
+                {
+                    "speaker": "sapphira",
+                    "text": "Sim, por [aquele] tanto."
                 }
             ]
         },
@@ -79,7 +95,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro lhe disse: Por que vós fizestes acordo para tentar ao Espírito do Senhor? Eis que [estão] à porta os pés daqueles que sepultaram a teu marido, e eles também [te] levarão."
+                    "text": "E Pedro lhe disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Por que vós fizestes acordo para tentar ao Espírito do Senhor? Eis que [estão] à porta os pés daqueles que sepultaram a teu marido, e eles também [te] levarão."
                 }
             ]
         },
@@ -177,7 +197,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "angel",
                     "text": "Ide; ficai em pé, e falai no Templo ao povo todas as palavras desta vida."
                 }
             ]
@@ -205,7 +225,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Nós achamos a prisão fechada, em toda segurança, e com os guardas que estavam fora junto às portas; mas quando [as] abrimos, a ninguém achamos dentro."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "officers",
+                    "text": "Nós achamos a prisão fechada, em toda segurança, e com os guardas que estavam fora junto às portas; mas quando [as] abrimos, a ninguém achamos dentro."
                 }
             ]
         },
@@ -223,7 +247,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E vindo alguém, anunciou-lhes, dizendo: Eis que os homens que vós pusestes na prisão estão no Templo, e ensinam ao povo."
+                    "text": "E vindo alguém, anunciou-lhes, dizendo:"
+                },
+                {
+                    "speaker": "temple_informant",
+                    "text": "Eis que os homens que vós pusestes na prisão estão no Templo, e ensinam ao povo."
                 }
             ]
         },
@@ -249,7 +277,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "caiaphas",
                     "text": "Não vos ordenamos expressamente para não ensinardes [mais] neste nome? E eis que vós enchestes a Jerusalém com vossa doutrina, e quereis trazer sobre nós o sangue deste homem!"
                 }
             ]
@@ -259,7 +287,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Pedro, respondendo com os apóstolos, disseram: Maior obrigação é obedecer a Deus do que às pessoas."
+                    "text": "E Pedro, respondendo com os apóstolos, disseram:"
+                },
+                {
+                    "speaker": "apostles",
+                    "text": "Maior obrigação é obedecer a Deus do que às pessoas."
                 }
             ]
         },
@@ -267,7 +299,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "apostles",
                     "text": "O Deus de nossos Pais ressuscitou a Jesus, ao qual vós matastes, pendurando [-o] no madeiro."
                 }
             ]
@@ -276,7 +308,7 @@
             "verse": 31,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "apostles",
                     "text": "A este Deus exaltou com sua [mão] direita [por] Príncipe e Salvador, para dar a Israel arrependimento e perdão de pecados."
                 }
             ]
@@ -285,7 +317,7 @@
             "verse": 32,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "apostles",
                     "text": "E nós somos testemunhas dele quanto a estas palavras, e também o Espírito Santo, o qual Deus tem dado a aqueles que lhe obedecem."
                 }
             ]
@@ -313,7 +345,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E lhes disse: Homens israelitas, olhai por vós mesmos, quanto ao que haveis de fazer a estes homens;"
+                    "text": "E lhes disse:"
+                },
+                {
+                    "speaker": "gamaliel",
+                    "text": "Homens israelitas, olhai por vós mesmos, quanto ao que haveis de fazer a estes homens;"
                 }
             ]
         },
@@ -321,7 +357,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gamaliel",
                     "text": "Porque antes destes dias se levantou Teudas, dizendo ser alguém; ao qual se ajuntaram cerca de quatrocentos homens; ao qual foi morto, e todos os que acreditavam [nele] foram dispersos, e reduzidos a nada."
                 }
             ]
@@ -330,7 +366,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gamaliel",
                     "text": "Depois deste se levantou Judas, o galileu, nos dias do censo; e perverteu muito do povo atrás dele; e este também pereceu, e todos os que acreditavam nele foram dispersos."
                 }
             ]
@@ -339,7 +375,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gamaliel",
                     "text": "E agora, eu vos digo, afastai-vos destes homens, e deixai-os; porque se este conselho ou esta obra for humana, ela se desfará."
                 }
             ]
@@ -348,7 +384,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gamaliel",
                     "text": "Mas se é de Deus, vós não a podereis desfazer; para que não venhais a ser achados de também lutardes contra Deus."
                 }
             ]

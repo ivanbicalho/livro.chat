@@ -88,7 +88,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo-lhes: Homens, eu vejo que a navegação vai ser com violência e muito dano, não somente de carga e do navio, mas também de nossas vidas."
+                    "text": "Dizendo-lhes:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Homens, eu vejo que a navegação vai ser com violência e muito dano, não somente de carga e do navio, mas também de nossas vidas."
                 }
             ]
         },
@@ -187,7 +191,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havendo muito [tempo] que não havia o que comer, então Paulo, ficando de pé no meio deles, disse: Homens, vós devíeis ter dado atenção a mim, e não terdes partido de Creta, e [assim] evitar esta situação ruim e prejuízo."
+                    "text": "E havendo muito [tempo] que não havia o que comer, então Paulo, ficando de pé no meio deles, disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Homens, vós devíeis ter dado atenção a mim, e não terdes partido de Creta, e [assim] evitar esta situação ruim e prejuízo."
                 }
             ]
         },
@@ -195,7 +203,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Mas agora eu vos exorto a terdes bom ânimo; porque haverá nenhuma perda de vida de vós, além [somente da perda] do navio."
                 }
             ]
@@ -204,7 +212,7 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Porque esta mesma noite esteve comigo um anjo de Deus, a quem eu pertenço e a quem eu sirvo;"
                 }
             ]
@@ -213,7 +221,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Dizendo: Não temas, Paulo; é necessário que tu sejas apresentado a César; e eis que Deus tem te dado [a vida] a todos quantos navegam contigo."
                 }
             ]
@@ -222,7 +230,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Portanto, homens, tende bom ânimo; porque eu creio em Deus que assim será, conforme o que me foi dito."
                 }
             ]
@@ -231,7 +239,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Mas é necessário que sejamos lançados a uma ilha."
                 }
             ]
@@ -277,7 +285,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Paulo disse ao centurião e aos soldados: Se estes não ficarem no navio, vós não podeis vos salvar."
+                    "text": "Paulo disse ao centurião e aos soldados:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Se estes não ficarem no navio, vós não podeis vos salvar."
                 }
             ]
         },
@@ -295,7 +307,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E até enquanto o dia estava vindo, Paulo exortava a todos que comessem alguma coisa, dizendo: Hoje já é o décimo quarto dia, em que estais esperando, continuando sem comer, nada tendo experimentado."
+                    "text": "E até enquanto o dia estava vindo, Paulo exortava a todos que comessem alguma coisa, dizendo:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Hoje já é o décimo quarto dia, em que estais esperando, continuando sem comer, nada tendo experimentado."
                 }
             ]
         },
@@ -303,7 +319,7 @@
             "verse": 34,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul",
                     "text": "Portanto eu vos exorto para que comais alguma coisa, pois é bom para vossa saúde; porque nenhum cabelo cairá de vossa cabeça."
                 }
             ]

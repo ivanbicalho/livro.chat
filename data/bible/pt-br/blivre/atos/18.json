@@ -52,7 +52,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas tendo eles resistido e blasfemado, ele sacudiu as roupas, e lhes disse: Vosso sangue [seja] sobre vossa cabeça; eu estou limpo; e a partir de agora irei aos gentios."
+                    "text": "Mas tendo eles resistido e blasfemado, ele sacudiu as roupas, e lhes disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Vosso sangue [seja] sobre vossa cabeça; eu estou limpo; e a partir de agora irei aos gentios."
                 }
             ]
         },
@@ -79,7 +83,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o Senhor disse em visão de noite a Paulo: Não temas, mas fala, e não te cales."
+                    "text": "E o Senhor disse em visão de noite a Paulo:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Não temas, mas fala, e não te cales."
                 }
             ]
         },
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jesus",
                     "text": "Porque eu estou contigo, e ninguém porá [mão] em ti para te fazer mal, porque eu tenho muito povo nesta cidade."
                 }
             ]
@@ -115,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: Este persuade as pessoas a servirem a Deus contra a Lei."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "corinth_jews",
+                    "text": "Este persuade as pessoas a servirem a Deus contra a Lei."
                 }
             ]
         },
@@ -124,7 +136,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo, querendo abrir a boca, Gálio disse aos judeus: Se houvesse algum mau ato ou crime grande, ó judeus, com razão eu vos suportaria;"
+                    "text": "E Paulo, querendo abrir a boca, Gálio disse aos judeus:"
+                },
+                {
+                    "speaker": "gallio",
+                    "text": "Se houvesse algum mau ato ou crime grande, ó judeus, com razão eu vos suportaria;"
                 }
             ]
         },
@@ -132,7 +148,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "gallio",
                     "text": "Mas se a questão é de palavra [s] , e de nomes, e da Lei que há entre vós, vede [-o] vós mesmos; porque destas coisas eu não quero ser juiz."
                 }
             ]
@@ -187,7 +203,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Porém despediu-se deles, dizendo: Outra vez, se Deus quiser, voltarei a vós.E ele saiu de Éfeso."
+                    "text": "Porém despediu-se deles, dizendo:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Outra vez, se Deus quiser, voltarei a vós."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ele saiu de Éfeso."
                 }
             ]
         },

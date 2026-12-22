@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo, olhando fixamente para o supremo conselho, disse: Homens irmãos, com toda boa consciência eu tenho andado diante de Deus até o dia de hoje."
+                    "text": "E Paulo, olhando fixamente para o supremo conselho, disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Homens irmãos, com toda boa consciência eu tenho andado diante de Deus até o dia de hoje."
                 }
             ]
         },
@@ -25,7 +29,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Paulo lhe disse: Deus vai te espancar, parede caiada! Estás tu [aqui] sentado para me julgar conforme a Lei, e contra a Lei mandas me espancarem?"
+                    "text": "Então Paulo lhe disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Deus vai te espancar, parede caiada! Estás tu [aqui] sentado para me julgar conforme a Lei, e contra a Lei mandas me espancarem?"
                 }
             ]
         },
@@ -34,7 +42,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E os que estavam ali disseram: Tu insultas ao sumo sacerdote de Deus?"
+                    "text": "E os que estavam ali disseram:"
+                },
+                {
+                    "speaker": "council_bystanders",
+                    "text": "Tu insultas ao sumo sacerdote de Deus?"
                 }
             ]
         },
@@ -43,7 +55,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo disse: Eu não sabia, irmãos, que ele era o sumo sacerdote; porque está escrito: Não falarás mal do chefe do teu povo."
+                    "text": "E Paulo disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Eu não sabia, irmãos, que ele era o sumo sacerdote; porque está escrito: Não falarás mal do chefe do teu povo."
                 }
             ]
         },
@@ -52,7 +68,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo, sabendo que uma parte era de saduceus, e outra de fariseus, ele clamou no supremo conselho: Homens irmãos, eu sou fariseu, filho de fariseu; pela esperança e ressurreição dos mortos eu estou sendo julgado."
+                    "text": "E Paulo, sabendo que uma parte era de saduceus, e outra de fariseus, ele clamou no supremo conselho:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Homens irmãos, eu sou fariseu, filho de fariseu; pela esperança e ressurreição dos mortos eu estou sendo julgado."
                 }
             ]
         },
@@ -79,7 +99,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E houve uma grande gritaria; e levantando-se os escribas da parte dos fariseus, disputavam, dizendo: Nenhum mal achamos neste homem; e se algum espírito ou anjo falou com ele?"
+                    "text": "E houve uma grande gritaria; e levantando-se os escribas da parte dos fariseus, disputavam, dizendo:"
+                },
+                {
+                    "speaker": "sanhedrin_pharisees",
+                    "text": "Nenhum mal achamos neste homem; e se algum espírito ou anjo falou com ele?"
                 }
             ]
         },
@@ -97,7 +121,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E [n] a noite seguinte o Senhor, aparecendo-lhe, disse: Tem bom ânimo, Paulo! Porque assim como deste testemunho de mim em Jerusalém, assim é necessário que tu dês testemunho também em Roma."
+                    "text": "E [n] a noite seguinte o Senhor, aparecendo-lhe, disse:"
+                },
+                {
+                    "speaker": "jesus",
+                    "text": "Tem bom ânimo, Paulo! Porque assim como deste testemunho de mim em Jerusalém, assim é necessário que tu dês testemunho também em Roma."
                 }
             ]
         },
@@ -124,7 +152,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Os quais foram até os chefes dos sacerdotes e os anciãos, [e] disseram: Fizemos juramento sob pena de maldição, de que nada experimentaremos enquanto não matarmos a Paulo."
+                    "text": "Os quais foram até os chefes dos sacerdotes e os anciãos, [e] disseram:"
+                },
+                {
+                    "speaker": "paul_conspirators",
+                    "text": "Fizemos juramento sob pena de maldição, de que nada experimentaremos enquanto não matarmos a Paulo."
                 }
             ]
         },
@@ -132,7 +164,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul_conspirators",
                     "text": "Agora, pois, vós, com o supremo conselho, informai ao comandante que amanhã ele o traga perante vós, como se fosse para que investigueis mais detalhadamente; e antes que ele chegue, estaremos prontos para o matar."
                 }
             ]
@@ -151,7 +183,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E Paulo, tendo chamado a si um dos centuriões, disse: Leva este rapaz ao comandante, porque ele tem algo para lhe avisar."
+                    "text": "E Paulo, tendo chamado a si um dos centuriões, disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Leva este rapaz ao comandante, porque ele tem algo para lhe avisar."
                 }
             ]
         },
@@ -160,7 +196,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então ele o tomou, levou ao comandante, e disse: O prisioneiro Paulo, tendo me chamado, rogou [-me] que eu te trouxesse este rapaz, que tem algo a te dizer."
+                    "text": "Então ele o tomou, levou ao comandante, e disse:"
+                },
+                {
+                    "speaker": "centurion_escort",
+                    "text": "O prisioneiro Paulo, tendo me chamado, rogou [-me] que eu te trouxesse este rapaz, que tem algo a te dizer."
                 }
             ]
         },
@@ -169,7 +209,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o comandante, tomando-o pela mão, e indo para um lugar reservado, perguntou [-lhe] : O que tens para me avisar?"
+                    "text": "E o comandante, tomando-o pela mão, e indo para um lugar reservado, perguntou [-lhe] :"
+                },
+                {
+                    "speaker": "lysias",
+                    "text": "O que tens para me avisar?"
                 }
             ]
         },
@@ -178,7 +222,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele disse: Os judeus combinaram de te pedirem que amanhã tu leves a Paulo ao supremo conselho, como se fosse para que lhe perguntem mais detalhadamente;"
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "paul_nephew",
+                    "text": "Os judeus combinaram de te pedirem que amanhã tu leves a Paulo ao supremo conselho, como se fosse para que lhe perguntem mais detalhadamente;"
                 }
             ]
         },
@@ -186,7 +234,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "paul_nephew",
                     "text": "Porém tu, não acredites neles; porque mais de quarenta homens deles estão lhe preparando cilada, os quais sob pena de maldição fizeram juramento para não comerem nem beberem enquanto não o tiverem matado; e eles já estão preparados, esperando de ti a promessa."
                 }
             ]
@@ -196,7 +244,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então o comandante despediu ao rapaz, mandando [-lhe] : A ninguém digas que tu me revelaste estas coisas."
+                    "text": "Então o comandante despediu ao rapaz, mandando [-lhe] :"
+                },
+                {
+                    "speaker": "lysias",
+                    "text": "A ninguém digas que tu me revelaste estas coisas."
                 }
             ]
         },
@@ -205,7 +257,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele, chamando a si certos dois dos centuriões, disse: Aprontai duzentos soldados para irem até Cesareia; e setenta cavaleiros, e duzentos arqueiros, a partir das terceira hora da noite."
+                    "text": "E ele, chamando a si certos dois dos centuriões, disse:"
+                },
+                {
+                    "speaker": "lysias",
+                    "text": "Aprontai duzentos soldados para irem até Cesareia; e setenta cavaleiros, e duzentos arqueiros, a partir das terceira hora da noite."
                 }
             ]
         },
@@ -213,7 +269,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lysias",
                     "text": "E preparem animais para cavalgarem, para que pondo neles a Paulo, levem [-no] a salvo ao governador Félix."
                 }
             ]
@@ -231,7 +287,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lysias",
                     "text": "Cláudio Lísias, a Félix, excelentíssimo governador, saudações."
                 }
             ]
@@ -240,7 +296,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lysias",
                     "text": "Este homem foi preso pelos judeus, e estando já a ponte de o matarem, eu vim com a tropa e [o] tomei, ao ser informado que ele era romano."
                 }
             ]
@@ -249,7 +305,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lysias",
                     "text": "E eu, querendo saber a causa por que o acusavam, levei-o ao supremo conselho deles."
                 }
             ]
@@ -258,7 +314,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lysias",
                     "text": "O qual eu achei que acusavam de algumas questões da Lei deles; mas que nenhum crime digno de morte ou de prisão havia contra ele."
                 }
             ]
@@ -267,7 +323,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "lysias",
                     "text": "E tendo sido avisado de que os judeus estavam para pôr uma cilada contra este homem, logo eu [o] enviei a ti, mandando também aos acusadores que diante de ti digam o que [tiverem] contra ele. Que tu estejas bem."
                 }
             ]
@@ -313,7 +369,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "disse: “Eu te ouvirei quando também chegarem os teus acusadores”. E mandou que o guardassem no palácio de Herodes."
+                    "text": "disse:"
+                },
+                {
+                    "speaker": "felix",
+                    "text": "Eu te ouvirei quando também chegarem os teus acusadores."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E mandou que o guardassem no palácio de Herodes."
                 }
             ]
         }

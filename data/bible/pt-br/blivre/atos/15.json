@@ -7,7 +7,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguns que tinham descido da Judeia ensinavam aos irmãos, [dizendo] : Se vós não vos circuncidardes conforme o costume de Moisés, não podeis ser salvos."
+                    "text": "E alguns que tinham descido da Judeia ensinavam aos irmãos, [dizendo] :"
+                },
+                {
+                    "speaker": "judea_teachers",
+                    "text": "Se vós não vos circuncidardes conforme o costume de Moisés, não podeis ser salvos."
                 }
             ]
         },
@@ -61,7 +65,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E havendo muita discussão, Pedro se levantou, e lhes disse: Homens irmãos, vós sabeis que há muito tempo Deus [meu] escolheu entre nós, para que por minha boca os gentios ouvissem a palavra do Evangelho, e cressem."
+                    "text": "E havendo muita discussão, Pedro se levantou, e lhes disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Homens irmãos, vós sabeis que há muito tempo Deus [meu] escolheu entre nós, para que por minha boca os gentios ouvissem a palavra do Evangelho, e cressem."
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E Deus, que conhece os corações, deu-lhes testemunho, dando-lhes o Espírito Santo, assim como também a nós."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E nenhuma diferença fez entre nós e eles, purificando seus corações pela fé."
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Então agora, por que tentais a Deus, pondo um jugo sobre o pescoço dos discípulos; que nem nossos pais, nem nós podemos levar?"
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Mas cremos que, pela graça do Senhor Jesus Cristo, nós somos salvos, assim como também eles."
                 }
             ]
@@ -115,7 +123,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E tendo estes se calado, Tiago respondeu, dizendo: Homens irmãos, ouvi-me:"
+                    "text": "E tendo estes se calado, Tiago respondeu, dizendo:"
+                },
+                {
+                    "speaker": "james",
+                    "text": "Homens irmãos, ouvi-me:"
                 }
             ]
         },
@@ -123,7 +135,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "Simão informou como primeiro Deus visitou aos gentios, para tomar [deles] um povo para seu nome."
                 }
             ]
@@ -132,7 +144,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "E com isso concordam as palavras dos profetas, como está escrito:"
                 }
             ]
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "Depois disto eu voltarei, e reconstruirei o tabernáculo de Davi, que caído está; e reconstruirei [de] suas ruínas, e voltarei a levantá-lo;"
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "Para que o resto da humanidade busque ao Senhor, e todos os gentios sobre os quais meu nome é invocado, diz o Senhor, que faz todas estas coisas,"
                 }
             ]
@@ -159,7 +171,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "conhecidas desde a antiguidade."
                 }
             ]
@@ -168,7 +180,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "Portanto eu julgo que aqueles que dos gentios se convertem a Deus não devem ser perturbados."
                 }
             ]
@@ -177,7 +189,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "Mas [que] lhes escrevamos para que se abstenham das contaminações dos ídolos, e do pecado sexual, e da [carne] sufocada, e do sangue."
                 }
             ]
@@ -186,7 +198,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "james",
                     "text": "Porque Moisés, desde as gerações antigas, tem em cada cidade quem o pregue nas sinagogas, sendo lido todo sábado."
                 }
             ]
@@ -205,7 +217,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E escreveram por meio deles o seguinte: Os apóstolos e os anciãos, e os irmãos – para os irmãos dentre os gentios, que [estão] em Antioquia, Síria e Cilícia; saudações."
+                    "text": "E escreveram por meio deles o seguinte:"
+                },
+                {
+                    "speaker": "jerusalem_council",
+                    "text": "Os apóstolos e os anciãos, e os irmãos – para os irmãos dentre os gentios, que [estão] em Antioquia, Síria e Cilícia; saudações."
                 }
             ]
         },
@@ -213,7 +229,7 @@
             "verse": 24,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_council",
                     "text": "Dado que ouvimos que alguns dos que saíram de nós vos perturbaram com palavras, [e] causaram incômodo a vossas almas, aos quais não mandamos;"
                 }
             ]
@@ -222,7 +238,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_council",
                     "text": "Pareceu-nos bem, reunidos em concordância, escolher [alguns] homens, e enviá-los até vós, com nossos amados Barnabé e Paulo."
                 }
             ]
@@ -231,7 +247,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_council",
                     "text": "Homens que têm arriscado suas vidas pelo nome de nosso Senhor Jesus Cristo."
                 }
             ]
@@ -240,7 +256,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_council",
                     "text": "Então enviamos a Judas e a Silas, os quais [vos] dirão as mesmas coisas pessoalmente."
                 }
             ]
@@ -249,7 +265,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_council",
                     "text": "Porque pareceu bem ao Espírito Santo e a nós, de nenhuma carga a mais vos impor, a não ser estas coisas necessárias:"
                 }
             ]
@@ -258,7 +274,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_council",
                     "text": "Que vos abstenhais das coisas sacrificadas aos ídolos, do sangue, da [carne] sufocada, e do pecado sexual; das quais, se vos guardardes, fareis bem. Que o bem vos suceda."
                 }
             ]
@@ -322,7 +338,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E depois de alguns dias, Paulo disse a Barnabé: Voltemos a visitar a nossos irmãos em cada cidade onde tenhamos anunciado a palavra do Senhor, [para ver] como estão."
+                    "text": "E depois de alguns dias, Paulo disse a Barnabé:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Voltemos a visitar a nossos irmãos em cada cidade onde tenhamos anunciado a palavra do Senhor, [para ver] como estão."
                 }
             ]
         },

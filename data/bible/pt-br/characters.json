@@ -92,8 +92,20 @@
         "name": "Aflito"
     },
     {
+        "id": "agabus",
+        "name": "Ágabo"
+    },
+    {
         "id": "agag",
         "name": "Agague"
+    },
+    {
+        "id": "agrippa",
+        "name": "Rei Agripa"
+    },
+    {
+        "id": "agrippa_party",
+        "name": "Agripa e os presentes"
     },
     {
         "id": "agur",
@@ -188,6 +200,10 @@
         "name": "Amós"
     },
     {
+        "id": "ananias_damascus",
+        "name": "Ananias de Damasco"
+    },
+    {
         "id": "andrew",
         "name": "André"
     },
@@ -204,12 +220,20 @@
         "name": "Alguns à mesa"
     },
     {
+        "id": "apostles",
+        "name": "Apóstolos"
+    },
+    {
         "id": "approving_scribes",
         "name": "Alguns escribas"
     },
     {
         "id": "araunah",
         "name": "Araúna"
+    },
+    {
+        "id": "areopagus_hearers",
+        "name": "Ouvintes no Areópago"
     },
     {
         "id": "arioch",
@@ -252,12 +276,20 @@
         "name": "Levitas, filhos de Asafe"
     },
     {
+        "id": "ascension_angels",
+        "name": "Dois homens de branco"
+    },
+    {
         "id": "ashdod_men",
         "name": "Homens de Asdode"
     },
     {
         "id": "ashpenaz",
         "name": "Aspenaz"
+    },
+    {
+        "id": "asia_jews",
+        "name": "Judeus da Ásia"
     },
     {
         "id": "asking_holy_one",
@@ -274,6 +306,14 @@
     {
         "id": "athaliah",
         "name": "Atalia"
+    },
+    {
+        "id": "athens_mockers",
+        "name": "Filósofos zombadores"
+    },
+    {
+        "id": "athens_philosophers",
+        "name": "Filósofos de Atenas"
     },
     {
         "id": "axe_borrower",
@@ -472,8 +512,16 @@
         "name": "Ceifeiros de Boaz"
     },
     {
+        "id": "bribed_men",
+        "name": "Homens subornados"
+    },
+    {
         "id": "burying_man",
         "name": "Homem de luto"
+    },
+    {
+        "id": "caesarea_crowd",
+        "name": "Povo em Cesareia"
     },
     {
         "id": "caiaphas",
@@ -520,6 +568,14 @@
         "name": "Centurião da cruz"
     },
     {
+        "id": "centurion_escort",
+        "name": "Um dos centuriões"
+    },
+    {
+        "id": "centurion_flogging",
+        "name": "Centurião"
+    },
+    {
         "id": "centurion_guards",
         "name": "Centurião e guardas"
     },
@@ -552,6 +608,10 @@
         "name": "Sacerdotes e escribas"
     },
     {
+        "id": "circumcision_believers",
+        "name": "Irmãos da circuncisão"
+    },
+    {
         "id": "cleopas",
         "name": "Cleofas"
     },
@@ -576,8 +636,24 @@
         "name": "Anciãos da congregação"
     },
     {
+        "id": "corinth_jews",
+        "name": "Judeus de Corinto"
+    },
+    {
+        "id": "cornelius",
+        "name": "Cornélio"
+    },
+    {
+        "id": "cornelius_messengers",
+        "name": "Enviados de Cornélio"
+    },
+    {
         "id": "council",
         "name": "Sacerdotes e fariseus"
+    },
+    {
+        "id": "council_bystanders",
+        "name": "Os que estavam ali"
     },
     {
         "id": "courtyard_accuser",
@@ -638,6 +714,10 @@
     {
         "id": "cyrus",
         "name": "Ciro"
+    },
+    {
+        "id": "damascus_hearers",
+        "name": "Ouvintes em Damasco"
     },
     {
         "id": "dancing_women",
@@ -716,6 +796,10 @@
         "name": "Dalila"
     },
     {
+        "id": "demetrius",
+        "name": "Demétrio"
+    },
+    {
         "id": "disciple_burying",
         "name": "Um dos discípulos"
     },
@@ -730,6 +814,14 @@
     {
         "id": "disguised_prophet",
         "name": "Profeta disfarçado"
+    },
+    {
+        "id": "divining_girl",
+        "name": "Moça adivinha"
+    },
+    {
+        "id": "divining_girl_owners",
+        "name": "Senhores da moça"
     },
     {
         "id": "doeg",
@@ -860,6 +952,26 @@
         "name": "Necromante de En-Dor"
     },
     {
+        "id": "ephesus_clerk",
+        "name": "Escrivão de Éfeso"
+    },
+    {
+        "id": "ephesus_craftsmen",
+        "name": "Artífices de Éfeso"
+    },
+    {
+        "id": "ephesus_crowd",
+        "name": "Multidão de Éfeso"
+    },
+    {
+        "id": "ephesus_disciples",
+        "name": "Discípulos em Éfeso"
+    },
+    {
+        "id": "ephesus_evil_spirit",
+        "name": "Espírito maligno"
+    },
+    {
         "id": "ephraim_chiefs",
         "name": "Chefes de Efraim"
     },
@@ -898,6 +1010,10 @@
     {
         "id": "ethan",
         "name": "Etã"
+    },
+    {
+        "id": "ethiopian_eunuch",
+        "name": "Eunuco etíope"
     },
     {
         "id": "eve",
@@ -942,6 +1058,14 @@
     {
         "id": "feast_master",
         "name": "Mestre de cerimônia"
+    },
+    {
+        "id": "felix",
+        "name": "Félix"
+    },
+    {
+        "id": "festus",
+        "name": "Festo"
     },
     {
         "id": "field_man",
@@ -990,6 +1114,14 @@
     {
         "id": "galilee_crowd",
         "name": "Multidão da Galileia"
+    },
+    {
+        "id": "gallio",
+        "name": "Gálio"
+    },
+    {
+        "id": "gamaliel",
+        "name": "Gamaliel"
     },
     {
         "id": "gate_people_elders",
@@ -1220,6 +1352,10 @@
         "name": "Santo que responde"
     },
     {
+        "id": "holy_spirit",
+        "name": "Espírito Santo"
+    },
+    {
         "id": "hosea",
         "name": "Oseias"
     },
@@ -1388,6 +1524,14 @@
         "name": "Mensageiro de Jairo"
     },
     {
+        "id": "james",
+        "name": "Tiago"
+    },
+    {
+        "id": "james_elders",
+        "name": "Tiago e os anciãos"
+    },
+    {
         "id": "james_john",
         "name": "Tiago e João"
     },
@@ -1504,8 +1648,16 @@
         "name": "Jeroboão"
     },
     {
+        "id": "jerusalem_church",
+        "name": "Igreja de Jerusalém"
+    },
+    {
         "id": "jerusalem_city",
         "name": "Povo da cidade"
+    },
+    {
+        "id": "jerusalem_council",
+        "name": "Apóstolos, anciãos e irmãos"
     },
     {
         "id": "jerusalem_fugitive",
@@ -1514,6 +1666,10 @@
     {
         "id": "jerusalem_measurer",
         "name": "Homem da corda de medir"
+    },
+    {
+        "id": "jerusalem_mob",
+        "name": "Multidão enfurecida"
     },
     {
         "id": "jerusalem_people",
@@ -1736,6 +1892,10 @@
         "name": "Povo das montanhas"
     },
     {
+        "id": "judea_teachers",
+        "name": "Alguns da Judeia"
+    },
+    {
         "id": "judeans_egypt",
         "name": "Judeus no Egito"
     },
@@ -1856,6 +2016,22 @@
         "name": "Filha mais velha de Ló"
     },
     {
+        "id": "lydia",
+        "name": "Lídia"
+    },
+    {
+        "id": "lysias",
+        "name": "Cláudio Lísias"
+    },
+    {
+        "id": "lystra_crowd",
+        "name": "Multidão de Listra"
+    },
+    {
+        "id": "macedonian_man",
+        "name": "Homem macedônio"
+    },
+    {
         "id": "magi",
         "name": "Magos do oriente"
     },
@@ -1870,6 +2046,10 @@
     {
         "id": "malachi",
         "name": "Malaquias"
+    },
+    {
+        "id": "malta_natives",
+        "name": "Nativos de Malta"
     },
     {
         "id": "man_of_god_ahab",
@@ -1914,6 +2094,10 @@
     {
         "id": "mary_bethany",
         "name": "Maria de Betânia"
+    },
+    {
+        "id": "mary_house_believers",
+        "name": "Irmãos na casa de Maria"
     },
     {
         "id": "mary_magdalene",
@@ -2224,6 +2408,34 @@
         "name": "Paulo"
     },
     {
+        "id": "paul_barnabas",
+        "name": "Paulo e Barnabé"
+    },
+    {
+        "id": "paul_companions",
+        "name": "Companheiros de Paulo"
+    },
+    {
+        "id": "paul_conspirators",
+        "name": "Conspiradores"
+    },
+    {
+        "id": "paul_nephew",
+        "name": "Sobrinho de Paulo"
+    },
+    {
+        "id": "paul_silas",
+        "name": "Paulo e Silas"
+    },
+    {
+        "id": "pentecost_crowd",
+        "name": "Multidão de Pentecostes"
+    },
+    {
+        "id": "pentecost_mockers",
+        "name": "Zombadores"
+    },
+    {
         "id": "people",
         "name": "Povo"
     },
@@ -2300,6 +2512,18 @@
         "name": "Filipe"
     },
     {
+        "id": "philip_evangelist",
+        "name": "Filipe, o evangelista"
+    },
+    {
+        "id": "philippi_jailer",
+        "name": "Carcereiro de Filipos"
+    },
+    {
+        "id": "philippi_magistrates",
+        "name": "Magistrados de Filipos"
+    },
+    {
         "id": "philistine_army",
         "name": "Exército filisteu"
     },
@@ -2354,6 +2578,10 @@
     {
         "id": "pilate_wife",
         "name": "Mulher de Pilatos"
+    },
+    {
+        "id": "pisidia_synagogue_rulers",
+        "name": "Chefes da sinagoga"
     },
     {
         "id": "potiphar_wife",
@@ -2492,6 +2720,10 @@
         "name": "Alguém no caminho"
     },
     {
+        "id": "rome_jews",
+        "name": "Chefes dos judeus em Roma"
+    },
+    {
         "id": "rumbling_voice",
         "name": "Voz de grande estrondo"
     },
@@ -2506,6 +2738,10 @@
     {
         "id": "sadducees",
         "name": "Saduceus"
+    },
+    {
+        "id": "samaria_crowd",
+        "name": "Povo de Samaria"
     },
     {
         "id": "samaria_lepers",
@@ -2568,6 +2804,14 @@
         "name": "Supremo conselho"
     },
     {
+        "id": "sanhedrin_pharisees",
+        "name": "Escribas dos fariseus"
+    },
+    {
+        "id": "sapphira",
+        "name": "Safira"
+    },
+    {
         "id": "sarah",
         "name": "Sara"
     },
@@ -2618,6 +2862,10 @@
     {
         "id": "saved_questioner",
         "name": "Alguém que pergunta"
+    },
+    {
+        "id": "sceva_sons",
+        "name": "Filhos de Ceva"
     },
     {
         "id": "scribe_follower",
@@ -2780,6 +3028,10 @@
         "name": "Convidados de Simão"
     },
     {
+        "id": "simon_magus",
+        "name": "Simão, o mago"
+    },
+    {
         "id": "simon_pharisee",
         "name": "Simão, o fariseu"
     },
@@ -2822,6 +3074,14 @@
     {
         "id": "starving_mother",
         "name": "Mulher de Samaria"
+    },
+    {
+        "id": "stephen",
+        "name": "Estêvão"
+    },
+    {
+        "id": "stephen_accusers",
+        "name": "Testemunhas falsas"
     },
     {
         "id": "steward",
@@ -2888,6 +3148,10 @@
         "name": "Crianças no Templo"
     },
     {
+        "id": "temple_informant",
+        "name": "Mensageiro no Templo"
+    },
+    {
         "id": "temple_people",
         "name": "Povo no Templo"
     },
@@ -2914,6 +3178,14 @@
     {
         "id": "ten_spies",
         "name": "Dez espias"
+    },
+    {
+        "id": "tertullus",
+        "name": "Tértulo"
+    },
+    {
+        "id": "thessalonica_mob",
+        "name": "Agitadores de Tessalônica"
     },
     {
         "id": "third_captain",

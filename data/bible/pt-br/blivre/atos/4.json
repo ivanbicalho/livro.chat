@@ -61,7 +61,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E pondo-os no meio, perguntaram [-lhes] : Por meio de que poder ou por qual nome vós fizestes isto?"
+                    "text": "E pondo-os no meio, perguntaram [-lhes] :"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "Por meio de que poder ou por qual nome vós fizestes isto?"
                 }
             ]
         },
@@ -70,7 +74,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Pedro, cheio do Espírito Santo, lhes disse: Chefes do povo, e anciões de Israel,"
+                    "text": "Então Pedro, cheio do Espírito Santo, lhes disse:"
+                },
+                {
+                    "speaker": "peter",
+                    "text": "Chefes do povo, e anciões de Israel,"
                 }
             ]
         },
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Se hoje somos interrogados quanto a uma boa ação [feita] a um enfermo, pela qual este foi curado;"
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Seja conhecido a todos vós, e a todos o povo de Israel, que pelo nome de Jesus Cristo, o nazareno, aquele que vós crucificastes, ao qual Deus ressuscitou dos mortos, por ele este [homem] está são diante de vós."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "Este é a pedra que foi desprezada por vós, edificadores; a qual foi feita por cabeça de esquina."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter",
                     "text": "E em nenhum outro há salvação; porque nenhum outro nome há abaixo do céu, dado entre os seres humanos, em quem devemos ser salvos."
                 }
             ]
@@ -142,7 +150,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Dizendo: O que faremos a estes homens? Porque um sinal notório foi feito por eles, manifesto a todos os que habitam em Jerusalém, e não podemos negar."
+                    "text": "Dizendo:"
+                },
+                {
+                    "speaker": "sanhedrin",
+                    "text": "O que faremos a estes homens? Porque um sinal notório foi feito por eles, manifesto a todos os que habitam em Jerusalém, e não podemos negar."
                 }
             ]
         },
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "sanhedrin",
                     "text": "Mas para que [esta notícia] não seja ainda mais divulgada entre o povo, façamos sérias ameaças a eles, para que nunca mais falem a ninguém neste nome."
                 }
             ]
@@ -169,7 +181,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas, respondendo Pedro, e João, disseram-lhes: Julgai se é justo diante de Deus, ouvir a vós mais do que a Deus;"
+                    "text": "Mas, respondendo Pedro, e João, disseram-lhes:"
+                },
+                {
+                    "speaker": "peter_john",
+                    "text": "Julgai se é justo diante de Deus, ouvir a vós mais do que a Deus;"
                 }
             ]
         },
@@ -177,7 +193,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "peter_john",
                     "text": "Porque nós não podemos deixar de falar daquilo que temos visto e ouvido."
                 }
             ]
@@ -214,7 +230,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles, ao ouvirem [isto] , levantaram concordantes a voz a Deus, e disseram: Senhor, tu és o Deus que fizeste o céu, a terra, o mar, e todas as coisas que neles há;"
+                    "text": "E eles, ao ouvirem [isto] , levantaram concordantes a voz a Deus, e disseram:"
+                },
+                {
+                    "speaker": "jerusalem_church",
+                    "text": "Senhor, tu és o Deus que fizeste o céu, a terra, o mar, e todas as coisas que neles há;"
                 }
             ]
         },
@@ -222,7 +242,7 @@
             "verse": 25,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_church",
                     "text": "Que pelo Espírito Santo por meio da boca de nosso pai, teu servo Davi disseste: Por que os gentios se irritam, e os povos gastam seus pensamentos em coisas vãs?"
                 }
             ]
@@ -231,7 +251,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_church",
                     "text": "Os reis da terra se levantaram, e os príncipes se juntaram em um mesmo [propósito] contra o Senhor, e contra o seu Ungido."
                 }
             ]
@@ -240,7 +260,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_church",
                     "text": "Porque verdadeiramente contra teu Santo Filho Jesus, ao qual tu ungiste, se ajuntaram, tanto Herodes, como Pôncio Pilatos, com os gentios e os povos de Israel."
                 }
             ]
@@ -249,7 +269,7 @@
             "verse": 28,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_church",
                     "text": "Para fazerem tudo o que a tua mão e o teu conselho desde antes tinha determinado para acontecer."
                 }
             ]
@@ -258,7 +278,7 @@
             "verse": 29,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_church",
                     "text": "E agora, Senhor, observa as ameaças deles, e dá a teus servos, que com toda ousadia falem tua palavra;"
                 }
             ]
@@ -267,7 +287,7 @@
             "verse": 30,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "jerusalem_church",
                     "text": "Estendendo tua mão para a cura, e que se façam sinais e milagres pelo nome de teu Santo filho Jesus."
                 }
             ]

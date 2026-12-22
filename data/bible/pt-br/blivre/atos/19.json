@@ -16,7 +16,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Disse-lhes: Vós [já] recebestes o Espírito Santo [desde que] crestes? E eles lhe disseram: Nós nem tínhamos ouvido falar que havia Espírito Santo."
+                    "text": "Disse-lhes:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Vós [já] recebestes o Espírito Santo [desde que] crestes?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles lhe disseram:"
+                },
+                {
+                    "speaker": "ephesus_disciples",
+                    "text": "Nós nem tínhamos ouvido falar que havia Espírito Santo."
                 }
             ]
         },
@@ -25,7 +37,19 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ele lhes disse: Em que vós fostes batizados? E eles disseram: No batismo de João."
+                    "text": "E ele lhes disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Em que vós fostes batizados?"
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E eles disseram:"
+                },
+                {
+                    "speaker": "ephesus_disciples",
+                    "text": "No batismo de João."
                 }
             ]
         },
@@ -34,7 +58,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Então Paulo disse: João verdadeiramente batizou [com] o batismo do arrependimento, dizendo ao povo que cressem naquele que viria após ele, isto é, em Jesus Cristo."
+                    "text": "Então Paulo disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "João verdadeiramente batizou [com] o batismo do arrependimento, dizendo ao povo que cressem naquele que viria após ele, isto é, em Jesus Cristo."
                 }
             ]
         },
@@ -115,7 +143,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E alguns exorcistas dos judeus, itinerantes, tentaram invocar o nome do Senhor Jesus sobre os que tinham espíritos malignos, dizendo: Nós vos repreendemos por Jesus, a quem Paulo prega."
+                    "text": "E alguns exorcistas dos judeus, itinerantes, tentaram invocar o nome do Senhor Jesus sobre os que tinham espíritos malignos, dizendo:"
+                },
+                {
+                    "speaker": "sceva_sons",
+                    "text": "Nós vos repreendemos por Jesus, a quem Paulo prega."
                 }
             ]
         },
@@ -133,7 +165,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas o espírito maligno respondeu: Eu conheço Jesus, e sei quem é Paulo; mas vós, quem sois?"
+                    "text": "Mas o espírito maligno respondeu:"
+                },
+                {
+                    "speaker": "ephesus_evil_spirit",
+                    "text": "Eu conheço Jesus, e sei quem é Paulo; mas vós, quem sois?"
                 }
             ]
         },
@@ -187,7 +223,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando se cumpriram estas coisas, Paulo propôs em espírito que, passando pela Macedônia e Acaia, ir até Jerusalém, dizendo: Depois de eu estar lá, também tenho que ver Roma."
+                    "text": "E quando se cumpriram estas coisas, Paulo propôs em espírito que, passando pela Macedônia e Acaia, ir até Jerusalém, dizendo:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Depois de eu estar lá, também tenho que ver Roma."
                 }
             ]
         },
@@ -223,7 +263,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Aos quais, tendo os reunido com os trabalhadores de semelhantes coisas, disse: Homens, vós sabeis que deste ofício temos nossa prosperidade."
+                    "text": "Aos quais, tendo os reunido com os trabalhadores de semelhantes coisas, disse:"
+                },
+                {
+                    "speaker": "demetrius",
+                    "text": "Homens, vós sabeis que deste ofício temos nossa prosperidade."
                 }
             ]
         },
@@ -231,7 +275,7 @@
             "verse": 26,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "demetrius",
                     "text": "E vós estais vendo e ouvindo que este Paulo, não somente em Éfeso, mas até quase em toda a Ásia, tem persuadido e apartado uma grande multidão, dizendo que não são deuses os que são feitos com as mãos."
                 }
             ]
@@ -240,7 +284,7 @@
             "verse": 27,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "demetrius",
                     "text": "E não somente há perigo de que isto torne [nosso] ofício em desprezo, mas também que [até] o tempo da grande deusa Diana seja considerado inútil, e que a grandiosidade dela, a quem toda a Ásia e o mundo venera, venha a ser destruída."
                 }
             ]
@@ -250,7 +294,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles, ao ouvirem [estas coisas] ,encheram-se de ira, e clamaram, dizendo: Grande é a Diana dos efésios!"
+                    "text": "E eles, ao ouvirem [estas coisas] ,encheram-se de ira, e clamaram, dizendo:"
+                },
+                {
+                    "speaker": "ephesus_craftsmen",
+                    "text": "Grande é a Diana dos efésios!"
                 }
             ]
         },
@@ -304,7 +352,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas ao saberem que ele era judeu, levantou-se uma voz de todos, clamando por cerca de duas horas: Grande é a Diana dos efésios!"
+                    "text": "Mas ao saberem que ele era judeu, levantou-se uma voz de todos, clamando por cerca de duas horas:"
+                },
+                {
+                    "speaker": "ephesus_crowd",
+                    "text": "Grande é a Diana dos efésios!"
                 }
             ]
         },
@@ -313,7 +365,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o escrivão, tendo apaziguado a multidão, disse: Homens efésios, quem não sabe que a cidade dos efésios é a guardadora do templo da grande deusa Diana, e da [imagem] que desceu do céu?"
+                    "text": "E o escrivão, tendo apaziguado a multidão, disse:"
+                },
+                {
+                    "speaker": "ephesus_clerk",
+                    "text": "Homens efésios, quem não sabe que a cidade dos efésios é a guardadora do templo da grande deusa Diana, e da [imagem] que desceu do céu?"
                 }
             ]
         },
@@ -321,7 +377,7 @@
             "verse": 36,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephesus_clerk",
                     "text": "Portanto, sendo que estas coisas não podem ser contraditas, vós deveis vos acalmar, e nada façais precipitadamente;"
                 }
             ]
@@ -330,7 +386,7 @@
             "verse": 37,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephesus_clerk",
                     "text": "Porque vós trouxestes [aqui] estes homens, que nem são sacrílegos, nem blasfemam de vossa deusa."
                 }
             ]
@@ -339,7 +395,7 @@
             "verse": 38,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephesus_clerk",
                     "text": "Então se Demétrio e os artesãos que estão com ele tem algum assunto contra ele, os tribunais estão abertos, e há procônsules; que se acusem uns aos outros."
                 }
             ]
@@ -348,7 +404,7 @@
             "verse": 39,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephesus_clerk",
                     "text": "E se procurais alguma outra coisa, será decidido em uma reunião legalizada."
                 }
             ]
@@ -357,7 +413,7 @@
             "verse": 40,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "ephesus_clerk",
                     "text": "Porque corremos perigo de que hoje sejamos acusados de rebelião, tendo causa nenhuma para dar como explicação para este tumulto."
                 }
             ]

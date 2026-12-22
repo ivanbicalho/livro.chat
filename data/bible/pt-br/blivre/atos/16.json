@@ -79,7 +79,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E uma visão foi vista por Paulo durante a noite: um homem Macedônio se pôs [diante dele] ,rogando-lhe, e dizendo: Passa à Macedônia, e ajuda-nos!"
+                    "text": "E uma visão foi vista por Paulo durante a noite: um homem Macedônio se pôs [diante dele] ,rogando-lhe, e dizendo:"
+                },
+                {
+                    "speaker": "macedonian_man",
+                    "text": "Passa à Macedônia, e ajuda-nos!"
                 }
             ]
         },
@@ -133,7 +137,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E quando ela foi batizada, e [também] sua casa, ela [nos] rogou, dizendo: Se vós tendes julgado que eu seja fiel ao Senhor, entrai em minha casa e ficai ali.E ela insistiu para conosco."
+                    "text": "E quando ela foi batizada, e [também] sua casa, ela [nos] rogou, dizendo:"
+                },
+                {
+                    "speaker": "lydia",
+                    "text": "Se vós tendes julgado que eu seja fiel ao Senhor, entrai em minha casa e ficai ali."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E ela insistiu para conosco."
                 }
             ]
         },
@@ -151,7 +163,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Esta, seguindo após Paulo e nós, clamava, dizendo: Estes homens são servos do Deus Altíssimo, que nos anunciam o caminho da salvação."
+                    "text": "Esta, seguindo após Paulo e nós, clamava, dizendo:"
+                },
+                {
+                    "speaker": "divining_girl",
+                    "text": "Estes homens são servos do Deus Altíssimo, que nos anunciam o caminho da salvação."
                 }
             ]
         },
@@ -160,7 +176,15 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E ela fazia isto por muitos dias. Mas Paulo, estando descontente com isto, virou-se, e disse ao espírito: Em nome de Jesus Cristo eu te mando que saias dela.E na mesma hora [o espírito] saiu."
+                    "text": "E ela fazia isto por muitos dias. Mas Paulo, estando descontente com isto, virou-se, e disse ao espírito:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Em nome de Jesus Cristo eu te mando que saias dela."
+                },
+                {
+                    "speaker": "narrator",
+                    "text": "E na mesma hora [o espírito] saiu."
                 }
             ]
         },
@@ -178,7 +202,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E apresentando-os aos magistrados, disseram: Estes homens perturbam nossa cidade, sendo judeus;"
+                    "text": "E apresentando-os aos magistrados, disseram:"
+                },
+                {
+                    "speaker": "divining_girl_owners",
+                    "text": "Estes homens perturbam nossa cidade, sendo judeus;"
                 }
             ]
         },
@@ -186,7 +214,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "divining_girl_owners",
                     "text": "E eles anunciam costumes que não nos é lícito receber, nem fazer; pois somos romanos."
                 }
             ]
@@ -250,7 +278,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Paulo clamou em alta voz, dizendo: Não te faças nenhum mal, porque todos nós estamos aqui."
+                    "text": "Mas Paulo clamou em alta voz, dizendo:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Não te faças nenhum mal, porque todos nós estamos aqui."
                 }
             ]
         },
@@ -268,7 +300,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E levando-os para fora, disse: Senhores, o que me é necessário fazer para eu me salvar?"
+                    "text": "E levando-os para fora, disse:"
+                },
+                {
+                    "speaker": "philippi_jailer",
+                    "text": "Senhores, o que me é necessário fazer para eu me salvar?"
                 }
             ]
         },
@@ -277,7 +313,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E eles [lhe] disseram: Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua casa."
+                    "text": "E eles [lhe] disseram:"
+                },
+                {
+                    "speaker": "paul_silas",
+                    "text": "Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua casa."
                 }
             ]
         },
@@ -313,7 +353,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E sendo [já] de dia, os magistrados mandaram aos guardas, dizendo: Solta aqueles homens."
+                    "text": "E sendo [já] de dia, os magistrados mandaram aos guardas, dizendo:"
+                },
+                {
+                    "speaker": "philippi_magistrates",
+                    "text": "Solta aqueles homens."
                 }
             ]
         },
@@ -322,7 +366,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "E o carcereiro anunciou estas palavras a Paulo, [dizendo] : Os magistrados têm mandado vos soltar; portanto agora saí, e ide em paz."
+                    "text": "E o carcereiro anunciou estas palavras a Paulo, [dizendo] :"
+                },
+                {
+                    "speaker": "philippi_jailer",
+                    "text": "Os magistrados têm mandado vos soltar; portanto agora saí, e ide em paz."
                 }
             ]
         },
@@ -331,7 +379,11 @@
             "segments": [
                 {
                     "speaker": "narrator",
-                    "text": "Mas Paulo lhes disse: Eles nos açoitaram publicamente, e sem sermos sentenciados, sendo nós homens romanos, lançaram-nos na prisão, e agora nos lançam fora às escondidas? [Assim] não! Mas que eles mesmos venham e nos tirem."
+                    "text": "Mas Paulo lhes disse:"
+                },
+                {
+                    "speaker": "paul",
+                    "text": "Eles nos açoitaram publicamente, e sem sermos sentenciados, sendo nós homens romanos, lançaram-nos na prisão, e agora nos lançam fora às escondidas? [Assim] não! Mas que eles mesmos venham e nos tirem."
                 }
             ]
         },

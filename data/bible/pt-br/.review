@@ -749,3 +749,39 @@ Jo 19:3 e Jo 19:24: o mesmo id `soldiers` para os soldados que zombam de Jesus e
 Jo 20:13: os dois anjos do sepulcro ganharam o novo id `tomb_angels`, separado de `angels` (Gênesis).
 Jo 20:25 e Jo 21:3-5: "os outros discípulos" e os sete discípulos no mar de Tiberíades usam o id `disciples`.
 Jo (imagens): os avatares `disciples`, `many_disciples`, `two_disciples`, `john_disciples` e `jesus_brothers` são parecidos (homens jovens de barba; mudam o fundo, o manto e os vultos).
+At 1:1-3 e trechos com "nós" (16:10-17; 20:5-21:18; 27-28): o autor em primeira pessoa ficou com o narrador, como em Lc 1:1-4; alternativa: um id `luke`.
+At 1:4: a frase passa de narração a fala no meio; "de mim ouvistes" ficou com Jesus depois de "(disse ele)"; alternativa: versículo inteiro como narrador e a fala só no 1:5.
+At 1:11: novo id `ascension_angels` ("Dois homens de branco"), separado de `tomb_angels`; alternativa: `tomb_angels` ou `angels`.
+At 1:18-19: a explicação sobre a morte de Judas e o campo Aceldama ficou com Pedro, pois a fonte não marca parêntese; alternativa: narrador, porque muitos a leem como nota de Lucas.
+At 1:24 e 4:24: o mesmo novo id `jerusalem_church` ("Igreja de Jerusalém") para os irmãos que oram; alternativa: ids separados por cena.
+At 5:23: usa o id `officers` (Jo 7), a guarda do Templo.
+At 5:25: "vindo alguém" ganhou o novo id `temple_informant`.
+At 5:28 e 7:1: "o sumo sacerdote", sem nome no texto, ficou com `caiaphas`, que ocupava o cargo; At 4:6 dá o título a Anás; alternativa: um id próprio.
+At 5:29 e 6:2: novo id `apostles` para Pedro com os apóstolos e para os doze; em Lucas 9:12 e 17:5 "os doze" e "os apóstolos" usam `disciples`.
+At 6:11 e 6:13: ids diferentes (`bribed_men` e `stephen_accusers`) para os subornados e as falsas testemunhas; podem ser as mesmas pessoas.
+At 8:26, 10:3, 12:7: "um anjo do Senhor" e "um anjo de Deus" usam o id geral `angel`.
+At 8:29, 10:19, 13:2, 21:11: novo id `holy_spirit` ("Espírito Santo"), com avatar de pomba e línguas de fogo; alternativa: `god`.
+At 8:32-33: o trecho de Isaías lido em voz alta ficou com o eunuco etíope, como a leitura de Jesus em Lc 4:18; alternativa: narrador.
+At 9:5: Saulo usa o id `paul`; o avatar mostra Paulo com cerca de 50 anos; alternativa: um id `saul_tarsus` mais jovem.
+At 9:10-16, 18:9-10, 23:11: "o Senhor" que aparece em visão ficou com `jesus`, por 9:17 e 23:11 ("testemunho de mim").
+At 10:13, 10:15: a voz da visão de Pedro ficou com `god`; alternativas: `jesus` (Pedro responde "Senhor") ou `heaven_voice`.
+At 11:3 e 11:18: o mesmo novo id `circumcision_believers` para quem questiona Pedro e para quem depois glorifica a Deus.
+At 12:15: novo id `mary_house_believers` para os irmãos reunidos na casa de Maria.
+At 14:22: "nos é necessário entrar no Reino de Deus..." ficou com o narrador, por ser discurso indireto; alternativa: `paul_barnabas`.
+At 15:13: novo id `james` ("Tiago") para o irmão do Senhor, a ser usado também na carta de Tiago.
+At 15:23-29: a carta ficou com o novo id `jerusalem_council` ("Apóstolos, anciãos e irmãos").
+At 17:3: a frase vira fala no meio; "este Jesus é o Cristo..." ficou com Paulo e o aparte "( [dizia ele] )" ficou na bolha do narrador; o revisor sugeriu tirar o aparte, mas o texto foi mantido, como em 1:4.
+At 17:5-7: a multidão mistura judeus e homens do mercado; o novo id `thessalonica_mob` chama-se "Agitadores de Tessalônica".
+At 17:18: ids diferentes para os dois grupos: `athens_mockers` ("uns") e `athens_philosophers` ("outros" e 17:19-20).
+At 19:15: novo id `ephesus_evil_spirit`, separado de `unclean_spirits`.
+At 21:11: Ágabo diz "Isto diz o Espírito Santo:" e o oráculo ficou com `holy_spirit`, como os oráculos do SENHOR ficam com `god`; alternativa: tudo com `agabus`.
+At 21:14: novo id `paul_companions` para o "nós"; pode incluir também os irmãos de Cesareia (21:12).
+At 21:20-25: novo id `james_elders` para Tiago e os anciãos juntos.
+At 21:36 e 22:22: o mesmo novo id `jerusalem_mob` nas duas cenas.
+At 22:26 e 23:18: ids diferentes (`centurion_flogging` e `centurion_escort`), pois nada indica que seja o mesmo centurião.
+At 23:26-30: a carta ficou com `lysias`, que a escreveu.
+At 25:12: a fonte diz "Então Paulo, tendo conversado com o Conselho, respondeu", mas quem responde é Festo; a fala ficou com `festus` e o texto foi mantido. Corrigir "Paulo" para "Festo"?
+At 26:31: novo id `agrippa_party` para o rei, o governador, Berenice e os demais; o avatar mostra Berenice à frente.
+At 7:50, 9:4, 10:31, 12:25, 14:15, 15:7, 17:24, 18:7, 21:25, 28:4: possíveis erros da fonte mantidos (ex.: "minhão mão", "ouviu ma voz", "tura oração", "voltaram a Jerusalém" em vez de "de Jerusalém", "tempos" por "templos", "na cada de um", "se abstenham do que se abstenham", "vieram o animal"). A lista pode não estar completa.
+At 8:37, 15:34, 24:7, 28:29: versículos omitidos na fonte ("—") mantidos com o narrador.
+At (imagens): em vários avatares de grupo as pessoas de trás são simples e parecidas entre si; `jerusalem_mob`, `ephesus_craftsmen` e `caesarea_crowd` aparecem de boca aberta, gritando.
