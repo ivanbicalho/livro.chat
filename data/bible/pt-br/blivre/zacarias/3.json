@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Depois ele me mostrou o sumo sacerdote Josué, que estava diante do anjo do SENHOR; e Satanás estava à sua direita para o acusar."
                 }
             ]
@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Mas o SENHOR disse a Satanás: O SENHOR te repreenda, Satanás; o SENHOR, que escolheu a Jerusalém, te repreenda. Não é este [homem] um tição tirado do fogo?"
+                    "speaker": "zechariah_prophet",
+                    "text": "Mas o SENHOR disse a Satanás:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O SENHOR te repreenda, Satanás; o SENHOR, que escolheu a Jerusalém, te repreenda. Não é este [homem] um tição tirado do fogo?"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E Josué estava vestido com roupas impuras enquanto estava diante do anjo."
                 }
             ]
@@ -33,8 +37,20 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então [o anjo] falou aos que estavam diante de dele, dizendo: Tirai dele essas roupas impuras. E a ele disse: Eis que tirei de ti tua perversidade, e te vestirei de roupas refinadas."
+                    "speaker": "zechariah_prophet",
+                    "text": "Então [o anjo] falou aos que estavam diante de dele, dizendo:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Tirai dele essas roupas impuras."
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "E a ele disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Eis que tirei de ti tua perversidade, e te vestirei de roupas refinadas."
                 }
             ]
         },
@@ -42,8 +58,16 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Depois disse: Ponham um turbante limpo sobre sua cabeça. E puseram um turbante limpo sobre sua cabeça, e puseram-lhe roupas, enquanto o anjo do SENHOR estava [junto] ."
+                    "speaker": "zechariah_prophet",
+                    "text": "Depois disse:"
+                },
+                {
+                    "speaker": "angel",
+                    "text": "Ponham um turbante limpo sobre sua cabeça."
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "E puseram um turbante limpo sobre sua cabeça, e puseram-lhe roupas, enquanto o anjo do SENHOR estava [junto]."
                 }
             ]
         },
@@ -51,7 +75,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E o anjo do SENHOR exortou a Josué, dizendo:"
                 }
             ]
@@ -60,8 +84,12 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Se andares em meus caminhos, e guardares minha ordenança, também tu julgarás minha casa e guardarás meus pátios; e te darei passagem entre os que [aqui] estão."
+                    "speaker": "angel",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Se andares em meus caminhos, e guardares minha ordenança, também tu julgarás minha casa e guardarás meus pátios; e te darei passagem entre os que [aqui] estão."
                 }
             ]
         },
@@ -69,7 +97,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ouvi, pois, Josué sumo sacerdote, tu, e teus colegas que se sentam diante de ti; porque são um sinal; pois eis que eu trarei a meu servo, o Renovo."
                 }
             ]
@@ -78,7 +106,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque eis que, quanto à pedra que pus diante de Josué, sobre esta pedra há sete olhos; eis que gravarei nela uma inscrição, diz o SENHOR dos exércitos, e tirarei a injustiça desta terra em um dia."
                 }
             ]
@@ -87,7 +115,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Naquele dia, diz o SENHOR dos exércitos, cada um de vós convidará a seu próximo para debaixo da videira, e para debaixo da figueira."
                 }
             ]

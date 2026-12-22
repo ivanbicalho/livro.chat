@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Tenho grande zelo por Sião, e com grande furor zelo por ela."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Tenho grande zelo por Sião, e com grande furor zelo por ela."
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR: Eu voltarei a Sião, e habitarei no meio de Jerusalém. E Jerusalém será chamada Cidade da Verdade, e o monte do SENHOR dos exércitos, Monte Santo."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eu voltarei a Sião, e habitarei no meio de Jerusalém. E Jerusalém será chamada Cidade da Verdade, e o monte do SENHOR dos exércitos, Monte Santo."
                 }
             ]
         },
@@ -33,8 +41,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Novamente idosos e idosas se sentarão nas praças de Jerusalém, e cada um terá seu bordão em sua mão, por causa da abundância de dias."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Novamente idosos e idosas se sentarão nas praças de Jerusalém, e cada um terá seu bordão em sua mão, por causa da abundância de dias."
                 }
             ]
         },
@@ -42,7 +54,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E as ruas da cidade se encherão de meninos e meninas, brincando em suas ruas."
                 }
             ]
@@ -51,8 +63,12 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Se isto era extraordinário demais aos olhos do restante do povo naqueles dias, seria também extraordinário demais aos meus olhos? Diz o SENHOR dos exércitos."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Se isto era extraordinário demais aos olhos do restante do povo naqueles dias, seria também extraordinário demais aos meus olhos? Diz o SENHOR dos exércitos."
                 }
             ]
         },
@@ -60,8 +76,12 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim disse o SENHOR dos exércitos: Eis que salvarei o meu povo da terra do oriente, e da terra do ocidente."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim disse o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que salvarei o meu povo da terra do oriente, e da terra do ocidente."
                 }
             ]
         },
@@ -69,7 +89,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Eu os trarei, e habitarão no meio de Jerusalém; e eles serão meu povo, e eu serei o Deus deles em verdade e em justiça."
                 }
             ]
@@ -78,8 +98,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Sejam fortes vossas mãos, vós que nestes dias ouvistes estas palavras da boca dos profetas que estiveram no dia em que foi posto o fundamento da casa do SENHOR dos exércitos, para que o templo fosse edificado."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Sejam fortes vossas mãos, vós que nestes dias ouvistes estas palavras da boca dos profetas que estiveram no dia em que foi posto o fundamento da casa do SENHOR dos exércitos, para que o templo fosse edificado."
                 }
             ]
         },
@@ -87,7 +111,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque antes daqueles dias não houve salário para homem, nem salário para animal, e o que entrava e o que saía não tinha paz por causa do inimigo, porque eu mandei a todos, cada um contra seu próximo."
                 }
             ]
@@ -96,7 +120,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Mas agora com o resto deste povo não farei como nos dias passados, diz o SENHOR dos exércitos."
                 }
             ]
@@ -105,7 +129,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Porque a semente será próspera, a vide dará seu fruto, a terra dará seu produto, e os céus darão seu orvalho; e farei o resto deste povo herdar tudo isto."
                 }
             ]
@@ -114,7 +138,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E será, ó casa de Judá e casa de Israel, que, assim como fostes maldição entre as nações, assim também eu vos salvarei, e sereis bênção. Não temais, fortaleçam-se vossas mãos."
                 }
             ]
@@ -123,8 +147,12 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque assim diz o SENHOR dos exércitos: Assim como eu pensei vos fazer o mal quando vossos pais me provocaram à ira, diz o SENHOR dos exércitos, e não me arrependi;"
+                    "speaker": "zechariah_prophet",
+                    "text": "Porque assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Assim como eu pensei vos fazer o mal quando vossos pais me provocaram à ira, diz o SENHOR dos exércitos, e não me arrependi;"
                 }
             ]
         },
@@ -132,7 +160,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim também voltei a pensar em fazer o bem a Jerusalém e à casa de Judá nestes dias; não temais."
                 }
             ]
@@ -141,7 +169,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Estas são as coisas que deveis fazer: falai verdade cada qual com seu próximo; julgai em vossas portas verdade e juízo de paz:"
                 }
             ]
@@ -150,7 +178,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E ninguém planeje o mal em seu coração contra seu próximo, nem ameis o juramento falso; porque eu odeio todas estas coisas, diz o SENHOR"
                 }
             ]
@@ -159,7 +187,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E a palavra do SENHOR dos exércitos veio a mim, dizendo:"
                 }
             ]
@@ -168,8 +196,12 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: O jejum do quarto, do quinto, do sétimo, e do décimo mês, se voltarão à casa de Judá serão para prazer e alegria, e para festividades solenes. Amai, pois, a verdade e a paz."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "O jejum do quarto, do quinto, do sétimo, e do décimo mês, se voltarão à casa de Judá serão para prazer e alegria, e para festividades solenes. Amai, pois, a verdade e a paz."
                 }
             ]
         },
@@ -177,8 +209,12 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Ainda será que povos e moradores de muitas cidades virão,"
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ainda será que povos e moradores de muitas cidades virão,"
                 }
             ]
         },
@@ -186,7 +222,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E irão os moradores de uma [cidade] à outra, dizendo: Vamos suplicar o favor do SENHOR, e buscar ao SENHOR dos exércitos. Eu também irei."
                 }
             ]
@@ -195,7 +231,7 @@
             "verse": 22,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Assim muitos povos e poderosas nações virão para buscar ao SENHOR dos exércitos em Jerusalém, e suplicar o favor do SENHOR."
                 }
             ]
@@ -204,8 +240,12 @@
             "verse": 23,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Assim diz o SENHOR dos exércitos: Naqueles dias será que dez homens de todas as línguas das nações, pegarão na orla da veste de um judeu, dizendo: Iremos convosco, porque temos ouvido que Deus está convosco."
+                    "speaker": "zechariah_prophet",
+                    "text": "Assim diz o SENHOR dos exércitos:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Naqueles dias será que dez homens de todas as línguas das nações, pegarão na orla da veste de um judeu, dizendo: Iremos convosco, porque temos ouvido que Deus está convosco."
                 }
             ]
         }

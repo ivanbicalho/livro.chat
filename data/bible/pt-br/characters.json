@@ -388,6 +388,10 @@
         "name": "Meninos de Betel"
     },
     {
+        "id": "bethel_envoys",
+        "name": "Enviados de Betel"
+    },
+    {
         "id": "bethel_men",
         "name": "Homens de Betel"
     },
@@ -1056,6 +1060,10 @@
         "name": "Judeus endividados"
     },
     {
+        "id": "interpreting_angel",
+        "name": "Anjo que falava com Zacarias"
+    },
+    {
         "id": "irijah",
         "name": "Jerias"
     },
@@ -1282,6 +1290,10 @@
     {
         "id": "jerusalem_fugitive",
         "name": "Fugitivo de Jerusalém"
+    },
+    {
+        "id": "jerusalem_measurer",
+        "name": "Homem da corda de medir"
     },
     {
         "id": "jerusalem_people",
@@ -1912,6 +1924,10 @@
         "name": "Multidão da Páscoa"
     },
     {
+        "id": "patrol_riders",
+        "name": "Cavaleiros das murtas"
+    },
+    {
         "id": "paul",
         "name": "Paulo"
     },
@@ -2248,6 +2264,10 @@
         "name": "Escribas e fariseus"
     },
     {
+        "id": "second_angel",
+        "name": "Outro anjo"
+    },
+    {
         "id": "second_captain",
         "name": "Segundo capitão de cinquenta"
     },
@@ -2574,6 +2594,10 @@
     {
         "id": "zechariah_jehoiada",
         "name": "Zacarias, filho de Joiada"
+    },
+    {
+        "id": "zechariah_prophet",
+        "name": "Zacarias"
     },
     {
         "id": "zedekiah",

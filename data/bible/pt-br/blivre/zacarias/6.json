@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E outra vez levantei meus olhos, e vi, e eis que quatro carruagens saíram dentre dois montes, e estes montes eram montes de bronze."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Na primeira carruagem havia cavalos vermelhos, e na segunda carruagem cavalos pretos,"
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E na terceira carruagem cavalos brancos, e na quarto carruagem cavalos malhados. E [os cavalos] eram fortes."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E perguntei ao anjo que falava comigo: O que é isto, meu senhor?"
                 }
             ]
@@ -42,8 +42,12 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E o anjo me respondeu: Estes são os quatro espíritos dos céus, que saem de onde estavam diante do Senhor de toda a terra."
+                    "speaker": "zechariah_prophet",
+                    "text": "E o anjo me respondeu:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "Estes são os quatro espíritos dos céus, que saem de onde estavam diante do Senhor de toda a terra."
                 }
             ]
         },
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "interpreting_angel",
                     "text": "A [carruagem] em que estão os cavalos pretos vai para a terra do norte; os brancos vão atrás deles, e os malhados vão para a terra do sul."
                 }
             ]
@@ -60,8 +64,16 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E os fortes [cavalos] saíram, e procuraram ir a andarem pela terra. E ele disse: Ide, andai pela terra. E eles andaram pela terra."
+                    "speaker": "zechariah_prophet",
+                    "text": "E os fortes [cavalos] saíram, e procuraram ir a andarem pela terra. E ele disse:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ide, andai pela terra."
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "E eles andaram pela terra."
                 }
             ]
         },
@@ -69,8 +81,12 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E ele me chamou, e falou comigo, dizendo: Eis que aqueles que foram para a terra do norte fizeram descansar meu Espírito na terra do norte."
+                    "speaker": "zechariah_prophet",
+                    "text": "E ele me chamou, e falou comigo, dizendo:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Eis que aqueles que foram para a terra do norte fizeram descansar meu Espírito na terra do norte."
                 }
             ]
         },
@@ -78,7 +94,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E a palavra do SENHOR veio a mim, dizendo:"
                 }
             ]
@@ -87,7 +103,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma dos que foram levados cativos: Heldai, e de Tobias, e de Jedaías, que voltaram da Babilônia; e naquele mesmo dia vem, e entra na casa de Josias, filho de Sofonias;"
                 }
             ]
@@ -96,7 +112,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Toma prata e ouro, e faze coroas, e põe sobre a cabeça do sumo sacerdote Josué, filho de Jeozadaque;"
                 }
             ]
@@ -105,7 +121,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E fala com ele, dizendo: Assim diz o SENHOR dos exércitos: Eis aqui o homem cujo nome é Renovo; ele brotará de seu lugar, e edificará o templo do SENHOR;"
                 }
             ]
@@ -114,7 +130,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ele mesmo edificará o templo do SENHOR, e levará sobre si majestade; e se sentará e dominará em seu trono, e será sacerdote em seu trono; e haverá conselho de paz entre ambos."
                 }
             ]
@@ -123,7 +139,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "E as coroas serão para Helem, Tobias, e Jedaías, e Hem, filho de Sofonias, como memorial no templo do SENHOR."
                 }
             ]
@@ -132,8 +148,12 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E os que estão longe virão e participarão da construção do templo do SENHOR, e vós sabereis que o SENHOR dos exércitos me enviou a vós. Isto acontecerá se verdadeiramente ouvirdes à voz do SENHOR vosso Deus."
+                    "speaker": "god",
+                    "text": "E os que estão longe virão e participarão da construção do templo do SENHOR,"
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "e vós sabereis que o SENHOR dos exércitos me enviou a vós. Isto acontecerá se verdadeiramente ouvirdes à voz do SENHOR vosso Deus."
                 }
             ]
         }

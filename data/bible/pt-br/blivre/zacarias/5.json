@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E outra vez levantei meus olhos, e olhei, e eis um rolo que voava."
                 }
             ]
@@ -15,8 +15,16 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E ele me perguntou: O que vês? E eu disse: Vejo um rolo que voa, cujo comprimento é de vinte, e sua largura de dez côvados."
+                    "speaker": "zechariah_prophet",
+                    "text": "E ele me perguntou:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "O que vês?"
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "E eu disse: Vejo um rolo que voa, cujo comprimento é de vinte, e sua largura de dez côvados."
                 }
             ]
         },
@@ -24,8 +32,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Então me disse: Esta é a maldição que sairá por toda a face da terra, porque qualquer um que furtar (conforme está de um lado do [rolo] ) será removido; e todo aquele que jura [falsamente] , (conforme está do outro lado do [rolo] ) será removido."
+                    "speaker": "zechariah_prophet",
+                    "text": "Então me disse:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "Esta é a maldição que sairá por toda a face da terra, porque qualquer um que furtar (conforme está de um lado do [rolo] ) será removido; e todo aquele que jura [falsamente], (conforme está do outro lado do [rolo] ) será removido."
                 }
             ]
         },
@@ -33,8 +45,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Eu a mando,diz o SENHOR dos exércitos, para que venha à casa do ladrão, e à casa do que jura falsamente pelo meu nome; e fique no meio de sua casa, e a destrua com suas colunas e suas pedras."
+                    "speaker": "god",
+                    "text": "Eu a mando, diz o SENHOR dos exércitos, para que venha à casa do ladrão, e à casa do que jura falsamente pelo meu nome; e fique no meio de sua casa, e a destrua com suas colunas e suas pedras."
                 }
             ]
         },
@@ -42,8 +54,12 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E o anjo que falava comigo veio e me disse: Levanta agora teus olhos, e vê o que é que está chegando."
+                    "speaker": "zechariah_prophet",
+                    "text": "E o anjo que falava comigo veio e me disse:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "Levanta agora teus olhos, e vê o que é que está chegando."
                 }
             ]
         },
@@ -51,8 +67,20 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eu perguntei: O que é isto? E ele disse: Isto é um cesto de medir que está saindo.E disse mais: Este é o olho deles em toda a terra."
+                    "speaker": "zechariah_prophet",
+                    "text": "E eu perguntei: O que é isto? E ele disse:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "Isto é um cesto de medir que está saindo."
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "E disse mais:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "Este é o olho deles em toda a terra."
                 }
             ]
         },
@@ -60,7 +88,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E eis que uma tampa de chumbo foi levantada, e uma mulher estava sentada no meio do cesto."
                 }
             ]
@@ -69,8 +97,16 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E ele disse: Esta é a Perversidade. E a lançou dentro do cesto, e lançou o peso de chumbo em sua abertura."
+                    "speaker": "zechariah_prophet",
+                    "text": "E ele disse:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "Esta é a Perversidade."
+                },
+                {
+                    "speaker": "zechariah_prophet",
+                    "text": "E a lançou dentro do cesto, e lançou o peso de chumbo em sua abertura."
                 }
             ]
         },
@@ -78,7 +114,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "E levantei meus olhos, e vi, e eis que duas mulheres saíram, e havia vento sob suas asas (pois tinham asas como de cegonha), e levantaram o cesto entre a terra e o céu."
                 }
             ]
@@ -87,7 +123,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "zechariah_prophet",
                     "text": "Então eu disse ao anjo que falava comigo: Para onde elas estão levando o cesto?"
                 }
             ]
@@ -96,8 +132,12 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E ele me respondeu: Para lhe edificarem uma casa na terra de Sinar e, quando estiver pronta, e seja posto em sua base."
+                    "speaker": "zechariah_prophet",
+                    "text": "E ele me respondeu:"
+                },
+                {
+                    "speaker": "interpreting_angel",
+                    "text": "Para lhe edificarem uma casa na terra de Sinar e, quando estiver pronta, e seja posto em sua base."
                 }
             ]
         }
