@@ -256,6 +256,10 @@
         "name": "Santo que pergunta"
     },
     {
+        "id": "asking_worshipper",
+        "name": "Adorador que pergunta"
+    },
+    {
         "id": "assyrian_informants",
         "name": "Informantes do rei da Assíria"
     },
@@ -1650,6 +1654,10 @@
     {
         "id": "micah_mother",
         "name": "Mãe de Mica"
+    },
+    {
+        "id": "micah_prophet",
+        "name": "Miqueias"
     },
     {
         "id": "micaiah",

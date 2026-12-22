@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Ouvi agora o que o SENHOR diz: Levanta-te, briga com os montes, e ouçam os morros a tua voz."
+                    "speaker": "micah_prophet",
+                    "text": "Ouvi agora o que o SENHOR diz:"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Levanta-te, briga com os montes, e ouçam os morros a tua voz."
                 }
             ]
         },
@@ -15,7 +19,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "micah_prophet",
                     "text": "Ouvi vós, montes, e vós, fortes fundamentos da terra, a briga do SENHOR; porque o SENHOR tem uma briga judicial com seu povo, e disputará judicialmente com Israel."
                 }
             ]
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ó povo meu, o que eu tenho feito a ti? Em que eu te incomodei? Responde-me."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois eu te fiz subir da terra do Egito, e da casa de escravidão eu te livrei; e enviei diante de ti a Moisés, Arão, e Miriã."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Ó povo meu, lembra-te agora do Balaque, rei de Moabe, planejou, e do que Balaão, filho de Beor, lhe respondeu, [e do que aconteceu] desde Sitim até Gilgal, para que conheças as justiças do SENHOR."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asking_worshipper",
                     "text": "Com que me encontrarei com o SENHOR, [e] adorarei ao alto Deus? Virei diante ele com holocaustos, com bezerros de um ano?"
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "asking_worshipper",
                     "text": "O SENHOR se agradará de milhares de carneiros, [ou] de dez mil ribeiros de azeite? Darei meu primogênito por minha transgressão, o fruto de meu ventre pelo pecado de minha alma?"
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "micah_prophet",
                     "text": "Ele já declarou a ti, ó ser humano, o que é bom; e que mais o SENHOR pede de ti, a não ser fazer o que é justo, amar a bondade, e andar humildemente com teu Deus?"
                 }
             ]
@@ -78,8 +82,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "A voz do SENHOR clama à cidade (e sábio é temer o teu nome): Ouvi a vara, e a quem a estabeleceu."
+                    "speaker": "micah_prophet",
+                    "text": "A voz do SENHOR clama à cidade (e sábio é temer o teu nome):"
+                },
+                {
+                    "speaker": "god",
+                    "text": "Ouvi a vara, e a quem a estabeleceu."
                 }
             ]
         },
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Não há ainda na casa do perverso riquezas da perversidade, e medida enganosamente menor, o que é abominável?"
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Posso eu tolerar [quem tem] balanças falsas e bolsa de pesos enganosos?"
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois seus ricos estão cheios de violência, e seus moradores falaram mentiras, e suas línguas são enganosas em suas bocas."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Por isso eu também [te] enfraquecerei, ferindo-te e assolando-te por teus pecados."
                 }
             ]
@@ -123,7 +131,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu comerás, mas não te saciarás; e fome haverá no meio de ti; tu pegarás, mas não levarás [contigo] ; e o que levares, eu [o] entregarei à espada."
                 }
             ]
@@ -132,7 +140,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Tu semearás, mas não colherás; pisarás azeitonas, mas não te ungirás com óleo; [pisarás] uvas, mas não beberás vinho."
                 }
             ]
@@ -141,7 +149,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "god",
                     "text": "Pois são os mandamentos de Onri, e todas as obras da casa de Acabe, que são obedecidos; e vós praticais seus conselhos. Por isso eu te tornarei desolada, e teus moradores serão motivo de assovio. Assim levareis a humilhação de meu povo."
                 }
             ]
