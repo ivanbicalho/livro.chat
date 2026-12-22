@@ -96,6 +96,10 @@
         "name": "Agague"
     },
     {
+        "id": "agur",
+        "name": "Agur"
+    },
+    {
         "id": "ahab",
         "name": "Acabe"
     },
@@ -714,6 +718,10 @@
     {
         "id": "first_rider",
         "name": "Primeiro cavaleiro"
+    },
+    {
+        "id": "folly",
+        "name": "Mulher louca"
     },
     {
         "id": "gaal",
@@ -1342,6 +1350,10 @@
     {
         "id": "leah",
         "name": "Lia"
+    },
+    {
+        "id": "lemuel_mother",
+        "name": "Mãe de Lemuel"
     },
     {
         "id": "levite_heads",
@@ -1980,6 +1992,10 @@
         "name": "Segundo cavaleiro"
     },
     {
+        "id": "seductress",
+        "name": "Mulher sedutora"
+    },
+    {
         "id": "sennacherib",
         "name": "Senaqueribe"
     },
@@ -2198,6 +2214,10 @@
     {
         "id": "widow_zarephath",
         "name": "Viúva de Sarepta"
+    },
+    {
+        "id": "wisdom",
+        "name": "Sabedoria"
     },
     {
         "id": "worthless_men",
