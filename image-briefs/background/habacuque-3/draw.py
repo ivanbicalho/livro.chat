@@ -1,0 +1,135 @@
+# Draws the Habacuque 3 background (brief.md in this folder) as SVG.
+# Writes image.svg next to this file; the generate-image skill turns that into the site images.
+# Seeded, so the same script always draws the same picture.
+from pathlib import Path
+import math
+import random
+import re
+
+W, H = 1080, 1920
+
+
+def common_defs(seed=1):
+    return f'''
+  <filter id="mist" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.003 0.015" numOctaves="4" seed="{seed}"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.97  0 0 0 0 0.95  0 0 0 0 0.9  1.8 0 0 0 -0.45"/>
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <filter id="clouds" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.0015 0.006" numOctaves="4" seed="{seed+1}"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.98  0 0 0 0 0.95  1.6 0 0 0 -0.7"/>
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+  <filter id="ground" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="4" seed="{seed+2}" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0 0.18  1.8 0 0 0 -0.75" result="c"/>
+    <feComposite in="c" in2="SourceGraphic" operator="in"/>
+  </filter>
+  <filter id="leaf" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="{seed+3}" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="smokef" x="-200%" y="-20%" width="500%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03 0.012" numOctaves="2" seed="{seed+4}" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="24" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+  <linearGradient id="smoke" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#e8e2d8" stop-opacity="0.7"/><stop offset="1" stop-color="#e8e2d8" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="far" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="b3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="b20" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="near" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.4"/></filter>
+'''
+
+
+def fold(x, y, w, h, col="#8a8070"):
+    return "".join(f'<ellipse cx="{x - w/2 + i*w/14:.0f}" cy="{y - (i%2)*6}" rx="{w/24:.0f}" ry="{h/2:.0f}" fill="{shade_hex(col, 0.9 + (i%3)*0.08)}"/>' for i in range(15))
+
+
+def gazelle(x, y, s=1.0, col="#a87a4a"):
+    return (f'<path d="M{x-30*s} {y-40*s} C{x-30*s} {y-52*s} {x+20*s} {y-54*s} {x+24*s} {y-44*s} L{x+34*s} {y-70*s} L{x+42*s} {y-66*s} L{x+32*s} {y-38*s} L{x+26*s} {y} L{x+22*s} {y} L{x+18*s} {y-30*s} L{x-20*s} {y-30*s} L{x-24*s} {y} L{x-28*s} {y} Z" fill="{col}"/>'
+            f'<path d="M{x+36*s} {y-70*s} q-4 {-20*s} 4 {-30*s} M{x+40*s} {y-68*s} q2 {-20*s} 10 {-28*s}" stroke="#3a2a1a" stroke-width="{2.5*s:.1f}" fill="none"/>')
+
+
+def peak(cx, y, w, h, col, seed=1, snow=None):
+    rnd = random.Random(seed)
+    pts = [(cx - w, y)]
+    for i in range(1, 12):
+        t = i / 12; xx = cx - w + 2 * w * t
+        yy = y - h * (1 - abs(2 * t - 1) ** 1.3) + rnd.uniform(-h * 0.05, h * 0.05)
+        pts.append((xx, yy))
+    pts.append((cx + w, y))
+    return f'<polygon points="{" ".join(f"{a:.0f},{b:.0f}" for a, b in pts)}" fill="{col}"/>'
+
+
+def ridge(y, amp, color, seed, step=40, freq=(0.004, 0.011), bottom=None, opacity=1, extra=""):
+    """A hill line across the image, filled down to `bottom`."""
+    rnd = random.Random(seed)
+    ph = [rnd.uniform(0, 6.28) for _ in range(3)]
+    pts = []
+    for x in range(-40, W + 41, step):
+        yy = y - amp * (0.6 * math.sin(x * freq[0] + ph[0]) + 0.3 * math.sin(x * freq[1] + ph[1]) + 0.1 * math.sin(x * 0.03 + ph[2]))
+        pts.append(f"{x},{yy:.0f}")
+    b = bottom if bottom is not None else H + 40
+    return f'<polygon points="-40,{b} {" ".join(pts)} {W+40},{b}" fill="{color}" opacity="{opacity}" {extra}/>'
+
+
+def scene(ch, sky_stops, land_stops, hz, body, glow=None, top="", seed=1, far=("#8a8a8a", 40), near=("#6a6a6a", 22), ground_op=0.25):
+    g = ""
+    if glow:
+        gx, gy, gr, gc = glow
+        g = (f'<radialGradient id="glo" cx="{gx}" cy="{gy}" r="{gr}" gradientUnits="userSpaceOnUse">'
+             f'<stop offset="0" stop-color="{gc}" stop-opacity="0.8"/><stop offset="0.5" stop-color="{gc}" stop-opacity="0.2"/><stop offset="1" stop-color="{gc}" stop-opacity="0"/></radialGradient>')
+    ridges = ""
+    if far:
+        ridges += f'<g filter="url(#far)">{ridge(hz, far[1], far[0], seed*7+1, freq=(0.003, 0.01))}</g>'
+    if near:
+        ridges += ridge(hz + 40, near[1], near[0], seed*7+2)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<defs>{common_defs(seed)}
+  {sky(sky_stops)}{g}
+  {sky(land_stops, "land")}
+</defs>
+<rect width="{W}" height="{H}" fill="url(#sky)"/>
+{'<rect width="%d" height="%d" fill="url(#glo)"/>' % (W, H) if glow else ''}
+{top}
+{ridges}
+<rect x="-40" y="{hz+40}" width="1160" height="{H-hz}" fill="url(#land)"/>
+<rect x="-40" y="{hz+40}" width="1160" height="{H-hz}" fill="#000" filter="url(#ground)" opacity="{ground_op}"/>
+{body}
+</svg>"""
+
+
+def shade_hex(hexc, f):
+    h = hexc.lstrip("#"); r, g, b = (int(h[i:i+2], 16) for i in (0, 2, 4))
+    return f"#{min(255,int(r*f)):02x}{min(255,int(g*f)):02x}{min(255,int(b*f)):02x}"
+
+
+def sky(stops, id="sky"):
+    s = "".join(f'<stop offset="{o}" stop-color="{c}"/>' for o, c in stops)
+    return f'<linearGradient id="{id}" x1="0" y1="0" x2="0" y2="1">{s}</linearGradient>'
+
+
+def bare_tree(x, y, h, col, seed):
+    """Bare fig tree without leaves or fruit."""
+    rnd = random.Random(seed)
+    def limb(x, y, a, ln, w, d):
+        x2 = x + ln * math.cos(a); y2 = y + ln * math.sin(a)
+        o = f'<path d="M{x:.0f} {y:.0f} L{x2:.0f} {y2:.0f}" stroke="{col}" stroke-width="{w:.1f}" stroke-linecap="round"/>'
+        if d:
+            for k in (-1, 1):
+                o += limb(x2, y2, a + k * rnd.uniform(0.3, 0.65), ln * rnd.uniform(0.62, 0.82), w * 0.64, d - 1)
+        return o
+    return limb(x, y, -math.pi / 2 + 0.1, h * 0.3, h * 0.07, 5)
+random.seed(35003)
+HZ = 1270
+rays = "".join(f'<path d="M560 {HZ-60} L{560+math.cos(a)*1500-60:.0f} {HZ-60+math.sin(a)*1500:.0f} L{560+math.cos(a)*1500+60:.0f} {HZ-60+math.sin(a)*1500:.0f} Z" fill="#fff0c8" opacity="0.1" filter="url(#b8)"/>' for a in [math.radians(d) for d in range(-165, -10, 17)])
+body = f'<g filter="url(#far)">{peak(300, HZ + 80, 420, 300, "#a99cb8", 4)}{peak(830, HZ + 80, 430, 260, "#9f92b0", 8)}</g>' + ridge(HZ + 110, 26, '#8f8a86', 61)
+body += f'<path d="M1120 {HZ+20} L960 {HZ+40} L880 {HZ+130} L820 {HZ+250} L700 {HZ+430} L640 {H+40} H1120 Z" fill="#7a7078"/><path d="M960 {HZ+40} L930 {HZ+230} L980 {HZ+420} M880 {HZ+130} L850 {HZ+360}" stroke="#645a64" stroke-width="9" fill="none" opacity="0.6"/>'
+body += gazelle(970, HZ + 48, 1.25, '#a87850') + fold(330, HZ + 330, 300, 80, '#8a7c70') + bare_tree(120, HZ + 560, 470, '#5a4c44', 6)
+svg = scene(3, [(0, '#8e8fb8'), (0.4, '#cdb6c4'), (0.68, '#fbd9b0')], [(0, '#9a917c'), (1, '#6a6254')], HZ, body, seed=63, glow=(560, HZ - 60, 700, '#fff0c4'), top=rays, far=None, near=None, ground_op=0.18)
+(Path(__file__).parent / 'image.svg').write_text(svg)
