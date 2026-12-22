@@ -395,6 +395,14 @@ Pv 31:10-31: o poema da mulher virtuosa ficou com `lemuel_mother`, pelo título 
 Pv (espaços): espaços que faltavam foram repostos em 7:12, 9:4, 10:1, 17:12, 20:25, 24:12, 24:24, 25:7, 28:24, 30:9, 31:2 e 31:23.
 Pv (perfis): Sabedoria e Mulher louca são figuras poéticas; a aparência delas, da mulher sedutora, de Agur e da mãe de Lemuel é uma escolha plausível, porque a Bíblia não a descreve.
 Pv 1:7, 3:6, 6:12, 9:16, 10:21, 11:11, 11:15, 11:20, 12:9, 12:18, 12:21, 13:4, 15:4, 15:6, 16:1, 16:22, 19:19, 22:1, 23:25, 24:18, 27:25, 29:8, 29:25, 29:27, 30:14, 31:6: possíveis erros da fonte mantidos (ex.: "dos justo", "Pelo bênção", "reposta", "para queles", "aquela te te gerou", "O justos odeiam", "aos aflitos da terra aos aflitos"). A lista pode não estar completa.
+Ec 1:2, 12:8: a atribuição "- diz o Pregador -" foi retirada como redundante, porque o nome já aparece na conversa.
+Ec 1:2-12:8: o autor ficou com o novo id `preacher` ("Pregador"), como o livro o chama; alternativa: `solomon`, pela tradição e por 1:1.
+Ec 7:27: "(diz o pregador, enquanto ele procurava entender [as coisas], uma por uma)" ficou como narrador, porque traz mais que a atribuição.
+Ec 12:9-14: o epílogo ficou como narrador, por falar do Pregador na terceira pessoa; alternativa: `preacher` nos v. 11-14 ou 12-14.
+Ec (citações): as falas citadas pelo Pregador (ex.: 1:10, 1:16, 2:1-2, 4:8, 8:4, 12:1) ficaram aninhadas em `preacher`.
+Ec (espaços): espaços que faltavam foram repostos em 1:10, 5:8, 7:23 e 7:27.
+Ec (perfil): o Pregador tem retrato próprio, mais velho que o de `solomon`; a Bíblia não descreve sua aparência.
+Ec 3:19, 4:16, 5:7, 5:11, 7:1, 7:28, 8:8, 8:9, 8:13, 9:3, 9:5, 10:1, 10:3, 10:17, 10:18, 10:20, 11:3, 12:6: possíveis erros da fonte mantidos (ex.: "os cosomem", "sobre dia da morte", "diane de Deus", "filhos homens", "que é ele é tolo", "pala frouxidão", "para ou sul", "e de despedace"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.

@@ -1792,6 +1792,10 @@
         "name": "Mulher de Potifar"
     },
     {
+        "id": "preacher",
+        "name": "Pregador"
+    },
+    {
         "id": "priest_servant",
         "name": "Criado do sacerdote"
     },
