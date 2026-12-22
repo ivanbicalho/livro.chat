@@ -591,6 +591,13 @@ Hc 2:3-19: a resposta iniciada em 2:2 ficou com `god` até 2:19, inclusive os ci
 Hc 2:20: "Porém o SENHOR está em seu santo templo" ficou com `habakkuk`, como conclusão do profeta. Alternativa: `god`, continuando a resposta.
 Hc 3:19: a nota musical "(Para o regente, com instrumentos de cordas)" ficou como narrador; os "(Selá)" ficaram dentro da oração.
 Hc 1:4, 1:7, 1:14, 1:15, 2:6, 3:13: possíveis erros da fonte mantidos ("por o juízo", "espantosa é e terrível", "como como", "em seu rede", "daquele de se enriquece", "para a salvar"). A lista pode não estar completa.
+Sf (perfil): o texto não descreve o profeta; a aparência de `zephaniah` é uma escolha plausível. A ligação com o rei Ezequias (1:1) é provável, mas discutida.
+Sf 1:5-6, 1:8, 1:17: ficaram com `god`, embora citem o SENHOR na terceira pessoa, porque a frase tem a primeira pessoa de Deus ("exterminarei", "punirei", "angustiarei").
+Sf 1:11: "Lamentai, vós moradores do vale" ficou com `god`, entre duas falas dele. Alternativa: `zephaniah`.
+Sf 1:18: ficou com `zephaniah`, porque só fala do SENHOR na terceira pessoa. Alternativa: `god`, continuando 1:17.
+Sf 2:5: a frase muda de voz no meio ("A palavra do SENHOR é contra vós" com `zephaniah`; "e eu vos destruirei" com `god`).
+Sf 2:6-7: a mesma cena de pastagens ficou dividida: 2:6 com `god`, continuando 2:5, e 2:7 com `zephaniah`, que cita "o SENHOR, seu Deus". Alternativa: os dois com o mesmo falante.
+Sf 1:16, 2:14, 3:8, 3:18, 3:20: possíveis erros da fonte mantidos ("cidades forte", "torres as altas", "todas os animais", "o corvo a coruja", "pelo o fogo", "era uma peso", "resutaurar"). A lista pode não estar completa.
 Jo 1:19-25: os enviados de Jerusalém ficaram com o novo id `priests_levites` ("Sacerdotes e levitas"), como o v. 19 os chama; alternativa: `pharisees`, pelo v. 24 ("os enviados eram dos fariseus").
 Jo 1:38: os dois discípulos que seguem Jesus ficaram com o novo id `two_disciples`, separado de `john_disciples` (Jo 3:26); alternativa: reutilizar `john_disciples`.
 Jo 2-19: o id `jews` foi reutilizado em vários capítulos para as autoridades judaicas de Jerusalém que se opõem a Jesus; alternativa: ids por cena.
