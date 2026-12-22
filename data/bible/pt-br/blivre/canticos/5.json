@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ele] : Já cheguei ao meu jardim, minha irmã, [minha] esposa; colhi minha mirra com minha especiaria; comi meu mel, bebi meu vinho com meu leite. [Autor do poema (ou os amigos dos noivos)] : Comei, amigos; bebei, ó amados, e embebedai-vos."
+                    "speaker": "beloved",
+                    "text": "Já cheguei ao meu jardim, minha irmã, [minha] esposa; colhi minha mirra com minha especiaria; comi meu mel, bebi meu vinho com meu leite."
+                },
+                {
+                    "speaker": "wedding_friends",
+                    "text": "Comei, amigos; bebei, ó amados, e embebedai-vos."
                 }
             ]
         },
@@ -15,8 +19,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ela] : Eu estava dormindo, mas meu coração vigiava; era a voz de meu amado, batendo: Abre-me, minha irmã, minha querida, minha pomba, minha perfeita! Porque minha cabeça está cheia de orvalho, meus cabelos das gotas da noite."
+                    "speaker": "shulammite",
+                    "text": "Eu estava dormindo, mas meu coração vigiava; era a voz de meu amado, batendo: Abre-me, minha irmã, minha querida, minha pomba, minha perfeita! Porque minha cabeça está cheia de orvalho, meus cabelos das gotas da noite."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Já tirei minha roupa; como [voltarei] a vesti-la? Já lavei meus pés; como vou sujá-los [de novo] ?"
                 }
             ]
@@ -33,8 +37,8 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Meu amado meteu sua mão pelo buraco [da porta] ,e meu interior se estremeceu por ele."
+                    "speaker": "shulammite",
+                    "text": "Meu amado meteu sua mão pelo buraco [da porta] , e meu interior se estremeceu por ele."
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Eu me levantei para abrir a meu amado; minhas mãos gotejavam mirra, e meus dedos [derramaram] mirra sobre os puxadores da fechadura."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Eu abri a porta ao meu amado, porém meu amado já tinha saído e ido embora; minha alma como que saía [de si] por causa de seu falar. Eu o busquei, mas não o achei; eu o chamei, mas ele não me respondeu."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Os guardas que rondavam pela cidade me encontraram; eles me bateram [e] me feriram; os guardas dos muros tiraram de mim o meu véu."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Eu vos ordeno, filhas de Jerusalém: jurai que, se achardes o meu amado, dizei a ele que estou doente de amor."
                 }
             ]
@@ -78,8 +82,8 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Moças] : Ó, tu, mais bela entre as mulheres, como é o teu amado, a quem tu amas mais do que qualquer outro? Como é este teu amado, mais amado que qualquer outro, por quem assim nos mandas jurar?"
+                    "speaker": "daughters_jerusalem",
+                    "text": "Ó, tu, mais bela entre as mulheres, como é o teu amado, a quem tu amas mais do que qualquer outro? Como é este teu amado, mais amado que qualquer outro, por quem assim nos mandas jurar?"
                 }
             ]
         },
@@ -87,8 +91,8 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ela] : Meu amado é radiante e rosado; ele se destaca entre dez mil."
+                    "speaker": "shulammite",
+                    "text": "Meu amado é radiante e rosado; ele se destaca entre dez mil."
                 }
             ]
         },
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Sua cabeça é [como] o mais fino ouro; seus cabelos são crespos, pretos como o corvo."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Seus olhos são como pombas junto às correntes de águas, lavados em leite, colocados como [joias] ."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "As laterais de seu rosto como um canteiro de especiarias, [como] caixas aromáticas; seus lábios são [como] lírios, que gotejam fragrante mirra."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Suas mãos são [como] anéis de ouro com pedras de crisólitos; seu abdome [como] o brilhante marfim, coberto de safiras."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Suas pernas são [como] colunas de mármore, fundadas sobre bases de ouro puro; seu aspecto é como o Líbano, precioso como os cedros."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "shulammite",
                     "text": "Sua boca é [cheia] de doçura, e ele é desejável em todos os sentidos; assim é o meu amado; assim é o meu querido, ó filhas de Jerusalém."
                 }
             ]

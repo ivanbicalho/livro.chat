@@ -304,6 +304,10 @@
         "name": "Bate-Seba"
     },
     {
+        "id": "beloved",
+        "name": "Amado"
+    },
+    {
         "id": "beloved_disciple",
         "name": "Discípulo amado"
     },
@@ -486,6 +490,10 @@
     {
         "id": "dathan_abiram",
         "name": "Datã e Abirão"
+    },
+    {
+        "id": "daughters_jerusalem",
+        "name": "Filhas de Jerusalém"
     },
     {
         "id": "david",
@@ -2060,6 +2068,14 @@
         "name": "Simei"
     },
     {
+        "id": "shulammite",
+        "name": "Sulamita"
+    },
+    {
+        "id": "shulammite_brothers",
+        "name": "Irmãos da Sulamita"
+    },
+    {
         "id": "shunammite",
         "name": "Mulher sunamita"
     },
@@ -2098,6 +2114,10 @@
     {
         "id": "solomon_elders",
         "name": "Anciãos de Salomão"
+    },
+    {
+        "id": "song_onlookers",
+        "name": "Outros"
     },
     {
         "id": "spies",
@@ -2210,6 +2230,10 @@
     {
         "id": "water_girls",
         "name": "Moças que buscavam água"
+    },
+    {
+        "id": "wedding_friends",
+        "name": "Amigos dos noivos"
     },
     {
         "id": "widow_son",

@@ -6,8 +6,8 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ele] : Como tu és bela, minha querida! Como tu és bela! Teus olhos por trás do véu são [como] pombas; teu cabelo é como um rebanho de cabras, que descem do monte Gileade."
+                    "speaker": "beloved",
+                    "text": "Como tu és bela, minha querida! Como tu és bela! Teus olhos por trás do véu são [como] pombas; teu cabelo é como um rebanho de cabras, que descem do monte Gileade."
                 }
             ]
         },
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teus dentes são como [ovelhas] tosquiadas, que sobem do lavatório; todas elas têm gêmeos, e nenhuma delas é estéril."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teus lábios são como uma fita de escarlate, e tua boca é bonita; tuas têmporas são como pedaços de romã por detrás do véu."
                 }
             ]
@@ -33,7 +33,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teu pescoço é como a torre de Davi, construída como fortaleza; mil escudos estão nela pendurados, todos escudos de guerreiros."
                 }
             ]
@@ -42,7 +42,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Teus dois seios são como dois filhos gêmeos da corça, que pastam entre os lírios."
                 }
             ]
@@ -51,7 +51,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Antes do dia nascer, e das sombras fugirem, irei ao monte de mirra, e ao morro do incenso."
                 }
             ]
@@ -60,7 +60,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Tu és bela, minha querida! Não há defeito algum em ti."
                 }
             ]
@@ -69,7 +69,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "[Vem] comigo do Líbano, ó esposa minha, vem comigo do Líbano; desce do cume de Amaná, do cume de Senir e de Hermom, das montanhas das leoas, dos montes dos leopardos."
                 }
             ]
@@ -78,7 +78,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Tomaste meu coração, minha irmã, minha esposa; tomaste o meu coração com um de teus olhos, com um colar de teu pescoço."
                 }
             ]
@@ -87,7 +87,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Como são agradáveis os teus amores, minha irmã, minha esposa! São bem melhores do que o vinho; e o cheiro de teus unguentos [é melhor] que todas as especiarias."
                 }
             ]
@@ -96,7 +96,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Favos de mel descem de teus lábios, ó esposa; mel e leite estão debaixo de tua língua; e o cheiro de teus vestidos é como o cheiro do Líbano."
                 }
             ]
@@ -105,7 +105,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Jardim fechado és tu, minha irmã, minha esposa; manancial fechado, uma fonte selada."
                 }
             ]
@@ -114,7 +114,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Tuas plantas são uma horta de romãs, com frutos excelentes: hena e nardo."
                 }
             ]
@@ -123,7 +123,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "Nardo, açafrão, cálamo e canela; com todo tipo de árvores de incenso: mirra, aloés, com todas as melhores especiarias."
                 }
             ]
@@ -132,7 +132,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "beloved",
                     "text": "[Tu és] uma fonte de jardins, um poço de águas vivas que corre do Líbano."
                 }
             ]
@@ -141,8 +141,8 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "[Ela] : Levanta-te, vento norte! E vem, ó vento sul! Assopra em meu jardim, para que espalhem os seus aromas! Que meu amado venha a seu jardim, e coma de seus excelentes frutos."
+                    "speaker": "shulammite",
+                    "text": "Levanta-te, vento norte! E vem, ó vento sul! Assopra em meu jardim, para que espalhem os seus aromas! Que meu amado venha a seu jardim, e coma de seus excelentes frutos."
                 }
             ]
         }
