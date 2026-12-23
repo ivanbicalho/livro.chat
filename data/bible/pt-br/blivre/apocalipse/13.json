@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu fiquei parado sobre a areia do mar. E vi subir do mar uma besta, que tinha sete cabeças e dez chifres, e sobre seus chifres dez diademas; e sobre suas cabeças um nome de blasfêmia."
                 }
             ]
@@ -15,7 +15,7 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E a besta que eu vi era semelhante a um leopardo, e seus pés como de urso, e sua boca como boca de leão; e o dragão lhe deu seu poder, e seu trono, e grande autoridade."
                 }
             ]
@@ -24,7 +24,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu vi uma de suas cabeças como ferida de morte, e sua ferida mortal foi curada; e toda a terra se admirou e seguiu a besta."
                 }
             ]
@@ -33,8 +33,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E adoraram ao dragão, ao qual tinha dado poder à besta; e [também] adoraram à besta, dizendo: “Quem [é] semelhante à besta? Quem pode batalhar contra ela?”"
+                    "speaker": "john",
+                    "text": "E adoraram ao dragão, ao qual tinha dado poder à besta; e [também] adoraram à besta, dizendo:"
+                },
+                {
+                    "speaker": "beast_worshippers",
+                    "text": "Quem [é] semelhante à besta? Quem pode batalhar contra ela?"
                 }
             ]
         },
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E foi-lhe dada um boca que falava grandes coisas e blasfêmias; também foi-lhe dada autoridade para agir por quarenta e dois meses."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ela abriu sua boca em blasfêmia contra Deus, para blasfemar do nome dele, e do tabernáculo dele, e daqueles que habitam no céu."
                 }
             ]
@@ -60,7 +64,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E foi-lhe concedido fazer guerra aos santos, e os vencer; e foi-lhe dada autoridade sobre toda tribo, língua, e nação."
                 }
             ]
@@ -69,7 +73,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E todos os que habitam sobre a terra a adorarão, o nomes dos quais não estão escritos no livro da vida do Cordeiro, que foi morto desde a fundação do mundo."
                 }
             ]
@@ -78,7 +82,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "Se alguém tem ouvido, ouça:"
                 }
             ]
@@ -87,7 +91,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "“Se alguém leva em cativeiro, em cativeiro irá; se alguém matar à espada, é necessário que à espada ele seja morto.” Aqui está a paciência e a fé dos santos."
                 }
             ]
@@ -96,7 +100,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu vi outra besta subindo da terra, e tinha dois chifres semelhantes aos de um cordeiro; e ela falava como um dragão."
                 }
             ]
@@ -105,7 +109,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ela exercita todo o poder da primeira besta em sua presença; e faz que a terra e os que nela habitam, adorem à primeira besta, cuja ferida mortal havia sido curada."
                 }
             ]
@@ -114,7 +118,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ela faz grandes sinais, de maneira que faz até fogo descer do céu à terra, diante dos seres humanos."
                 }
             ]
@@ -123,7 +127,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E engana aos que habitam na terra por meio de sinais, que lhe foram concedidos fazer na presença da besta; dizendo aos que habitam na terra para fazerem uma imagem para a besta que tinha [recebido] a ferida da espada, e sobreviveu."
                 }
             ]
@@ -132,7 +136,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E foi-lhe concedido dar espírito à imagem da besta, para que a imagem da besta também falasse, e fizesse que todos os que não adorassem à imagem da besta fossem mortos."
                 }
             ]
@@ -141,7 +145,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E fez com que todos, os pequenos e os grandes, os ricos e os pobres, os livres e os escravos, fosse lhes dada uma marca sobre sua mão direita ou sobre suas testas."
                 }
             ]
@@ -150,7 +154,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E que ninguém possa comprar ou vender, a não ser aquele que tenha a marca ou o nome da besta, ou o número do nome dela."
                 }
             ]
@@ -159,7 +163,7 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "Aqui está a sabedoria: aquele que tem entendimento, calcule o número da besta, porque é número humano; e seu número é seiscentos e sessenta e seis."
                 }
             ]

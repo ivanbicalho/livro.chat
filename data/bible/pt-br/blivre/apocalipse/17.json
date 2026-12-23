@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E veio um dos sete anjos que tinham as sete taças, e falou comigo, dizendo-me: “Vem, eu te mostrarei a condenação da grande prostituta, que está sentada sobre muitas águas;"
+                    "speaker": "john",
+                    "text": "E veio um dos sete anjos que tinham as sete taças, e falou comigo, dizendo-me:"
+                },
+                {
+                    "speaker": "bowl_angel",
+                    "text": "Vem, eu te mostrarei a condenação da grande prostituta, que está sentada sobre muitas águas;"
                 }
             ]
         },
@@ -15,8 +19,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "com a qual os reis da terra se prostituíram, e os que habitam na terra se embriagaram com o vinho da sua prostituição.”"
+                    "speaker": "bowl_angel",
+                    "text": "com a qual os reis da terra se prostituíram, e os que habitam na terra se embriagaram com o vinho da sua prostituição."
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ele me levou em espírito a um deserto, e eu vi uma mulher assentada sobre uma besta de cor de escarlate, que estava cheio de nomes de blasfêmia. E ele tinha sete cabeças e dez chifres."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E a mulher estava vestida de púrpura e de escarlate, e adorada com ouro, pedras preciosas, e pérolas; e em sua mão tinha um cálice de ouro cheio das abominações e da impureza de sua prostituição."
                 }
             ]
@@ -42,7 +46,7 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E na testa dela estava escrito um nome: “Mistério: A grande Babilônia, a mãe das prostituições e abominações da terra”."
                 }
             ]
@@ -51,7 +55,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E vi que a mulher estava bêbada do sangue dos santos, e do sangue das testemunhas de Jesus. E eu, ao vê-la, fiquei maravilhado com grande espanto."
                 }
             ]
@@ -60,8 +64,12 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E o anjo me disse: “Por que tu ficaste maravilhado? Eu te direi o mistério da mulher, e da besta que a traz, a qual tem as sete cabeças e os dez chifres."
+                    "speaker": "john",
+                    "text": "E o anjo me disse:"
+                },
+                {
+                    "speaker": "bowl_angel",
+                    "text": "Por que tu ficaste maravilhado? Eu te direi o mistério da mulher, e da besta que a traz, a qual tem as sete cabeças e os dez chifres."
                 }
             ]
         },
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "A besta que tu viste, era, e não é; e está para subir do abismo, e irá para a perdição; e os que habitam sobre a terra (cujos nomes não estão escritos no livro da vida desde a fundação do mundo), ficarão maravilhados ao verem a besta que era, e não é, e ainda é."
                 }
             ]
@@ -78,7 +86,7 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "Aqui [está] o entendimento que tem sabedoria: as sete cabeças são sete montes, sobre os quais a mulher está sentada;"
                 }
             ]
@@ -87,7 +95,7 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "E [também] são sete reis, os cinco são caídos; e um é, o outro ainda não chegou; e quando chegar, é necessário que ele continue por um pouco [de tempo] ."
                 }
             ]
@@ -96,7 +104,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "E a besta que era, e não é, este é também o oitavo; e é um dos sete, e vai para a perdição."
                 }
             ]
@@ -105,7 +113,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "E os dez chifres que tu viste são dez reis, que ainda não receberam o reino; mas receberão autoridade como reis por uma hora, [juntamente] com a besta."
                 }
             ]
@@ -114,7 +122,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "Estes têm uma mesma intenção, e entregarão seu poder e autoridade à besta."
                 }
             ]
@@ -123,8 +131,8 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Estes batalharão contra o Cordeiro, e o Cordeiro os vencerá, porque ele é o Senhor dos senhores, e o Rei dos reis); e os que estão com ele [são] os chamados, escolhidos, e fiéis.”"
+                    "speaker": "bowl_angel",
+                    "text": "Estes batalharão contra o Cordeiro, e o Cordeiro os vencerá, porque ele é o Senhor dos senhores, e o Rei dos reis); e os que estão com ele [são] os chamados, escolhidos, e fiéis."
                 }
             ]
         },
@@ -132,8 +140,12 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E ele me disse: “As águas que viste, onde a prostituta está sentada, são povos, multidões, nações e línguas."
+                    "speaker": "john",
+                    "text": "E ele me disse:"
+                },
+                {
+                    "speaker": "bowl_angel",
+                    "text": "As águas que viste, onde a prostituta está sentada, são povos, multidões, nações e línguas."
                 }
             ]
         },
@@ -141,7 +153,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "E os dez chifres que tu viste na besta, estes odiarão a prostituta, e a farão desolada, e nua; e comerão a carne dela, e a queimarão com fogo."
                 }
             ]
@@ -150,7 +162,7 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "bowl_angel",
                     "text": "Porque Deus deu em seus corações que cumpram a intenção dele, e tenham uma mesma intenção, e deem o reino deles à besta, até que as palavras de Deus se cumpram."
                 }
             ]
@@ -159,8 +171,8 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E a mulher que tu viste é a grande cidade, que tem o reinado sobre os reis da terra.”"
+                    "speaker": "bowl_angel",
+                    "text": "E a mulher que tu viste é a grande cidade, que tem o reinado sobre os reis da terra."
                 }
             ]
         }

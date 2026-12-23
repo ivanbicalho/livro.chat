@@ -172,6 +172,14 @@
         "name": "Espias enviados a Ai"
     },
     {
+        "id": "all_creation",
+        "name": "Toda a criação"
+    },
+    {
+        "id": "altar_voice",
+        "name": "Voz do altar"
+    },
+    {
         "id": "amalekite_messenger",
         "name": "Mensageiro amalequita"
     },
@@ -210,6 +218,10 @@
     {
         "id": "angel",
         "name": "Anjo do SENHOR"
+    },
+    {
+        "id": "angel_host",
+        "name": "Muitos anjos"
     },
     {
         "id": "angels",
@@ -340,6 +352,10 @@
         "name": "Profetas de Baal"
     },
     {
+        "id": "babylon_angel",
+        "name": "Segundo anjo"
+    },
+    {
         "id": "babylon_herald",
         "name": "Arauto da Babilônia"
     },
@@ -398,6 +414,14 @@
     {
         "id": "bathsheba",
         "name": "Bate-Seba"
+    },
+    {
+        "id": "beast_victors",
+        "name": "Vencedores da besta"
+    },
+    {
+        "id": "beast_worshippers",
+        "name": "Adoradores da besta"
     },
     {
         "id": "beelzebul_accusers",
@@ -512,6 +536,14 @@
         "name": "Ceifeiros de Boaz"
     },
     {
+        "id": "book_angel",
+        "name": "Anjo do livrinho"
+    },
+    {
+        "id": "bowl_angel",
+        "name": "Anjo das taças"
+    },
+    {
         "id": "bribed_men",
         "name": "Homens subornados"
     },
@@ -534,6 +566,10 @@
     {
         "id": "caleb",
         "name": "Calebe"
+    },
+    {
+        "id": "calf_creature",
+        "name": "Segundo animal"
     },
     {
         "id": "calf_worshippers",
@@ -678,6 +714,10 @@
     {
         "id": "craftsmen",
         "name": "Artesãos do santuário"
+    },
+    {
+        "id": "creatures_elders",
+        "name": "Animais e anciãos"
     },
     {
         "id": "cross_bystanders",
@@ -830,6 +870,10 @@
     {
         "id": "doorkeeper",
         "name": "Porteira"
+    },
+    {
+        "id": "eagle_creature",
+        "name": "Quarto animal"
     },
     {
         "id": "eastern_tribes",
@@ -1072,6 +1116,10 @@
         "name": "Homem no campo"
     },
     {
+        "id": "fire_angel",
+        "name": "Anjo do fogo"
+    },
+    {
         "id": "first_captain",
         "name": "Primeiro capitão de cinquenta"
     },
@@ -1200,6 +1248,14 @@
         "name": "Golias"
     },
     {
+        "id": "gospel_angel",
+        "name": "Anjo do evangelho"
+    },
+    {
+        "id": "great_multitude",
+        "name": "Grande multidão"
+    },
+    {
         "id": "greeks",
         "name": "Gregos"
     },
@@ -1268,6 +1324,10 @@
         "name": "Harbona"
     },
     {
+        "id": "harvest_angel",
+        "name": "Anjo da ceifa"
+    },
+    {
         "id": "hazael",
         "name": "Hazael"
     },
@@ -1276,12 +1336,28 @@
         "name": "Chefes, sacerdotes e levitas"
     },
     {
+        "id": "heaven_multitude",
+        "name": "Multidão no céu"
+    },
+    {
         "id": "heaven_voice",
         "name": "Voz do céu"
     },
     {
+        "id": "heavenly_elder",
+        "name": "Um dos anciãos"
+    },
+    {
         "id": "heavenly_host",
         "name": "Exército celestial"
+    },
+    {
+        "id": "heavenly_voice",
+        "name": "Voz do céu"
+    },
+    {
+        "id": "heavenly_voices",
+        "name": "Vozes no céu"
     },
     {
         "id": "hebrew_man",
@@ -1326,6 +1402,10 @@
     {
         "id": "hezekiah_officials",
         "name": "Oficiais de Ezequias"
+    },
+    {
+        "id": "hiding_people",
+        "name": "Povos da terra"
     },
     {
         "id": "high_priest_servant",
@@ -1700,6 +1780,10 @@
         "name": "Familiares de Jesus"
     },
     {
+        "id": "jesus_glorified",
+        "name": "Jesus glorificado"
+    },
+    {
         "id": "jethro",
         "name": "Jetro"
     },
@@ -2016,8 +2100,16 @@
         "name": "Homem vestido de linho"
     },
     {
+        "id": "lion_creature",
+        "name": "Primeiro animal"
+    },
+    {
         "id": "litigant",
         "name": "Homem com uma causa"
+    },
+    {
+        "id": "living_creatures",
+        "name": "Os quatro animais"
     },
     {
         "id": "lot",
@@ -2064,6 +2156,10 @@
         "name": "Nativos de Malta"
     },
     {
+        "id": "man_creature",
+        "name": "Terceiro animal"
+    },
+    {
         "id": "man_of_god_ahab",
         "name": "Homem de Deus"
     },
@@ -2098,6 +2194,10 @@
     {
         "id": "martha_mary",
         "name": "Marta e Maria"
+    },
+    {
+        "id": "martyrs",
+        "name": "Almas dos mártires"
     },
     {
         "id": "mary",
@@ -2174,6 +2274,10 @@
     {
         "id": "midwives",
         "name": "Parteiras"
+    },
+    {
+        "id": "millstone_angel",
+        "name": "Anjo da pedra de moinho"
     },
     {
         "id": "miriam",
@@ -2892,6 +2996,10 @@
         "name": "Escribas e fariseus"
     },
     {
+        "id": "seal_angel",
+        "name": "Anjo do selo"
+    },
+    {
         "id": "second_angel",
         "name": "Outro anjo"
     },
@@ -3076,6 +3184,14 @@
         "name": "Espias"
     },
     {
+        "id": "spirit_bride",
+        "name": "O Espírito e a noiva"
+    },
+    {
+        "id": "splendor_angel",
+        "name": "Anjo da glória"
+    },
+    {
         "id": "sponge_man",
         "name": "Homem da esponja"
     },
@@ -3100,8 +3216,16 @@
         "name": "Mordomo de José"
     },
     {
+        "id": "strong_angel",
+        "name": "Anjo forte"
+    },
+    {
         "id": "succoth_chiefs",
         "name": "Principais de Sucote"
+    },
+    {
+        "id": "sun_angel",
+        "name": "Anjo no sol"
     },
     {
         "id": "synagogue_demoniac",
@@ -3176,6 +3300,10 @@
         "name": "Cobradores das duas dracmas"
     },
     {
+        "id": "temple_voice",
+        "name": "Voz do templo"
+    },
+    {
         "id": "temple_witnesses",
         "name": "Falsas testemunhas"
     },
@@ -3204,12 +3332,24 @@
         "name": "Agitadores de Tessalônica"
     },
     {
+        "id": "third_angel",
+        "name": "Terceiro anjo"
+    },
+    {
         "id": "third_captain",
         "name": "Terceiro capitão de cinquenta"
     },
     {
         "id": "thomas",
         "name": "Tomé"
+    },
+    {
+        "id": "throne_elders",
+        "name": "Os vinte e quatro anciãos"
+    },
+    {
+        "id": "throne_voice",
+        "name": "Voz do trono"
     },
     {
         "id": "tigris_bank_figure",
@@ -3288,6 +3428,10 @@
         "name": "Moças que buscavam água"
     },
     {
+        "id": "waters_angel",
+        "name": "Anjo das águas"
+    },
+    {
         "id": "wedding_friends",
         "name": "Amigos dos noivos"
     },
@@ -3306,6 +3450,10 @@
     {
         "id": "wise_scribe",
         "name": "Escriba sábio"
+    },
+    {
+        "id": "woe_eagle",
+        "name": "Águia"
     },
     {
         "id": "wondering_hearers",

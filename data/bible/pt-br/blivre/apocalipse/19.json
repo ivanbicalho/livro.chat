@@ -6,8 +6,12 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E depois destas coisas, eu ouvi uma voz de uma grande multidão no céus, que dizia: “Aleluia! Salvação, glória, honra, e poder ao Senhor, nosso Deus!"
+                    "speaker": "john",
+                    "text": "E depois destas coisas, eu ouvi uma voz de uma grande multidão no céus, que dizia:"
+                },
+                {
+                    "speaker": "heaven_multitude",
+                    "text": "Aleluia! Salvação, glória, honra, e poder ao Senhor, nosso Deus!"
                 }
             ]
         },
@@ -15,8 +19,8 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "Porque verdadeiros e justos são seus juízos; pois ele julgou a grande prostituta, que com sua prostituição corrompia a terra, e vingou da mão dela o sangue dos servos dele.”"
+                    "speaker": "heaven_multitude",
+                    "text": "Porque verdadeiros e justos são seus juízos; pois ele julgou a grande prostituta, que com sua prostituição corrompia a terra, e vingou da mão dela o sangue dos servos dele."
                 }
             ]
         },
@@ -24,8 +28,12 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E disseram pela segunda vez: “Aleluia! E a fumaça dela sobe para todo o sempre.”"
+                    "speaker": "john",
+                    "text": "E disseram pela segunda vez:"
+                },
+                {
+                    "speaker": "heaven_multitude",
+                    "text": "Aleluia! E a fumaça dela sobe para todo o sempre."
                 }
             ]
         },
@@ -33,8 +41,12 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E os vinte e quatro anciãos, e os quatro animais, se prostraram, e adoraram a Deus (que [estava] sentado no trono) [e] diziam: “Amém! Aleluia!”"
+                    "speaker": "john",
+                    "text": "E os vinte e quatro anciãos, e os quatro animais, se prostraram, e adoraram a Deus (que [estava] sentado no trono) [e] diziam:"
+                },
+                {
+                    "speaker": "creatures_elders",
+                    "text": "Amém! Aleluia!"
                 }
             ]
         },
@@ -42,8 +54,12 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E saiu uma voz do trono, dizendo: “Louvai ao nosso Deus, todos vós os servos dele, e vós que o temeis, tanto pequenos como grandes.”"
+                    "speaker": "john",
+                    "text": "E saiu uma voz do trono, dizendo:"
+                },
+                {
+                    "speaker": "throne_voice",
+                    "text": "Louvai ao nosso Deus, todos vós os servos dele, e vós que o temeis, tanto pequenos como grandes."
                 }
             ]
         },
@@ -51,8 +67,12 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eu ouvi como a voz de uma grande multidão, e como a voz de muitas águas, e como a voz de fortes trovões, dizendo: “Aleluia! Porque o Senhor Deus Todo-Poderoso reina!"
+                    "speaker": "john",
+                    "text": "E eu ouvi como a voz de uma grande multidão, e como a voz de muitas águas, e como a voz de fortes trovões, dizendo:"
+                },
+                {
+                    "speaker": "heaven_multitude",
+                    "text": "Aleluia! Porque o Senhor Deus Todo-Poderoso reina!"
                 }
             ]
         },
@@ -60,7 +80,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "heaven_multitude",
                     "text": "Alegremos, e fiquemos muito contentes, e demos glória a ele, pois [já] chegou a festa de casamento do Cordeiro, e a sua esposa já se preparou."
                 }
             ]
@@ -69,8 +89,8 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E foi concedido a ela que se vestisse de linho fino puro e brilhante; pois o linho fino são as justiças dos santos.”"
+                    "speaker": "heaven_multitude",
+                    "text": "E foi concedido a ela que se vestisse de linho fino puro e brilhante; pois o linho fino são as justiças dos santos."
                 }
             ]
         },
@@ -78,8 +98,20 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E ele me disse: Escreve: “Benditos [são] aqueles que foram chamados para a ceia da festa de casamento do Cordeiro.” E ele me disse: “Estas são as verdadeiras palavras de Deus.”"
+                    "speaker": "john",
+                    "text": "E ele me disse:"
+                },
+                {
+                    "speaker": "bowl_angel",
+                    "text": "Escreve: Benditos [são] aqueles que foram chamados para a ceia da festa de casamento do Cordeiro."
+                },
+                {
+                    "speaker": "john",
+                    "text": "E ele me disse:"
+                },
+                {
+                    "speaker": "bowl_angel",
+                    "text": "Estas são as verdadeiras palavras de Deus."
                 }
             ]
         },
@@ -87,8 +119,12 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eu me lancei aos pés dele para o adorar; mas ele me disse: “Olha, não [faças isso] ! Eu [também] sou companheiro de serviço teu, e de teus irmãos, que têm o testemunho de Jesus; adora a Deus; porque o testemunho de Jesus é o espírito da profecia.”"
+                    "speaker": "john",
+                    "text": "E eu me lancei aos pés dele para o adorar; mas ele me disse:"
+                },
+                {
+                    "speaker": "bowl_angel",
+                    "text": "Olha, não [faças isso] ! Eu [também] sou companheiro de serviço teu, e de teus irmãos, que têm o testemunho de Jesus; adora a Deus; porque o testemunho de Jesus é o espírito da profecia."
                 }
             ]
         },
@@ -96,7 +132,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu vi o céu aberto; e eis um cavalo branco; e o que estava sentado sobre ele era chamado Fiel e Verdadeiro, e em justiça ele julga e guerreia."
                 }
             ]
@@ -105,7 +141,7 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E os olhos dele [eram] como uma chama de fogo; e sobre a cabeça dele [havia] muitas diademas, e ele tinha um nome escrito, que ninguém sabia, a não ser ele mesmo."
                 }
             ]
@@ -114,7 +150,7 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ele estava vestido de uma roupa tingida em sangue, e o nome dele é chamado “Palavra de Deus”."
                 }
             ]
@@ -123,7 +159,7 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E os exércitos no céu o seguiam em cavalos brancos, vestidos de linho fino branco e puro."
                 }
             ]
@@ -132,7 +168,7 @@
             "verse": 15,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E da boca dele saía uma espada afiada, para com ela ferir às nações; e ele as dominará com vara de ferro; e ele pisa na prensa do vinho da ira e da indignação do Deus Todo-Poderoso."
                 }
             ]
@@ -141,7 +177,7 @@
             "verse": 16,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ele tem sobre [sua] roupa e sobre sua coxa escrito [este] nome: “Rei dos Reis, e Senhor dos Senhores”."
                 }
             ]
@@ -150,8 +186,12 @@
             "verse": 17,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eu vi um anjo que estava no sol; e ele clamou em alta voz, dizendo a todas as aves que voavam no meio do céu: “Vinde, e ajuntai-vos para a ceia do grande Deus;"
+                    "speaker": "john",
+                    "text": "E eu vi um anjo que estava no sol; e ele clamou em alta voz, dizendo a todas as aves que voavam no meio do céu:"
+                },
+                {
+                    "speaker": "sun_angel",
+                    "text": "Vinde, e ajuntai-vos para a ceia do grande Deus;"
                 }
             ]
         },
@@ -159,8 +199,8 @@
             "verse": 18,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "para que comais a carne dos reis, e a carne dos chefes militares, e a carne dos fortes, e a carne dos cavalos e dos que se assentam sobre eles; e a carne de todos os livres e servos; e dos pequenos e dos grandes.”"
+                    "speaker": "sun_angel",
+                    "text": "para que comais a carne dos reis, e a carne dos chefes militares, e a carne dos fortes, e a carne dos cavalos e dos que se assentam sobre eles; e a carne de todos os livres e servos; e dos pequenos e dos grandes."
                 }
             ]
         },
@@ -168,7 +208,7 @@
             "verse": 19,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu vi a besta, e os reis da terra, e os exércitos deles juntos, para fazerem guerra contra aquele que estava sentado sobre o cavalo, e contra o exército dele."
                 }
             ]
@@ -177,7 +217,7 @@
             "verse": 20,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E a besta foi presa, e com ela o falso profeta, que diante dela fazia os sinais sobrenaturais, com os quais tinha enganado aos que receberam a marca da besta, e adoraram à imagem dela. Estes dois foram lançados vivos no lago do fogo ardente em enxofre."
                 }
             ]
@@ -186,7 +226,7 @@
             "verse": 21,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E os restantes foram mortos com a espada que saía da boca daquele que estava sentado sobre o cavalo; e as aves se saciaram com as carnes deles."
                 }
             ]

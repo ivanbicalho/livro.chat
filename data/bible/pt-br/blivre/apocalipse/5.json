@@ -6,7 +6,7 @@
             "verse": 1,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu vi na [mão] direita do que estava sentado sobre o trono um livro escrito por dentro e por fora, selado com sete selos."
                 }
             ]
@@ -15,8 +15,12 @@
             "verse": 2,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E vi um forte anjo, proclamando em alta voz: “Quem é digno de abrir o livro, e soltar seus selos?”"
+                    "speaker": "john",
+                    "text": "E vi um forte anjo, proclamando em alta voz:"
+                },
+                {
+                    "speaker": "strong_angel",
+                    "text": "Quem é digno de abrir o livro, e soltar seus selos?"
                 }
             ]
         },
@@ -24,7 +28,7 @@
             "verse": 3,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ninguém no céu, nem na terra podia abrir o livro, nem olhar [para] ele."
                 }
             ]
@@ -33,7 +37,7 @@
             "verse": 4,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu chorei muito, porque ninguém foi achado digno de abrir o livro, nem de o ler, nem olhar [para] ele."
                 }
             ]
@@ -42,8 +46,12 @@
             "verse": 5,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E um dos anciãos me disse: “Não chores; eis que o Leão da tribo de Judá, a raiz de Davi, venceu, para abrir o livro e soltar seus sete selos.”"
+                    "speaker": "john",
+                    "text": "E um dos anciãos me disse:"
+                },
+                {
+                    "speaker": "heavenly_elder",
+                    "text": "Não chores; eis que o Leão da tribo de Judá, a raiz de Davi, venceu, para abrir o livro e soltar seus sete selos."
                 }
             ]
         },
@@ -51,7 +59,7 @@
             "verse": 6,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu olhei, e eis que no meio do trono, e dos quatro animais, e no meio dos anciãos, um Cordeiro que estava como se tivesse sido morto, e tinha sete chifres, e sete olhos, que são os sete espíritos de Deus enviados para toda a terra."
                 }
             ]
@@ -60,7 +68,7 @@
             "verse": 7,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E ele veio, e tomou o livro da [mão] direita daquele que estava sentado sobre o trono."
                 }
             ]
@@ -69,7 +77,7 @@
             "verse": 8,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E quando ele tomou o livro, os quatro animais, e os vinte e quatro anciãos se prostraram diante do Cordeiro, tendo cada um harpas, e recipientes de ouro cheios de perfumes, que são as orações dos santos."
                 }
             ]
@@ -78,8 +86,12 @@
             "verse": 9,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eles cantavam um novo cântico, dizendo: “Digno és tu de tomar o livro, e abrir seus selos; porque foste morto, e com o teu sangue para Deus compraste [pessoas] , de toda tribo, língua, povo, e nação;"
+                    "speaker": "john",
+                    "text": "E eles cantavam um novo cântico, dizendo:"
+                },
+                {
+                    "speaker": "creatures_elders",
+                    "text": "Digno és tu de tomar o livro, e abrir seus selos; porque foste morto, e com o teu sangue para Deus compraste [pessoas] , de toda tribo, língua, povo, e nação;"
                 }
             ]
         },
@@ -87,8 +99,8 @@
             "verse": 10,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "e para nosso Deus tu as fizeste reis e sacerdotes; e reinarão sobre a terra.”"
+                    "speaker": "creatures_elders",
+                    "text": "e para nosso Deus tu as fizeste reis e sacerdotes; e reinarão sobre a terra."
                 }
             ]
         },
@@ -96,7 +108,7 @@
             "verse": 11,
             "segments": [
                 {
-                    "speaker": "narrator",
+                    "speaker": "john",
                     "text": "E eu olhei, e ouvi uma voz de muitos anjos ao redor do trono, e dos animais, e dos anciãos; e o número deles era de centenas de milhões, e milhares de milhares;"
                 }
             ]
@@ -105,8 +117,12 @@
             "verse": 12,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "que diziam em alta voz: “Digno é o Cordeiro que foi morto, de receber poder, riquezas, sabedoria, força, honra, glória, e louvor!”"
+                    "speaker": "john",
+                    "text": "que diziam em alta voz:"
+                },
+                {
+                    "speaker": "angel_host",
+                    "text": "Digno é o Cordeiro que foi morto, de receber poder, riquezas, sabedoria, força, honra, glória, e louvor!"
                 }
             ]
         },
@@ -114,8 +130,12 @@
             "verse": 13,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E eu ouvi toda criatura que está no céu, e na terra, e abaixo da terra, e no mar, e todas as coisas que nelas há, dizendo: “Ao que está sentado sobre o trono, e ao Cordeiro, seja o louvor, a honra, a glória, e o poder, para todo o sempre!”"
+                    "speaker": "john",
+                    "text": "E eu ouvi toda criatura que está no céu, e na terra, e abaixo da terra, e no mar, e todas as coisas que nelas há, dizendo:"
+                },
+                {
+                    "speaker": "all_creation",
+                    "text": "Ao que está sentado sobre o trono, e ao Cordeiro, seja o louvor, a honra, a glória, e o poder, para todo o sempre!"
                 }
             ]
         },
@@ -123,8 +143,16 @@
             "verse": 14,
             "segments": [
                 {
-                    "speaker": "narrator",
-                    "text": "E os quatro animais diziam: “Amém!” E os anciãos se prostraram e adoraram."
+                    "speaker": "john",
+                    "text": "E os quatro animais diziam:"
+                },
+                {
+                    "speaker": "living_creatures",
+                    "text": "Amém!"
+                },
+                {
+                    "speaker": "john",
+                    "text": "E os anciãos se prostraram e adoraram."
                 }
             ]
         }
