@@ -841,3 +841,32 @@ Tg 5:4, 5:11: possíveis erros da fonte mantidos (ex.: "chegaram os ouvidos", "E
 Jd 1: a carta inteira, com as falas citadas de Miguel (1:9), de Enoque (1:14-15) e dos apóstolos (1:18), ficou com `jude`; como o capítulo tem um só falante, ele não passou pela revisão independente.
 Jd 1: novo id `jude` ("Judas, irmão de Tiago"), separado de `judas` (Iscariotes) e de `judas_james` (o apóstolo de Jo 14:22).
 Jd 1:5, 1:8, 1:11, 1:22: possíveis erros da fonte mantidos (ex.: "eu quer vos lembrar", "semelhantemente adormecidos", "por interesse por [interesse de] lucro", falta de ponto final em 1:22). A lista pode não estar completa.
+Ap (geral): a narração em primeira pessoa e as introduções ("E eu vi", "E ele me disse:") ficaram com `john`, como em Ezequiel e Daniel; a convenção das cartas não cobre o Apocalipse. Alternativa: `narrator` no livro todo.
+Ap (geral): novo id `jesus_glorified`, com retrato próprio, porque a aparência de 1:13-16 é muito diferente da de `jesus`. Alternativa: `jesus`.
+Ap (geral): `heavenly_voice` ("Voz do céu") reúne vozes que o texto não diz serem a mesma (10:4, 10:8, 11:12, 12:10, 14:13, 18:4, 21:3); é separado do `heaven_voice` de Dn 4, cujo desenho mostra a Babilônia. Alternativa: um id para cada voz, sobretudo em 12:10, que diz "nossos irmãos".
+Ap (geral): as respostas de João ("Senhor, tu sabes", 7:14; "Dá-me o livrinho", 10:9) ficaram no mesmo balão da narração dele. Alternativa: balões separados.
+Ap (perfis): o texto quase não descreve os anjos; os rostos, as cores e parte dos objetos são escolhas. Vários anjos são parecidos e mudam pelo fundo, pela barra da roupa e pelo objeto.
+Ap 1:1-3: título em terceira pessoa; ficou com `narrator`. Alternativa: `john`.
+Ap 1:8: "Eu sou o Alfa e o Ômega" ficou com `god` ("diz o Senhor Deus"). Alternativa: `jesus_glorified`, por 1:17 e 22:13.
+Ap 1:11, 4:1: a "grande voz, como de trombeta" ficou com `jesus_glorified`, porque João se vira para vê-la e encontra o Filho do homem. Alternativa: uma voz não identificada.
+Ap 2-3, 20: capítulos com um só falante; não passaram pela revisão independente. As cartas às sete igrejas são todas `jesus_glorified`, mesmo em "o que o Espírito diz às igrejas".
+Ap 5:9-10: `creatures_elders` canta junto (animais e anciãos). Alternativa: só `throne_elders`, porque "tendo cada um harpas" pode valer só para os anciãos.
+Ap 5:12, 7:12: `angel_host` nas duas cenas, embora 5:11 cite também animais e anciãos, e 7:11 diga "todos os anjos".
+Ap 6:1-7: cada animal ganhou um id próprio (`lion_creature`, `calf_creature`, `man_creature`, `eagle_creature`), pela ordem de 4:7; 6:1 diz só "um dos quatro animais".
+Ap 6:6: a voz "no meio dos quatro animais" ficou com `throne_voice`, o mesmo id da voz do trono de 19:5. Alternativas: `god` ou um id próprio.
+Ap 9:14, 16:7: `altar_voice` nos dois lugares; em 16:7 "um outro do altar" pode ser outro anjo.
+Ap 10:6-7: o juramento do anjo está em discurso indireto e ficou com `john`. Alternativa: `book_angel`.
+Ap 11:1-3: "o anjo" não é identificado; ficou com `book_angel`, que falava em 10:11. "Minhas duas testemunhas" (11:3) soa como fala de Deus ou de Cristo. A partir de 11:4 ficou com `john`, onde a fonte fecha as aspas; alternativa: o anjo continua até 11:10.
+Ap 13:10: a frase entre aspas não diz quem fala; ficou com `john`.
+Ap 14:12: ficou com `third_angel`, dentro das aspas da fonte. Alternativa: `john`, como em 13:18.
+Ap 14:13: "sim, diz o Espírito..." ficou dentro da fala de `heavenly_voice`. Alternativa: balão de `holy_spirit`.
+Ap 16:1, 16:17: `temple_voice` segue a introdução. Alternativa: `god` (15:8; 21:6 repete "Está feito").
+Ap 16:15: sem introdução; ficou com `jesus_glorified` (cf. 3:3), com os parênteses da fonte mantidos em volta do balão.
+Ap 17, 19:9-10, 21:9, 22:6-11: o anjo que guia João é sempre `bowl_angel`, embora 21:9 diga só "um dos sete anjos" e 19:9 e 22:10 não nomeiem quem fala. Alternativas: ids separados; em 22:10-11, `jesus_glorified`.
+Ap 18:4-20: tudo com `heavenly_voice`, inclusive os lamentos de reis, comerciantes e marinheiros, como falas citadas. Alternativas: 18:9-19 com `john`, ou um balão para cada grupo.
+Ap 19:1-8: `heaven_multitude`, separado de `great_multitude` (7:9), nas duas falas; 19:8b ("pois o linho fino são as justiças dos santos") pode ser comentário de `john`.
+Ap 21:5: "Escreve, porque estas palavras são verdadeiras" ficou com `god`. Alternativa: um anjo, como em 19:9 e 22:6.
+Ap 22:7, 22:12-13: sem introdução; ficaram com `jesus_glorified`. Alternativa em 22:7: o anjo transmitindo as palavras de Cristo.
+Ap 22:14-15, 22:18-19: sem aspas na fonte; ficaram com `john`. Alternativa: `jesus_glorified`.
+Ap 1:17, 2:8, 2:14, 2:20, 2:24, 3:4, 6:1, 6:5, 6:15, 6:16, 9:18, 10:4, 12:12, 12:14, 13:5, 13:8, 15:2, 16:9, 16:21, 17:3, 17:4, 17:14, 19:1, 21:1: possíveis erros da fonte mantidos (ex.: "o o primeiro", "colocarmeios", "dourina", "Coreiro", "celo", "rigos", "a pondo de", "asas de grande água" em vez de "águia", "pagas", "adorada com ouro" em vez de "adornada", parêntese sem abrir em 17:14, "e e [já]"). A lista pode não estar completa.
+Ap (imagens): o trono aparece sempre vazio, envolto em luz; os quatro cavalos (6) e o cavalo branco (19) não têm cavaleiro; a mulher, o dragão, as bestas e o número 666 não são desenhados. As sete colinas de Ap 17 seguem a leitura que as liga a Roma.
