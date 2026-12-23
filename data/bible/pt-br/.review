@@ -833,3 +833,6 @@ Tg 5:4, 5:11: possíveis erros da fonte mantidos (ex.: "chegaram os ouvidos", "E
 2Pe 1-3: a carta inteira, com a voz de Deus no monte (1:17), o provérbio (2:22) e a fala dos escarnecedores (3:4), ficou com `peter`; como cada capítulo tem um só falante, eles não passaram pela revisão independente.
 2Pe 1:3, 1:14, 3:16: possíveis erros da fonte mantidos (ex.: "Como seu divino poder", "meu meu tabernáculo", "em duas as [suas] cartas"). A lista pode não estar completa.
 2Pe 1 (imagem): o "santo monte" não é identificado no texto; o desenho, com neve, lembra o Hermom; a tradição aponta o Tabor.
+1Jo 1-5: a carta inteira, com as falas citadas ("Eu o conheço", 2:4; "Eu amo a Deus", 4:20), ficou com `john`; como cada capítulo tem um só falante, eles não passaram pela revisão independente.
+1Jo 1-5: novo id `john`, um retrato de João idoso para as cartas e o Apocalipse, separado de `john_apostle` (jovem, nos Evangelhos), como já previsto em Mc 9:38. Alternativa: um só id.
+1Jo 2:26, 2:27, 3:12, 3:13, 5:14: possíveis erros da fonte mantidos (ex.: "vos tentam vos enganar", "a unção que recebeste", "não vos surpreendeis", "a confiança que diante dele"). A lista pode não estar completa.
