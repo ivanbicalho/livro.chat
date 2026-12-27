@@ -1,52 +1,221 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
 <defs>
-  <radialGradient id="sky" cx="50%" cy="50%" r="72%">
-    <stop offset="0" stop-color="#1d2a44"/><stop offset="0.6" stop-color="#0e1628"/><stop offset="1" stop-color="#060912"/>
-  </radialGradient>
-  <radialGradient id="halo" cx="256" cy="256" r="256" gradientUnits="userSpaceOnUse">
-    <stop offset="0.52" stop-color="#000"/>
-    <stop offset="0.60" stop-color="#a24a38"/>
-    <stop offset="0.66" stop-color="#a8902e"/>
-    <stop offset="0.72" stop-color="#2a9a64"/>
-    <stop offset="0.79" stop-color="#2a5aa8"/>
-    <stop offset="0.86" stop-color="#4a3488"/>
-    <stop offset="0.95" stop-color="#000"/>
-  </radialGradient>
-  <radialGradient id="glow" cx="256" cy="256" r="256" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#fff3d2"/>
-    <stop offset="0.25" stop-color="#e8b860"/>
-    <stop offset="0.55" stop-color="#6a4a1c"/>
-    <stop offset="0.85" stop-color="#180f05"/>
-    <stop offset="1" stop-color="#000"/>
-  </radialGradient>
-  <radialGradient id="core" cx="50%" cy="50%" r="50%">
-    <stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fffaf0"/>
-    <stop offset="0.8" stop-color="#ffe6a8" stop-opacity="0.6"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="cloudMaskG" cx="50%" cy="50%" r="50%">
-    <stop offset="0.2" stop-color="#fff" stop-opacity="0.15"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.8"/>
-    <stop offset="0.85" stop-color="#fff" stop-opacity="0.3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-  </radialGradient>
-  <mask id="cm"><rect width="512" height="512" fill="url(#cloudMaskG)"/></mask>
-  <filter id="cloud" x="0" y="0" width="100%" height="100%">
-    <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="5" seed="11"/>
-    <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.94  0 0 0 0 0.84  2.4 0 0 0 -1.05"/>
-    <feGaussianBlur stdDeviation="2.5"/>
-  </filter>
-  <radialGradient id="rayfill" cx="256" cy="256" r="230" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#fff4d6"/><stop offset="0.5" stop-color="#c89850"/><stop offset="1" stop-color="#000"/>
-  </radialGradient>
-  <filter id="rayblur" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="4"/></filter>
-  <filter id="b20" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-  <filter id="b10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+<radialGradient id="t0" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#fffcec"/><stop offset=".34" stop-color="#ffd68c"/><stop offset=".72" stop-color="#ce8468" stop-opacity=".85"/><stop offset="1" stop-color="#ce8468" stop-opacity="0"/></radialGradient><radialGradient id="t1" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#f6f0e6"/><stop offset=".34" stop-color="#d9b78b"/><stop offset=".72" stop-color="#9d685f" stop-opacity=".85"/><stop offset="1" stop-color="#9d685f" stop-opacity="0"/></radialGradient><radialGradient id="t2" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#ebe3df"/><stop offset=".34" stop-color="#c1a48a"/><stop offset=".72" stop-color="#845a5b" stop-opacity=".85"/><stop offset="1" stop-color="#845a5b" stop-opacity="0"/></radialGradient><radialGradient id="t3" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#e0d5d8"/><stop offset=".34" stop-color="#ac9489"/><stop offset=".72" stop-color="#704e57" stop-opacity=".85"/><stop offset="1" stop-color="#704e57" stop-opacity="0"/></radialGradient><radialGradient id="t4" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#d4c6d1"/><stop offset=".34" stop-color="#9a8689"/><stop offset=".72" stop-color="#5e4454" stop-opacity=".85"/><stop offset="1" stop-color="#5e4454" stop-opacity="0"/></radialGradient><radialGradient id="t5" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#c8b7c9"/><stop offset=".34" stop-color="#887888"/><stop offset=".72" stop-color="#4e3b52" stop-opacity=".85"/><stop offset="1" stop-color="#4e3b52" stop-opacity="0"/></radialGradient><radialGradient id="t6" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#bca7c2"/><stop offset=".34" stop-color="#786b87"/><stop offset=".72" stop-color="#3f324f" stop-opacity=".85"/><stop offset="1" stop-color="#3f324f" stop-opacity="0"/></radialGradient><radialGradient id="t7" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#af98ba"/><stop offset=".34" stop-color="#695f87"/><stop offset=".72" stop-color="#312b4c" stop-opacity=".85"/><stop offset="1" stop-color="#312b4c" stop-opacity="0"/></radialGradient><radialGradient id="t8" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#a388b2"/><stop offset=".34" stop-color="#5a5386"/><stop offset=".72" stop-color="#24234a" stop-opacity=".85"/><stop offset="1" stop-color="#24234a" stop-opacity="0"/></radialGradient><radialGradient id="t9" cx=".98" cy=".5" r=".95"><stop offset="0" stop-color="#9678aa"/><stop offset=".34" stop-color="#4c4886"/><stop offset=".72" stop-color="#181c48" stop-opacity=".85"/><stop offset="1" stop-color="#181c48" stop-opacity="0"/></radialGradient>
+<radialGradient id="sky" gradientUnits="userSpaceOnUse" cx="256" cy="226" r="340"><stop offset="0" stop-color="#34438a"/><stop offset=".5" stop-color="#161f50"/><stop offset="1" stop-color="#060920"/></radialGradient>
+<radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="256" cy="226" r="215"><stop offset="0" stop-color="#fff3cf"/><stop offset=".3" stop-color="#d99a4a"/><stop offset=".6" stop-color="#5a3420"/><stop offset="1" stop-color="#000"/></radialGradient>
+<radialGradient id="core"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fffdf2"/><stop offset=".68" stop-color="#ffe8a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffc55c" stop-opacity="0"/></radialGradient>
+<filter id="cloud" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="8"/><feDisplacementMap in="SourceGraphic" scale="34" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3.5"/></filter>
 </defs>
 <rect width="512" height="512" fill="url(#sky)"/>
-<g>
-  <rect width="512" height="512" fill="url(#halo)" opacity="0.28" style="mix-blend-mode:screen"/>
-  <rect width="512" height="512" fill="url(#glow)" style="mix-blend-mode:screen"/>
-  <g fill="url(#rayfill)" filter="url(#rayblur)" style="mix-blend-mode:screen"><polygon points="256.0,256.0 437.5,247.0 437.7,255.4" opacity="0.36"/><polygon points="256.0,256.0 477.8,283.0 475.6,297.1" opacity="0.62"/><polygon points="256.0,256.0 434.3,329.8 430.1,339.2" opacity="0.41"/><polygon points="256.0,256.0 400.0,341.0 395.9,347.5" opacity="0.67"/><polygon points="256.0,256.0 409.0,405.6 395.2,418.6" opacity="0.38"/><polygon points="256.0,256.0 381.7,422.4 368.4,431.7" opacity="0.64"/><polygon points="256.0,256.0 329.1,440.5 320.7,443.6" opacity="0.57"/><polygon points="256.0,256.0 297.2,439.3 287.9,441.2" opacity="0.34"/><polygon points="256.0,256.0 256.5,449.8 238.7,449.0" opacity="0.42"/><polygon points="256.0,256.0 212.2,472.2 196.2,468.3" opacity="0.64"/><polygon points="256.0,256.0 186.1,441.1 174.2,436.2" opacity="0.47"/><polygon points="256.0,256.0 148.0,441.9 137.4,435.3" opacity="0.32"/><polygon points="256.0,256.0 144.8,387.7 134.9,378.7" opacity="0.51"/><polygon points="256.0,256.0 69.3,389.9 61.5,378.4" opacity="0.38"/><polygon points="256.0,256.0 73.4,339.2 69.4,329.5" opacity="0.41"/><polygon points="256.0,256.0 85.9,300.0 82.8,285.4" opacity="0.52"/><polygon points="256.0,256.0 101.1,253.3 101.4,246.2" opacity="0.39"/><polygon points="256.0,256.0 89.9,225.0 92.7,212.3" opacity="0.43"/><polygon points="256.0,256.0 110.7,206.8 114.3,197.1" opacity="0.58"/><polygon points="256.0,256.0 81.4,141.6 93.3,125.2" opacity="0.68"/><polygon points="256.0,256.0 83.4,108.1 92.2,98.5" opacity="0.61"/><polygon points="256.0,256.0 135.8,96.6 151.7,85.8" opacity="0.63"/><polygon points="256.0,256.0 177.1,88.1 185.9,84.2" opacity="0.35"/><polygon points="256.0,256.0 211.1,85.3 228.0,81.7" opacity="0.30"/><polygon points="256.0,256.0 241.0,43.8 251.7,43.3" opacity="0.45"/><polygon points="256.0,256.0 290.7,30.1 301.0,31.9" opacity="0.47"/><polygon points="256.0,256.0 307.7,110.5 314.0,112.9" opacity="0.37"/><polygon points="256.0,256.0 340.3,128.0 346.5,132.3" opacity="0.50"/><polygon points="256.0,256.0 360.2,134.9 371.8,145.9" opacity="0.51"/><polygon points="256.0,256.0 445.8,127.8 453.7,140.3" opacity="0.49"/><polygon points="256.0,256.0 393.7,189.4 397.7,198.4" opacity="0.47"/><polygon points="256.0,256.0 464.7,198.6 469.2,218.3" opacity="0.50"/></g>
-  <g mask="url(#cm)" opacity="0.8" style="mix-blend-mode:screen"><rect width="512" height="512" filter="url(#cloud)"/></g>
+<g fill="#dfe6ff"><circle cx="150" cy="52" r="1.8"/><circle cx="214" cy="26" r="1.3"/><circle cx="318" cy="22" r="2"/><circle cx="392" cy="66" r="1.5"/><circle cx="92" cy="104" r="1.4"/></g>
+<rect width="512" height="512" fill="url(#glow)" style="mix-blend-mode:screen"/>
+<g fill="none" stroke-width="13" filter="url(#soft)">
+<circle cx="256" cy="258" r="190" stroke="#c8506a" opacity=".8"/>
+<circle cx="256" cy="258" r="178" stroke="#eda143" opacity=".85"/>
+<circle cx="256" cy="258" r="166" stroke="#f0dc6c" opacity=".9"/>
+<circle cx="256" cy="258" r="152" stroke="#17cf86" stroke-width="20"/>
+<circle cx="256" cy="258" r="138" stroke="#3f8fe0" opacity=".6"/>
 </g>
-<circle cx="256" cy="256" r="120" fill="url(#core)" filter="url(#b20)"/>
-<circle cx="256" cy="256" r="52" fill="#fff" filter="url(#b10)"/>
+<g filter="url(#cloud)"><circle r="58" fill="url(#t9)" transform="translate(20 231) rotate(-1)"/>
+<circle r="58" fill="url(#t7)" transform="translate(62 255) rotate(-9)"/>
+<circle r="58" fill="url(#t5)" transform="translate(108 277) rotate(-19)"/>
+<circle r="58" fill="url(#t5)" transform="translate(402 267) rotate(-164)"/>
+<circle r="58" fill="url(#t7)" transform="translate(446 241) rotate(-175)"/>
+<circle r="58" fill="url(#t9)" transform="translate(494 217) rotate(178)"/>
+<circle r="58" fill="url(#t5)" transform="translate(146 321) rotate(-41)"/>
+<circle r="58" fill="url(#t5)" transform="translate(366 315) rotate(-141)"/>
+<circle r="21" fill="url(#t8)" transform="translate(-6 208) rotate(4)"/>
+<circle r="15" fill="url(#t7)" transform="translate(23 195) rotate(7)"/>
+<circle r="15" fill="url(#t7)" transform="translate(21 180) rotate(11)"/>
+<circle r="24" fill="url(#t9)" transform="translate(-12 183) rotate(9)"/>
+<circle r="24" fill="url(#t6)" transform="translate(44 184) rotate(11)"/>
+<circle r="19" fill="url(#t6)" transform="translate(29 222) rotate(1)"/>
+<circle r="27" fill="url(#t7)" transform="translate(12 223) rotate(1)"/>
+<circle r="15" fill="url(#t4)" transform="translate(88 216) rotate(3)"/>
+<circle r="17" fill="url(#t6)" transform="translate(34 217) rotate(2)"/>
+<circle r="33" fill="url(#t6)" transform="translate(39 229) rotate(-1)"/>
+<circle r="28" fill="url(#t5)" transform="translate(53 228) rotate(-0)"/>
+<circle r="15" fill="url(#t6)" transform="translate(30 212) rotate(4)"/>
+<circle r="29" fill="url(#t5)" transform="translate(57 217) rotate(3)"/>
+<circle r="27" fill="url(#t5)" transform="translate(59 216) rotate(3)"/>
+<circle r="32" fill="url(#t2)" transform="translate(123 236) rotate(-4)"/>
+<circle r="27" fill="url(#t3)" transform="translate(110 265) rotate(-15)"/>
+<circle r="31" fill="url(#t4)" transform="translate(92 270) rotate(-15)"/>
+<circle r="17" fill="url(#t3)" transform="translate(102 259) rotate(-12)"/>
+<circle r="17" fill="url(#t3)" transform="translate(107 226) rotate(-0)"/>
+<circle r="29" fill="url(#t2)" transform="translate(127 251) rotate(-11)"/>
+<circle r="34" fill="url(#t4)" transform="translate(94 256) rotate(-11)"/>
+<circle r="27" fill="url(#t3)" transform="translate(408 235) rotate(-176)"/>
+<circle r="33" fill="url(#t4)" transform="translate(435 236) rotate(-177)"/>
+<circle r="29" fill="url(#t1)" transform="translate(370 247) rotate(-170)"/>
+<circle r="29" fill="url(#t5)" transform="translate(438 252) rotate(-172)"/>
+<circle r="20" fill="url(#t2)" transform="translate(394 245) rotate(-172)"/>
+<circle r="14" fill="url(#t3)" transform="translate(399 222) rotate(178)"/>
+<circle r="16" fill="url(#t1)" transform="translate(370 250) rotate(-168)"/>
+<circle r="17" fill="url(#t4)" transform="translate(427 206) rotate(174)"/>
+<circle r="34" fill="url(#t3)" transform="translate(415 209) rotate(174)"/>
+<circle r="26" fill="url(#t6)" transform="translate(474 226) rotate(-180)"/>
+<circle r="34" fill="url(#t4)" transform="translate(430 208) rotate(174)"/>
+<circle r="22" fill="url(#t6)" transform="translate(474 233) rotate(-178)"/>
+<circle r="17" fill="url(#t4)" transform="translate(422 199) rotate(171)"/>
+<circle r="19" fill="url(#t5)" transform="translate(445 216) rotate(177)"/>
+<circle r="20" fill="url(#t6)" transform="translate(458 184) rotate(168)"/>
+<circle r="22" fill="url(#t7)" transform="translate(499 208) rotate(176)"/>
+<circle r="30" fill="url(#t7)" transform="translate(495 193) rotate(172)"/>
+<circle r="29" fill="url(#t6)" transform="translate(461 206) rotate(174)"/>
+<circle r="32" fill="url(#t8)" transform="translate(522 201) rotate(175)"/>
+<circle r="23" fill="url(#t7)" transform="translate(487 169) rotate(166)"/>
+<circle r="28" fill="url(#t6)" transform="translate(462 168) rotate(164)"/>
+<circle r="19" fill="url(#t3)" transform="translate(121 284) rotate(-23)"/>
+<circle r="15" fill="url(#t3)" transform="translate(109 275) rotate(-19)"/>
+<circle r="16" fill="url(#t2)" transform="translate(136 270) rotate(-20)"/>
+<circle r="34" fill="url(#t1)" transform="translate(154 275) rotate(-26)"/>
+<circle r="20" fill="url(#t2)" transform="translate(135 285) rotate(-26)"/>
+<circle r="17" fill="url(#t2)" transform="translate(172 314) rotate(-46)"/>
+<circle r="25" fill="url(#t2)" transform="translate(145 272) rotate(-23)"/>
+<circle r="16" fill="url(#t1)" transform="translate(354 275) rotate(-154)"/>
+<circle r="33" fill="url(#t1)" transform="translate(341 264) rotate(-156)"/>
+<circle r="36" fill="url(#t2)" transform="translate(368 269) rotate(-159)"/>
+<circle r="26" fill="url(#t1)" transform="translate(331 287) rotate(-141)"/>
+<circle r="36" fill="url(#t3)" transform="translate(393 295) rotate(-153)"/>
+<circle r="20" fill="url(#t1)" transform="translate(356 270) rotate(-156)"/>
+<circle r="32" fill="url(#t2)" transform="translate(368 298) rotate(-147)"/></g>
+<circle cx="256" cy="226" r="122" fill="url(#core)"/>
+<g filter="url(#cloud)"><circle r="62" fill="url(#t9)" transform="translate(30 335) rotate(-26)"/>
+<circle r="62" fill="url(#t7)" transform="translate(86 351) rotate(-36)"/>
+<circle r="62" fill="url(#t6)" transform="translate(140 375) rotate(-52)"/>
+<circle r="62" fill="url(#t5)" transform="translate(196 391) rotate(-70)"/>
+<circle r="62" fill="url(#t5)" transform="translate(256 399) rotate(-90)"/>
+<circle r="62" fill="url(#t5)" transform="translate(314 389) rotate(-110)"/>
+<circle r="62" fill="url(#t5)" transform="translate(368 367) rotate(-128)"/>
+<circle r="62" fill="url(#t7)" transform="translate(424 345) rotate(-145)"/>
+<circle r="62" fill="url(#t8)" transform="translate(484 325) rotate(-157)"/>
+<circle r="23" fill="url(#t7)" transform="translate(8 318) rotate(-20)"/>
+<circle r="40" fill="url(#t5)" transform="translate(58 318) rotate(-25)"/>
+<circle r="35" fill="url(#t5)" transform="translate(49 289) rotate(-17)"/>
+<circle r="28" fill="url(#t6)" transform="translate(18 279) rotate(-13)"/>
+<circle r="16" fill="url(#t7)" transform="translate(12 290) rotate(-15)"/>
+<circle r="32" fill="url(#t4)" transform="translate(67 300) rotate(-21)"/>
+<circle r="38" fill="url(#t5)" transform="translate(69 325) rotate(-28)"/>
+<circle r="24" fill="url(#t5)" transform="translate(64 305) rotate(-22)"/>
+<circle r="20" fill="url(#t5)" transform="translate(62 325) rotate(-27)"/>
+<circle r="38" fill="url(#t3)" transform="translate(113 317) rotate(-33)"/>
+<circle r="31" fill="url(#t3)" transform="translate(110 298) rotate(-26)"/>
+<circle r="32" fill="url(#t3)" transform="translate(119 333) rotate(-38)"/>
+<circle r="34" fill="url(#t4)" transform="translate(84 302) rotate(-24)"/>
+<circle r="35" fill="url(#t5)" transform="translate(73 334) rotate(-30)"/>
+<circle r="39" fill="url(#t3)" transform="translate(132 338) rotate(-42)"/>
+<circle r="39" fill="url(#t2)" transform="translate(158 326) rotate(-46)"/>
+<circle r="18" fill="url(#t4)" transform="translate(112 363) rotate(-44)"/>
+<circle r="35" fill="url(#t4)" transform="translate(112 359) rotate(-43)"/>
+<circle r="40" fill="url(#t2)" transform="translate(153 335) rotate(-47)"/>
+<circle r="29" fill="url(#t3)" transform="translate(110 318) rotate(-32)"/>
+<circle r="39" fill="url(#t2)" transform="translate(152 344) rotate(-49)"/>
+<circle r="38" fill="url(#t3)" transform="translate(191 377) rotate(-67)"/>
+<circle r="36" fill="url(#t2)" transform="translate(173 346) rotate(-55)"/>
+<circle r="22" fill="url(#t2)" transform="translate(175 363) rotate(-59)"/>
+<circle r="21" fill="url(#t1)" transform="translate(190 340) rotate(-60)"/>
+<circle r="38" fill="url(#t2)" transform="translate(184 356) rotate(-61)"/>
+<circle r="30" fill="url(#t1)" transform="translate(228 355) rotate(-78)"/>
+<circle r="38" fill="url(#t2)" transform="translate(196 360) rotate(-66)"/>
+<circle r="28" fill="url(#t2)" transform="translate(217 364) rotate(-74)"/>
+<circle r="20" fill="url(#t2)" transform="translate(216 381) rotate(-76)"/>
+<circle r="19" fill="url(#t2)" transform="translate(254 378) rotate(-89)"/>
+<circle r="29" fill="url(#t2)" transform="translate(242 367) rotate(-84)"/>
+<circle r="29" fill="url(#t1)" transform="translate(279 347) rotate(-101)"/>
+<circle r="29" fill="url(#t1)" transform="translate(236 355) rotate(-81)"/>
+<circle r="34" fill="url(#t2)" transform="translate(257 370) rotate(-90)"/>
+<circle r="34" fill="url(#t2)" transform="translate(347 354) rotate(-125)"/>
+<circle r="30" fill="url(#t2)" transform="translate(314 357) rotate(-114)"/>
+<circle r="32" fill="url(#t2)" transform="translate(310 358) rotate(-112)"/>
+<circle r="27" fill="url(#t3)" transform="translate(349 366) rotate(-124)"/>
+<circle r="37" fill="url(#t2)" transform="translate(349 344) rotate(-128)"/>
+<circle r="29" fill="url(#t3)" transform="translate(349 373) rotate(-122)"/>
+<circle r="18" fill="url(#t1)" transform="translate(284 354) rotate(-102)"/>
+<circle r="17" fill="url(#t1)" transform="translate(347 313) rotate(-136)"/>
+<circle r="32" fill="url(#t4)" transform="translate(391 354) rotate(-136)"/>
+<circle r="19" fill="url(#t3)" transform="translate(385 343) rotate(-138)"/>
+<circle r="19" fill="url(#t4)" transform="translate(399 358) rotate(-137)"/>
+<circle r="20" fill="url(#t3)" transform="translate(404 329) rotate(-145)"/>
+<circle r="27" fill="url(#t4)" transform="translate(407 351) rotate(-140)"/>
+<circle r="19" fill="url(#t2)" transform="translate(363 335) rotate(-134)"/>
+<circle r="23" fill="url(#t3)" transform="translate(400 303) rotate(-152)"/>
+<circle r="33" fill="url(#t2)" transform="translate(386 315) rotate(-145)"/>
+<circle r="26" fill="url(#t2)" transform="translate(385 304) rotate(-149)"/>
+<circle r="31" fill="url(#t3)" transform="translate(425 291) rotate(-159)"/>
+<circle r="40" fill="url(#t5)" transform="translate(447 336) rotate(-150)"/>
+<circle r="18" fill="url(#t3)" transform="translate(405 289) rotate(-157)"/>
+<circle r="34" fill="url(#t3)" transform="translate(406 294) rotate(-156)"/>
+<circle r="26" fill="url(#t8)" transform="translate(517 308) rotate(-162)"/>
+<circle r="21" fill="url(#t5)" transform="translate(456 313) rotate(-156)"/>
+<circle r="29" fill="url(#t6)" transform="translate(500 272) rotate(-169)"/>
+<circle r="16" fill="url(#t7)" transform="translate(499 289) rotate(-166)"/>
+<circle r="17" fill="url(#t8)" transform="translate(519 299) rotate(-164)"/>
+<circle r="35" fill="url(#t5)" transform="translate(451 310) rotate(-157)"/>
+<circle r="17" fill="url(#t7)" transform="translate(513 290) rotate(-166)"/></g>
+<g filter="url(#cloud)"><circle r="80" fill="url(#t9)" transform="translate(10 450) rotate(-42)"/>
+<circle r="80" fill="url(#t9)" transform="translate(80 462) rotate(-53)"/>
+<circle r="80" fill="url(#t9)" transform="translate(152 482) rotate(-68)"/>
+<circle r="80" fill="url(#t9)" transform="translate(224 494) rotate(-83)"/>
+<circle r="80" fill="url(#t9)" transform="translate(296 488) rotate(-99)"/>
+<circle r="80" fill="url(#t9)" transform="translate(366 470) rotate(-114)"/>
+<circle r="80" fill="url(#t9)" transform="translate(438 450) rotate(-129)"/>
+<circle r="80" fill="url(#t9)" transform="translate(506 436) rotate(-140)"/>
+<circle r="30" fill="url(#t9)" transform="translate(15 435) rotate(-41)"/>
+<circle r="28" fill="url(#t9)" transform="translate(-28 410) rotate(-33)"/>
+<circle r="27" fill="url(#t9)" transform="translate(-30 386) rotate(-29)"/>
+<circle r="21" fill="url(#t9)" transform="translate(-21 396) rotate(-32)"/>
+<circle r="29" fill="url(#t9)" transform="translate(37 395) rotate(-38)"/>
+<circle r="35" fill="url(#t9)" transform="translate(-23 398) rotate(-32)"/>
+<circle r="20" fill="url(#t9)" transform="translate(-16 377) rotate(-29)"/>
+<circle r="43" fill="url(#t8)" transform="translate(85 400) rotate(-46)"/>
+<circle r="34" fill="url(#t7)" transform="translate(125 395) rotate(-52)"/>
+<circle r="45" fill="url(#t9)" transform="translate(73 420) rotate(-47)"/>
+<circle r="46" fill="url(#t9)" transform="translate(69 420) rotate(-46)"/>
+<circle r="41" fill="url(#t7)" transform="translate(129 410) rotate(-55)"/>
+<circle r="46" fill="url(#t9)" transform="translate(101 429) rotate(-53)"/>
+<circle r="32" fill="url(#t9)" transform="translate(64 391) rotate(-41)"/>
+<circle r="23" fill="url(#t9)" transform="translate(108 455) rotate(-57)"/>
+<circle r="27" fill="url(#t8)" transform="translate(118 413) rotate(-54)"/>
+<circle r="46" fill="url(#t8)" transform="translate(190 451) rotate(-74)"/>
+<circle r="28" fill="url(#t8)" transform="translate(126 427) rotate(-57)"/>
+<circle r="34" fill="url(#t9)" transform="translate(117 437) rotate(-57)"/>
+<circle r="28" fill="url(#t9)" transform="translate(199 470) rotate(-77)"/>
+<circle r="37" fill="url(#t9)" transform="translate(126 470) rotate(-62)"/>
+<circle r="29" fill="url(#t6)" transform="translate(209 420) rotate(-76)"/>
+<circle r="31" fill="url(#t8)" transform="translate(221 452) rotate(-81)"/>
+<circle r="26" fill="url(#t6)" transform="translate(224 420) rotate(-81)"/>
+<circle r="28" fill="url(#t8)" transform="translate(182 446) rotate(-71)"/>
+<circle r="21" fill="url(#t8)" transform="translate(175 439) rotate(-69)"/>
+<circle r="27" fill="url(#t8)" transform="translate(233 454) rotate(-84)"/>
+<circle r="43" fill="url(#t8)" transform="translate(240 466) rotate(-86)"/>
+<circle r="47" fill="url(#t7)" transform="translate(285 435) rotate(-98)"/>
+<circle r="51" fill="url(#t8)" transform="translate(260 460) rotate(-91)"/>
+<circle r="40" fill="url(#t8)" transform="translate(249 467) rotate(-88)"/>
+<circle r="48" fill="url(#t8)" transform="translate(309 461) rotate(-103)"/>
+<circle r="45" fill="url(#t7)" transform="translate(259 448) rotate(-91)"/>
+<circle r="35" fill="url(#t9)" transform="translate(330 465) rotate(-107)"/>
+<circle r="46" fill="url(#t9)" transform="translate(305 471) rotate(-101)"/>
+<circle r="41" fill="url(#t7)" transform="translate(386 411) rotate(-125)"/>
+<circle r="20" fill="url(#t7)" transform="translate(328 419) rotate(-111)"/>
+<circle r="23" fill="url(#t9)" transform="translate(400 432) rotate(-125)"/>
+<circle r="39" fill="url(#t8)" transform="translate(379 440) rotate(-120)"/>
+<circle r="35" fill="url(#t8)" transform="translate(315 447) rotate(-105)"/>
+<circle r="43" fill="url(#t8)" transform="translate(366 430) rotate(-118)"/>
+<circle r="40" fill="url(#t7)" transform="translate(322 443) rotate(-107)"/>
+<circle r="27" fill="url(#t7)" transform="translate(394 393) rotate(-130)"/>
+<circle r="43" fill="url(#t8)" transform="translate(408 423) rotate(-128)"/>
+<circle r="50" fill="url(#t9)" transform="translate(437 400) rotate(-136)"/>
+<circle r="35" fill="url(#t9)" transform="translate(457 425) rotate(-135)"/>
+<circle r="39" fill="url(#t9)" transform="translate(453 381) rotate(-142)"/>
+<circle r="24" fill="url(#t9)" transform="translate(413 424) rotate(-128)"/>
+<circle r="29" fill="url(#t8)" transform="translate(445 377) rotate(-141)"/>
+<circle r="21" fill="url(#t9)" transform="translate(482 405) rotate(-142)"/>
+<circle r="41" fill="url(#t9)" transform="translate(524 381) rotate(-150)"/>
+<circle r="36" fill="url(#t9)" transform="translate(502 392) rotate(-146)"/>
+<circle r="23" fill="url(#t9)" transform="translate(546 375) rotate(-153)"/>
+<circle r="51" fill="url(#t9)" transform="translate(551 363) rotate(-155)"/>
+<circle r="34" fill="url(#t9)" transform="translate(539 424) rotate(-145)"/>
+<circle r="34" fill="url(#t9)" transform="translate(482 375) rotate(-147)"/></g>
 </svg>
