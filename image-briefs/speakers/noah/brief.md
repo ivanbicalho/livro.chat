@@ -10,7 +10,10 @@ Rosto: traços do Oriente Próximo; rugas na testa, nariz largo, maçãs do rost
 Corpo: forte e largo, de quem trabalhou com madeira e terra
 Barba: longa e cheia, branca com fios cinzentos
 Roupas e acessórios: túnica de lã crua cor de areia; manto de lã azul-acinzentado sobre um ombro; pano de cabeça cor de linho
+Objetos: viga de madeira de esquadria no ombro; ramo de oliveira na mão
 Expressão: serena e grave, olhar de confiança
+Pessoas: 1
+Desenho: de frente, olhar direto, mão erguida | pano de cabeça de linho caindo dos dois lados, barba branca larga, viga grossa no ombro | arca pousada no monte sob céu azul-acinzentado | marca: viga da arca no ombro e ramo de oliveira na mão
 
 ## Base
 - Escritura: Gn 6:9 ("homem justo, íntegro ... andava com Deus"); Gn 6:14-16 (constrói a arca); Gn 9:20 (lavrador, planta uma vinha); Gn 7:6 e 9:29 (600 anos no dilúvio, viveu 950)

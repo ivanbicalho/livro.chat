@@ -10,7 +10,10 @@ Rosto: traços cananeus; testa larga, nariz reto, rugas suaves
 Corpo: esguio, ereto
 Barba: longa e branca, bem penteada
 Roupas e acessórios: túnica de linho branco de sacerdote; manto púrpura sobre os ombros; turbante branco com uma faixa dourada estreita, sinal de rei
-Expressão: bondosa e solene, como quem abençoa
+Objetos: cálice de vinho numa mão e pão redondo na outra, erguidos
+Expressão: bondosa e solene, olhos fechados em oração, como quem abençoa
+Pessoas: 1
+Desenho: de frente até a cintura, braços abertos e erguidos, olhos fechados | turbante alto e bojudo com faixa dourada, manto púrpura aberto como asas, cálice e pão nas mãos | arco de pedra da porta de Salém com luz da manhã | marca: abençoa com pão e vinho
 
 ## Base
 - Escritura: Gn 14:18-20 (rei de Salém, sacerdote do Deus altíssimo, pão e vinho, bênção); Sl 110:4; Hb 7:1-3

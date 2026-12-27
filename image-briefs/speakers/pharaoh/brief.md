@@ -11,6 +11,8 @@ Corpo: forte, ombros largos
 Barba: rosto raspado; barba postiça curta e retangular presa ao queixo
 Roupas e acessórios: nemes de linho listrado em ouro e azul, com o uraeus (cobra erguida) na testa; peito nu sob um largo colar (wesekh) de contas azuis, verdes e douradas
 Expressão: grave e severa, olhar cansado de rei
+Pessoas: 1
+Desenho: de frente, simétrico e imóvel como estátua, rosto grande | nemes listrado abrindo dos dois lados, uraeus na testa, barba postiça reta, orelhas grandes | parede turquesa do palácio com colunas de papiro | marca: rosto raspado e severo, bolsas sob os olhos, colar largo
 
 ## Base
 - Escritura: Gn 12:15-20 (Faraó leva Sarai à sua casa e a devolve a Abrão)

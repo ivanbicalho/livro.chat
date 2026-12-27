@@ -4,13 +4,15 @@
 Papel: companheira de Adão, "mãe de todos os viventes"
 Idade no retrato: mulher jovem, cerca de 25 anos
 Pele: morena dourada, tom de terra aquecido pelo sol, um pouco mais clara que a de Adão
-Cabelo: preto, longo e ondulado, solto sobre os ombros, sem enfeites
+Cabelo: preto, muito longo e ondulado, repartido de lado, solto e levado pelo vento, sem enfeites
 Olhos: castanho-escuros, grandes, vivos
 Rosto: traços do Oriente Próximo; rosto oval, sobrancelhas escuras e cheias, lábios cheios, sem marcas de idade
 Corpo: esguio e saudável
 Barba: nenhuma
 Roupas e acessórios: túnica simples de pele de animal, cobrindo os ombros até o pescoço; sem joias, sem auréola
-Expressão: serena e pensativa, olhar sincero
+Expressão: serena e pensativa, olhar sincero, queixo apoiado na mão
+Pessoas: 1
+Desenho: três quartos à esquerda, cabeça inclinada, queixo apoiado na mão | cabelo preto muito longo voando para a direita | rio e palmeiras num amanhecer cor de pêssego | marca: jovem pensativa com o cabelo solto ao vento
 
 ## Base
 - Escritura: Gn 2:22 (formada da costela de Adão); Gn 3:20 ("mãe de todos os viventes"); Gn 3:21 (túnicas de peles)

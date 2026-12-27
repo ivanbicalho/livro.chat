@@ -10,7 +10,10 @@ Rosto: traços semitas; nariz forte e aquilino, rugas fundas ao redor dos olhos,
 Corpo: alto, ombros largos, um pouco magro
 Barba: longa e cheia, grisalha com fios ainda escuros, aparada em ponta
 Roupas e acessórios: manto de lã com faixas coloridas (vermelho-ferrugem, azul e creme) e barra franjada; pano de cabeça de lã clara preso por uma fita escura
-Expressão: serena e confiante, olhar de quem espera uma promessa
+Objeto: cajado de pastor, curvo no alto
+Expressão: serena e confiante, olhos nas estrelas, olhar de quem espera uma promessa
+Pessoas: 1
+Desenho: três quartos à esquerda, rosto voltado para o céu, mão no peito | pano de cabeça claro com fita escura, cajado curvo à direita, manto listrado | noite estrelada com tenda, luz de fogueira por baixo | marca: olha as estrelas da promessa
 
 ## Base
 - Escritura: Gn 11:31 (de Ur dos caldeus); Gn 12:4 (75 anos ao sair de Harã); Gn 13:2 (riquíssimo em gado, prata e ouro); Gn 13:18 (vive em tendas)
