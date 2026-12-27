@@ -4,13 +4,16 @@
 Papel: patriarca e lavrador que sofre com a terra amaldiçoada; pai de Noé
 Idade no retrato: idoso, aparência de cerca de 65 anos
 Pele: morena, curtida pelo sol e pelo trabalho
-Cabelo: grisalho, longo até a nuca, ralo no alto da cabeça
+Cabelo: grisalho, calvo no alto da cabeça, com tufos ralos e longos dos lados até a nuca
 Olhos: castanho-escuros, cansados mas esperançosos
 Rosto: traços do Oriente Próximo; rugas fundas na testa e ao redor dos olhos, maçãs do rosto marcadas
 Corpo: magro e resistente, ombros um pouco curvados
 Barba: longa e cheia, grisalha, quase branca
 Roupas e acessórios: túnica simples de lã crua cor de terra, manto marrom sobre um ombro; sem joias
-Expressão: cansada e serena, um leve sorriso de esperança
+Objeto: bastão de cavar, com travessa no alto, onde apoia as duas mãos
+Expressão: cansada e serena, olhos para o alto, um leve sorriso de esperança
+Pessoas: 1
+Desenho: três quartos à direita, costas curvadas, olhar para o alto | calva alta e barba branca comprida, mãos empilhadas sobre um bastão de cavar | campo com espinheiros numa manhã clara | marca: velho lavrador magro apoiado no bastão
 
 ## Base
 - Escritura: Gn 5:28-31 (gerou Noé aos 182 anos; viveu 777 anos); Gn 5:29 ("Este nos aliviará ... do trabalho de nossas mãos, por causa da terra que o SENHOR amaldiçoou")
