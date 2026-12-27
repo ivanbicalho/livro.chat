@@ -1,1189 +1,890 @@
-[x] genesis 1
-[x] genesis 2
-[x] genesis 3
-[x] genesis 4
-[x] genesis 5
-[x] genesis 6
-[x] genesis 7
-[x] genesis 8
-[x] genesis 9
-[x] genesis 10
-[x] genesis 11
-[x] genesis 12
-[x] genesis 13
-[x] genesis 14
-[x] genesis 15
-[x] genesis 16
-[x] genesis 17
-[x] genesis 18
-[x] genesis 19
-[x] genesis 20
-[x] genesis 21
-[x] genesis 22
-[x] genesis 23
-[x] genesis 24
-[x] genesis 25
-[x] genesis 26
-[x] genesis 27
-[x] genesis 28
-[x] genesis 29
-[x] genesis 30
-[x] genesis 31
-[x] genesis 32
-[x] genesis 33
-[x] genesis 34
-[x] genesis 35
-[x] genesis 36
-[x] genesis 37
-[x] genesis 38
-[x] genesis 39
-[x] genesis 40
-[x] genesis 41
-[x] genesis 42
-[x] genesis 43
-[x] genesis 44
-[x] genesis 45
-[x] genesis 46
-[x] genesis 47
-[x] genesis 48
-[x] genesis 49
-[x] genesis 50
-[x] exodo 1
-[x] exodo 2
-[x] exodo 3
-[x] exodo 4
-[x] exodo 5
-[x] exodo 6
-[x] exodo 7
-[x] exodo 8
-[x] exodo 9
-[x] exodo 10
-[x] exodo 11
-[x] exodo 12
-[x] exodo 13
-[x] exodo 14
-[x] exodo 15
-[x] exodo 16
-[x] exodo 17
-[x] exodo 18
-[x] exodo 19
-[x] exodo 20
-[x] exodo 21
-[x] exodo 22
-[x] exodo 23
-[x] exodo 24
-[x] exodo 25
-[x] exodo 26
-[x] exodo 27
-[x] exodo 28
-[x] exodo 29
-[x] exodo 30
-[x] exodo 31
-[x] exodo 32
-[x] exodo 33
-[x] exodo 34
-[x] exodo 35
-[x] exodo 36
-[x] exodo 37
-[x] exodo 38
-[x] exodo 39
-[x] exodo 40
-[x] levitico 1
-[x] levitico 2
-[x] levitico 3
-[x] levitico 4
-[x] levitico 5
-[x] levitico 6
-[x] levitico 7
-[x] levitico 8
-[x] levitico 9
-[x] levitico 10
-[x] levitico 11
-[x] levitico 12
-[x] levitico 13
-[x] levitico 14
-[x] levitico 15
-[x] levitico 16
-[x] levitico 17
-[x] levitico 18
-[x] levitico 19
-[x] levitico 20
-[x] levitico 21
-[x] levitico 22
-[x] levitico 23
-[x] levitico 24
-[x] levitico 25
-[x] levitico 26
-[x] levitico 27
-[x] numeros 1
-[x] numeros 2
-[x] numeros 3
-[x] numeros 4
-[x] numeros 5
-[x] numeros 6
-[x] numeros 7
-[x] numeros 8
-[x] numeros 9
-[x] numeros 10
-[x] numeros 11
-[x] numeros 12
-[x] numeros 13
-[x] numeros 14
-[x] numeros 15
-[x] numeros 16
-[x] numeros 17
-[x] numeros 18
-[x] numeros 19
-[x] numeros 20
-[x] numeros 21
-[x] numeros 22
-[x] numeros 23
-[x] numeros 24
-[x] numeros 25
-[x] numeros 26
-[x] numeros 27
-[x] numeros 28
-[x] numeros 29
-[x] numeros 30
-[x] numeros 31
-[x] numeros 32
-[x] numeros 33
-[x] numeros 34
-[x] numeros 35
-[x] numeros 36
-[x] deuteronomio 1
-[x] deuteronomio 2
-[x] deuteronomio 3
-[x] deuteronomio 4
-[x] deuteronomio 5
-[x] deuteronomio 6
-[x] deuteronomio 7
-[x] deuteronomio 8
-[x] deuteronomio 9
-[x] deuteronomio 10
-[x] deuteronomio 11
-[x] deuteronomio 12
-[x] deuteronomio 13
-[x] deuteronomio 14
-[x] deuteronomio 15
-[x] deuteronomio 16
-[x] deuteronomio 17
-[x] deuteronomio 18
-[x] deuteronomio 19
-[x] deuteronomio 20
-[x] deuteronomio 21
-[x] deuteronomio 22
-[x] deuteronomio 23
-[x] deuteronomio 24
-[x] deuteronomio 25
-[x] deuteronomio 26
-[x] deuteronomio 27
-[x] deuteronomio 28
-[x] deuteronomio 29
-[x] deuteronomio 30
-[x] deuteronomio 31
-[x] deuteronomio 32
-[x] deuteronomio 33
-[x] deuteronomio 34
-[x] josue 1
-[x] josue 2
-[x] josue 3
-[x] josue 4
-[x] josue 5
-[x] josue 6
-[x] josue 7
-[x] josue 8
-[x] josue 9
-[x] josue 10
-[x] josue 11
-[x] josue 12
-[x] josue 13
-[x] josue 14
-[x] josue 15
-[x] josue 16
-[x] josue 17
-[x] josue 18
-[x] josue 19
-[x] josue 20
-[x] josue 21
-[x] josue 22
-[x] josue 23
-[x] josue 24
-[x] juizes 1
-[x] juizes 2
-[x] juizes 3
-[x] juizes 4
-[x] juizes 5
-[x] juizes 6
-[x] juizes 7
-[x] juizes 8
-[x] juizes 9
-[x] juizes 10
-[x] juizes 11
-[x] juizes 12
-[x] juizes 13
-[x] juizes 14
-[x] juizes 15
-[x] juizes 16
-[x] juizes 17
-[x] juizes 18
-[x] juizes 19
-[x] juizes 20
-[x] juizes 21
-[x] rute 1
-[x] rute 2
-[x] rute 3
-[x] rute 4
-[x] 1samuel 1
-[x] 1samuel 2
-[x] 1samuel 3
-[x] 1samuel 4
-[x] 1samuel 5
-[x] 1samuel 6
-[x] 1samuel 7
-[x] 1samuel 8
-[x] 1samuel 9
-[x] 1samuel 10
-[x] 1samuel 11
-[x] 1samuel 12
-[x] 1samuel 13
-[x] 1samuel 14
-[x] 1samuel 15
-[x] 1samuel 16
-[x] 1samuel 17
-[x] 1samuel 18
-[x] 1samuel 19
-[x] 1samuel 20
-[x] 1samuel 21
-[x] 1samuel 22
-[x] 1samuel 23
-[x] 1samuel 24
-[x] 1samuel 25
-[x] 1samuel 26
-[x] 1samuel 27
-[x] 1samuel 28
-[x] 1samuel 29
-[x] 1samuel 30
-[x] 1samuel 31
-[x] 2samuel 1
-[x] 2samuel 2
-[x] 2samuel 3
-[x] 2samuel 4
-[x] 2samuel 5
-[x] 2samuel 6
-[x] 2samuel 7
-[x] 2samuel 8
-[x] 2samuel 9
-[x] 2samuel 10
-[x] 2samuel 11
-[x] 2samuel 12
-[x] 2samuel 13
-[x] 2samuel 14
-[x] 2samuel 15
-[x] 2samuel 16
-[x] 2samuel 17
-[x] 2samuel 18
-[x] 2samuel 19
-[x] 2samuel 20
-[x] 2samuel 21
-[x] 2samuel 22
-[x] 2samuel 23
-[x] 2samuel 24
-[x] 1reis 1
-[x] 1reis 2
-[x] 1reis 3
-[x] 1reis 4
-[x] 1reis 5
-[x] 1reis 6
-[x] 1reis 7
-[x] 1reis 8
-[x] 1reis 9
-[x] 1reis 10
-[x] 1reis 11
-[x] 1reis 12
-[x] 1reis 13
-[x] 1reis 14
-[x] 1reis 15
-[x] 1reis 16
-[x] 1reis 17
-[x] 1reis 18
-[x] 1reis 19
-[x] 1reis 20
-[x] 1reis 21
-[x] 1reis 22
-[x] 2reis 1
-[x] 2reis 2
-[x] 2reis 3
-[x] 2reis 4
-[x] 2reis 5
-[x] 2reis 6
-[x] 2reis 7
-[x] 2reis 8
-[x] 2reis 9
-[x] 2reis 10
-[x] 2reis 11
-[x] 2reis 12
-[x] 2reis 13
-[x] 2reis 14
-[x] 2reis 15
-[x] 2reis 16
-[x] 2reis 17
-[x] 2reis 18
-[x] 2reis 19
-[x] 2reis 20
-[x] 2reis 21
-[x] 2reis 22
-[x] 2reis 23
-[x] 2reis 24
-[x] 2reis 25
-[x] 1cronicas 1
-[x] 1cronicas 2
-[x] 1cronicas 3
-[x] 1cronicas 4
-[x] 1cronicas 5
-[x] 1cronicas 6
-[x] 1cronicas 7
-[x] 1cronicas 8
-[x] 1cronicas 9
-[x] 1cronicas 10
-[x] 1cronicas 11
-[x] 1cronicas 12
-[x] 1cronicas 13
-[x] 1cronicas 14
-[x] 1cronicas 15
-[x] 1cronicas 16
-[x] 1cronicas 17
-[x] 1cronicas 18
-[x] 1cronicas 19
-[x] 1cronicas 20
-[x] 1cronicas 21
-[x] 1cronicas 22
-[x] 1cronicas 23
-[x] 1cronicas 24
-[x] 1cronicas 25
-[x] 1cronicas 26
-[x] 1cronicas 27
-[x] 1cronicas 28
-[x] 1cronicas 29
-[x] 2cronicas 1
-[x] 2cronicas 2
-[x] 2cronicas 3
-[x] 2cronicas 4
-[x] 2cronicas 5
-[x] 2cronicas 6
-[x] 2cronicas 7
-[x] 2cronicas 8
-[x] 2cronicas 9
-[x] 2cronicas 10
-[x] 2cronicas 11
-[x] 2cronicas 12
-[x] 2cronicas 13
-[x] 2cronicas 14
-[x] 2cronicas 15
-[x] 2cronicas 16
-[x] 2cronicas 17
-[x] 2cronicas 18
-[x] 2cronicas 19
-[x] 2cronicas 20
-[x] 2cronicas 21
-[x] 2cronicas 22
-[x] 2cronicas 23
-[x] 2cronicas 24
-[x] 2cronicas 25
-[x] 2cronicas 26
-[x] 2cronicas 27
-[x] 2cronicas 28
-[x] 2cronicas 29
-[x] 2cronicas 30
-[x] 2cronicas 31
-[x] 2cronicas 32
-[x] 2cronicas 33
-[x] 2cronicas 34
-[x] 2cronicas 35
-[x] 2cronicas 36
-[x] esdras 1
-[x] esdras 2
-[x] esdras 3
-[x] esdras 4
-[x] esdras 5
-[x] esdras 6
-[x] esdras 7
-[x] esdras 8
-[x] esdras 9
-[x] esdras 10
-[x] neemias 1
-[x] neemias 2
-[x] neemias 3
-[x] neemias 4
-[x] neemias 5
-[x] neemias 6
-[x] neemias 7
-[x] neemias 8
-[x] neemias 9
-[x] neemias 10
-[x] neemias 11
-[x] neemias 12
-[x] neemias 13
-[x] ester 1
-[x] ester 2
-[x] ester 3
-[x] ester 4
-[x] ester 5
-[x] ester 6
-[x] ester 7
-[x] ester 8
-[x] ester 9
-[x] ester 10
-[x] jo 1
-[x] jo 2
-[x] jo 3
-[x] jo 4
-[x] jo 5
-[x] jo 6
-[x] jo 7
-[x] jo 8
-[x] jo 9
-[x] jo 10
-[x] jo 11
-[x] jo 12
-[x] jo 13
-[x] jo 14
-[x] jo 15
-[x] jo 16
-[x] jo 17
-[x] jo 18
-[x] jo 19
-[x] jo 20
-[x] jo 21
-[x] jo 22
-[x] jo 23
-[x] jo 24
-[x] jo 25
-[x] jo 26
-[x] jo 27
-[x] jo 28
-[x] jo 29
-[x] jo 30
-[x] jo 31
-[x] jo 32
-[x] jo 33
-[x] jo 34
-[x] jo 35
-[x] jo 36
-[x] jo 37
-[x] jo 38
-[x] jo 39
-[x] jo 40
-[x] jo 41
-[x] jo 42
-[x] salmos 1
-[x] salmos 2
-[x] salmos 3
-[x] salmos 4
-[x] salmos 5
-[x] salmos 6
-[x] salmos 7
-[x] salmos 8
-[x] salmos 9
-[x] salmos 10
-[x] salmos 11
-[x] salmos 12
-[x] salmos 13
-[x] salmos 14
-[x] salmos 15
-[x] salmos 16
-[x] salmos 17
-[x] salmos 18
-[x] salmos 19
-[x] salmos 20
-[x] salmos 21
-[x] salmos 22
-[x] salmos 23
-[x] salmos 24
-[x] salmos 25
-[x] salmos 26
-[x] salmos 27
-[x] salmos 28
-[x] salmos 29
-[x] salmos 30
-[x] salmos 31
-[x] salmos 32
-[x] salmos 33
-[x] salmos 34
-[x] salmos 35
-[x] salmos 36
-[x] salmos 37
-[x] salmos 38
-[x] salmos 39
-[x] salmos 40
-[x] salmos 41
-[x] salmos 42
-[x] salmos 43
-[x] salmos 44
-[x] salmos 45
-[x] salmos 46
-[x] salmos 47
-[x] salmos 48
-[x] salmos 49
-[x] salmos 50
-[x] salmos 51
-[x] salmos 52
-[x] salmos 53
-[x] salmos 54
-[x] salmos 55
-[x] salmos 56
-[x] salmos 57
-[x] salmos 58
-[x] salmos 59
-[x] salmos 60
-[x] salmos 61
-[x] salmos 62
-[x] salmos 63
-[x] salmos 64
-[x] salmos 65
-[x] salmos 66
-[x] salmos 67
-[x] salmos 68
-[x] salmos 69
-[x] salmos 70
-[x] salmos 71
-[x] salmos 72
-[x] salmos 73
-[x] salmos 74
-[x] salmos 75
-[x] salmos 76
-[x] salmos 77
-[x] salmos 78
-[x] salmos 79
-[x] salmos 80
-[x] salmos 81
-[x] salmos 82
-[x] salmos 83
-[x] salmos 84
-[x] salmos 85
-[x] salmos 86
-[x] salmos 87
-[x] salmos 88
-[x] salmos 89
-[x] salmos 90
-[x] salmos 91
-[x] salmos 92
-[x] salmos 93
-[x] salmos 94
-[x] salmos 95
-[x] salmos 96
-[x] salmos 97
-[x] salmos 98
-[x] salmos 99
-[x] salmos 100
-[x] salmos 101
-[x] salmos 102
-[x] salmos 103
-[x] salmos 104
-[x] salmos 105
-[x] salmos 106
-[x] salmos 107
-[x] salmos 108
-[x] salmos 109
-[x] salmos 110
-[x] salmos 111
-[x] salmos 112
-[x] salmos 113
-[x] salmos 114
-[x] salmos 115
-[x] salmos 116
-[x] salmos 117
-[x] salmos 118
-[x] salmos 119
-[x] salmos 120
-[x] salmos 121
-[x] salmos 122
-[x] salmos 123
-[x] salmos 124
-[x] salmos 125
-[x] salmos 126
-[x] salmos 127
-[x] salmos 128
-[x] salmos 129
-[x] salmos 130
-[x] salmos 131
-[x] salmos 132
-[x] salmos 133
-[x] salmos 134
-[x] salmos 135
-[x] salmos 136
-[x] salmos 137
-[x] salmos 138
-[x] salmos 139
-[x] salmos 140
-[x] salmos 141
-[x] salmos 142
-[x] salmos 143
-[x] salmos 144
-[x] salmos 145
-[x] salmos 146
-[x] salmos 147
-[x] salmos 148
-[x] salmos 149
-[x] salmos 150
-[x] proverbios 1
-[x] proverbios 2
-[x] proverbios 3
-[x] proverbios 4
-[x] proverbios 5
-[x] proverbios 6
-[x] proverbios 7
-[x] proverbios 8
-[x] proverbios 9
-[x] proverbios 10
-[x] proverbios 11
-[x] proverbios 12
-[x] proverbios 13
-[x] proverbios 14
-[x] proverbios 15
-[x] proverbios 16
-[x] proverbios 17
-[x] proverbios 18
-[x] proverbios 19
-[x] proverbios 20
-[x] proverbios 21
-[x] proverbios 22
-[x] proverbios 23
-[x] proverbios 24
-[x] proverbios 25
-[x] proverbios 26
-[x] proverbios 27
-[x] proverbios 28
-[x] proverbios 29
-[x] proverbios 30
-[x] proverbios 31
-[x] eclesiastes 1
-[x] eclesiastes 2
-[x] eclesiastes 3
-[x] eclesiastes 4
-[x] eclesiastes 5
-[x] eclesiastes 6
-[x] eclesiastes 7
-[x] eclesiastes 8
-[x] eclesiastes 9
-[x] eclesiastes 10
-[x] eclesiastes 11
-[x] eclesiastes 12
-[x] canticos 1
-[x] canticos 2
-[x] canticos 3
-[x] canticos 4
-[x] canticos 5
-[x] canticos 6
-[x] canticos 7
-[x] canticos 8
-[x] isaias 1
-[x] isaias 2
-[x] isaias 3
-[x] isaias 4
-[x] isaias 5
-[x] isaias 6
-[x] isaias 7
-[x] isaias 8
-[x] isaias 9
-[x] isaias 10
-[x] isaias 11
-[x] isaias 12
-[x] isaias 13
-[x] isaias 14
-[x] isaias 15
-[x] isaias 16
-[x] isaias 17
-[x] isaias 18
-[x] isaias 19
-[x] isaias 20
-[x] isaias 21
-[x] isaias 22
-[x] isaias 23
-[x] isaias 24
-[x] isaias 25
-[x] isaias 26
-[x] isaias 27
-[x] isaias 28
-[x] isaias 29
-[x] isaias 30
-[x] isaias 31
-[x] isaias 32
-[x] isaias 33
-[x] isaias 34
-[x] isaias 35
-[x] isaias 36
-[x] isaias 37
-[x] isaias 38
-[x] isaias 39
-[x] isaias 40
-[x] isaias 41
-[x] isaias 42
-[x] isaias 43
-[x] isaias 44
-[x] isaias 45
-[x] isaias 46
-[x] isaias 47
-[x] isaias 48
-[x] isaias 49
-[x] isaias 50
-[x] isaias 51
-[x] isaias 52
-[x] isaias 53
-[x] isaias 54
-[x] isaias 55
-[x] isaias 56
-[x] isaias 57
-[x] isaias 58
-[x] isaias 59
-[x] isaias 60
-[x] isaias 61
-[x] isaias 62
-[x] isaias 63
-[x] isaias 64
-[x] isaias 65
-[x] isaias 66
-[x] jeremias 1
-[x] jeremias 2
-[x] jeremias 3
-[x] jeremias 4
-[x] jeremias 5
-[x] jeremias 6
-[x] jeremias 7
-[x] jeremias 8
-[x] jeremias 9
-[x] jeremias 10
-[x] jeremias 11
-[x] jeremias 12
-[x] jeremias 13
-[x] jeremias 14
-[x] jeremias 15
-[x] jeremias 16
-[x] jeremias 17
-[x] jeremias 18
-[x] jeremias 19
-[x] jeremias 20
-[x] jeremias 21
-[x] jeremias 22
-[x] jeremias 23
-[x] jeremias 24
-[x] jeremias 25
-[x] jeremias 26
-[x] jeremias 27
-[x] jeremias 28
-[x] jeremias 29
-[x] jeremias 30
-[x] jeremias 31
-[x] jeremias 32
-[x] jeremias 33
-[x] jeremias 34
-[x] jeremias 35
-[x] jeremias 36
-[x] jeremias 37
-[x] jeremias 38
-[x] jeremias 39
-[x] jeremias 40
-[x] jeremias 41
-[x] jeremias 42
-[x] jeremias 43
-[x] jeremias 44
-[x] jeremias 45
-[x] jeremias 46
-[x] jeremias 47
-[x] jeremias 48
-[x] jeremias 49
-[x] jeremias 50
-[x] jeremias 51
-[x] jeremias 52
-[x] lamentacoes 1
-[x] lamentacoes 2
-[x] lamentacoes 3
-[x] lamentacoes 4
-[x] lamentacoes 5
-[x] ezequiel 1
-[x] ezequiel 2
-[x] ezequiel 3
-[x] ezequiel 4
-[x] ezequiel 5
-[x] ezequiel 6
-[x] ezequiel 7
-[x] ezequiel 8
-[x] ezequiel 9
-[x] ezequiel 10
-[x] ezequiel 11
-[x] ezequiel 12
-[x] ezequiel 13
-[x] ezequiel 14
-[x] ezequiel 15
-[x] ezequiel 16
-[x] ezequiel 17
-[x] ezequiel 18
-[x] ezequiel 19
-[x] ezequiel 20
-[x] ezequiel 21
-[x] ezequiel 22
-[x] ezequiel 23
-[x] ezequiel 24
-[x] ezequiel 25
-[x] ezequiel 26
-[x] ezequiel 27
-[x] ezequiel 28
-[x] ezequiel 29
-[x] ezequiel 30
-[x] ezequiel 31
-[x] ezequiel 32
-[x] ezequiel 33
-[x] ezequiel 34
-[x] ezequiel 35
-[x] ezequiel 36
-[x] ezequiel 37
-[x] ezequiel 38
-[x] ezequiel 39
-[x] ezequiel 40
-[x] ezequiel 41
-[x] ezequiel 42
-[x] ezequiel 43
-[x] ezequiel 44
-[x] ezequiel 45
-[x] ezequiel 46
-[x] ezequiel 47
-[x] ezequiel 48
-[x] daniel 1
-[x] daniel 2
-[x] daniel 3
-[x] daniel 4
-[x] daniel 5
-[x] daniel 6
-[x] daniel 7
-[x] daniel 8
-[x] daniel 9
-[x] daniel 10
-[x] daniel 11
-[x] daniel 12
-[x] oseias 1
-[x] oseias 2
-[x] oseias 3
-[x] oseias 4
-[x] oseias 5
-[x] oseias 6
-[x] oseias 7
-[x] oseias 8
-[x] oseias 9
-[x] oseias 10
-[x] oseias 11
-[x] oseias 12
-[x] oseias 13
-[x] oseias 14
-[x] joel 1
-[x] joel 2
-[x] joel 3
-[x] amos 1
-[x] amos 2
-[x] amos 3
-[x] amos 4
-[x] amos 5
-[x] amos 6
-[x] amos 7
-[x] amos 8
-[x] amos 9
-[x] obadias 1
-[x] jonas 1
-[x] jonas 2
-[x] jonas 3
-[x] jonas 4
-[x] miqueias 1
-[x] miqueias 2
-[x] miqueias 3
-[x] miqueias 4
-[x] miqueias 5
-[x] miqueias 6
-[x] miqueias 7
-[x] naum 1
-[x] naum 2
-[x] naum 3
-[x] habacuque 1
-[x] habacuque 2
-[x] habacuque 3
-[x] sofonias 1
-[x] sofonias 2
-[x] sofonias 3
-[x] ageu 1
-[x] ageu 2
-[x] zacarias 1
-[x] zacarias 2
-[x] zacarias 3
-[x] zacarias 4
-[x] zacarias 5
-[x] zacarias 6
-[x] zacarias 7
-[x] zacarias 8
-[x] zacarias 9
-[x] zacarias 10
-[x] zacarias 11
-[x] zacarias 12
-[x] zacarias 13
-[x] zacarias 14
-[x] malaquias 1
-[x] malaquias 2
-[x] malaquias 3
-[x] malaquias 4
-[x] mateus 1
-[x] mateus 2
-[x] mateus 3
-[x] mateus 4
-[x] mateus 5
-[x] mateus 6
-[x] mateus 7
-[x] mateus 8
-[x] mateus 9
-[x] mateus 10
-[x] mateus 11
-[x] mateus 12
-[x] mateus 13
-[x] mateus 14
-[x] mateus 15
-[x] mateus 16
-[x] mateus 17
-[x] mateus 18
-[x] mateus 19
-[x] mateus 20
-[x] mateus 21
-[x] mateus 22
-[x] mateus 23
-[x] mateus 24
-[x] mateus 25
-[x] mateus 26
-[x] mateus 27
-[x] mateus 28
-[x] marcos 1
-[x] marcos 2
-[x] marcos 3
-[x] marcos 4
-[x] marcos 5
-[x] marcos 6
-[x] marcos 7
-[x] marcos 8
-[x] marcos 9
-[x] marcos 10
-[x] marcos 11
-[x] marcos 12
-[x] marcos 13
-[x] marcos 14
-[x] marcos 15
-[x] marcos 16
-[x] lucas 1
-[x] lucas 2
-[x] lucas 3
-[x] lucas 4
-[x] lucas 5
-[x] lucas 6
-[x] lucas 7
-[x] lucas 8
-[x] lucas 9
-[x] lucas 10
-[x] lucas 11
-[x] lucas 12
-[x] lucas 13
-[x] lucas 14
-[x] lucas 15
-[x] lucas 16
-[x] lucas 17
-[x] lucas 18
-[x] lucas 19
-[x] lucas 20
-[x] lucas 21
-[x] lucas 22
-[x] lucas 23
-[x] lucas 24
-[x] joao 1
-[x] joao 2
-[x] joao 3
-[x] joao 4
-[x] joao 5
-[x] joao 6
-[x] joao 7
-[x] joao 8
-[x] joao 9
-[x] joao 10
-[x] joao 11
-[x] joao 12
-[x] joao 13
-[x] joao 14
-[x] joao 15
-[x] joao 16
-[x] joao 17
-[x] joao 18
-[x] joao 19
-[x] joao 20
-[x] joao 21
-[x] atos 1
-[x] atos 2
-[x] atos 3
-[x] atos 4
-[x] atos 5
-[x] atos 6
-[x] atos 7
-[x] atos 8
-[x] atos 9
-[x] atos 10
-[x] atos 11
-[x] atos 12
-[x] atos 13
-[x] atos 14
-[x] atos 15
-[x] atos 16
-[x] atos 17
-[x] atos 18
-[x] atos 19
-[x] atos 20
-[x] atos 21
-[x] atos 22
-[x] atos 23
-[x] atos 24
-[x] atos 25
-[x] atos 26
-[x] atos 27
-[x] atos 28
-[x] romanos 1
-[x] romanos 2
-[x] romanos 3
-[x] romanos 4
-[x] romanos 5
-[x] romanos 6
-[x] romanos 7
-[x] romanos 8
-[x] romanos 9
-[x] romanos 10
-[x] romanos 11
-[x] romanos 12
-[x] romanos 13
-[x] romanos 14
-[x] romanos 15
-[x] romanos 16
-[x] 1corintios 1
-[x] 1corintios 2
-[x] 1corintios 3
-[x] 1corintios 4
-[x] 1corintios 5
-[x] 1corintios 6
-[x] 1corintios 7
-[x] 1corintios 8
-[x] 1corintios 9
-[x] 1corintios 10
-[x] 1corintios 11
-[x] 1corintios 12
-[x] 1corintios 13
-[x] 1corintios 14
-[x] 1corintios 15
-[x] 1corintios 16
-[x] 2corintios 1
-[x] 2corintios 2
-[x] 2corintios 3
-[x] 2corintios 4
-[x] 2corintios 5
-[x] 2corintios 6
-[x] 2corintios 7
-[x] 2corintios 8
-[x] 2corintios 9
-[x] 2corintios 10
-[x] 2corintios 11
-[x] 2corintios 12
-[x] 2corintios 13
-[x] galatas 1
-[x] galatas 2
-[x] galatas 3
-[x] galatas 4
-[x] galatas 5
-[x] galatas 6
-[x] efesios 1
-[x] efesios 2
-[x] efesios 3
-[x] efesios 4
-[x] efesios 5
-[x] efesios 6
-[x] filipenses 1
-[x] filipenses 2
-[x] filipenses 3
-[x] filipenses 4
-[x] colossenses 1
-[x] colossenses 2
-[x] colossenses 3
-[x] colossenses 4
-[x] 1tessalonicenses 1
-[x] 1tessalonicenses 2
-[x] 1tessalonicenses 3
-[x] 1tessalonicenses 4
-[x] 1tessalonicenses 5
-[x] 2tessalonicenses 1
-[x] 2tessalonicenses 2
-[x] 2tessalonicenses 3
-[x] 1timoteo 1
-[x] 1timoteo 2
-[x] 1timoteo 3
-[x] 1timoteo 4
-[x] 1timoteo 5
-[x] 1timoteo 6
-[x] 2timoteo 1
-[x] 2timoteo 2
-[x] 2timoteo 3
-[x] 2timoteo 4
-[x] tito 1
-[x] tito 2
-[x] tito 3
-[x] filemom 1
-[x] hebreus 1
-[x] hebreus 2
-[x] hebreus 3
-[x] hebreus 4
-[x] hebreus 5
-[x] hebreus 6
-[x] hebreus 7
-[x] hebreus 8
-[x] hebreus 9
-[x] hebreus 10
-[x] hebreus 11
-[x] hebreus 12
-[x] hebreus 13
-[x] tiago 1
-[x] tiago 2
-[x] tiago 3
-[x] tiago 4
-[x] tiago 5
-[x] 1pedro 1
-[x] 1pedro 2
-[x] 1pedro 3
-[x] 1pedro 4
-[x] 1pedro 5
-[x] 2pedro 1
-[x] 2pedro 2
-[x] 2pedro 3
-[x] 1joao 1
-[x] 1joao 2
-[x] 1joao 3
-[x] 1joao 4
-[x] 1joao 5
-[x] 2joao 1
-[x] 3joao 1
-[x] judas 1
-[x] apocalipse 1
-[x] apocalipse 2
-[x] apocalipse 3
-[x] apocalipse 4
-[x] apocalipse 5
-[x] apocalipse 6
-[x] apocalipse 7
-[x] apocalipse 8
-[x] apocalipse 9
-[x] apocalipse 10
-[x] apocalipse 11
-[x] apocalipse 12
-[x] apocalipse 13
-[x] apocalipse 14
-[x] apocalipse 15
-[x] apocalipse 16
-[x] apocalipse 17
-[x] apocalipse 18
-[x] apocalipse 19
-[x] apocalipse 20
-[x] apocalipse 21
-[x] apocalipse 22
+[ ] speaker god
+[ ] speaker adam
+[ ] speaker serpent
+[ ] speaker eve
+[ ] speaker cain
+[ ] speaker lamech_cain
+[ ] speaker lamech
+[ ] speaker noah
+[ ] speaker people
+[ ] speaker abraham
+[ ] speaker pharaoh
+[ ] speaker melchizedek
+[ ] speaker king_sodom
+[ ] speaker sarah
+[ ] speaker angel
+[ ] speaker hagar
+[ ] speaker angels
+[ ] speaker lot
+[ ] speaker sodomites
+[ ] speaker lot_daughter
+[ ] speaker abimelech
+[ ] speaker abimelech_party
+[ ] speaker isaac
+[ ] speaker hittites
+[ ] speaker ephron
+[ ] speaker servant
+[ ] speaker rebekah
+[ ] speaker laban
+[ ] speaker rebekah_family
+[ ] speaker esau
+[ ] speaker jacob
+[ ] speaker gerar_herdsmen
+[ ] speaker isaac_servants
+[ ] speaker haran_shepherds
+[ ] speaker leah
+[ ] speaker rachel
+[ ] speaker laban_sons
+[ ] speaker rachel_leah
+[ ] speaker jacob_messengers
+[ ] speaker wrestler
+[ ] speaker shechem
+[ ] speaker hamor
+[ ] speaker jacob_sons
+[ ] speaker hamor_shechem
+[ ] speaker simeon_levi
+[ ] speaker midwife
+[ ] speaker joseph
+[ ] speaker field_man
+[ ] speaker reuben
+[ ] speaker judah
+[ ] speaker tamar
+[ ] speaker hirah
+[ ] speaker timnah_men
+[ ] speaker potiphar_wife
+[ ] speaker cupbearer_baker
+[ ] speaker cupbearer
+[ ] speaker baker
+[ ] speaker steward
+[ ] speaker egyptians
+[ ] speaker canaanites
+[ ] speaker pharaoh_oppression
+[ ] speaker midwives
+[ ] speaker pharaoh_daughter
+[ ] speaker miriam
+[ ] speaker moses
+[ ] speaker hebrew_man
+[ ] speaker jethro
+[ ] speaker jethro_daughters
+[ ] speaker zipporah
+[ ] speaker moses_aaron
+[ ] speaker pharaoh_exodus
+[ ] speaker taskmasters
+[ ] speaker israelite_foremen
+[ ] speaker magicians
+[ ] speaker pharaoh_servants
+[ ] speaker egyptians_exodus
+[ ] speaker pharaoh_court
+[ ] speaker israelites
+[ ] speaker egyptian_army
+[ ] speaker moses_israelites
+[ ] speaker calf_worshippers
+[ ] speaker aaron
+[ ] speaker joshua
+[ ] speaker craftsmen
+[ ] speaker unclean_men
+[ ] speaker hobab
+[ ] speaker young_messenger
+[ ] speaker miriam_aaron
+[ ] speaker spies
+[ ] speaker caleb
+[ ] speaker ten_spies
+[ ] speaker joshua_caleb
+[ ] speaker korah_party
+[ ] speaker dathan_abiram
+[ ] speaker israel_envoys
+[ ] speaker king_edom
+[ ] speaker proverbists
+[ ] speaker moab
+[ ] speaker balak
+[ ] speaker balaam
+[ ] speaker balak_princes
+[ ] speaker balak_nobles
+[ ] speaker balaam_donkey
+[ ] speaker moses_eleazar
+[ ] speaker zelophehad_daughters
+[ ] speaker eleazar
+[ ] speaker army_commanders
+[ ] speaker gad_reuben
+[ ] speaker gilead_chiefs
+[ ] speaker moses_elders
+[ ] speaker moses_priests
+[ ] speaker eastern_tribes
+[ ] speaker king_jericho
+[ ] speaker rahab
+[ ] speaker jericho_spies
+[ ] speaker israel_officers
+[ ] speaker army_prince
+[ ] speaker ai_scouts
+[ ] speaker achan
+[ ] speaker gibeonites
+[ ] speaker israel_men
+[ ] speaker israel_princes
+[ ] speaker adoni_zedek
+[ ] speaker achsah
+[ ] speaker joseph_tribes
+[ ] speaker levite_heads
+[ ] speaker phinehas_princes
+[ ] speaker phinehas
+[ ] speaker people_shechem
+[ ] speaker judah_tribe
+[ ] speaker adoni_bezek
+[ ] speaker bethel_spies
+[ ] speaker ehud
+[ ] speaker eglon
+[ ] speaker eglon_servants
+[ ] speaker deborah
+[ ] speaker barak
+[ ] speaker jael
+[ ] speaker sisera
+[ ] speaker deborah_barak
+[ ] speaker israel_prophet
+[ ] speaker gideon
+[ ] speaker ophrah_men
+[ ] speaker joash
+[ ] speaker midianite_dreamer
+[ ] speaker midianite_friend
+[ ] speaker gideon_men
+[ ] speaker ephraimites
+[ ] speaker succoth_chiefs
+[ ] speaker zebah_zalmunna
+[ ] speaker abimelech_gideon
+[ ] speaker shechem_men
+[ ] speaker jotham
+[ ] speaker gaal
+[ ] speaker zebul
+[ ] speaker gilead_people
+[ ] speaker jephthah_brothers
+[ ] speaker gilead_elders
+[ ] speaker jephthah
+[ ] speaker king_ammon
+[ ] speaker jephthah_daughter
+[ ] speaker ephraim_men
+[ ] speaker ephraim_fugitive
+[ ] speaker gilead_guards
+[ ] speaker manoah_wife
+[ ] speaker manoah
+[ ] speaker samson
+[ ] speaker samson_parents
+[ ] speaker timnah_companions
+[ ] speaker samson_wife
+[ ] speaker samson_father_in_law
+[ ] speaker philistines
+[ ] speaker judah_men
+[ ] speaker gaza_men
+[ ] speaker philistine_lords
+[ ] speaker delilah
+[ ] speaker philistine_people
+[ ] speaker micah
+[ ] speaker micah_mother
+[ ] speaker micah_levite
+[ ] speaker danites
+[ ] speaker danite_scouts
+[ ] speaker concubine_father
+[ ] speaker levite_servant
+[ ] speaker ephraim_levite
+[ ] speaker old_man_gibeah
+[ ] speaker gibeah_men
+[ ] speaker onlookers
+[ ] speaker benjamites
+[ ] speaker congregation_elders
+[ ] speaker naomi
+[ ] speaker naomi_daughters_in_law
+[ ] speaker ruth
+[ ] speaker bethlehem_women
+[ ] speaker boaz
+[ ] speaker boaz_reapers
+[ ] speaker boaz_foreman
+[ ] speaker nearer_kinsman
+[ ] speaker gate_people_elders
+[ ] speaker naomi_neighbors
+[ ] speaker elkanah
+[ ] speaker hannah
+[ ] speaker eli
+[ ] speaker priest_servant
+[ ] speaker shiloh_worshipper
+[ ] speaker man_of_god_eli
+[ ] speaker young_samuel
+[ ] speaker israel_elders_aphek
+[ ] speaker philistine_army
+[ ] speaker benjamite_messenger
+[ ] speaker birth_attendants
+[ ] speaker phinehas_wife
+[ ] speaker ashdod_men
+[ ] speaker philistine_princes
+[ ] speaker ekronites
+[ ] speaker philistine_priests
+[ ] speaker beth_shemesh_men
+[ ] speaker samuel
+[ ] speaker israelites_mizpah
+[ ] speaker israel_elders_ramah
+[ ] speaker people_king
+[ ] speaker kish
+[ ] speaker saul
+[ ] speaker saul_servant
+[ ] speaker saul_and_servant
+[ ] speaker water_girls
+[ ] speaker saul_acquaintances
+[ ] speaker gibeah_man
+[ ] speaker saul_uncle
+[ ] speaker worthless_men
+[ ] speaker jabesh_men
+[ ] speaker nahash
+[ ] speaker jabesh_elders
+[ ] speaker saul_army
+[ ] speaker people_gilgal
+[ ] speaker jonathan
+[ ] speaker jonathan_armorbearer
+[ ] speaker philistine_garrison
+[ ] speaker saul_soldier
+[ ] speaker ahijah
+[ ] speaker agag
+[ ] speaker bethlehem_elders
+[ ] speaker jesse
+[ ] speaker saul_servants
+[ ] speaker saul_courtier
+[ ] speaker goliath
+[ ] speaker israel_soldiers_elah
+[ ] speaker david
+[ ] speaker eliab
+[ ] speaker abner
+[ ] speaker dancing_women
+[ ] speaker michal
+[ ] speaker ahimelech
+[ ] speaker achish_servants
+[ ] speaker achish
+[ ] speaker gad
+[ ] speaker doeg
+[ ] speaker david_men
+[ ] speaker ziphites
+[ ] speaker saul_messenger
+[ ] speaker nabal
+[ ] speaker nabal_servant
+[ ] speaker abigail
+[ ] speaker david_servants
+[ ] speaker abishai
+[ ] speaker endor_medium
+[ ] speaker philistine_commanders
+[ ] speaker egyptian_servant
+[ ] speaker david_wicked_men
+[ ] speaker amalekite_messenger
+[ ] speaker joab
+[ ] speaker asahel
+[ ] speaker ish_bosheth
+[ ] speaker rechab_baanah
+[ ] speaker israel_tribes
+[ ] speaker jebusites
+[ ] speaker nathan
+[ ] speaker ziba
+[ ] speaker mephibosheth
+[ ] speaker ammonite_princes
+[ ] speaker bathsheba
+[ ] speaker uriah
+[ ] speaker joab_messenger
+[ ] speaker david_palace_servants
+[ ] speaker jonadab
+[ ] speaker amnon
+[ ] speaker tamar_david
+[ ] speaker absalom
+[ ] speaker tekoa_woman
+[ ] speaker litigant
+[ ] speaker ittai
+[ ] speaker shimei
+[ ] speaker hushai
+[ ] speaker ahithophel
+[ ] speaker absalom_israel
+[ ] speaker absalom_servants
+[ ] speaker bahurim_woman
+[ ] speaker ahimaaz_jonathan
+[ ] speaker mahanaim_hosts
+[ ] speaker david_army
+[ ] speaker joab_soldier
+[ ] speaker ahimaaz
+[ ] speaker watchman_mahanaim
+[ ] speaker cushite
+[ ] speaker judah_men_david
+[ ] speaker barzillai
+[ ] speaker israel_men_david
+[ ] speaker sheba
+[ ] speaker joab_servant
+[ ] speaker abel_woman
+[ ] speaker gibeonites_david
+[ ] speaker araunah
+[ ] speaker adonijah
+[ ] speaker benaiah
+[ ] speaker people_gihon
+[ ] speaker jonathan_abiathar
+[ ] speaker solomon
+[ ] speaker first_mother
+[ ] speaker second_mother
+[ ] speaker hiram
+[ ] speaker queen_sheba
+[ ] speaker hadad_edomite
+[ ] speaker pharaoh_hadad
+[ ] speaker ahijah_prophet
+[ ] speaker israel_assembly
+[ ] speaker rehoboam
+[ ] speaker solomon_elders
+[ ] speaker rehoboam_young_men
+[ ] speaker jeroboam
+[ ] speaker man_of_god_judah
+[ ] speaker old_prophet_bethel
+[ ] speaker old_prophet_sons
+[ ] speaker asa
+[ ] speaker elijah
+[ ] speaker widow_zarephath
+[ ] speaker ahab
+[ ] speaker obadiah
+[ ] speaker carmel_people
+[ ] speaker baal_prophets
+[ ] speaker elijah_servant
+[ ] speaker jezebel
+[ ] speaker elisha
+[ ] speaker ben_hadad_messengers
+[ ] speaker elders_people_samaria
+[ ] speaker ben_hadad
+[ ] speaker samaria_prophet
+[ ] speaker syrian_scouts
+[ ] speaker ben_hadad_servants
+[ ] speaker man_of_god_ahab
+[ ] speaker disguised_prophet
+[ ] speaker naboth
+[ ] speaker false_witnesses
+[ ] speaker jezreel_elders
+[ ] speaker jehoshaphat
+[ ] speaker ahab_prophets
+[ ] speaker zedekiah_chenaanah
+[ ] speaker micaiah_messenger
+[ ] speaker micaiah
+[ ] speaker chariot_captains
+[ ] speaker ahaziah_israel
+[ ] speaker ahaziah_messengers
+[ ] speaker first_captain
+[ ] speaker second_captain
+[ ] speaker third_captain
+[ ] speaker bethel_prophets
+[ ] speaker jericho_prophets
+[ ] speaker jericho_men
+[ ] speaker bethel_boys
+[ ] speaker jehoram_israel
+[ ] speaker jehoram_servant
+[ ] speaker moabite_army
+[ ] speaker prophet_widow
+[ ] speaker widow_son
+[ ] speaker shunammite
+[ ] speaker gehazi
+[ ] speaker shunammite_son
+[ ] speaker shunammite_husband
+[ ] speaker elisha_prophets
+[ ] speaker elisha_attendant
+[ ] speaker naaman_maid
+[ ] speaker naaman
+[ ] speaker naaman_servants
+[ ] speaker elisha_disciple
+[ ] speaker axe_borrower
+[ ] speaker syrian_servant
+[ ] speaker elisha_servant
+[ ] speaker starving_mother
+[ ] speaker samaria_officer
+[ ] speaker samaria_lepers
+[ ] speaker syrian_army
+[ ] speaker jehoram_adviser
+[ ] speaker hazael
+[ ] speaker young_prophet
+[ ] speaker jehu
+[ ] speaker jehu_officers
+[ ] speaker jezreel_watchman
+[ ] speaker first_rider
+[ ] speaker second_rider
+[ ] speaker samaria_rulers
+[ ] speaker jezreel_messenger
+[ ] speaker ahaziah_brothers
+[ ] speaker jonadab_rechab
+[ ] speaker jehoiada
+[ ] speaker joash_crowd
+[ ] speaker athaliah
+[ ] speaker joash_judah
+[ ] speaker joash_israel
+[ ] speaker amaziah
+[ ] speaker ahaz
+[ ] speaker assyrian_informants
+[ ] speaker king_assyria
+[ ] speaker hezekiah
+[ ] speaker rabshakeh
+[ ] speaker hezekiah_officials
+[ ] speaker isaiah
+[ ] speaker sennacherib
+[ ] speaker josiah
+[ ] speaker hilkiah
+[ ] speaker shaphan
+[ ] speaker huldah
+[ ] speaker bethel_men
+[ ] speaker gedaliah
+[ ] speaker jabez_mother
+[ ] speaker jabez
+[ ] speaker amasai
+[ ] speaker asaph_brothers
+[ ] speaker temple_singers
+[ ] speaker israelites_temple
+[ ] speaker shemaiah
+[ ] speaker rehoboam_princes
+[ ] speaker abijah
+[ ] speaker azariah_oded
+[ ] speaker hanani
+[ ] speaker jehu_hanani
+[ ] speaker jahaziel
+[ ] speaker jehoshaphat_singers
+[ ] speaker eliezer_dodavah
+[ ] speaker jehu_men
+[ ] speaker jehoiada_sons
+[ ] speaker zechariah_jehoiada
+[ ] speaker man_of_god_amaziah
+[ ] speaker prophet_amaziah
+[ ] speaker azariah_priests
+[ ] speaker oded
+[ ] speaker ephraim_chiefs
+[ ] speaker hezekiah_levites
+[ ] speaker hezekiah_couriers
+[ ] speaker azariah_hezekiah
+[ ] speaker spring_blockers
+[ ] speaker sennacherib_servants
+[ ] speaker neco
+[ ] speaker cyrus
+[ ] speaker asaph_levites
+[ ] speaker judah_adversaries
+[ ] speaker zerubbabel_leaders
+[ ] speaker rehum_shimshai
+[ ] speaker artaxerxes
+[ ] speaker tattenai_party
+[ ] speaker darius
+[ ] speaker ezra
+[ ] speaker ezra_princes
+[ ] speaker shecaniah
+[ ] speaker ezra_congregation
+[ ] speaker nehemiah
+[ ] speaker hanani_judah_men
+[ ] speaker wall_builders
+[ ] speaker sanballat_allies
+[ ] speaker sanballat
+[ ] speaker tobiah
+[ ] speaker wall_enemies
+[ ] speaker neighboring_jews
+[ ] speaker indebted_jews
+[ ] speaker jewish_nobles
+[ ] speaker nehemiah_assembly
+[ ] speaker sanballat_geshem
+[ ] speaker shemaiah_delaiah
+[ ] speaker law_listeners
+[ ] speaker nehemiah_ezra_levites
+[ ] speaker levites_comforting
+[ ] speaker heads_priests_levites
+[ ] speaker levites_confession
+[ ] speaker covenant_signers
+[ ] speaker memucan
+[ ] speaker ahasuerus_servants
+[ ] speaker gate_servants
+[ ] speaker haman
+[ ] speaker ahasuerus
+[ ] speaker esther
+[ ] speaker mordecai
+[ ] speaker zeresh_friends
+[ ] speaker haman_wise_men
+[ ] speaker harbona
+[ ] speaker job
+[ ] speaker satan
+[ ] speaker oxen_messenger
+[ ] speaker sheep_messenger
+[ ] speaker camels_messenger
+[ ] speaker house_messenger
+[ ] speaker job_wife
+[ ] speaker eliphaz
+[ ] speaker bildad
+[ ] speaker zophar
+[ ] speaker elihu
+[ ] speaker psalmist
+[ ] speaker korah_sons
+[ ] speaker asaph
+[ ] speaker heman
+[ ] speaker ethan
+[ ] speaker afflicted_man
+[ ] speaker wisdom
+[ ] speaker seductress
+[ ] speaker folly
+[ ] speaker agur
+[ ] speaker lemuel_mother
+[ ] speaker preacher
+[ ] speaker shulammite
+[ ] speaker daughters_jerusalem
+[ ] speaker beloved
+[ ] speaker wedding_friends
+[ ] speaker song_onlookers
+[ ] speaker shulammite_brothers
+[ ] speaker seraphim
+[ ] speaker seraph
+[ ] speaker isaiah_watchman
+[ ] speaker seir_caller
+[ ] speaker seir_watchman
+[ ] speaker crying_voice
+[ ] speaker zion
+[ ] speaker jeremiah
+[ ] speaker repentant_israel
+[ ] speaker jeremiah_plotters
+[ ] speaker pashhur_zephaniah
+[ ] speaker priests_prophets_people
+[ ] speaker priests_prophets
+[ ] speaker princes_people_judah
+[ ] speaker land_elders
+[ ] speaker hananiah_azzur
+[ ] speaker zedekiah
+[ ] speaker hanamel
+[ ] speaker rechabites
+[ ] speaker jehudi
+[ ] speaker jehoiakim_princes
+[ ] speaker baruch
+[ ] speaker jehucal_zephaniah
+[ ] speaker irijah
+[ ] speaker zedekiah_princes
+[ ] speaker ebed_melech
+[ ] speaker nebuchadnezzar
+[ ] speaker nebuzaradan
+[ ] speaker johanan_commanders
+[ ] speaker johanan_kareah
+[ ] speaker ishmael_nethaniah
+[ ] speaker ten_men_mizpah
+[ ] speaker remnant_judah
+[ ] speaker azariah_johanan
+[ ] speaker judeans_egypt
+[ ] speaker lamentations_poet
+[ ] speaker ezekiel
+[ ] speaker rumbling_voice
+[ ] speaker linen_man
+[ ] speaker exiled_people
+[ ] speaker jerusalem_fugitive
+[ ] speaker measuring_man
+[ ] speaker ashpenaz
+[ ] speaker daniel
+[ ] speaker chaldeans
+[ ] speaker arioch
+[ ] speaker babylon_herald
+[ ] speaker chaldean_accusers
+[ ] speaker shadrach_companions
+[ ] speaker nebuchadnezzar_counselors
+[ ] speaker heaven_voice
+[ ] speaker belshazzar
+[ ] speaker babylon_queen
+[ ] speaker darius_governors
+[ ] speaker darius_mede
+[ ] speaker vision_interpreter
+[ ] speaker asking_holy_one
+[ ] speaker holy_one
+[ ] speaker ulai_voice
+[ ] speaker gabriel
+[ ] speaker tigris_linen_man
+[ ] speaker tigris_bank_figure
+[ ] speaker hosea
+[ ] speaker joel
+[ ] speaker amos
+[ ] speaker amaziah_bethel
+[ ] speaker obadiah_prophet
+[ ] speaker jonah_captain
+[ ] speaker jonah_sailors
+[ ] speaker jonah
+[ ] speaker nineveh_king_nobles
+[ ] speaker micah_prophet
+[ ] speaker asking_worshipper
+[ ] speaker nahum
+[ ] speaker habakkuk
+[ ] speaker zephaniah
+[ ] speaker haggai
+[ ] speaker haggai_priests
+[ ] speaker zechariah_prophet
+[ ] speaker interpreting_angel
+[ ] speaker patrol_riders
+[ ] speaker jerusalem_measurer
+[ ] speaker second_angel
+[ ] speaker bethel_envoys
+[ ] speaker malachi
+[ ] speaker magi
+[ ] speaker chief_priests_scribes
+[ ] speaker herod_great
+[ ] speaker john_baptist
+[ ] speaker jesus
+[ ] speaker leper
+[ ] speaker centurion_capernaum
+[ ] speaker scribe_follower
+[ ] speaker disciple_burying
+[ ] speaker disciples
+[ ] speaker gadarene_demoniacs
+[ ] speaker scribes
+[ ] speaker pharisees
+[ ] speaker john_disciples
+[ ] speaker jairus
+[ ] speaker bleeding_woman
+[ ] speaker blind_men
+[ ] speaker multitudes
+[ ] speaker pharisees_scribes
+[ ] speaker crowd_voice
+[ ] speaker people_nazareth
+[ ] speaker herod_antipas
+[ ] speaker herodias_daughter
+[ ] speaker peter
+[ ] speaker canaanite_woman
+[ ] speaker epileptic_father
+[ ] speaker temple_tax_collectors
+[ ] speaker rich_young_man
+[ ] speaker zebedee_sons_mother
+[ ] speaker james_john
+[ ] speaker jericho_blind_men
+[ ] speaker passover_crowd
+[ ] speaker jerusalem_city
+[ ] speaker temple_children
+[ ] speaker chief_priests_elders
+[ ] speaker pharisees_herodians
+[ ] speaker sadducees
+[ ] speaker law_expert
+[ ] speaker judas
+[ ] speaker temple_witnesses
+[ ] speaker caiaphas
+[ ] speaker sanhedrin
+[ ] speaker courtyard_maid
+[ ] speaker gateway_maid
+[ ] speaker courtyard_bystanders
+[ ] speaker chief_priests
+[ ] speaker pilate
+[ ] speaker pilate_wife
+[ ] speaker pilate_crowd
+[ ] speaker soldiers
+[ ] speaker cross_passersby
+[ ] speaker cross_bystanders
+[ ] speaker centurion_guards
+[ ] speaker council
+[ ] speaker tomb_angel
+[ ] speaker synagogue_demoniac
+[ ] speaker synagogue_people
+[ ] speaker simon_companions
+[ ] speaker fasting_questioners
+[ ] speaker unclean_spirits
+[ ] speaker jesus_family
+[ ] speaker jerusalem_scribes
+[ ] speaker legion
+[ ] speaker jairus_household
+[ ] speaker rumor_people
+[ ] speaker herodias
+[ ] speaker decapolis_people
+[ ] speaker bethsaida_blind_man
+[ ] speaker john_apostle
+[ ] speaker bartimaeus
+[ ] speaker jericho_crowd
+[ ] speaker colt_villagers
+[ ] speaker wise_scribe
+[ ] speaker disciple_stones
+[ ] speaker four_disciples
+[ ] speaker anointing_critics
+[ ] speaker sponge_man
+[ ] speaker centurion_cross
+[ ] speaker tomb_women
+[ ] speaker tomb_young_man
+[ ] speaker zechariah_priest
+[ ] speaker elizabeth
+[ ] speaker mary
+[ ] speaker elizabeth_relatives
+[ ] speaker judea_neighbors
+[ ] speaker heavenly_host
+[ ] speaker shepherds
+[ ] speaker simeon
+[ ] speaker young_jesus
+[ ] speaker baptism_crowd
+[ ] speaker repentant_tax_collectors
+[ ] speaker jordan_soldiers
+[ ] speaker jewish_elders
+[ ] speaker naim_crowd
+[ ] speaker simon_pharisee
+[ ] speaker simon_guests
+[ ] speaker jairus_messenger
+[ ] speaker road_follower
+[ ] speaker burying_man
+[ ] speaker farewell_man
+[ ] speaker seventy_disciples
+[ ] speaker law_scholar
+[ ] speaker martha
+[ ] speaker praying_disciple
+[ ] speaker beelzebul_accusers
+[ ] speaker crowd_woman
+[ ] speaker offended_scholar
+[ ] speaker inheritance_man
+[ ] speaker synagogue_ruler
+[ ] speaker saved_questioner
+[ ] speaker table_guest
+[ ] speaker ten_lepers
+[ ] speaker wondering_hearers
+[ ] speaker jericho_beggar
+[ ] speaker jericho_murmurers
+[ ] speaker zacchaeus
+[ ] speaker colt_owners
+[ ] speaker colt_disciples
+[ ] speaker praising_disciples
+[ ] speaker temple_people
+[ ] speaker priests_spies
+[ ] speaker approving_scribes
+[ ] speaker temple_admirers
+[ ] speaker peter_john
+[ ] speaker courtyard_man
+[ ] speaker courtyard_accuser
+[ ] speaker mocking_guards
+[ ] speaker mocking_rulers
+[ ] speaker mocking_criminal
+[ ] speaker repentant_criminal
+[ ] speaker tomb_angels
+[ ] speaker cleopas
+[ ] speaker emmaus_disciples
+[ ] speaker eleven_companions
+[ ] speaker priests_levites
+[ ] speaker two_disciples
+[ ] speaker andrew
+[ ] speaker philip
+[ ] speaker nathanael
+[ ] speaker feast_master
+[ ] speaker jews
+[ ] speaker nicodemus
+[ ] speaker samaritan_woman
+[ ] speaker samaritans
+[ ] speaker nobleman
+[ ] speaker nobleman_servants
+[ ] speaker sick_man
+[ ] speaker galilee_crowd
+[ ] speaker capernaum_jews
+[ ] speaker many_disciples
+[ ] speaker jesus_brothers
+[ ] speaker feast_crowd
+[ ] speaker jerusalem_people
+[ ] speaker officers
+[ ] speaker scribes_pharisees
+[ ] speaker adulteress
+[ ] speaker neighbours
+[ ] speaker blind_man
+[ ] speaker blind_man_parents
+[ ] speaker jordan_crowd
+[ ] speaker martha_mary
+[ ] speaker thomas
+[ ] speaker mourners
+[ ] speaker mary_bethany
+[ ] speaker greeks
+[ ] speaker beloved_disciple
+[ ] speaker judas_james
+[ ] speaker arresting_party
+[ ] speaker doorkeeper
+[ ] speaker officer
+[ ] speaker servants_officers
+[ ] speaker high_priest_servant
+[ ] speaker chief_priests_officers
+[ ] speaker mary_magdalene
+[ ] speaker ascension_angels
+[ ] speaker jerusalem_church
+[ ] speaker pentecost_crowd
+[ ] speaker pentecost_mockers
+[ ] speaker sapphira
+[ ] speaker temple_informant
+[ ] speaker apostles
+[ ] speaker gamaliel
+[ ] speaker bribed_men
+[ ] speaker stephen_accusers
+[ ] speaker stephen
+[ ] speaker samaria_crowd
+[ ] speaker simon_magus
+[ ] speaker holy_spirit
+[ ] speaker philip_evangelist
+[ ] speaker ethiopian_eunuch
+[ ] speaker paul
+[ ] speaker ananias_damascus
+[ ] speaker damascus_hearers
+[ ] speaker cornelius
+[ ] speaker cornelius_messengers
+[ ] speaker circumcision_believers
+[ ] speaker mary_house_believers
+[ ] speaker caesarea_crowd
+[ ] speaker pisidia_synagogue_rulers
+[ ] speaker paul_barnabas
+[ ] speaker lystra_crowd
+[ ] speaker judea_teachers
+[ ] speaker james
+[ ] speaker jerusalem_council
+[ ] speaker macedonian_man
+[ ] speaker lydia
+[ ] speaker divining_girl
+[ ] speaker divining_girl_owners
+[ ] speaker philippi_jailer
+[ ] speaker paul_silas
+[ ] speaker philippi_magistrates
+[ ] speaker thessalonica_mob
+[ ] speaker athens_mockers
+[ ] speaker athens_philosophers
+[ ] speaker areopagus_hearers
+[ ] speaker corinth_jews
+[ ] speaker gallio
+[ ] speaker ephesus_disciples
+[ ] speaker sceva_sons
+[ ] speaker ephesus_evil_spirit
+[ ] speaker demetrius
+[ ] speaker ephesus_craftsmen
+[ ] speaker ephesus_crowd
+[ ] speaker ephesus_clerk
+[ ] speaker agabus
+[ ] speaker paul_companions
+[ ] speaker james_elders
+[ ] speaker asia_jews
+[ ] speaker jerusalem_mob
+[ ] speaker lysias
+[ ] speaker centurion_flogging
+[ ] speaker council_bystanders
+[ ] speaker sanhedrin_pharisees
+[ ] speaker paul_conspirators
+[ ] speaker centurion_escort
+[ ] speaker paul_nephew
+[ ] speaker felix
+[ ] speaker tertullus
+[ ] speaker festus
+[ ] speaker agrippa
+[ ] speaker agrippa_party
+[ ] speaker malta_natives
+[ ] speaker rome_jews
+[ ] speaker tertius
+[ ] speaker hebrews_author
+[ ] speaker john
+[ ] speaker jude
+[ ] speaker jesus_glorified
+[ ] speaker living_creatures
+[ ] speaker throne_elders
+[ ] speaker strong_angel
+[ ] speaker heavenly_elder
+[ ] speaker creatures_elders
+[ ] speaker angel_host
+[ ] speaker all_creation
+[ ] speaker lion_creature
+[ ] speaker calf_creature
+[ ] speaker man_creature
+[ ] speaker throne_voice
+[ ] speaker eagle_creature
+[ ] speaker martyrs
+[ ] speaker hiding_people
+[ ] speaker seal_angel
+[ ] speaker great_multitude
+[ ] speaker woe_eagle
+[ ] speaker altar_voice
+[ ] speaker heavenly_voice
+[ ] speaker book_angel
+[ ] speaker heavenly_voices
+[ ] speaker beast_worshippers
+[ ] speaker gospel_angel
+[ ] speaker babylon_angel
+[ ] speaker third_angel
+[ ] speaker harvest_angel
+[ ] speaker fire_angel
+[ ] speaker beast_victors
+[ ] speaker temple_voice
+[ ] speaker waters_angel
+[ ] speaker bowl_angel
+[ ] speaker splendor_angel
+[ ] speaker millstone_angel
+[ ] speaker heaven_multitude
+[ ] speaker sun_angel
+[ ] speaker spirit_bride
