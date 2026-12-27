@@ -53,9 +53,11 @@ To change a drawn image later, edit its `image.svg` (or its `draw.py`, then run 
 ## Composition rules
 
 Speaker (shown cropped to a circle, as small as 40px):
-- Head and shoulders, face centred, the head about half the image height. Nothing important near the corners: the circle cuts them off.
+- One person: head and shoulders or a little more, the face near the centre and about half the image height, in any pose. Nothing important near the corners: the circle cuts them off.
 - Strong, simple shapes and clear contrast between face, hair and background. Fine detail is a bonus, not what makes the person recognisable.
-- Soft, low-detail background in the colours the brief suggests.
+- **No speaker looks like another.** Draw each from a blank file, with its own pose, silhouette, face and setting. Never start from another speaker's SVG or script, and never write a shared portrait template.
+- **A group is several real people**, each with a complete and different face, big enough to count at 40px. Never shadows, silhouettes or blurred heads behind one person.
+- Simple, low-detail background in the colours the brief suggests.
 - Follow the brief exactly for what must not be shown (God is never a human figure).
 
 Background (portrait 9:16; on phones it fills the screen, on desktop it is shown whole behind the chat column):
